@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (472,157);
+\draw[Slate,->] (29,27) -- (284,27);
+\draw[Slate,->] (41,15) -- (41,147);
+\draw[Rule,dashed] (151,27) -- (151,107);
+\draw[Rust,thick,dashed] (41,107) -- (272,107);
+\draw[Sea,very thick] plot[domain=0:1,samples=81] ({41+220*\x},{27+320*\x*(1-\x)});
+\draw[Slate,thick] (41,78.2) -- (272,78.2);
+\foreach \x in {85,217}{\fill[Sea] (\x,78.2) circle (3.2);}
+\fill[Rust] (151,107) circle (3.3);
+\node[Ink,above] at (151,112) {$y=x(1-x)$};
+\node[anchor=east,Ink] at (40,107) {$1/4$};
+\node[anchor=east,Ink] at (38,78.2) {0.16};
+\node[Ink,below] at (40,26) {0};
+\node[Ink,below] at (151,26) {0.5};
+\node[Ink,below] at (261,26) {1};
+\node[Slate,right] at (283,27) {$x$};
+\node[Slate,right] at (42,144) {$y$};
+\node[Rust,anchor=west,font=\sffamily\bfseries] at (306,123) {One solution};
+\node[Ink,anchor=west] at (306,104) {at the peak};
+\node[Sea,anchor=west,font=\sffamily\bfseries] at (306,73) {Two solutions};
+\node[Ink,anchor=west] at (306,54) {at $y=0.16$};
+\node[Ink,anchor=west] at (306,35) {$x=0.2$ or $x=0.8$};
+\end{tikzpicture}

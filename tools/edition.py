@@ -1,0 +1,193 @@
+"""Render the two Markdown manuscripts to self-contained pdfLaTeX sources.
+Only the block/inline syntax used by these manuscripts is supported. Python 3.10+.
+"""
+import argparse
+import re
+import subprocess
+from pathlib import Path
+import shutil
+
+ROOT = Path(__file__).resolve().parents[1]
+TMP = ROOT / "tmp" / "pdfs"
+OUT = ROOT / "output" / "pdf"
+DOC = ROOT / "docs"
+ED = {"technical": ("GRADUATE EDITION", "Physics and applied mathematics", 11, 14.15),
+      "guide": ("STUDENT EDITION", "High school physics", 12, 16.1)}
+
+PRE = r"""
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{006860}
+\definecolor{Rust}{HTML}{A03D22}
+\definecolor{Pale}{HTML}{E7F4F1}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={@@TITLE@@},pdfsubject={@@LEVEL@@}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}SPACETIME\quad /\quad FIVE NO-GO THEOREMS\hfil\color{Slate}@@ED@@}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}@@LEVEL@@\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad @@COUNT@@}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{@@SIZE@@}{@@LEAD@@}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+"""
+
+def plain(s):
+    chars = {"&":r"\&", "%":r"\%", "#":r"\#", "_":r"\_", "’":"'", "“":"\x60\x60", "”":"''",
+             "→":r"\(\to\)", "×":r"\(\times\)", "–":"--", "—":"---", "−":r"\(-\)"}
+    return "".join(chars.get(c,c) for c in s)
+
+def inline(s, refs):
+    out = []
+    for part in re.split(r"(\$[^$]+\$|\*\*[^*]+\*\*|\*[^*]+\*|\[[A-Z]\d+\])",s):
+        if not part:
+            continue
+        if part.startswith("$"):
+            out.append(r"\("+part[1:-1]+r"\)")
+        elif part.startswith("**"):
+            out.append(r"{\bfseries\color{Ink}"+inline(part[2:-2],refs)+"}")
+        elif part.startswith("*"):
+            out.append(r"\emph{"+inline(part[1:-1],refs)+"}")
+        elif re.fullmatch(r"\[[A-Z]\d+\]",part):
+            tag=part[1:-1]
+            out.append(r"\citecode{"+tag+"}{"+refs[tag]+"}")
+        else:
+            out.append(plain(part))
+    return "".join(out)
+
+def table(block,refs):
+    rows=[line.strip("|").split("|") for line in block.splitlines()]
+    n=len(rows[0])
+    widths={2:[139,324],3:[110,161,179]}[n]
+    spec="@{}"+("@{\\hspace{11pt}}".join(r">{\raggedright\arraybackslash}p{"+str(w)+"pt}" for w in widths))+"@{}"
+    tex=[r"\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{"+spec+"}"]
+    for i,row in enumerate(rows):
+        if i==1: continue
+        assert len(row)==n
+        tex.append(" & ".join((r"\bfseries\color{Sea} " if not i or not j else "")+inline(cell.strip(),refs) for j,cell in enumerate(row))+r"\\[4pt]")
+        if not i:tex.append(r"\hline\noalign{\vskip4pt}")
+    return "\n".join(tex+[r"\end{tabular}\par\endgroup"])
+
+def compile_tex(path,passes=2):
+    for _ in range(passes):
+        r=subprocess.run(["pdflatex","-no-shell-escape","-interaction=nonstopmode","-halt-on-error",
+                          "-output-directory="+str(TMP),str(path)],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+        log=r.stdout.decode("utf-8","replace")
+        if r.returncode:
+            raise RuntimeError(log[-2200:])
+    for line in log.splitlines():
+        if any(s in line for s in ("Overfull","Warning","Output written","Missing character")):
+            print(line)
+    if "Overfull" in log or "Missing character" in log:
+        raise RuntimeError("Inspect the TeX log for text or glyph overflow.")
+    return TMP/(path.stem+".pdf")
+
+def build(name,args):
+    ed,level,size,lead=ED[name]
+    data=(DOC/(name+".md")).read_text(encoding="utf-8").strip()
+    refs={k:v.replace("%",r"\%") for k,v in re.findall(r"^\[([A-Z]\d+)\]: (\S+)$",data,re.M)}
+    data=re.sub(r"^\[[A-Z]\d+\]: \S+$","",data,flags=re.M).strip()
+    blocks=re.split(r"\n\s*\n",data)
+    title=blocks[0][2:]
+    total=1+len(re.findall("^## ",data,re.M))
+    pre=PRE
+    for key,val in dict(ED=ed,LEVEL=level,SIZE=size,LEAD=lead,TITLE=plain(title),COUNT=f"{total:02}").items():
+        pre=pre.replace("@@"+key+"@@",str(val))
+    out=[pre]
+    page=1
+    for b in blocks:
+        if b.startswith("# "):
+            out.append(r"\pdfbookmark[0]{"+plain(title)+r"}{start}\opening{"+plain(title)+"}")
+        elif b.startswith("## "):
+            page+=1
+            head=b[3:]
+            assert head.startswith(f"{page:02}  ") or head.startswith(f"{page:02} ")
+            out.append(r"\clearpage\sectionhead{"+str(page)+"}{"+plain(head[2:].strip())+"}")
+        elif b.startswith("### "):
+            out.append(r"\subhead{"+inline(b[4:],refs)+"}")
+        elif b.startswith("$$"):
+            assert b.endswith("$$")
+            out.append("\\[\n"+b[2:-2].strip()+"\n\\]")
+        elif b.startswith("> "):
+            out.append(r"\note{"+inline(b[2:],refs)+"}")
+        elif b.startswith("|"):
+            out.append(table(b,refs))
+        elif b.startswith("!["):
+            stem=re.search(r"figures/([\w-]+)\.png",b)[1]
+            art=(ROOT/"tools"/(stem+".tikz")).read_text(encoding="utf-8")
+            out.append(r"\par\noindent\makebox[\linewidth][c]{%"+"\n"+art+"%"+"\n}")
+            if args.figures:
+                (DOC/"figures").mkdir(exist_ok=True)
+                fig=TMP/(stem+".tex")
+                fig.write_text(pre+r"""
+\pagestyle{empty}\newbox\artwork\setbox\artwork=\hbox{%
+"""+art+r"""%
+}\pdfpagewidth=\wd\artwork\pdfpageheight=\dimexpr\ht\artwork+\dp\artwork\relax
+\hoffset=-1in\voffset=-1in\shipout\box\artwork
+\end{document}""",encoding="utf-8")
+                pdf=compile_tex(fig,1)
+                subprocess.run(["pdftoppm","-singlefile","-png","-r","195",str(pdf),str(DOC/"figures"/stem)],check=True)
+        elif b.startswith("*Figure"):
+            out.append(r"\captionline{"+inline(b[1:-1],refs)+"}")
+        elif b.startswith("**["):
+            m=re.fullmatch(r"\*\*\[([A-Z]\d+)\] (.+?)\*\*(.*)",b)
+            code,label,desc=m.groups()
+            out.append(r"\source{"+code+"}{"+refs[code]+"}{"+plain(label)+"}"+inline(desc,refs))
+        else:
+            out.append(inline(b,refs))
+    out.append(r"\end{document}")
+    tex=DOC/(name+".tex")
+    tex.write_text("\n\n".join(out)+"\n",encoding="utf-8")
+    print(tex.name,total,"planned pages")
+    if args.pdf:
+        pdf=compile_tex(tex)
+        summary=subprocess.check_output(["pdfinfo",str(pdf)]).decode("utf-8","replace")
+        if int(re.search(r"^Pages:\s+(\d+)",summary,re.M)[1]) != total:
+            raise RuntimeError("Unexpected page count. Check the chapter breaks.")
+        shutil.copyfile(pdf,OUT/pdf.name)
+
+if __name__=="__main__":
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--pdf",action="store_true")
+    ap.add_argument("--figures",action="store_true")
+    ap.add_argument("--book",choices=ED)
+    args=ap.parse_args()
+    TMP.mkdir(parents=True,exist_ok=True)
+    OUT.mkdir(parents=True,exist_ok=True)
+    for name in ([args.book] if args.book else ED):build(name,args)

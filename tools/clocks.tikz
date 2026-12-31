@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (231,145);
+\fill[Pale,rounded corners=5pt] (241,0) rectangle (472,145);
+\node[Ink,font=\sffamily\bfseries] at (115,127) {Time on a circle};
+\node[Ink,font=\sffamily\bfseries] at (356,127) {Time on a line};
+\draw[Rule,line width=4pt] (115,75) circle (35);
+\draw[Rust,very thick,->] (115,110) arc (90:-6:35);
+\draw[Rust,very thick,->] (115,40) arc (270:155:35);
+\fill[Rust] (115,110) circle (3.3);
+\node[Ink,anchor=west,font=\sffamily\footnotesize] at (138,109) {start = finish};
+\node[Slate] at (115,75) {one lap};
+\draw[Sea,line width=1.5pt,->] (257,73) -- (458,73);
+\foreach \x in {283,355,427}{
+  \draw[Sea,thick] (\x,47) -- (\x,100);
+  \fill[Sea] (\x,73) circle (3.1);
+}
+\node[Ink,above] at (283,100) {$0$};
+\node[Ink,above] at (355,100) {$T$};
+\node[Ink,above] at (427,100) {$2T$};
+\node[Slate] at (115,17) {The same event returns.};
+\node[Slate] at (356,17) {Different events, even at rest.};
+\end{tikzpicture}

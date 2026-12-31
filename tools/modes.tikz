@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (472,135);
+\foreach \y/\k/\id in {105/1/{1 wave},68/2/{2 waves},31/5/{5 waves}}{
+ \node[anchor=west,Ink,font=\sffamily\bfseries] at (12,\y) {\id};
+ \draw[Rule] (93,\y) -- (448,\y);
+ \draw[Sea,line width=1.3pt] plot[domain=0:1,samples=155] ({93+355*\x},{\y+13*sin(360*\k*\x)});
+ \fill[Rust] (93,\y) circle (2.4pt);
+ \fill[Rust] (448,\y) circle (2.4pt);
+}
+\end{tikzpicture}

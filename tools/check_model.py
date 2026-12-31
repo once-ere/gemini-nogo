@@ -1,0 +1,158 @@
+"""Independent algebra checks for docs/technical.md. Requires Python 3 and SymPy.
+Run without -O. Assertions test identities, not theorems about infinite sums or PDEs.
+"""
+import itertools as it
+import math
+
+import sympy as sp
+
+if not __debug__:
+    raise RuntimeError("Assertions must be enabled. Run python without -O.")
+
+ix = range(3)
+a, b, c, q, G = sp.symbols("a b c q G", positive=True)
+x, y, z, w, H, j, u = sp.symbols("x y z w H j u", real=True)
+X = sp.Matrix([x, y, z])
+A = sp.Matrix([[2, 1], [1, 1]])
+omega = sp.Matrix([[0, 1], [-1, 0]])
+assert A.det() == 1 and A.T * omega * A == omega
+assert A.charpoly().all_coeffs() == [1, -3, 1]
+assert all(v.is_integer for v in A.inv())
+# Rows give the coframe coefficients, columns of inverse give the dual fields.
+theta = sp.Matrix([[a, 0, 0], [0, b, 0], [c*y/2, -c*x/2, c]])
+assert theta.det() == a*b*c
+F = sp.diag(A, 1)
+pullback = theta.subs(dict(zip(X, F*X)), simultaneous=True)*F
+assert sp.simplify(pullback[2, :] - theta[2, :]).is_zero_matrix
+E = theta.inv()
+B = sp.MutableDenseNDimArray.zeros(3, 3, 3)
+for i, k in it.product(ix, repeat=2):
+    coeff = theta*(E[:, k].jacobian(X)*E[:, i] - E[:, i].jacobian(X)*E[:, k])
+    for d in ix:
+        B[i, k, d] = sp.simplify(coeff[d].subs(c, a*b*q))
+        assert B[i, k, d] == (q*sp.LeviCivita(i, k, 2) if d == 2 else 0)
+print("02, 06  Lattice action, coframe volume and Lie brackets passed")
+
+# Koszul matrices: column k is the derivative of E_k in direction E_i.
+D = [sp.Matrix(3, 3, lambda d, k: (B[i,k,d]-B[k,d,i]+B[d,i,k])/2) for i in ix]
+assert all((M + M.T).is_zero_matrix for M in D)
+planes = []
+for i, k in it.combinations(ix, 2):
+    R = D[i]*D[k] - D[k]*D[i] - sum((B[i,k,d]*D[d] for d in ix), sp.zeros(3))
+    planes.append(R[i, k])
+assert planes == [-3*q**2/4, q**2/4, q**2/4]
+scalar = 2*sum(planes)
+assert scalar == -q**2/2
+print("06      Sectional curvatures", planes, "and scalar", scalar)
+
+I = sp.I
+sig = [sp.Matrix([[0,1],[1,0]]), sp.Matrix([[0,-I],[I,0]]), sp.diag(1,-1)]
+C = [I*s for s in sig]
+assert C[0]*C[1]*C[2] == sp.eye(2)
+# u is prescribed spatial torsion, adding u/2 times the oriented cross product.
+spin = sp.zeros(2)
+for i, k, d in it.product(ix, repeat=3):
+    spin += (D[i][d,k] + u*sp.LeviCivita(i,k,d)/2)*C[i]*C[k]*C[d]/4
+assert sp.simplify(spin - (q + 3*u)*sp.eye(2)/4).is_zero_matrix
+r, s = sp.symbols("r s", integer=True)
+chi, L = sp.symbols("chi L", positive=True)
+symbol = spin.subs(u,0) - 2*sp.pi*(r*sig[0]/a + s*sig[1]/b)
+rad = 2*sp.pi*sp.sqrt((r/a)**2 + (s/b)**2)
+for sign in (-1,1):
+    assert sp.simplify((symbol - (q/4+sign*rad)*sp.eye(2)).det()) == 0
+delta = (chi/4+2*sp.pi)**2 - (chi/4-2*sp.pi)**2
+assert sp.expand(delta) == 2*sp.pi*chi
+assert (q/4-rad).subs({a:L,b:L,q:8*sp.pi/L,r:1,s:0}) == 0
+print("05, 06, 14  Clifford contraction, zero mode and frequency split passed")
+
+def div(tensor):
+    # For constant frame components, nabla_k S = -Gamma_k^T S - S Gamma_k.
+    return sum(((-M.T*tensor - tensor*M)[:,k] for k, M in enumerate(D)), sp.zeros(3,1))
+
+grad = sp.Matrix.hstack(*(M*sp.Matrix([w,0,0]) for M in D))
+LW = grad+grad.T-2*sp.trace(grad)*sp.eye(3)/3
+assert LW == sp.Matrix([[0,0,0],[0,0,-q*w],[0,-q*w,0]])
+assert div(LW) == sp.Matrix([-q*q*w,0,0])
+K = H*sp.eye(3) + LW.subs(w, -8*sp.pi*G*j/q**2)
+assert sp.simplify(div(K-K.trace()*sp.eye(3))) == sp.Matrix([8*sp.pi*G*j,0,0])
+constraint = scalar+K.trace()**2-sp.trace(K.T*K)
+assert sp.simplify(constraint - (6*H**2-q**2/2-2*(8*sp.pi*G*j/q)**2)) == 0
+assert constraint.subs({H:q/sp.sqrt(12),j:0}) == 0
+assert constraint.subs({H:q/2,j:0}) == q**2
+d = sp.Symbol("d", real=True)
+tilted = H*sp.eye(3) + sp.diag(d,-d,0)
+assert div(tilted-tilted.trace()*sp.eye(3)).is_zero_matrix
+same_density = sp.expand(scalar+tilted.trace()**2-sp.trace(tilted.T*tilted))
+assert sp.simplify(same_density.subs(H**2,q**2/4+d**2/3)-q**2) == 0
+assert sp.trace((tilted-H*sp.eye(3))**2) == 2*d**2
+print("07, 08  Vacuum, positive density, longitudinal and transverse data passed")
+
+signs = [math.prod((-1)**i for i in corner) for corner in it.product([0,1], repeat=4)]
+assert signs.count(1) == signs.count(-1) == 8
+print("11      Central-difference lattice signs: 8 positive, 8 negative")
+
+lam = sp.symbols("lambda", real=True)
+m, n = sp.symbols("m n", positive=True)
+def projector(mass):
+    return (sp.eye(2)+(lam*sig[0]+mass*sig[2])/sp.sqrt(lam**2+mass**2))/2
+
+P, Q = projector(m), projector(n)
+assert sp.simplify(P*P-P).is_zero_matrix
+formula = 1-(lam**2+m*n)/(sp.sqrt(lam**2+m**2)*sp.sqrt(lam**2+n**2))
+assert sp.simplify(sp.trace((P-Q)**2)-formula) == 0
+assert sp.simplify(sp.limit(lam**2*formula,lam,sp.oo)-(m-n)**2/2) == 0
+# A finite illustration using a=b=c=1 and masses 1,2. Rationalize the small difference.
+partial = 0.0
+for N in range(1,129):
+    shell = [(i,t) for i in range(-N,N+1) for t in [-N,N]]
+    shell += [(t,i) for i in range(1-N,N) for t in [-N,N]]
+    assert len(set(shell)) == len(shell) == 8*N
+    for i,k in shell:
+        l2 = (0.25+2*math.pi*math.hypot(i,k))**2
+        prod = math.sqrt((l2+1)*(l2+4))
+        partial += l2/(prod*(prod+l2+2))
+    if N in [8,16,32,64,128]:
+        print(f"13      Partial squared HS norm, plus branch, shells 1..{N:3}: {partial:.7f}")
+# Tests of the distinct teleparallel construction in the saved Google response.
+tx, ty, rho, coeff = sp.symbols("tx ty rho coeff", real=True)
+xi = sp.symbols("x1:4")
+yi = sp.symbols("y1:4")
+sigma = rho**2*(tx-ty)**2
+Pxy = sp.Matrix(4,4,lambda i,k: (
+    -sp.diff(sigma,(tx,*xi)[i],(ty,*yi)[k])
+    +coeff*sp.diff(sigma,(tx,*xi)[i])*sp.diff(sigma,(ty,*yi)[k])))
+assert Pxy[1:,:].is_zero_matrix and Pxy[:,1:].is_zero_matrix
+assert Pxy[1:,1:].det() == 0
+coords = (x,y,z)
+theta = sp.Matrix([[0,1,-x],[-1,0,-y],[x,y,0]])
+jacobi = sum(theta[i,k]*sp.diff(theta[(i+1)%3,(i+2)%3],coords[k])
+             for i,k in it.product(ix, repeat=2))
+assert jacobi == -2
+assert (X.T*theta*X)[0].expand() == 0
+print("15, 16  Temporal projector and spatial Jacobi counterexample passed")
+
+# Squaring the Hamiltonian in the Dirac basis checks its two energy branches.
+px,py,pz,mu = sp.symbols("px py pz mu", real=True)
+dot = px*sig[0]+py*sig[1]+pz*sig[2]
+ham = sp.BlockMatrix([[m*sp.eye(2)+mu*sig[2],dot],
+                      [dot,-m*sp.eye(2)+mu*sig[2]]]).as_explicit()
+cross = ham**2-(px**2+py**2+pz**2+m**2+mu**2)*sp.eye(4)
+assert sp.simplify(cross.trace()) == 0
+assert sp.simplify(cross**2-4*mu**2*(pz**2+m**2)*sp.eye(4)).is_zero_matrix
+assert sp.simplify(1-(1/(2**(-sp.Rational(2,11))))**11) == -3
+print("17, 19  Axial Hamiltonian square and bounce discriminant passed")
+
+R, M, b2, R0 = sp.symbols("R M b2 R0", positive=True)
+lapse = 1-2*G*M*R**2/(R**3+2*G*M*b2)
+Mhor = sp.solve(lapse,M)[0]
+assert sp.simplify(Mhor-R**3/(2*G*(R**2-b2))) == 0
+temp = sp.diff(lapse,R).subs(M,Mhor)/(4*sp.pi)
+assert sp.simplify(temp-(R**2-3*b2)/(4*sp.pi*R**3)) == 0
+assert sp.simplify(sp.diff(Mhor,R)/temp-2*sp.pi*R**5/(G*(R**2-b2)**2)) == 0
+kretschmann = sp.diff(lapse,R,2)**2+4*(sp.diff(lapse,R)/R)**2+4*((1-lapse)/R**2)**2
+assert sp.limit(kretschmann,R,0) == 24/b2**2
+small = (2*G*M*b2 + sp.sqrt((2*G*M*b2)**2+8*G*M*b2*R0**3))/(2*R0**2)
+assert sp.simplify(lapse.subs(R,small)-lapse.subs(R,R0)) == 0
+assert sp.limit(small/sp.sqrt(2*G*M*b2/R0),R0,sp.oo) == 1
+print("20      Horizon, temperature, entropy derivative, curvature and inner root passed")
+print("All algebra checks passed.")
