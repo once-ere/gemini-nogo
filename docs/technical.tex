@@ -11,7 +11,7 @@
 \definecolor{Mist}{HTML}{EBF1F6}
 \definecolor{Rule}{HTML}{B5C9D0}
 \definecolor{Slate}{HTML}{435F72}
-\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Dirac fields on a twisted universe},pdfsubject={Physics and applied mathematics}}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Dirac fields on a twisted universe},pdfauthor={Prepared with OpenAI Codex},pdfsubject={Physics and applied mathematics}}
 \setlength{\textwidth}{476pt}
 \setlength{\textheight}{650pt}
 \setlength{\oddsidemargin}{-3pt}
@@ -34,7 +34,7 @@
 \vskip6pt\color{Rule}\hrule height .5pt}}
 \def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
 \sffamily\fontsize{9.5}{11}\selectfont\color{Slate}Physics and applied mathematics\hfill
-\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 23}}}
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 27}}}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
 \makeatother
 \newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
@@ -61,20 +61,20 @@
 \subhead{What each claim would require}
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
-\bfseries\color{Sea} Result & \bfseries\color{Sea} Status in the proposed and repaired models\\[4pt]
+\leavevmode\bfseries\color{Sea} Result & \leavevmode\bfseries\color{Sea} Status in the proposed and repaired models\\[3pt]
 \hline\noalign{\vskip4pt}
-\bfseries\color{Sea} Coleman--Mandula & The Poincaré scattering hypotheses are absent. A mixed symmetry would need a construction.\\[4pt]
-\bfseries\color{Sea} Haag--Łopuszański--Sohnius & The graded scattering classification lacks its setting. No new superalgebra or statistics follows.\\[4pt]
-\bfseries\color{Sea} Weinberg--Witten & The required global helicity states and forward matrix elements are missing. No high-spin carrier is exhibited.\\[4pt]
-\bfseries\color{Sea} Nielsen--Ninomiya & The continuum prescription leaves the lattice question undecided. It specifies no regulator.\\[4pt]
-\bfseries\color{Sea} Haag & The usual Minkowski proof lacks its assumptions. Finite spatial volume fails to imply representation uniqueness.\\[4pt]
-\end{tabular}\par\endgroup
+\leavevmode\bfseries\color{Sea} Coleman--Mandula & The Poincaré scattering hypotheses are absent. A mixed symmetry would need a construction.\\[3pt]
+\leavevmode\bfseries\color{Sea} Haag--Łopuszański--Sohnius & The graded scattering classification lacks its setting. No new superalgebra or statistics follows.\\[3pt]
+\leavevmode\bfseries\color{Sea} Weinberg--Witten & The required global helicity states and forward matrix elements are missing. No high-spin carrier is exhibited.\\[3pt]
+\leavevmode\bfseries\color{Sea} Nielsen--Ninomiya & The continuum prescription leaves the lattice question undecided. It specifies no regulator.\\[3pt]
+\leavevmode\bfseries\color{Sea} Haag & The usual Minkowski proof lacks its assumptions. Finite spatial volume fails to imply representation uniqueness.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
 
 \subhead{The distinction that drives the audit}
 
 A theorem establishes \(H\Rightarrow C\). Showing \(\neg H\) leaves \(C\) undecided by that theorem. A model with \(\neg H\) and \(\neg C\) could realize a new physical possibility outside its scope. A counterexample to the theorem itself would require \(H\) and \(\neg C\). Some conclusions here lose even their meaning when the relevant particles or observables are unavailable.
 
-{\bfseries\color{Ink}Reading order.} Sections 02--06 construct the geometry and field. Sections 07--08 test Mach's principle. Sections 09--13 analyze the five theorems. Section 14 collects tests and open questions. Sections 15--21 audit the different teleparallel model in the saved printout. Sources appear in sections 21--23. We use \(\hbar=c_{\rm light}=1\) and signature \((+---)\).
+{\bfseries\color{Ink}Reading order.} Sections 02--06 construct the geometry and field. Sections 07--08 test Mach's principle. Sections 09--13 analyze the five theorems. Section 14 collects open questions. Sections 15--21 audit the distinct teleparallel model. Sections 21--24 give sources and provenance, 25--26 test alternative assumptions, and 27 records corrections. We use \(\hbar=c_{\rm light}=1\) and signature \((+---)\).
 
 {\bfseries\color{Ink}A second failure.} The saved answer defines distance using a single matter clock. On every connected time slice its proposed normalization vanishes, even with matter present. Its cosmological bounce is also excluded by its own constraint.
 
@@ -359,6 +359,8 @@ up to normalization, with possible central charges. The idealized massless confo
 
 {\bfseries\color{Ink}Test.} Neither geometry supplies the requisite scattering representation. A frame with torsion gives neither odd charges nor a bosonic superpartner sector. To assert a new symmetry one must define its charges, verify conservation, the graded Jacobi identities, positivity and invariance of the dynamics. The repaired CAR field obeys ordinary fermion statistics.
 
+{\bfseries\color{Ink}An independent restriction.} Verch's curved-spacetime spin-statistics theorem \citecode{G7}{https://arxiv.org/abs/math-ph/0102035} concerns a locally covariant family of fields on globally hyperbolic spin backgrounds with causal propagation, a fixed field type and standard Minkowski behavior. Wrong statistics would force triviality under its assumptions. One background alone cannot establish those assumptions. Losing the flat scattering setup does not by itself authorize exotic statistics.
+
 \clearpage\sectionhead{10}{What a massless particle can carry}
 
 \subhead{3. Weinberg--Witten}
@@ -366,11 +368,11 @@ up to normalization, with possible central charges. The idealized massless confo
 The two restrictions in \citecode{T3}{https://doi.org/10.1016/0370-2693(80)90212-9} concern matrix elements of local operators between physical massless states in a Lorentz-invariant Minkowski theory. Let \(\lambda\) now denote helicity. Use the usual normalization of momentum eigenstates and require the appropriate Lorentz-covariant matrix elements, conservation and a well-defined forward limit that reproduces the charge or momentum.
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
-\bfseries\color{Sea} Operator and charge & \bfseries\color{Sea} Restriction\\[4pt]
+\leavevmode\bfseries\color{Sea} Operator and charge & \leavevmode\bfseries\color{Sea} Restriction\\[3pt]
 \hline\noalign{\vskip4pt}
-\bfseries\color{Sea} Conserved four-current \(J^\mu\) & A massless particle with helicity magnitude greater than \(1/2\) cannot carry a nonzero charge of that current.\\[4pt]
-\bfseries\color{Sea} Conserved stress tensor \(T^{\mu\nu}\) & A massless particle with helicity magnitude greater than \(1\) cannot carry four-momentum generated by that tensor.\\[4pt]
-\end{tabular}\par\endgroup
+\leavevmode\bfseries\color{Sea} Conserved four-current \(J^\mu\) & A massless particle with helicity magnitude greater than \(1/2\) cannot carry a nonzero charge of that current.\\[3pt]
+\leavevmode\bfseries\color{Sea} Conserved stress tensor \(T^{\mu\nu}\) & A massless particle with helicity magnitude greater than \(1\) cannot carry four-momentum generated by that tensor.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
 
 \subhead{Why the thresholds differ}
 
@@ -486,7 +488,7 @@ Take only the plus branch from section 06 and the integer pairs with \(\max(|r|,
 
 \note{{\bfseries\color{Ink}Conclusion.} On this same compact spatial manifold the two Fock representations fail the equivalence test under the stated identification. This is an ultraviolet obstruction. Long wavelengths play no role.}
 
-Each vacuum is a state for its own mass and evolution. The result is compatible with equivalence results for appropriate Hadamard states of a single fixed field. It concerns intertwining a specified algebra, a stronger requirement than abstract isomorphism of separable Hilbert spaces. This example refutes Gemini's finite-volume inference independently of Haag's theorem.
+Each vacuum is a state for its own mass and evolution. D'Antoni and Hollands \citecode{G8}{https://arxiv.org/abs/math-ph/0106028} prove local quasi-equivalence of quasifree Hadamard states for a fixed free Dirac field. We changed the mass and tested global intertwining under a specified identification of Cauchy data. This is stronger than abstract isomorphism of Hilbert spaces. The counterexample to finite-volume uniqueness is independent of Haag's theorem.
 
 {\bfseries\color{Ink}Numerical check.} In common units take \(a=b=c=1\), \(m=1\) and \(m'=2\). The plus-branch partial sums over shells 1 through 8, 32 and 128 are 0.1963030, 0.3024184 and 0.4116735. The shell bound proves divergence even though the growth is slow.
 
@@ -495,13 +497,13 @@ Each vacuum is a state for its own mass and evolution. The result is compatible 
 \subhead{Choose the model that answers the question}
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
-\bfseries\color{Sea} Layer & \bfseries\color{Sea} Inputs and justified output\\[4pt]
+\leavevmode\bfseries\color{Sea} Layer & \leavevmode\bfseries\color{Sea} Inputs and justified output\\[3pt]
 \hline\noalign{\vskip4pt}
-\bfseries\color{Sea} Geometry & The specified lattice, base twist and coframe give a compact spin mapping torus. A closed timelike observer excludes global hyperbolicity.\\[4pt]
-\bfseries\color{Sea} Free field & The cover restores a Cauchy problem. Its ultrastatic specialization gives a free Hadamard state and the explicit sector in section 06.\\[4pt]
-\bfseries\color{Sea} Gravity & The same spatial manifold carries separate vacuum and matter data. After fixing geometric inputs, the momentum constraint determines longitudinal shear.\\[4pt]
-\bfseries\color{Sea} Interactions & Einstein--Cartan elimination suggests a local effective interaction. No coupled quantum solution or dynamically generated fermion mass has been derived.\\[4pt]
-\end{tabular}\par\endgroup
+\leavevmode\bfseries\color{Sea} Geometry & The specified lattice, base twist and coframe give a compact spin mapping torus. A closed timelike observer excludes global hyperbolicity.\\[3pt]
+\leavevmode\bfseries\color{Sea} Free field & The cover restores a Cauchy problem. Its ultrastatic specialization gives a free Hadamard state and the explicit sector in section 06.\\[3pt]
+\leavevmode\bfseries\color{Sea} Gravity & The same spatial manifold carries separate vacuum and matter data. After fixing geometric inputs, the momentum constraint determines longitudinal shear.\\[3pt]
+\leavevmode\bfseries\color{Sea} Interactions & Einstein--Cartan elimination suggests a local effective interaction. No coupled quantum solution or dynamically generated fermion mass has been derived.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
 
 \subhead{A quantitative experiment}
 
@@ -524,7 +526,7 @@ The common mass term cancels. The difference of squared frequencies is a direct 
 
 \clearpage\sectionhead{15}{The saved proposal and its missing space}
 
-{\bfseries\color{Ink}A second answer.} The 77-page Google AI Mode printout dated December 29, 2026 proposes a \emph{Machian Teleparallel Non-Commutative Spinor Manifold}. Its summary is on printed pages 71--75. It has a matter-defined coframe and a deformed product. The live answer analyzed in sections 02--14 instead used a mapping torus and Einstein--Cartan coupling. In sections 15--21, ``printout'' refers only to the saved response. We use its own equations to test its claims.
+{\bfseries\color{Ink}A second answer.} The 77-page Google AI Mode printout \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} dated December 29, 2026 proposes a \emph{Machian Teleparallel Non-Commutative Spinor Manifold}. Its summary is on pages 71--75. It uses a matter-defined coframe and a deformed product. The live answer studied in sections 02--14 used a mapping torus and Einstein--Cartan coupling. Here ``printout'' means \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf}. We cross-check its equations against the 48-page text export \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf}.
 
 \subhead{The coframe fails even in homogeneous matter}
 
@@ -541,7 +543,7 @@ where primed indices refer to \(y\) and \(\rho\) denotes a scalar condensate. Fo
 
 \[
 P_{ij'}=0,\qquad
-\mathcal N(x)=\int_{\Sigma_{\tau(x)}}d^3z\,|\det P_{ij'}(x,z)|\,\rho(z)=0.
+\mathcal N(x)=\int_{\Sigma_{\tau(x)}}d^3z\,\sqrt{|\det P_{ij'}(x,z)|}\,\rho(z)=0.
 \]
 
 The proposed kernel divides by \(\mathcal N\). With constant \(\rho_0\) any path monotone in time attains the lower bound \(\rho_0^2(\tau_x-\tau_y)^2\). Even away from equal time, \(P\) then has rank at most one. Replacing the normalization alone cannot yield a rank-four coframe from a purely temporal projector.
@@ -566,7 +568,13 @@ This follows by expanding the Jacobi identity of the associative commutator. A g
 
 \subhead{The displayed actions do not give the displayed equations}
 
-{\bfseries\color{Ink}Teleparallel connection.} A flat Lorentz connection can be set to zero in suitable local frames. Global zero gauge requires trivial holonomy. Transforming the coframe without the inertial spin connection can change the theory \citecode{S2}{https://arxiv.org/abs/1510.08432}. Levi-Civita curvature can remain nonzero. In zero gauge with \(T^\lambda{}_{\mu\nu}=e_a{}^\lambda(\partial_\mu e^a{}_\nu-\partial_\nu e^a{}_\mu)\), differentiating the inverse and determinant gives \(\partial_\mu(e e_a{}^\mu)=-e e_a{}^\nu T^\lambda{}_{\lambda\nu}\). In the symmetrized kinetic variation this derivative multiplies \(i\gamma^a/(2e)\). The isolated \(T_a/2\) on printout page 7 has an uncontracted index.
+{\bfseries\color{Ink}Teleparallel connection.} A flat Lorentz connection admits local zero gauge. Global zero gauge requires trivial holonomy. Transforming the frame alone can affect the theory \citecode{S2}{https://arxiv.org/abs/1510.08432}. Levi-Civita curvature can remain nonzero. In zero gauge put \(e=\det(e^a{}_\mu)\) and use \(T^\lambda{}_{\mu\nu}=e_a{}^\lambda(\partial_\mu e^a{}_\nu-\partial_\nu e^a{}_\mu)\). Differentiating the determinant and inverse gives
+
+\[
+\frac{\partial_\mu(e e_a{}^\mu)}{e}=e_a{}^\nu e_b{}^\mu(\partial_\nu e^b{}_\mu-\partial_\mu e^b{}_\nu)=-e_a{}^\nu T^\lambda{}_{\lambda\nu}=-T_a .
+\]
+
+On printout page 7, \(i\gamma^a\) contracts the trace. With the torsion on page 6 and the trace order in \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} on page 4, variation of the symmetrized commutative kinetic term gives \(-i\gamma^a T_a/2\) in the operator. The opposite trace convention would reverse that sign.
 
 {\bfseries\color{Ink}Kernel variation.} In the commutative limit with fixed \(W^{-1}\), the gravity term on page 6 is proportional to \(\int d^4x\,e(x)T(x)F(x)\), where \(F(x)=\int d^4y\,W^{-1}(x,y)\). Its variation gives a weighted local Euler equation including derivatives of \(F\). It cannot in general give the convolution of Euler equations on page 8. A field-dependent kernel requires its own variation.
 
@@ -641,7 +649,7 @@ For the diagonal flat FLRW coframe in zero gauge, torsion has only time-space le
 
 \subhead{Test the constraint on its own terms}
 
-Let \(B=H_{\max}^2(a)>0\) be finite, \(D=8\pi G_{\rm eff}\rho_{\rm tot}/3>0\) and \(H=\dot a/a\). Printout pages 35 and 74 give \(H^2(1-H^2/B)=D\). Set \(x=H^2/B\) and \(y=D/B\). Then \(x=(1\pm\sqrt{1-4y})/2\).
+Let \(B=H_{\max}^2(a)>0\) be finite, \(D=8\pi G_{\rm eff}\rho_{\rm tot}/3>0\) and \(H=\dot a/a\). Printout page 35 gives \(H^2(1-H^2/B)=D\), hence \(H^2>D\) for any real solution. The purported equivalent \(H^2=D/(1+\rho_{\rm tot}/\rho_{\rm crit})\) gives \(H^2<D\) for positive densities. For the quartic set \(x=H^2/B\), \(y=D/B\). Then \(x=(1\pm\sqrt{1-4y})/2\).
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -673,7 +681,9 @@ Let \(B=H_{\max}^2(a)>0\) be finite, \(D=8\pi G_{\rm eff}\rho_{\rm tot}/3>0\) an
 
 \captionline{Figure 3. Branches meet at a nonzero expansion-rate magnitude. A smooth bounce would require the origin.}
 
-A smooth positive minimum needs \(H=0\), hence \(D=0\). At the discriminant endpoint \(H^2=B/2\), so changing branches cannot continuously reverse the sign of \(H\). Printed page 46 gives discriminant \(1-(a_{\rm crit}/a)^{11}\). At the claimed \(a_{\min}=2^{-2/11}a_{\rm crit}\) it equals \(-3\). The proposed trajectory fails the constraint. A viable bounce would require a changed source or constraint, a compatible conservation law and \(\dot H>0\) at the turning point.
+A smooth positive minimum needs \(H=0\), hence \(D=0\). At the discriminant endpoint \(H^2=B/2\), so changing branches cannot continuously reverse the sign of \(H\). Page 46 gives discriminant \(1-(a_{\rm crit}/a)^{11}\). At \(a_{\min}=2^{-2/11}a_{\rm crit}\) (\citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 29) it equals \(-3\). Thus the claimed minimum is outside the real domain.
+
+{\bfseries\color{Ink}Independent check.} Put \(\delta=(a-a_{\min})/a_{\min}\). On page 47 the acceleration is proportional to \(1-(1+\delta)^{-11}=11\delta+O(\delta^2)\). The extra constant in the printed expansion is spurious. Taken as an exact smooth second-order equation, this force with zero initial velocity at the minimum gives the constant solution by local uniqueness. Section 26 shows how the proposed curve can arise under a different law.
 
 \clearpage\sectionhead{20}{What survives of the black hole calculation?}
 
@@ -728,7 +738,7 @@ For a formal spatial deformation on this product, the commuting vector fields \(
 
 \clearpage\sectionhead{22}{Sources on geometry, fields and inertia}
 
-The numbered links lead to the cited papers. The construction, parameter choices and tests in this report are our reconstruction of a Google AI Mode answer supplied through the conversation. The answer is the object of the audit. Its label for the model carries no claim of mathematical novelty.
+The research links lead to cited papers. Section 24 distinguishes the two Google AI Mode responses from the reconstruction and tests in this report. The names of the proposed models carry no claim of mathematical novelty.
 
 \subhead{Causality, spin and free quantization}
 
@@ -783,5 +793,155 @@ The numbered links lead to the cited papers. The construction, parameter choices
 \source{T8}{https://arxiv.org/abs/1012.1454}{J. Mund.} \emph{An Algebraic Jost-Schroer Theorem for Massive Theories} (2010 preprint). The introduction distinguishes the classical two-point criterion used here from the paper's algebraic generalization.
 
 \source{T9}{https://www.jstage.jst.go.jp/article/kyotoms1969/6/3/6_3_385/_article}{H. Araki.} \emph{On Quasifree States of CAR and Bogoliubov Automorphisms}, Publications of the Research Institute for Mathematical Sciences 6 (1971), 385--442. Theorem 1 gives the quasifree equivalence criterion.
+
+\clearpage\sectionhead{24}{Which proposal does each result test?}
+
+{\bfseries\color{Ink}Record of 31 December 2026.} This AI-assisted analysis was prepared with OpenAI Codex. The starting question asked for a spacetime supporting a Dirac-like field and Mach's principle in which high-energy no-go proofs lose their hypotheses. Google AI Mode returned materially different proposals. Treating them as one system would falsely supply each with structure the other assumes.
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md}{Earlier report of the live response.} The linked report at revision 3af4c38 records the mapping-torus proposal. We have no preserved verbatim copy of that live answer. Attributions to it are secondary. The lattice, matrix \(A\), equivariant metric, spin lift and explicit examples are choices in this audit. Results depending on them apply to this representative. The compactness obstruction of section 03 is more general.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf}{Saved Google printout.} This 77-page document displays 29 December. It is the primary record for the teleparallel model. Its closing summary lists four results. The live version also raised Haag's theorem. We keep that fifth question separate.
+
+\source{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf}{Text export.} The 48-page export retains much of the formula source. It records the same proposal as \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf}. Agreement between these copies checks transcription only.
+
+\subhead{Locate the calculation}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Test in this edition & \leavevmode\bfseries\color{Sea} Printout pages \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} & \leavevmode\bfseries\color{Sea} Export pages \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf}\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 15--16. Clock, kernel & 15--18 & 9--11\\[3pt]
+\leavevmode\bfseries\color{Sea} 16. Torsion, variation & 6--9 & 4--6\\[3pt]
+\leavevmode\bfseries\color{Sea} 17. Spin splitting & 19--22 & 12--14\\[3pt]
+\leavevmode\bfseries\color{Sea} 18. Graviton claim & 10--14, 23--27 & 6--9, 14--17\\[3pt]
+\leavevmode\bfseries\color{Sea} 19. Coefficients, bounce & 29--36, 41--48 & 18--22, 25--30\\[3pt]
+\leavevmode\bfseries\color{Sea} 20. Horizons, collapse & 53--70 & 33--44\\[3pt]
+\leavevmode\bfseries\color{Sea} Summary of model & 71--75 & 44--47\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+{\bfseries\color{Ink}How to check the record.} The first twelve hexadecimal digits of the file digests are 80a968830552 and 33916a6850dd for \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} and \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf}. The accompanying PROVENANCE.md gives full SHA-256 values, a detailed crosswalk and replication instructions. The research citations establish particular mathematical inputs. None independently validates either proposal.
+
+\clearpage\sectionhead{25}{Change the spin structure, keep the metric}
+
+Does the zero mode of section 06 survive a change of spin structure? Work on the ultrastatic product, with zero torsion and \(a=b=L\), \(c=8\pi L\). Keep the same left-invariant frame. Twist the periodic spin lift by a sign character of the lattice,
+
+\[
+\epsilon((m,n),k/2)=(-1)^m .
+\]
+
+This is a homomorphism since the first coordinate adds. The center acts trivially, so spinors independent of \(z\) still exist. Their \(x\) dependence must acquire a minus sign after one period. Hence \(r\) in section 06 becomes \(r+1/2\) for \(r\in\mathbb Z\) \citecode{G2}{https://arxiv.org/abs/math/9801091}.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=4pt] (0,0) rectangle (472,142);
+\foreach \y/\k in {104/360,42/180}{
+  \draw[Rule] (136,\y) -- (392,\y);
+  \foreach \x in {136,392}{\draw[Rule,dashed] (\x,\y-25) -- (\x,\y+25);}
+  \draw[Sea,line width=1.35pt] plot[domain=0:1,samples=121] ({136+256*\x},{\y+21*cos(\k*\x)});
+  \fill[Sea] (136,\y+21) circle (2.8pt);
+  \node[Ink,left] at (133,\y+21) {$+1$};
+}
+\draw[Rule] (13,73) -- (459,73);
+\node[anchor=west,Ink,font=\sffamily\bfseries] at (9,110) {Same sign};
+\node[anchor=west,Slate] at (9,94) {one cycle};
+\node[anchor=west,Ink,font=\sffamily\bfseries] at (9,48) {Opposite sign};
+\node[anchor=west,Slate] at (9,32) {half a cycle};
+\fill[Sea] (392,125) circle (2.8pt);
+\node[right,Sea] at (395,125) {$+1$};
+\fill[Rust] (392,21) circle (2.8pt);
+\node[right,Rust] at (395,21) {$-1$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Real parts of the horizontal factors with frequencies 1 and 1/2. The sign relates frame components at identified points.}
+
+The minus branch vanishes precisely at \((2r+1)^2+4s^2=4\). The left side is \(1\) modulo \(4\), so the periodic zero mode has no replacement in this sector. For \(s=0\) the nearest half-integer radius misses \(1\) by \(1/2\). For \(|s|\ge1\) the smallest radius is \(\sqrt{5}/2\), attained with \(|s|=1\) and \(|r+1/2|=1/2\). Thus
+
+\[
+\min_{z\text{-independent}}|\lambda|=\frac{2\pi}{L}\left(\frac{\sqrt{5}}{2}-1\right).
+\]
+
+{\bfseries\color{Ink}Scope.} This calculation leaves the other central modes open. Both choices use fermionic anticommutators. Moreover, \(A(1,0)=(2,1)\) changes the character's sign on this generator, so this spin structure cannot descend through the original cyclic gluing. The product and the mapping torus have different compatibility conditions.
+
+\clearpage\sectionhead{26}{A positive control for the bounce test}
+
+A useful test should accept a solution when the physics permits one. As a separate example, take the effective spatially flat expansion law in equation (11) of \citecode{S6}{https://arxiv.org/abs/gr-qc/0606032}. Hold \(G\) constant and choose conserved radiation, \(\dot\rho+4H\rho=0\). Write \(\rho_b>0\) for the critical density, \(a_b>0\) for the minimum scale factor and \(D_b=8\pi G\rho_b/3\). The new law is
+
+\[
+H^2=\frac{8\pi G}{3}\rho\left(1-\frac{\rho}{\rho_b}\right),
+\qquad \rho=\rho_b\left(\frac{a_b}{a}\right)^4 .
+\]
+
+Set \(u=2\sqrt{D_b}(t-t_b)\). The following functions solve both equations.
+
+\[
+\frac{a}{a_b}=(1+u^2)^{1/4},\qquad
+\frac{\rho}{\rho_b}=\frac{1}{1+u^2},\qquad
+\frac{H}{\sqrt{D_b}}=\frac{u}{1+u^2}.
+\]
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (230,152);
+\fill[Pale,rounded corners=5pt] (242,0) rectangle (472,152);
+\node[Ink,font=\sffamily\bfseries] at (115,137) {Relative size};
+\node[Ink,font=\sffamily\bfseries] at (357,137) {Expansion rate};
+\foreach \cx/\yy in {126/42,368/75}{
+  \draw[Rule,dashed] (\cx,27) -- (\cx,121);
+  \draw[Slate] (\cx-84,27) -- (\cx-84,121);
+  \draw[Rule] (\cx-84,\yy) -- (\cx+84,\yy);
+  \foreach \t in {-2,-1,0,1,2}{
+    \node[Slate] at (\cx+42*\t,14) {$\t$};
+  }
+}
+\draw[Rule,dashed] (42,112) -- (210,112);
+\draw[Rule,dashed] (284,115) -- (452,115) (284,35) -- (452,35);
+\node[Slate,left] at (41,42) {$1$};
+\node[Slate,left] at (41,112) {$1.5$};
+\node[Slate,left] at (283,75) {$0$};
+\node[Slate,left] at (283,115) {$0.5$};
+\node[Slate,left] at (283,35) {$-0.5$};
+\draw[Sea,very thick] plot[domain=-2:2,samples=101] ({126+42*\x},{42+140*(sqrt(sqrt(1+\x*\x))-1)});
+\draw[Sea,very thick] plot[domain=-2:2,samples=101] ({368+42*\x},{75+80*\x/(1+\x*\x)});
+\fill[Rust] (126,42) circle (3pt);
+\fill[Rust] (368,75) circle (3pt);
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Both panels use dimensionless time \(u\). The left shows \(a/a_b\) and the right shows \(H/\sqrt{D_b}\). The minimum and sign change coincide.}
+
+Differentiate \(\log a\) to recover \(H\). Substitution gives \(D_b u^2/(1+u^2)^2\) on both sides of the expansion law and \(\dot H(t_b)=2D_b>0\). This verifies the crossing without dividing by \(H\) at zero. At \(u=\pm1\) the density is half its maximum and the two rates are opposite.
+
+{\bfseries\color{Ink}Why the curve looks plausible.} The profile on \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 75 equals this solution if \(D_b=\omega_{\rm bounce}^2/2\) and \(a_b=a_{\min}\). Yet even the printed series on \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 29 differs. In \(v=\omega_{\rm bounce}(t-t_b)\) the profile gives \((1+2v^2)^{1/4}=1+v^2/2-3v^4/8+O(v^6)\), whereas the printed quartic coefficient is \(-11/24\). A plausible shape cannot resolve the incompatible equations.
+
+\note{{\bfseries\color{Ink}What changed?} Here the source vanishes at a positive density. In section 19 the correction multiplies the squared rate while the source stays positive. The example isolates the necessary change in that argument. It gives no derivation from the teleparallel action or evidence that our universe bounced.}
+
+\clearpage\sectionhead{27}{Corrections and replication}
+
+\subhead{Rechecking the earlier report}
+
+{\bfseries\color{Ink}The square root in section 15.} The earlier audit \citecode{P1}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md} omitted the square root of the absolute spatial determinant in the integration weight. Compare \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 18 and \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 11. The corrected factor still vanishes because every entry of the spatial block vanishes. Taking the square root changes neither its rank nor the division by zero.
+
+{\bfseries\color{Ink}The contracted trace in section 16.} The earlier audit incorrectly called the torsion trace uncontracted. The rendered equation on \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 7 places it inside the parentheses multiplied by \(i\gamma^a\). The torsion definition on page 6 and the trace order on \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 4 fix the sign. Check it on \(e^a{}_\mu=\mathrm{diag}(1,a,a,a)\) in zero gauge. With \(H=\dot a/a\),
+
+\[
+T^i{}_{0j}=H\delta^i_j,\qquad T_0=T^\lambda{}_{\lambda0}=-3H,\qquad
+e^{-1}\partial_\mu(e e_0{}^\mu)=3H .
+\]
+
+The symmetrized kinetic term therefore yields \(+3H/2\) inside the time derivative operator. The printed \(+T_0/2\) gives the opposite sign in these conventions. This test keeps the tetrad fixed in the spinor variation and takes the commutative limit.
+
+\subhead{Replication and limits}
+
+The supplied algebra script in the tools folder uses SymPy for identities and finite sums for illustration. Compare its output with provenance/checks.txt. The release script compares the two input digests when the originals are available. It also checks pagination, citation targets and the file manifest. These checks cannot prove global hyperbolicity, construct an interacting state or replace independent scientific review.
+
+\subhead{Additional research sources}
+
+\source{G7}{https://arxiv.org/abs/math-ph/0102035}{R. Verch.} \emph{A spin-statistics theorem for quantum fields on curved spacetime manifolds in a generally covariant framework} (2001). Explains why the covariance assumptions matter in section 09.
+
+\source{G8}{https://arxiv.org/abs/math-ph/0106028}{C. D'Antoni and S. Hollands.} \emph{Nuclearity, local quasiequivalence and split property for Dirac quantum fields in curved spacetime} (2001 preprint). Local equivalence result used in section 13.
+
+\source{S6}{https://arxiv.org/abs/gr-qc/0606032}{P. Singh, K. Vandersloot and G. V. Vereshchagin.} \emph{Non-singular bouncing universes in loop quantum cosmology} (2006), equation (11). Section 26 specializes the effective equation to radiation.
 
 \end{document}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=4pt] (0,0) rectangle (472,142);
+\foreach \y/\k in {104/360,42/180}{
+  \draw[Rule] (136,\y) -- (392,\y);
+  \foreach \x in {136,392}{\draw[Rule,dashed] (\x,\y-25) -- (\x,\y+25);}
+  \draw[Sea,line width=1.35pt] plot[domain=0:1,samples=121] ({136+256*\x},{\y+21*cos(\k*\x)});
+  \fill[Sea] (136,\y+21) circle (2.8pt);
+  \node[Ink,left] at (133,\y+21) {$+1$};
+}
+\draw[Rule] (13,73) -- (459,73);
+\node[anchor=west,Ink,font=\sffamily\bfseries] at (9,110) {Same sign};
+\node[anchor=west,Slate] at (9,94) {one cycle};
+\node[anchor=west,Ink,font=\sffamily\bfseries] at (9,48) {Opposite sign};
+\node[anchor=west,Slate] at (9,32) {half a cycle};
+\fill[Sea] (392,125) circle (2.8pt);
+\node[right,Sea] at (395,125) {$+1$};
+\fill[Rust] (392,21) circle (2.8pt);
+\node[right,Rust] at (395,21) {$-1$};
+\end{tikzpicture}

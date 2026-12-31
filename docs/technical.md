@@ -18,7 +18,7 @@
 
 A theorem establishes $H\Rightarrow C$. Showing $\neg H$ leaves $C$ undecided by that theorem. A model with $\neg H$ and $\neg C$ could realize a new physical possibility outside its scope. A counterexample to the theorem itself would require $H$ and $\neg C$. Some conclusions here lose even their meaning when the relevant particles or observables are unavailable.
 
-**Reading order.** Sections 02–06 construct the geometry and field. Sections 07–08 test Mach's principle. Sections 09–13 analyze the five theorems. Section 14 collects tests and open questions. Sections 15–21 audit the different teleparallel model in the saved printout. Sources appear in sections 21–23. We use $\hbar=c_{\rm light}=1$ and signature $(+---)$.
+**Reading order.** Sections 02–06 construct the geometry and field. Sections 07–08 test Mach's principle. Sections 09–13 analyze the five theorems. Section 14 collects open questions. Sections 15–21 audit the distinct teleparallel model. Sections 21–24 give sources and provenance, 25–26 test alternative assumptions, and 27 records corrections. We use $\hbar=c_{\rm light}=1$ and signature $(+---)$.
 
 **A second failure.** The saved answer defines distance using a single matter clock. On every connected time slice its proposed normalization vanishes, even with matter present. Its cosmological bounce is also excluded by its own constraint.
 
@@ -279,6 +279,8 @@ up to normalization, with possible central charges. The idealized massless confo
 
 **Test.** Neither geometry supplies the requisite scattering representation. A frame with torsion gives neither odd charges nor a bosonic superpartner sector. To assert a new symmetry one must define its charges, verify conservation, the graded Jacobi identities, positivity and invariance of the dynamics. The repaired CAR field obeys ordinary fermion statistics.
 
+**An independent restriction.** Verch's curved-spacetime spin-statistics theorem [G7] concerns a locally covariant family of fields on globally hyperbolic spin backgrounds with causal propagation, a fixed field type and standard Minkowski behavior. Wrong statistics would force triviality under its assumptions. One background alone cannot establish those assumptions. Losing the flat scattering setup does not by itself authorize exotic statistics.
+
 ## 10  What a massless particle can carry
 
 ### 3. Weinberg–Witten
@@ -384,7 +386,7 @@ $$
 
 > **Conclusion.** On this same compact spatial manifold the two Fock representations fail the equivalence test under the stated identification. This is an ultraviolet obstruction. Long wavelengths play no role.
 
-Each vacuum is a state for its own mass and evolution. The result is compatible with equivalence results for appropriate Hadamard states of a single fixed field. It concerns intertwining a specified algebra, a stronger requirement than abstract isomorphism of separable Hilbert spaces. This example refutes Gemini's finite-volume inference independently of Haag's theorem.
+Each vacuum is a state for its own mass and evolution. D'Antoni and Hollands [G8] prove local quasi-equivalence of quasifree Hadamard states for a fixed free Dirac field. We changed the mass and tested global intertwining under a specified identification of Cauchy data. This is stronger than abstract isomorphism of Hilbert spaces. The counterexample to finite-volume uniqueness is independent of Haag's theorem.
 
 **Numerical check.** In common units take $a=b=c=1$, $m=1$ and $m'=2$. The plus-branch partial sums over shells 1 through 8, 32 and 128 are 0.1963030, 0.3024184 and 0.4116735. The shell bound proves divergence even though the growth is slow.
 
@@ -420,7 +422,7 @@ The common mass term cancels. The difference of squared frequencies is a direct 
 
 ## 15  The saved proposal and its missing space
 
-**A second answer.** The 77-page Google AI Mode printout dated December 29, 2026 proposes a *Machian Teleparallel Non-Commutative Spinor Manifold*. Its summary is on printed pages 71–75. It has a matter-defined coframe and a deformed product. The live answer analyzed in sections 02–14 instead used a mapping torus and Einstein–Cartan coupling. In sections 15–21, “printout” refers only to the saved response. We use its own equations to test its claims.
+**A second answer.** The 77-page Google AI Mode printout [P2] dated December 29, 2026 proposes a *Machian Teleparallel Non-Commutative Spinor Manifold*. Its summary is on pages 71–75. It uses a matter-defined coframe and a deformed product. The live answer studied in sections 02–14 used a mapping torus and Einstein–Cartan coupling. Here “printout” means [P2]. We cross-check its equations against the 48-page text export [P3].
 
 ### The coframe fails even in homogeneous matter
 
@@ -437,7 +439,7 @@ where primed indices refer to $y$ and $\rho$ denotes a scalar condensate. For an
 
 $$
 P_{ij'}=0,\qquad
-\mathcal N(x)=\int_{\Sigma_{\tau(x)}}d^3z\,|\det P_{ij'}(x,z)|\,\rho(z)=0.
+\mathcal N(x)=\int_{\Sigma_{\tau(x)}}d^3z\,\sqrt{|\det P_{ij'}(x,z)|}\,\rho(z)=0.
 $$
 
 The proposed kernel divides by $\mathcal N$. With constant $\rho_0$ any path monotone in time attains the lower bound $\rho_0^2(\tau_x-\tau_y)^2$. Even away from equal time, $P$ then has rank at most one. Replacing the normalization alone cannot yield a rank-four coframe from a purely temporal projector.
@@ -462,7 +464,13 @@ This follows by expanding the Jacobi identity of the associative commutator. A g
 
 ### The displayed actions do not give the displayed equations
 
-**Teleparallel connection.** A flat Lorentz connection can be set to zero in suitable local frames. Global zero gauge requires trivial holonomy. Transforming the coframe without the inertial spin connection can change the theory [S2]. Levi-Civita curvature can remain nonzero. In zero gauge with $T^\lambda{}_{\mu\nu}=e_a{}^\lambda(\partial_\mu e^a{}_\nu-\partial_\nu e^a{}_\mu)$, differentiating the inverse and determinant gives $\partial_\mu(e e_a{}^\mu)=-e e_a{}^\nu T^\lambda{}_{\lambda\nu}$. In the symmetrized kinetic variation this derivative multiplies $i\gamma^a/(2e)$. The isolated $T_a/2$ on printout page 7 has an uncontracted index.
+**Teleparallel connection.** A flat Lorentz connection admits local zero gauge. Global zero gauge requires trivial holonomy. Transforming the frame alone can affect the theory [S2]. Levi-Civita curvature can remain nonzero. In zero gauge put $e=\det(e^a{}_\mu)$ and use $T^\lambda{}_{\mu\nu}=e_a{}^\lambda(\partial_\mu e^a{}_\nu-\partial_\nu e^a{}_\mu)$. Differentiating the determinant and inverse gives
+
+$$
+\frac{\partial_\mu(e e_a{}^\mu)}{e}=e_a{}^\nu e_b{}^\mu(\partial_\nu e^b{}_\mu-\partial_\mu e^b{}_\nu)=-e_a{}^\nu T^\lambda{}_{\lambda\nu}=-T_a .
+$$
+
+On printout page 7, $i\gamma^a$ contracts the trace. With the torsion on page 6 and the trace order in [P3] on page 4, variation of the symmetrized commutative kinetic term gives $-i\gamma^a T_a/2$ in the operator. The opposite trace convention would reverse that sign.
 
 **Kernel variation.** In the commutative limit with fixed $W^{-1}$, the gravity term on page 6 is proportional to $\int d^4x\,e(x)T(x)F(x)$, where $F(x)=\int d^4y\,W^{-1}(x,y)$. Its variation gives a weighted local Euler equation including derivatives of $F$. It cannot in general give the convolution of Euler equations on page 8. A field-dependent kernel requires its own variation.
 
@@ -537,13 +545,15 @@ For the diagonal flat FLRW coframe in zero gauge, torsion has only time-space le
 
 ### Test the constraint on its own terms
 
-Let $B=H_{\max}^2(a)>0$ be finite, $D=8\pi G_{\rm eff}\rho_{\rm tot}/3>0$ and $H=\dot a/a$. Printout pages 35 and 74 give $H^2(1-H^2/B)=D$. Set $x=H^2/B$ and $y=D/B$. Then $x=(1\pm\sqrt{1-4y})/2$.
+Let $B=H_{\max}^2(a)>0$ be finite, $D=8\pi G_{\rm eff}\rho_{\rm tot}/3>0$ and $H=\dot a/a$. Printout page 35 gives $H^2(1-H^2/B)=D$, hence $H^2>D$ for any real solution. The purported equivalent $H^2=D/(1+\rho_{\rm tot}/\rho_{\rm crit})$ gives $H^2<D$ for positive densities. For the quartic set $x=H^2/B$, $y=D/B$. Then $x=(1\pm\sqrt{1-4y})/2$.
 
 ![A downward parabola with two intersections below the peak, one at the peak and none above](figures/bounce.png)
 
 *Figure 3. Branches meet at a nonzero expansion-rate magnitude. A smooth bounce would require the origin.*
 
-A smooth positive minimum needs $H=0$, hence $D=0$. At the discriminant endpoint $H^2=B/2$, so changing branches cannot continuously reverse the sign of $H$. Printed page 46 gives discriminant $1-(a_{\rm crit}/a)^{11}$. At the claimed $a_{\min}=2^{-2/11}a_{\rm crit}$ it equals $-3$. The proposed trajectory fails the constraint. A viable bounce would require a changed source or constraint, a compatible conservation law and $\dot H>0$ at the turning point.
+A smooth positive minimum needs $H=0$, hence $D=0$. At the discriminant endpoint $H^2=B/2$, so changing branches cannot continuously reverse the sign of $H$. Page 46 gives discriminant $1-(a_{\rm crit}/a)^{11}$. At $a_{\min}=2^{-2/11}a_{\rm crit}$ ([P3] page 29) it equals $-3$. Thus the claimed minimum is outside the real domain.
+
+**Independent check.** Put $\delta=(a-a_{\min})/a_{\min}$. On page 47 the acceleration is proportional to $1-(1+\delta)^{-11}=11\delta+O(\delta^2)$. The extra constant in the printed expansion is spurious. Taken as an exact smooth second-order equation, this force with zero initial velocity at the minimum gives the constant solution by local uniqueness. Section 26 shows how the proposed curve can arise under a different law.
 
 ## 20  What survives of the black hole calculation?
 
@@ -598,7 +608,7 @@ For a formal spatial deformation on this product, the commuting vector fields $E
 
 ## 22  Sources on geometry, fields and inertia
 
-The numbered links lead to the cited papers. The construction, parameter choices and tests in this report are our reconstruction of a Google AI Mode answer supplied through the conversation. The answer is the object of the audit. Its label for the model carries no claim of mathematical novelty.
+The research links lead to cited papers. Section 24 distinguishes the two Google AI Mode responses from the reconstruction and tests in this report. The names of the proposed models carry no claim of mathematical novelty.
 
 ### Causality, spin and free quantization
 
@@ -654,6 +664,106 @@ The numbered links lead to the cited papers. The construction, parameter choices
 
 **[T9] H. Araki.** *On Quasifree States of CAR and Bogoliubov Automorphisms*, Publications of the Research Institute for Mathematical Sciences 6 (1971), 385–442. Theorem 1 gives the quasifree equivalence criterion.
 
+## 24  Which proposal does each result test?
+
+**Record of 31 December 2026.** This AI-assisted analysis was prepared with OpenAI Codex. The starting question asked for a spacetime supporting a Dirac-like field and Mach's principle in which high-energy no-go proofs lose their hypotheses. Google AI Mode returned materially different proposals. Treating them as one system would falsely supply each with structure the other assumes.
+
+**[P1] Earlier report of the live response.** The linked report at revision 3af4c38 records the mapping-torus proposal. We have no preserved verbatim copy of that live answer. Attributions to it are secondary. The lattice, matrix $A$, equivariant metric, spin lift and explicit examples are choices in this audit. Results depending on them apply to this representative. The compactness obstruction of section 03 is more general.
+
+**[P2] Saved Google printout.** This 77-page document displays 29 December. It is the primary record for the teleparallel model. Its closing summary lists four results. The live version also raised Haag's theorem. We keep that fifth question separate.
+
+**[P3] Text export.** The 48-page export retains much of the formula source. It records the same proposal as [P2]. Agreement between these copies checks transcription only.
+
+### Locate the calculation
+
+| Test in this edition | Printout pages [P2] | Export pages [P3] |
+|---|---|---|
+| 15–16. Clock, kernel | 15–18 | 9–11 |
+| 16. Torsion, variation | 6–9 | 4–6 |
+| 17. Spin splitting | 19–22 | 12–14 |
+| 18. Graviton claim | 10–14, 23–27 | 6–9, 14–17 |
+| 19. Coefficients, bounce | 29–36, 41–48 | 18–22, 25–30 |
+| 20. Horizons, collapse | 53–70 | 33–44 |
+| Summary of model | 71–75 | 44–47 |
+
+**How to check the record.** The first twelve hexadecimal digits of the file digests are 80a968830552 and 33916a6850dd for [P2] and [P3]. The accompanying PROVENANCE.md gives full SHA-256 values, a detailed crosswalk and replication instructions. The research citations establish particular mathematical inputs. None independently validates either proposal.
+
+## 25  Change the spin structure, keep the metric
+
+Does the zero mode of section 06 survive a change of spin structure? Work on the ultrastatic product, with zero torsion and $a=b=L$, $c=8\pi L$. Keep the same left-invariant frame. Twist the periodic spin lift by a sign character of the lattice,
+
+$$
+\epsilon((m,n),k/2)=(-1)^m .
+$$
+
+This is a homomorphism since the first coordinate adds. The center acts trivially, so spinors independent of $z$ still exist. Their $x$ dependence must acquire a minus sign after one period. Hence $r$ in section 06 becomes $r+1/2$ for $r\in\mathbb Z$ [G2].
+
+![Two cosine profiles over one period of the spatial coordinate, one returning to plus one and the other ending at minus one](figures/signs.png)
+
+*Figure 4. Real parts of the horizontal factors with frequencies 1 and 1/2. The sign relates frame components at identified points.*
+
+The minus branch vanishes precisely at $(2r+1)^2+4s^2=4$. The left side is $1$ modulo $4$, so the periodic zero mode has no replacement in this sector. For $s=0$ the nearest half-integer radius misses $1$ by $1/2$. For $|s|\ge1$ the smallest radius is $\sqrt{5}/2$, attained with $|s|=1$ and $|r+1/2|=1/2$. Thus
+
+$$
+\min_{z\text{-independent}}|\lambda|=\frac{2\pi}{L}\left(\frac{\sqrt{5}}{2}-1\right).
+$$
+
+**Scope.** This calculation leaves the other central modes open. Both choices use fermionic anticommutators. Moreover, $A(1,0)=(2,1)$ changes the character's sign on this generator, so this spin structure cannot descend through the original cyclic gluing. The product and the mapping torus have different compatibility conditions.
+
+## 26  A positive control for the bounce test
+
+A useful test should accept a solution when the physics permits one. As a separate example, take the effective spatially flat expansion law in equation (11) of [S6]. Hold $G$ constant and choose conserved radiation, $\dot\rho+4H\rho=0$. Write $\rho_b>0$ for the critical density, $a_b>0$ for the minimum scale factor and $D_b=8\pi G\rho_b/3$. The new law is
+
+$$
+H^2=\frac{8\pi G}{3}\rho\left(1-\frac{\rho}{\rho_b}\right),
+\qquad \rho=\rho_b\left(\frac{a_b}{a}\right)^4 .
+$$
+
+Set $u=2\sqrt{D_b}(t-t_b)$. The following functions solve both equations.
+
+$$
+\frac{a}{a_b}=(1+u^2)^{1/4},\qquad
+\frac{\rho}{\rho_b}=\frac{1}{1+u^2},\qquad
+\frac{H}{\sqrt{D_b}}=\frac{u}{1+u^2}.
+$$
+
+![A smooth positive minimum of relative size and an expansion rate that crosses zero from below at the same instant](figures/turn.png)
+
+*Figure 5. Both panels use dimensionless time $u$. The left shows $a/a_b$ and the right shows $H/\sqrt{D_b}$. The minimum and sign change coincide.*
+
+Differentiate $\log a$ to recover $H$. Substitution gives $D_b u^2/(1+u^2)^2$ on both sides of the expansion law and $\dot H(t_b)=2D_b>0$. This verifies the crossing without dividing by $H$ at zero. At $u=\pm1$ the density is half its maximum and the two rates are opposite.
+
+**Why the curve looks plausible.** The profile on [P2] page 75 equals this solution if $D_b=\omega_{\rm bounce}^2/2$ and $a_b=a_{\min}$. Yet even the printed series on [P3] page 29 differs. In $v=\omega_{\rm bounce}(t-t_b)$ the profile gives $(1+2v^2)^{1/4}=1+v^2/2-3v^4/8+O(v^6)$, whereas the printed quartic coefficient is $-11/24$. A plausible shape cannot resolve the incompatible equations.
+
+> **What changed?** Here the source vanishes at a positive density. In section 19 the correction multiplies the squared rate while the source stays positive. The example isolates the necessary change in that argument. It gives no derivation from the teleparallel action or evidence that our universe bounced.
+
+## 27  Corrections and replication
+
+### Rechecking the earlier report
+
+**The square root in section 15.** The earlier audit [P1] omitted the square root of the absolute spatial determinant in the integration weight. Compare [P2] page 18 and [P3] page 11. The corrected factor still vanishes because every entry of the spatial block vanishes. Taking the square root changes neither its rank nor the division by zero.
+
+**The contracted trace in section 16.** The earlier audit incorrectly called the torsion trace uncontracted. The rendered equation on [P2] page 7 places it inside the parentheses multiplied by $i\gamma^a$. The torsion definition on page 6 and the trace order on [P3] page 4 fix the sign. Check it on $e^a{}_\mu=\mathrm{diag}(1,a,a,a)$ in zero gauge. With $H=\dot a/a$,
+
+$$
+T^i{}_{0j}=H\delta^i_j,\qquad T_0=T^\lambda{}_{\lambda0}=-3H,\qquad
+e^{-1}\partial_\mu(e e_0{}^\mu)=3H .
+$$
+
+The symmetrized kinetic term therefore yields $+3H/2$ inside the time derivative operator. The printed $+T_0/2$ gives the opposite sign in these conventions. This test keeps the tetrad fixed in the spinor variation and takes the commutative limit.
+
+### Replication and limits
+
+The supplied algebra script in the tools folder uses SymPy for identities and finite sums for illustration. Compare its output with provenance/checks.txt. The release script compares the two input digests when the originals are available. It also checks pagination, citation targets and the file manifest. These checks cannot prove global hyperbolicity, construct an interacting state or replace independent scientific review.
+
+### Additional research sources
+
+**[G7] R. Verch.** *A spin-statistics theorem for quantum fields on curved spacetime manifolds in a generally covariant framework* (2001). Explains why the covariance assumptions matter in section 09.
+
+**[G8] C. D'Antoni and S. Hollands.** *Nuclearity, local quasiequivalence and split property for Dirac quantum fields in curved spacetime* (2001 preprint). Local equivalence result used in section 13.
+
+**[S6] P. Singh, K. Vandersloot and G. V. Vereshchagin.** *Non-singular bouncing universes in loop quantum cosmology* (2006), equation (11). Section 26 specializes the effective equation to radiation.
+
 [G1]: https://arxiv.org/abs/gr-qc/0401112
 [G2]: https://arxiv.org/abs/math/9801091
 [G3]: https://arxiv.org/abs/1505.04298
@@ -678,3 +788,9 @@ The numbered links lead to the cited papers. The construction, parameter choices
 [S3]: https://arxiv.org/abs/hep-th/0306138
 [S4]: https://arxiv.org/abs/gr-qc/0506126
 [S5]: https://doi.org/10.1103/PhysRevLett.63.1663
+[P1]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md
+[P2]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create%20a%20new%20spacetime%20manifold%20that%20supports%20a%20dirac-like%20quantum%20field%20theory%2C%20Mach%27s%20principle%2C%20but%20violates%20the%20hypotheses%20that%20support%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%3B%20i.e.%2C%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%20cannot%20b.pdf
+[P3]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail%20-%20gng.pdf
+[S6]: https://arxiv.org/abs/gr-qc/0606032
+[G7]: https://arxiv.org/abs/math-ph/0102035
+[G8]: https://arxiv.org/abs/math-ph/0106028

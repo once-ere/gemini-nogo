@@ -8,7 +8,7 @@ from pathlib import Path
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-TMP = ROOT / "tmp" / "pdfs"
+TMP = ROOT / "build" / "pdfs"
 OUT = ROOT / "output" / "pdf"
 DOC = ROOT / "docs"
 ED = {"technical": ("GRADUATE EDITION", "Physics and applied mathematics", 11, 14.15),
@@ -27,7 +27,7 @@ PRE = r"""
 \definecolor{Mist}{HTML}{EBF1F6}
 \definecolor{Rule}{HTML}{B5C9D0}
 \definecolor{Slate}{HTML}{435F72}
-\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={@@TITLE@@},pdfsubject={@@LEVEL@@}}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={@@TITLE@@},pdfauthor={Prepared with OpenAI Codex},pdfsubject={@@LEVEL@@}}
 \setlength{\textwidth}{476pt}
 \setlength{\textheight}{650pt}
 \setlength{\oddsidemargin}{-3pt}
@@ -100,9 +100,9 @@ def table(block,refs):
     for i,row in enumerate(rows):
         if i==1: continue
         assert len(row)==n
-        tex.append(" & ".join((r"\bfseries\color{Sea} " if not i or not j else "")+inline(cell.strip(),refs) for j,cell in enumerate(row))+r"\\[4pt]")
+        tex.append(" & ".join((r"\leavevmode\bfseries\color{Sea} " if not i or not j else "")+inline(cell.strip(),refs) for j,cell in enumerate(row))+r"\\[3pt]")
         if not i:tex.append(r"\hline\noalign{\vskip4pt}")
-    return "\n".join(tex+[r"\end{tabular}\par\endgroup"])
+    return "\n".join(tex+[r"\end{tabular}\par\endgroup\vspace{3pt}"])
 
 def compile_tex(path,passes=2):
     for _ in range(passes):
@@ -173,7 +173,12 @@ def build(name,args):
             out.append(inline(b,refs))
     out.append(r"\end{document}")
     tex=DOC/(name+".tex")
-    tex.write_text("\n\n".join(out)+"\n",encoding="utf-8")
+    rendered="\n\n".join(out)+"\n"
+    if args.check:
+        if tex.read_text(encoding="utf-8") != rendered:
+            raise RuntimeError(f"{tex.name} is stale. Regenerate both guides.")
+    else:
+        tex.write_text(rendered,encoding="utf-8")
     print(tex.name,total,"planned pages")
     if args.pdf:
         pdf=compile_tex(tex)
@@ -184,10 +189,14 @@ def build(name,args):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
+    ap.add_argument("--check",action="store_true",help="Compare generated and saved TeX without writing files.")
     ap.add_argument("--pdf",action="store_true")
     ap.add_argument("--figures",action="store_true")
     ap.add_argument("--book",choices=ED)
     args=ap.parse_args()
-    TMP.mkdir(parents=True,exist_ok=True)
-    OUT.mkdir(parents=True,exist_ok=True)
+    if args.check and (args.pdf or args.figures):
+        ap.error("--check cannot be combined with --pdf or --figures")
+    if not args.check:
+        TMP.mkdir(parents=True,exist_ok=True)
+        OUT.mkdir(parents=True,exist_ok=True)
     for name in ([args.book] if args.book else ED):build(name,args)

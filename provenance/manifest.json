@@ -1,0 +1,146 @@
+{
+  "edition": "2026-12-31.2",
+  "pages": {
+    "technical": 27,
+    "guide": 15
+  },
+  "citations": {
+    "G1": "https://arxiv.org/abs/gr-qc/0401112",
+    "G2": "https://arxiv.org/abs/math/9801091",
+    "G3": "https://arxiv.org/abs/1505.04298",
+    "G4": "https://arxiv.org/abs/2108.11955",
+    "G5": "https://doi.org/10.1063/1.1665738",
+    "G6": "https://arxiv.org/abs/hep-th/0507253",
+    "G7": "https://arxiv.org/abs/math-ph/0102035",
+    "G8": "https://arxiv.org/abs/math-ph/0106028",
+    "M1": "https://arxiv.org/abs/0803.4106",
+    "M2": "https://arxiv.org/abs/0806.2085",
+    "M3": "https://arxiv.org/abs/1402.5585",
+    "M4": "https://arxiv.org/abs/1309.7591",
+    "P1": "https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md",
+    "P2": "https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create%20a%20new%20spacetime%20manifold%20that%20supports%20a%20dirac-like%20quantum%20field%20theory%2C%20Mach%27s%20principle%2C%20but%20violates%20the%20hypotheses%20that%20support%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%3B%20i.e.%2C%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%20cannot%20b.pdf",
+    "P3": "https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail%20-%20gng.pdf",
+    "S1": "https://arxiv.org/abs/q-alg/9709040",
+    "S2": "https://arxiv.org/abs/1510.08432",
+    "S3": "https://arxiv.org/abs/hep-th/0306138",
+    "S4": "https://arxiv.org/abs/gr-qc/0506126",
+    "S5": "https://doi.org/10.1103/PhysRevLett.63.1663",
+    "S6": "https://arxiv.org/abs/gr-qc/0606032",
+    "T1": "https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf",
+    "T2": "https://doi.org/10.1016/0550-3213(75)90279-5",
+    "T3": "https://doi.org/10.1016/0370-2693(80)90212-9",
+    "T4": "https://doi.org/10.1016/0550-3213(81)90361-8",
+    "T5": "https://arxiv.org/abs/hep-lat/9802011",
+    "T6": "https://cds.cern.ch/record/212242/files/p1.pdf",
+    "T7": "https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2030-39/mfm-31-5.pdf",
+    "T8": "https://arxiv.org/abs/1012.1454",
+    "T9": "https://www.jstage.jst.go.jp/article/kyotoms1969/6/3/6_3_385/_article"
+  },
+  "input_sha256": {
+    "P2": "80a968830552c9eec8be237be1ee1c6d05b98e0d141339b6927ff72b2946b6cf",
+    "P3": "33916a6850dd8a027905084fbb8906244a22c34a94640460a85a5b386ca2aee9"
+  },
+  "normalization": "PDF and PNG as stored. Text uses LF after replacing CRLF.",
+  "files": {
+    "LICENSE": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "PROVENANCE.md": {
+      "bytes": 13981,
+      "sha256": "61cb07232455b838c235ee09ae65f33f82f0299f2cb5c8975724deba0912bd84"
+    },
+    "README.md": {
+      "bytes": 6268,
+      "sha256": "1c0fa2467efcd75d6893698a715669e641faada34da864567cbc431f88017274"
+    },
+    "docs/figures/bounce.png": {
+      "bytes": 34423,
+      "sha256": "7c87aac7a57e630127a292ea8148096613771e8870bde6ac942f8e154b56b191"
+    },
+    "docs/figures/clocks.png": {
+      "bytes": 32943,
+      "sha256": "a1b93030b42b87cd4284f2071cac4b44436da8e8bd6860a8b0117b73baf5b7bb"
+    },
+    "docs/figures/doubling.png": {
+      "bytes": 29643,
+      "sha256": "2019e83f6d6cf128ec520256884507a769fb1963ec9b789eb22ba397d99386ab"
+    },
+    "docs/figures/modes.png": {
+      "bytes": 27558,
+      "sha256": "5857bd4325bb47d4336679f7fd72aa06dde6396518bb1be7460ae7bb1d54fde0"
+    },
+    "docs/figures/signs.png": {
+      "bytes": 26840,
+      "sha256": "cae1711ceeb35e240608aca16e15b6bfb6a8c35c4642f01252e532ad32599e72"
+    },
+    "docs/figures/turn.png": {
+      "bytes": 28431,
+      "sha256": "aa1f26ff5cec0fd7e9be3c4d9cdc1527a0013b1a2c1f6786cc6346e42d326d2c"
+    },
+    "docs/guide.md": {
+      "bytes": 28955,
+      "sha256": "eee31ecf10a556ab67a037de8562e91b7d7c0eb0637eed63f303caecd68592d6"
+    },
+    "docs/guide.tex": {
+      "bytes": 40856,
+      "sha256": "988ae3bf7eac6fb90f7661ed00bcf63d67752834151e74f9239abe047e38258a"
+    },
+    "docs/technical.md": {
+      "bytes": 67288,
+      "sha256": "c6a0fae930250bdaf8ca5fea057e08ea134fe3f4cc60c96db137e1f1437ec375"
+    },
+    "docs/technical.tex": {
+      "bytes": 86036,
+      "sha256": "38e8b7e6133f69d2ec8614040b15a51f4c85d52abcc70262ae00e324bda030f5"
+    },
+    "output/pdf/guide.pdf": {
+      "bytes": 304111,
+      "sha256": "0d4a46abe9d41f9edf8da572ee083aa3ef417e02db21aef41bc14f406a1fb48f"
+    },
+    "output/pdf/technical.pdf": {
+      "bytes": 510257,
+      "sha256": "80911c0d3e5593a26471b3c3cba68edea9aca3bbd1c2ce4a68c40b9a9e5480a7"
+    },
+    "provenance/checks.txt": {
+      "bytes": 1268,
+      "sha256": "489efa031584e5be1a36aadfa24dd1a2471cb4a29371736c1d2d2bde0cfe2059"
+    },
+    "tools/bounce.tikz": {
+      "bytes": 1141,
+      "sha256": "cb463db6cf30ea2392bac1a56fe4e617f5a1996d6f774bd6b9fddde327f87a22"
+    },
+    "tools/check_model.py": {
+      "bytes": 9966,
+      "sha256": "8e0f09f842d7135f5770c0c8b01d15e73e8baf5166dcbdaffc6be3bc2ac5255d"
+    },
+    "tools/clocks.tikz": {
+      "bytes": 1018,
+      "sha256": "edceec60b6674a4d2850fde88fc64f53cd03dc588856ca9ba48c4e74a1de7965"
+    },
+    "tools/doubling.tikz": {
+      "bytes": 941,
+      "sha256": "7285add394bb7dbba29079517dbe142ea86288b42322bdff86135695c10c098e"
+    },
+    "tools/edition.py": {
+      "bytes": 9459,
+      "sha256": "83d24a9b49822bf99147874c132ae84ca8152e5fbd4f191271e915f188bca95f"
+    },
+    "tools/modes.tikz": {
+      "bytes": 474,
+      "sha256": "3396026da0c5b677eea9ca2c2f9ac74fd38aad28fc63167313f87b72f0f97c77"
+    },
+    "tools/release.py": {
+      "bytes": 5388,
+      "sha256": "18b0cc6c09dadab5cf8f9c31c685931fa11db418d5e5c5ed32c036c49a9c0a97"
+    },
+    "tools/signs.tikz": {
+      "bytes": 882,
+      "sha256": "a6d4f19bb3f6e25818f0e456e1a06d7f74d4ebd251ab4736f573915c7b2b24eb"
+    },
+    "tools/turn.tikz": {
+      "bytes": 1129,
+      "sha256": "44ecf9a1d146ef5ce3fb8d0e57ea25307b3baed2ebb151a684529cf1ca987ce1"
+    }
+  }
+}

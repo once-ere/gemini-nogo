@@ -1,0 +1,18 @@
+02, 06  Lattice action, coframe volume and Lie brackets passed
+06      Sectional curvatures [-3*q**2/4, q**2/4, q**2/4] and scalar -q**2/2
+05, 06, 14  Clifford contraction, zero mode and frequency split passed
+07, 08  Vacuum, positive density, longitudinal and transverse data passed
+11      Central-difference lattice signs: 8 positive, 8 negative
+13      Partial squared HS norm, plus branch, shells 1..  8: 0.1963030
+13      Partial squared HS norm, plus branch, shells 1.. 16: 0.2486694
+13      Partial squared HS norm, plus branch, shells 1.. 32: 0.3024184
+13      Partial squared HS norm, plus branch, shells 1.. 64: 0.3568693
+13      Partial squared HS norm, plus branch, shells 1..128: 0.4116735
+15, 16  Temporal projector and spatial Jacobi counterexample passed
+17, 19  Axial Hamiltonian square and bounce discriminant passed
+20      Horizon, temperature, entropy derivative, curvature and inner root passed
+15, 16, 19, 27  Zero weight, trace -3H, volume derivative +3H and coefficient passed
+25      Antiperiodic phase, monodromy, residues and nearby radii passed
+26      Radiation constraint, conservation, sample rates and H'(0) = 2 D_b passed
+19, 26  Acceleration constant 0, linear coefficient 11, profile quartic -3/8 passed
+All algebra checks passed.

@@ -155,4 +155,56 @@ small = (2*G*M*b2 + sp.sqrt((2*G*M*b2)**2+8*G*M*b2*R0**3))/(2*R0**2)
 assert sp.simplify(lapse.subs(R,small)-lapse.subs(R,R0)) == 0
 assert sp.limit(small/sp.sqrt(2*G*M*b2/R0),R0,sp.oo) == 1
 print("20      Horizon, temperature, entropy derivative, curvature and inner root passed")
+# Trace in the zero-connection gauge, with the derivative index first.
+t = sp.Symbol("t", real=True)
+scale = sp.Function("a", positive=True)(t)
+frame = sp.diag(1, scale, scale, scale)
+inverse = frame.inv()
+event = (t, x, y, z)
+trace = []
+vol_div = []
+for nu in range(4):
+    trace.append(sum(inverse[lam, i] * (
+        sp.diff(frame[i, nu], event[lam])-sp.diff(frame[i, lam], event[nu]))
+        for lam, i in it.product(range(4), repeat=2)))
+    vol_div.append(sum(sp.diff(frame.det()*inverse[lam, nu], event[lam])
+                       for lam in range(4))/frame.det())
+assert sp.simplify(sp.Matrix(trace) + sp.Matrix(vol_div)).is_zero_matrix
+assert trace == [-3*scale.diff(t)/scale, 0, 0, 0]
+assert sp.sqrt(sp.Abs(Pxy[1:,1:].det())) == 0
+assert sp.Rational(1,2)*sp.Rational(1,3)/16 == sp.Rational(1,96)
+print("15, 16, 19, 27  Zero weight, trace -3H, volume derivative +3H and coefficient passed")
+
+# A sign change on the x generator shifts the horizontal frequency.
+shift = r + sp.Rational(1,2)
+assert sp.simplify(sp.exp(2*sp.pi*I*shift)) == -1
+assert (A*sp.Matrix([1,0]))[0] % 2 == 0
+assert {((2*i+1)**2 + 4*k**2) % 4 for i,k in it.product(range(4),repeat=2)} == {1}
+radii2 = {sp.Rational((2*i+1)**2,4)+k**2 for i,k in it.product(range(-3,4), repeat=2)}
+assert min(abs(sp.sqrt(v)-1) for v in radii2) == sp.sqrt(5)/2-1
+print("25      Antiperiodic phase, monodromy, residues and nearby radii passed")
+
+# Positive control for the bounce diagnostic, evaluated without dividing by H.
+Db, ab, rb = sp.symbols("D_b a_b rho_b", positive=True)
+time = 2*sp.sqrt(Db)*t  # choose the origin at the bounce
+size = ab*(1+time**2)**sp.Rational(1,4)
+density = rb*(ab/size)**4
+rate = sp.simplify(sp.diff(size,t)/size)
+assert sp.simplify(rate-sp.sqrt(Db)*time/(1+time**2)) == 0
+assert sp.simplify(rate**2-Db*density/rb*(1-density/rb)) == 0
+assert sp.simplify(sp.diff(density,t)+4*rate*density) == 0
+assert rate.subs(t,0) == 0 and sp.diff(rate,t).subs(t,0) == 2*Db
+for sign in (-1,1):
+    when = sign/(2*sp.sqrt(Db))
+    assert density.subs(t,when) == rb/2 and rate.subs(t,when) == sign*sp.sqrt(Db)/2
+print("26      Radiation constraint, conservation, sample rates and H'(0) = 2 D_b passed")
+
+# Compare the printout's Taylor expansions to its own unexpanded expressions.
+eps = sp.Symbol("eps", real=True)
+force = 1-(1+eps)**(-11)
+assert force.subs(eps,0) == 0 and force.diff(eps).subs(eps,0) == 11
+profile = (1+2*eps**2)**sp.Rational(1,4)
+assert profile.series(eps,0,6).removeO() == 1+eps**2/2-3*eps**4/8
+assert -sp.Rational(3,8) != -sp.Rational(11,24)
+print("19, 26  Acceleration constant 0, linear coefficient 11, profile quartic -3/8 passed")
 print("All algebra checks passed.")

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (230,152);
+\fill[Pale,rounded corners=5pt] (242,0) rectangle (472,152);
+\node[Ink,font=\sffamily\bfseries] at (115,137) {Relative size};
+\node[Ink,font=\sffamily\bfseries] at (357,137) {Expansion rate};
+\foreach \cx/\yy in {126/42,368/75}{
+  \draw[Rule,dashed] (\cx,27) -- (\cx,121);
+  \draw[Slate] (\cx-84,27) -- (\cx-84,121);
+  \draw[Rule] (\cx-84,\yy) -- (\cx+84,\yy);
+  \foreach \t in {-2,-1,0,1,2}{
+    \node[Slate] at (\cx+42*\t,14) {$\t$};
+  }
+}
+\draw[Rule,dashed] (42,112) -- (210,112);
+\draw[Rule,dashed] (284,115) -- (452,115) (284,35) -- (452,35);
+\node[Slate,left] at (41,42) {$1$};
+\node[Slate,left] at (41,112) {$1.5$};
+\node[Slate,left] at (283,75) {$0$};
+\node[Slate,left] at (283,115) {$0.5$};
+\node[Slate,left] at (283,35) {$-0.5$};
+\draw[Sea,very thick] plot[domain=-2:2,samples=101] ({126+42*\x},{42+140*(sqrt(sqrt(1+\x*\x))-1)});
+\draw[Sea,very thick] plot[domain=-2:2,samples=101] ({368+42*\x},{75+80*\x/(1+\x*\x)});
+\fill[Rust] (126,42) circle (3pt);
+\fill[Rust] (368,75) circle (3pt);
+\end{tikzpicture}

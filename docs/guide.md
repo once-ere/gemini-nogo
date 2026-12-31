@@ -19,7 +19,7 @@ A **no-go theorem** is an impossibility proof with conditions. Changing the cond
 | Does matter set inertia? | A calculation showing what fixes the behavior of a freely moving object. |
 | What do the proofs say? | A separate check of the conditions and the conclusion of each proof. |
 
-**Two answers to check.** The live Google AI Mode answer proposed a “Machian Spin-Torsion Solvmanifold.” Pages 2–8 test it. The saved answer proposed a different universe. Pages 9–11 test its ruler, cosmic bounce and particle predictions. The companion graduate edition gives the equations and proofs.
+**Two answers to check.** The live Google AI Mode answer proposed a “Machian Spin-Torsion Solvmanifold.” Pages 2–8 test it. The saved answer proposed a different universe. Pages 9–11 test its ruler, cosmic bounce and particle predictions. Page 12 lists research papers. Page 13 traces both answers. Pages 14–15 let you try two changes to the rules.
 
 ## 02  A clock that meets itself
 
@@ -223,7 +223,7 @@ $$
 
 **Find where the answers meet.** The branches join at $x=0.5$. The universe is still changing size there. The printout goes even further, to a size where the horizontal line sits above the peak. There is no real answer at that size.
 
-> **What this proves.** The proposed smooth bounce cannot happen under the rule as written with positive matter contribution. Another theory could have a different rule. This test says nothing against all possible bouncing universes.
+> **What this proves.** The proposed smooth bounce cannot happen under the printed rule with a positive matter contribution. Page 15 shows a different rule that passes the same test.
 
 ## 11  How to test an extraordinary prediction
 
@@ -281,6 +281,78 @@ The links below lead to research papers. The questions in bold introduce what to
 
 **[S4] What happens inside a black hole?** Hayward studies a smooth center. Poisson and Israel [S5] explore why disturbances near an inner horizon matter.
 
+## 13  How to check the sources
+
+Suppose a friend asks you to check a calculation on the board. Tomorrow the board has been erased and someone else has written a different solution. Your notes about the first solution are useful. A photo would let you check exactly where the brackets went. Scientists call the record of where information came from its **provenance**.
+
+### One question, two answers
+
+**[P1] The earlier report.** The first answer joined time into a loop. The link takes you to our earlier notes about it. We have no word-for-word copy of that answer. We picked specific numbers and a joining rule to test the idea. Pages 2–8 explain what happened with those choices.
+
+**[P2] The printout.** The saved answer tried to make a ruler out of matter and a clock. This link opens the 77-page record. Its ending names four no-go results. The question about Haag's theorem on page 7 comes from the first answer.
+
+**[P3] Another view of the printout.** This 48-page copy shows how many formulas were typed. Both copies record one answer. They count as one piece of evidence.
+
+| Question in our guide | Printout pages | Text copy pages |
+|---|---|---|
+| Ruler, page 9 | 16–18 | 10–11 |
+| Bounce, page 10 | 35, 46–47 | 21–22, 28–29 |
+| Waves, page 11 | 19–22 | 12–14 |
+| Graviton, page 11 | 23–27 | 14–17 |
+| Black hole, page 11 | 53–70 | 33–44 |
+
+**An error we caught.** Look at printout page 18. Our first report left out a square root in the ruler calculation. We put it back. Since $\sqrt{0}=0$, the next step still divides by zero. A correction can matter even when the final answer stays the same.
+
+This edition was prepared with OpenAI Codex on 31 December 2026. The graduate edition records a second correction about a sign on page 27. The project file PROVENANCE.md points to the research papers and ways to repeat the checks.
+
+## 14  Which waves fit around a loop?
+
+Imagine a row of detectors all around a loop in space. At one instant they collect data for a picture of an electron wave. Trace one component of the wave all the way around the loop. At the finish you have returned to your starting place.
+
+The wave has a sign rule at the join. Page 3 called the full choice of these rules a spin structure. With one choice the wave component returns to its starting value. With another it returns with the opposite sign in the frame we used to write the wave down. [G2]
+
+![Two wave drawings, one completing a full cycle and the other completing half a cycle](figures/signs.png)
+
+*Figure 5. Each row covers the same distance from left to right. Start at plus one and follow the curve to the second dashed line.*
+
+### Predict the next allowed wave
+
+**Same sign.** On the top row, one cycle fits. Two cycles fit. A flat line fits too. Can one and a half cycles fit if you start at the top?
+
+**Opposite sign.** Half a cycle takes you from the top to the bottom. One and a half cycles work too. A flat line at plus one fails this test.
+
+**Answer.** One and a half cycles end at minus one. That works only for the second rule. You can add any whole number of extra cycles without changing the ending sign.
+
+> **Why this matters.** Squaring either end value gives one. A single probability reading there misses the sign. The allowed waves and their energies can still change. The graduate calculation on page 25 shows a particular zero-energy wave disappearing for a massless particle. Both choices keep the same rule that forbids two identical electrons from sharing a state.
+
+## 15  What a working bounce looks like
+
+On page 10 we tested whether a shrinking universe could slow down, stop, then grow. Could our test ever say yes? Try a different rule that some physicists have studied [S6]. Imagine a model filled with radiation. As the universe shrinks, the radiation gets denser.
+
+Use a scale where the highest density is one. Call the fraction of that density $f$. Choose units so the new rule reads
+
+$$
+(\text{expansion rate})^2=f(1-f).
+$$
+
+This time the density is inside the parentheses. At the highest density we get $1(1-1)=0$. The universe can stop changing size even though it contains radiation.
+
+![Relative size bottoms out at one at the same time that the expansion rate changes from negative to positive](figures/turn.png)
+
+*Figure 6. Time runs from left to right in both panels. Zero is the instant of the bounce. The two red dots mark the same moment.*
+
+| Time | Density fraction | Expansion rate |
+|---|---|---|
+| One step before | One half | $-0.5$ |
+| At the bounce | One | $0$ |
+| One step after | One half | $+0.5$ |
+
+**Check the numbers.** Half times half is one quarter. Both $-0.5$ and $+0.5$ square to one quarter. The left graph tells you which sign to choose. Before the minimum the universe is shrinking. Afterwards it is growing.
+
+**A surprise.** The size curve on the left has the very shape the printout draws in symbols on page 75. The new rule explains how that curve could work. The rule from page 10 still fails at the red dot.
+
+**[S6] Where the rule came from.** Singh, Vandersloot and Vereshchagin give the expansion rule in equation (11). We chose radiation and worked out the curves on graduate page 26. The example shows how a changed rule can pass the test. It leaves open what happened in our own universe.
+
 [G1]: https://arxiv.org/abs/gr-qc/0401112
 [G2]: https://arxiv.org/abs/math/9801091
 [G3]: https://arxiv.org/abs/1505.04298
@@ -297,3 +369,7 @@ The links below lead to research papers. The questions in bold introduce what to
 [T9]: https://www.jstage.jst.go.jp/article/kyotoms1969/6/3/6_3_385/_article
 [S4]: https://arxiv.org/abs/gr-qc/0506126
 [S5]: https://doi.org/10.1103/PhysRevLett.63.1663
+[P1]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md
+[P2]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create%20a%20new%20spacetime%20manifold%20that%20supports%20a%20dirac-like%20quantum%20field%20theory%2C%20Mach%27s%20principle%2C%20but%20violates%20the%20hypotheses%20that%20support%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%3B%20i.e.%2C%20proofs%20of%20No-Go%20Theorems%20in%20High-Energy%20Physics%20cannot%20b.pdf
+[P3]: https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail%20-%20gng.pdf
+[S6]: https://arxiv.org/abs/gr-qc/0606032
