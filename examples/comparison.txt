@@ -1,0 +1,12 @@
+Projective echo | five examples | 60 decimal digits in the reference
+Tolerance: absolute error <= 1e-10 for each of 800 values per implementation.
+Rows: E1=65, E2=31, E3=16, E4=32, E5=16. Keys and dimensions checked.
+Maximum absolute errors by example
+language      E1          E2          E3          E4          E5
+python       1.421e-14   1.011e-14   1.323e-15   5.243e-15   5.999e-32
+rust         1.421e-14   2.376e-14   8.232e-16   5.223e-15   0.000e+00
+c            1.421e-14   1.011e-14   1.323e-15   5.243e-15   5.999e-32
+wolfram      2.468e-15   2.394e-15   4.454e-16   4.454e-16   0.000e+00
+maple        4.725e-15   4.330e-15   4.454e-16   4.454e-16   0.000e+00
+matlab       7.105e-15   1.011e-14   1.323e-15   3.043e-15   5.999e-32
+PASS: 960 rows, 4800 values. Inverse echo, massless return and unitarity passed.

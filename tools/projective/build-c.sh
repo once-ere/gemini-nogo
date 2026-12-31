@@ -1,0 +1,20 @@
+#!/bin/sh
+# Run from the repository root in Ubuntu on WSL2.
+set -eu
+if [ -x build/llvm/runtime/usr/lib/llvm-20/bin/clang ]; then
+  export LD_LIBRARY_PATH="$PWD/build/llvm/runtime/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+  cc="$PWD/build/llvm/runtime/usr/lib/llvm-20/bin/clang"
+else
+  cc="${CC:-clang}"
+fi
+"$cc" --version
+cmake --version
+for spec in 01-expansion:history 02-light-echo:echo 03-spin-spectrum:spectrum 04-spinor-return:transfer 05-lattice:corners; do
+  name=${spec%:*}
+  target=${spec#*:}
+  dest="build/projective/$name"
+  cmake -S "examples/$name/code/c" -B "$dest/cmake" -DCMAKE_C_COMPILER="$cc" -DCMAKE_BUILD_TYPE=Release
+  cmake --build "$dest/cmake"
+  ctest --test-dir "$dest/cmake" --output-on-failure
+  "$dest/cmake/$target" > "$dest/c.csv"
+done

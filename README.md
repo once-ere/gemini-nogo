@@ -1,5 +1,15 @@
 # Dirac fields on a twisted universe
 
+## New 3+1 model and five standalone examples
+
+[A light echo in projective space](https://github.com/once-ere/gemini-nogo/tree/main/examples) develops a matter-constrained universe with a free Dirac field, calculates two kinds of return and tests all five no-go claims. The result satisfies a restricted cosmological version of Mach's principle. It supplies no universal exemption from no-go proofs.
+
+[Graduate PDF](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/echo-technical.pdf) · [High school PDF](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/echo-guide.pdf) · [Markdown, LaTeX and source record](https://github.com/once-ere/gemini-nogo/tree/main/docs/echo) · [Download the model and programs](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/projective-echo.zip)
+
+Each numbered folder in `examples/` has its own `code/` directory containing `python/`, `c/`, `rust/`, `wolfram/`, `maple/` and `matlab/`. Each program runs just that example. The [recorded comparison](https://github.com/once-ere/gemini-nogo/blob/main/examples/comparison.txt) covers all 30 implementations.
+
+## Earlier review of Gemini’s two proposals
+
 An independent audit of two Google AI Mode answers to the same physics question. The live link proposed a *Machian Spin-Torsion Solvmanifold*. The saved 77-page printout proposed a *Machian Teleparallel Non-Commutative Spinor Manifold*. The two editions distinguish these proposals and use the same reference keys. Both can be read independently.
 
 **31 December 2026 · Revised edition.** [Source record and correction history](PROVENANCE.md) · [Repository ZIP of both editions, scripts and diagrams](output/twisted-universe.zip) · [Verification output](provenance/checks.txt)

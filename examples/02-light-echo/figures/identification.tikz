@@ -1,0 +1,29 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (105,154) {\textbf{One spatial circuit}};
+\fill[Pale] (108,87) circle (46);
+\draw[Sea,thick] (108,87) circle (46);
+\draw[Sea,dashed] (62,87) arc (180:0:46 and 13);
+\draw[Sea,very thick,->] (62,87) arc (180:312:46 and 13);
+\draw[Sea,very thick] (108,74) arc (270:360:46 and 13);
+\fill[Rust] (62.000,87.000) circle (2.7pt);
+\fill[Rust] (154.000,87.000) circle (2.7pt);
+\node[Rust,anchor=east] at (53,87) {$q$};
+\node[Rust,anchor=west] at (163,87) {$-q$};
+\node[Slate,anchor=center] at (107,21) {One place, two lifts};
+\draw[Rule] (214.000,16.000) -- (214.000,154.000);
+\node[Ink,anchor=center] at (343,154) {\textbf{Two different events}};
+\draw[Slate,->] (262.000,26.000) -- (262.000,135.000);
+\node[Slate,anchor=east] at (256,131) {$\eta$};
+\draw[Rule,dashed] (268.000,38.000) -- (405.000,38.000);
+\draw[Rule,dashed] (293.000,118.000) -- (431.000,118.000);
+\draw[Sea,thick] (293.000,26.000) -- (293.000,133.000);
+\draw[Sea,thick] (405.000,26.000) -- (405.000,133.000);
+\draw[Rust,very thick,->] (293.000,38.000) -- (405.000,118.000);
+\fill[Rust] (293.000,38.000) circle (2.7pt);
+\fill[Rust] (405.000,118.000) circle (2.7pt);
+\node[Rust,anchor=center] at (302,26) {send};
+\node[Rust,anchor=center] at (404,131) {receive};
+\node[Rust,anchor=center] at (331,97) {light};
+\node[Slate,anchor=center] at (343,10) {Same observer at both edges};
+\end{tikzpicture}

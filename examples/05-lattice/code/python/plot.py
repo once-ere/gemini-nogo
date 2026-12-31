@@ -1,0 +1,66 @@
+"""Draw E5 using its recorded Python values. All coordinates are TeX points."""
+import csv
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parents[2]
+with (HERE/"results/python.csv").open() as stream:
+    rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
+canvas = []
+
+
+def start():
+    canvas.clear()
+    canvas.append(r"""\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);""")
+
+
+def label(x,y,t,c="Ink",anchor="center"):
+    canvas.append(fr"\node[{c},anchor={anchor}] at ({x},{y}) {{{t}}};")
+
+
+def line(points,style="Rule"):
+    pts = " -- ".join(f"({x:.3f},{y:.3f})" for x,y in points)
+    canvas.append(fr"\draw[{style}] {pts};")
+
+
+def dot(x,y,c="Sea",r=2.7):
+    canvas.append(fr"\fill[{c}] ({x:.3f},{y:.3f}) circle ({r}pt);")
+
+
+def save(name):
+    folder=HERE/"figures"
+    folder.mkdir(exist_ok=True)
+    (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
+
+
+def axis(x,y,w,h,xticks,yticks):
+    for ratio,txt in yticks:
+        Y=y+ratio*h
+        line([(x,Y),(x+w,Y)])
+        label(x-3,Y,txt,"Slate","east")
+    for ratio,txt in xticks:
+        X=x+w*ratio
+        label(X,y-12,txt,"Slate")
+    line([(x,y+h),(x,y),(x+w,y)],"Slate")
+
+
+def lattice():
+    start()
+    label(150,155,r"\textbf{How many corners have this weight?}")
+    axis(29,36,241,96,[(i/4,str(i)) for i in range(5)],[(0,"0"),(.5,"3"),(1,"6")])
+    for n in range(5):
+        count=sum(int(r[0])==n for r in rows)
+        x=29+n*241/4
+        for j in range(count):
+            dot(x,44+16*j,"Rust" if n%2 else "Sea",5)
+    label(148,10,r"Number of $\pi$ components","Slate")
+    for y,t,c in [(130,"8 positive orientations","Sea"),(110,"8 negative orientations","Rust"),
+                  (81,"Naive zeros","Slate"),(62,"16 of 16","Ink"),(39,"Wilson zeros","Slate"),(20,"1 of 16","Ink")]:
+        label(296,y,t,c,"west")
+    save("corners")
+
+
+
+
+if __name__=="__main__":
+    lattice()
