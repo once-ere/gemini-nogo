@@ -2,6 +2,8 @@
 
 [Graduate PDF](../output/pdf/mach-technical.pdf) · [Technical derivation](../docs/mach/mach-technical.md) · [Standalone TeX](../docs/mach/mach-technical.tex) · [Results of the six-language comparison](mach-comparison.txt)
 
+[High school PDF](../output/pdf/mach-guide.pdf) · [Student guide](../docs/mach/mach-guide.md) · [Standalone TeX](../docs/mach/mach-guide.tex)
+
 Every numbered folder is independent. Each contains exactly six language directories inside its own `code/`, plus a sibling `results/` and `figures/`. The same physical model supplies the inputs. We measure lengths and times in the recovered central length unit, set the profile parameter to 2 and set the speed of light to 1.
 
 | Example | Read or run | Test |

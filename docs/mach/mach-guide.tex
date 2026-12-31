@@ -1,0 +1,485 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{115E70}
+\definecolor{Rust}{HTML}{AD411D}
+\definecolor{Pale}{HTML}{E7F4F1}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Can gravity trap light?},pdfauthor={Prepared with OpenAI Codex},pdfsubject={High school physics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}DUST AND GRAVITY\quad /\quad 3 + 1\hfil\color{Slate}STUDENT EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}High school physics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 11}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{12}{16.1}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{Can gravity trap light?}{start}\opening{Can gravity trap light?}
+
+Imagine a hollow sphere of tiny lamps. At the same instant every lamp flashes twice, once toward the center and once away. A moment later you measure the area covered by each flash.
+
+In flat, empty space the inner front shrinks and the outer one grows. In the universe we are about to build, there is a time when {\bfseries\color{Ink}both areas shrink}. Every nearby observer still measures the usual speed of light.
+
+\note{{\bfseries\color{Ink}The puzzle.} Can we predict when this happens from a count of the matter in the universe, without drawing a map of distances first?}
+
+\subhead{The answer in this model}
+
+Yes, provided we add two rules about how the matter moves. We can then work out the distances, the paths of falling particles and the fate of the flashes. The extra rules are proposals. We have no evidence that our own universe obeys them.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Pages & \leavevmode\bfseries\color{Sea} What to try\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 02--03 & Build a map using particles with two colors of tag.\\[3pt]
+\leavevmode\bfseries\color{Sea} 04 & Predict what happens to a cloud of floating beads.\\[3pt]
+\leavevmode\bfseries\color{Sea} 05--06 & Decide when a sphere traps light and follow the boundary.\\[3pt]
+\leavevmode\bfseries\color{Sea} 07--09 & Add a quantum particle and check the assumptions in five famous proofs.\\[3pt]
+\leavevmode\bfseries\color{Sea} 10--11 & Check the arithmetic yourself and find the sources.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+This universe has the same number of directions as ours. You can move in three independent directions in space, and your clock measures one direction in time. Physicists call this {\bfseries\color{Ink}3+1 spacetime}.
+
+{\bfseries\color{Ink}How to read the numbers.} We choose units so that light travels one unit of length in one unit of time in a tiny laboratory. Time zero is the instant when all the layers are at their largest. Negative times come before that instant. None of the numbers in this book are measurements of the sky.
+
+\clearpage\sectionhead{2}{A census before a map}
+
+Picture a crowd of particles that coast freely and exert no pressure. Physicists call such matter {\bfseries\color{Ink}dust}. Put a blue tag or a white tag on each particle. The tags weigh the same. Imagine so many particles that the proportion of blue ones changes smoothly from layer to layer.
+
+At the center every tag is white. As you move through the spherical layers, the blue fraction \(u\) increases. A layer with 37 blue tags out of every 100 has \(u=0.37\). At the farthest layer all tags are blue. Observers send us two pieces of information about each layer, its blue fraction and how much dust it contains.
+
+\subhead{How space closes up}
+
+One possible census finds two matching sets of layers, distinguished by an extra mark. Each set has a center. The two sets join at their all-blue layer. Think of the two hemispheres of Earth meeting at the equator, with one more spatial dimension here.
+
+Another census finds only one set. Imagine a solid ball. At its boundary the two ends of each diameter stand for the very same place. A traveler crossing the boundary continues from the opposite point. There is no wall. This space is called {\bfseries\color{Ink}real projective three-space}.
+
+\subhead{What would count as a strong Mach principle?}
+
+A freely floating compass needle can be disturbed by magnetism. Instead, imagine a spinning gyroscope that feels no torque. Which way does it keep pointing as it falls? We want all such inertial behavior to follow from the matter, once the laws are fixed \citecode{M1}{https://arxiv.org/abs/0803.4106}.
+
+\note{{\bfseries\color{Ink}Our test.} The same complete census must always give the same geometry, allowing changes in the names of places and times. No extra map of gravity may be supplied. Removing all the matter must leave no empty universe allowed by the rules.}
+
+We assume those two ways of closing space are the only possibilities. A census can choose between them because of this restriction. A collection of particle counts from just one laboratory would be insufficient.
+
+\clearpage\sectionhead{3}{Two rules make the map possible}
+
+{\bfseries\color{Ink}Rule one ties gravity to a tag.} In the chosen units let \(m\) measure the gravitational mass inside a layer. Let \(R_0\) be its largest radius, measured by finding the area and using the sphere formula \(A=4\pi R_0^2\). Require
+
+\[
+\frac{2m}{R_0}=u .
+\]
+
+The quantity on the left measures how much mass is packed into a given radius. We deliberately link it to the fraction of blue tags. The rule applies away from the center. The center follows by taking a limit.
+
+{\bfseries\color{Ink}Rule two sets the clocks.} All layers stop expanding together. Gravity then makes each one contract. If different layers could choose different stopping times, the same census could give several histories.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (122,153) {\textbf{Tagged rest mass}};
+\node[Ink,anchor=center] at (353,153) {\textbf{Reconstructed lengths}};
+\draw[Rule] (32.000,37.000) -- (209.000,37.000);
+\node[Slate,anchor=east] at (29,37) {0};
+\draw[Rule] (32.000,85.000) -- (209.000,85.000);
+\node[Slate,anchor=east] at (29,85.0) {7};
+\draw[Rule] (32.000,133.000) -- (209.000,133.000);
+\node[Slate,anchor=east] at (29,133) {14};
+\node[Slate,anchor=center] at (32,25) {0};
+\node[Slate,anchor=center] at (120.5,25) {0.5};
+\node[Slate,anchor=center] at (209,25) {1};
+\draw[Slate] (32.000,133.000) -- (32.000,37.000) -- (209.000,37.000);
+\draw[Rule] (265.000,37.000) -- (442.000,37.000);
+\node[Slate,anchor=east] at (262,37) {0};
+\draw[Rule] (265.000,85.000) -- (442.000,85.000);
+\node[Slate,anchor=east] at (262,85.0) {7};
+\draw[Rule] (265.000,133.000) -- (442.000,133.000);
+\node[Slate,anchor=east] at (262,133) {14};
+\node[Slate,anchor=center] at (265,25) {0};
+\node[Slate,anchor=center] at (353.5,25) {0.5};
+\node[Slate,anchor=center] at (442,25) {1};
+\draw[Slate] (265.000,133.000) -- (265.000,37.000) -- (442.000,37.000);
+\draw[Sea,very thick] (32.000,37.000) -- (43.062,38.554) -- (54.125,40.643) -- (65.188,43.268) -- (76.250,46.429) -- (87.312,50.125) -- (98.375,54.357) -- (109.438,59.125) -- (120.500,64.429) -- (131.562,70.268) -- (142.625,76.643) -- (153.688,83.554) -- (164.750,91.000) -- (175.812,98.982) -- (186.875,107.500) -- (197.938,116.554) -- (209.000,126.143);
+\draw[Sea,very thick] (265.000,37.000) -- (276.062,40.857) -- (287.125,43.061) -- (298.188,45.165) -- (309.250,47.286) -- (320.312,49.458) -- (331.375,51.697) -- (342.438,54.008) -- (353.500,56.395) -- (364.562,58.857) -- (375.625,61.395) -- (386.688,64.007) -- (397.750,66.692) -- (408.812,69.450) -- (419.875,72.278) -- (430.938,75.177) -- (442.000,78.143);
+\fill[Sea] (442.000,78.143) circle (2.7pt);
+\draw[Rust,very thick,dashed] (265.000,50.714) -- (276.062,55.857) -- (287.125,61.000) -- (298.188,66.143) -- (309.250,71.286) -- (320.312,76.429) -- (331.375,81.571) -- (342.438,86.714) -- (353.500,91.857) -- (364.562,97.000) -- (375.625,102.143) -- (386.688,107.286) -- (397.750,112.429) -- (408.812,117.571) -- (419.875,122.714) -- (430.938,127.857) -- (442.000,133.000);
+\fill[Rust] (442.000,133.000) circle (2.7pt);
+\node[Slate,anchor=center] at (121,10) {Composition fraction};
+\node[Sea,anchor=center] at (304,10) {Radius};
+\node[Rust,anchor=center] at (406,10) {Radial scale};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Example 06. Both horizontal axes show the blue fraction. The left plot gives mass per step of an angle used to label the layers. On the right, the solid line gives radius and the dashed line converts a small angle step to distance.}
+
+\subhead{Try the half-blue layer}
+
+To find \(m\), weight each tiny contribution of rest mass, in gravity units, by \(\sqrt{1-u}\) at its own layer and add from the center outward. The weight comes from Einstein's equations together with rule one. In this example the sum at \(u=1/2\) is about \(0.7071\). Divide twice that number by \(0.5\) and you get \(R_0\approx2.8284\).
+
+The census fixes the mass sum, rule one fixes the radius and rule two fixes the starting motion. The equations then predict the history. With zero mass, rule one cannot give a positive radius for a layer containing blue tags. There is no separate empty solution.
+
+\clearpage\sectionhead{4}{A falling cloud changes shape}
+
+Carry a transparent box of beads into free fall. Release a bead at the center and others along three perpendicular axes. Start them at rest relative to one another at time zero. You feel weightless. Will the gaps between beads change?
+
+Two axes run along a spherical layer. The third points across layers, along a radius. We measure how fast each gap starts to accelerate, divided by the original gap. These numbers are {\bfseries\color{Ink}tidal accelerations per unit distance}. Positive means a gap starts opening. Negative means it starts closing.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (154,153) {\textbf{Tidal response relative to attraction}};
+\draw[Rule] (41.000,38.000) -- (271.000,38.000);
+\node[Slate,anchor=east] at (38,38) {$-1$};
+\draw[Rule] (41.000,76.000) -- (271.000,76.000);
+\node[Slate,anchor=east] at (38,76.0) {$-0.5$};
+\draw[Rule] (41.000,114.000) -- (271.000,114.000);
+\node[Slate,anchor=east] at (38,114.0) {0};
+\draw[Rule] (41.000,133.000) -- (271.000,133.000);
+\node[Slate,anchor=east] at (38,133) {$0.25$};
+\node[Slate,anchor=center] at (41,26) {0};
+\node[Slate,anchor=center] at (156.0,26) {0.5};
+\node[Slate,anchor=center] at (271,26) {1};
+\draw[Slate] (41.000,133.000) -- (41.000,38.000) -- (271.000,38.000);
+\draw[Slate] (41.000,114.000) -- (271.000,114.000);
+\draw[Sea,very thick,dashed] (41.000,38.000) -- (271.000,38.000);
+\draw[Rust,very thick] (41.000,38.000) -- (55.375,65.636) -- (69.750,81.429) -- (84.125,91.647) -- (98.500,98.800) -- (112.875,104.087) -- (127.250,108.154) -- (141.625,111.379) -- (156.000,114.000) -- (170.375,116.171) -- (184.750,118.000) -- (199.125,119.561) -- (213.500,120.909) -- (227.875,122.085) -- (242.250,123.120) -- (256.625,124.038) -- (271.000,124.857);
+\fill[Ink] (156.000,114.000) circle (2.7pt);
+\node[Slate,anchor=center] at (156,10) {Composition fraction};
+\node[Rust,anchor=center] at (368,128) {\textbf{Radial}};
+\node[Ink,anchor=center] at (368,109) {Stretch above zero};
+\node[Sea,anchor=center] at (368,80) {\textbf{Tangential}};
+\node[Ink,anchor=center] at (368,62) {Squeeze everywhere};
+\node[Slate,anchor=center] at (368,29) {Volume focuses};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. Example 07. At each layer we divide by the strength of the sideways pull. Both sideways directions then score minus one. The radial direction changes sign at a blue fraction of one half.}
+
+\subhead{Three numbers tell the story}
+
+Near the all-blue layer the three accelerations, in the same small units, are \(+1\), \(-7\) and \(-7\). The radial gap grows. Both sideways gaps shrink. For the initial change in volume, add the three numbers,
+
+\[
+1-7-7=-13 .
+\]
+
+Why addition? A box's volume is length times width times height. If each side changes by a tiny fraction, the first change in their product adds those fractions. Products of two tiny changes matter less and less as the time step gets smaller.
+
+\note{{\bfseries\color{Ink}Gravity still attracts.} All the spherical layers start to fall inward. An inner layer can accelerate inward faster than a neighboring outer one. The gap between them then opens even as both move toward the center.}
+
+\clearpage\sectionhead{5}{The test with two flashes}
+
+Go back to the lamps. Choose the layer where 96 out of every 100 tags are blue. Send a fresh pair of flashes at each time on the graph. Measure the fractional change of each light front's area per unit time just as it leaves the lamps. Physicists call this rate the {\bfseries\color{Ink}expansion}.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (235,155) {\textbf{Expansion of two future light fronts}};
+\fill[Pale] (45.0,33) rectangle (88.04564853455724,141);
+\fill[Rust!12] (381.9543514654428,33) rectangle (425.0,141);
+\draw[Rule] (45.000,33.000) -- (425.000,33.000);
+\node[Slate,anchor=east] at (42,33) {$-0.2$};
+\draw[Rule] (45.000,87.000) -- (425.000,87.000);
+\node[Slate,anchor=east] at (42,87.0) {0};
+\draw[Rule] (45.000,141.000) -- (425.000,141.000);
+\node[Slate,anchor=east] at (42,141) {0.2};
+\node[Slate,anchor=center] at (45.0,21) {-3};
+\node[Slate,anchor=center] at (108.33333333333333,21) {-2};
+\node[Slate,anchor=center] at (171.66666666666666,21) {-1};
+\node[Slate,anchor=center] at (235.0,21) {0};
+\node[Slate,anchor=center] at (298.3333333333333,21) {1};
+\node[Slate,anchor=center] at (361.6666666666667,21) {2};
+\node[Slate,anchor=center] at (425.0,21) {3};
+\draw[Slate] (45.000,141.000) -- (45.000,33.000) -- (425.000,33.000);
+\draw[Slate] (45.000,87.000) -- (425.000,87.000);
+\draw[Sea,very thick] (45.726,133.780) -- (59.697,131.193) -- (73.807,128.710) -- (88.046,126.322) -- (102.402,124.020) -- (116.864,121.795) -- (131.422,119.639) -- (146.063,117.544) -- (160.776,115.503) -- (175.548,113.510) -- (190.369,111.556) -- (205.226,109.637) -- (220.107,107.745) -- (235.000,105.874) -- (249.893,104.019) -- (264.774,102.173) -- (279.631,100.331) -- (294.452,98.485) -- (309.224,96.631) -- (323.937,94.761) -- (338.578,92.870) -- (353.136,90.951) -- (367.598,88.997) -- (381.954,87.000) -- (396.193,84.954) -- (410.303,82.849) -- (424.274,80.678);
+\draw[Rust,very thick,dashed] (45.726,93.322) -- (59.697,91.151) -- (73.807,89.046) -- (88.046,87.000) -- (102.402,85.003) -- (116.864,83.049) -- (131.422,81.130) -- (146.063,79.239) -- (160.776,77.369) -- (175.548,75.515) -- (190.369,73.669) -- (205.226,71.827) -- (220.107,69.981) -- (235.000,68.126) -- (249.893,66.255) -- (264.774,64.363) -- (279.631,62.444) -- (294.452,60.490) -- (309.224,58.497) -- (323.937,56.456) -- (338.578,54.361) -- (353.136,52.205) -- (367.598,49.980) -- (381.954,47.678) -- (396.193,45.290) -- (410.303,42.807) -- (424.274,40.220);
+\fill[Ink] (88.046,87.000) circle (2.7pt);
+\fill[Ink] (381.954,87.000) circle (2.7pt);
+\node[Sea,anchor=center] at (237,126) {Outward};
+\node[Rust,anchor=center] at (237,48) {Inward};
+\node[Slate,anchor=center] at (235,8) {Dust time from maximum size};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. Example 08. The solid line follows outward flashes and the dashed line follows inward ones. The zero line separates growing areas above from shrinking areas below. The horizontal axis shows the launch time.}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Launch time & \leavevmode\bfseries\color{Sea} Outward area & \leavevmode\bfseries\color{Sea} Inward area\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 2.094 & Grows & Shrinks\\[3pt]
+\leavevmode\bfseries\color{Sea} About 2.32033 & Momentarily steady at the crossing & Shrinks\\[3pt]
+\leavevmode\bfseries\color{Sea} 2.545 & Shrinks & Shrinks\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+\subhead{What changes at the crossing?}
+
+At the middle entry, the dust layer's radius falls at 0.2 length units per time unit. Going outward through the layers adds 0.2 to the rate of change of the light front's radius. The effects cancel. Afterward the contraction wins.
+
+How can light add only 0.2? The radius inferred from area is a different measurement from distance traveled along a ray. Local clocks and rulers still give light speed one. On a globe, walking north at full speed near the equator barely changes the circumference of your line of latitude.
+
+\note{Both future flash areas shrink in the right shaded region. The sphere is {\bfseries\color{Ink}future trapped}. In the left shaded region both grow toward the future. Reversing the clock makes both shrink, so that sphere is {\bfseries\color{Ink}past trapped}.}
+
+\clearpage\sectionhead{6}{Where are all the trapped spheres?}
+
+The number 2.32033 belongs to one layer. A layer nearer the all-blue seam reaches the same condition earlier. To compare the layers, give each one an angle \(\chi\) such that \(u=\sin^2\chi\). The angle runs from zero at the center to \(\pi/2\), a quarter turn, at the seam.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (166,153) {\textbf{Time of first marginal sphere per shell}};
+\fill[Rust!15] (249.8575,92.1199) -- (256.2188,85.4216) -- (264.3750,76.2205) -- (272.5312,66.4408) -- (280.6875,56.2145) -- (288.8438,45.6842) -- (297.0000,35.0000) -- (297.0000,92.1199) -- cycle;
+\draw[Rule] (36.000,35.000) -- (297.000,35.000);
+\node[Slate,anchor=east] at (33,35) {0};
+\draw[Rule] (36.000,92.120) -- (297.000,92.120);
+\node[Slate,anchor=east] at (33,92.11986642890534) {$\pi$};
+\draw[Rule] (36.000,125.909) -- (297.000,125.909);
+\node[Slate,anchor=east] at (33,125.9090909090909) {5};
+\node[Slate,anchor=center] at (36,23) {0};
+\node[Slate,anchor=center] at (166.5,23) {$\pi/4$};
+\node[Slate,anchor=center] at (297,23) {$\pi/2$};
+\draw[Slate] (36.000,135.000) -- (36.000,35.000) -- (297.000,35.000);
+\draw[Ink] (36.000,92.120) -- (297.000,92.120);
+\draw[Slate,dashed,thick] (36.000,92.120) -- (44.156,92.392) -- (52.312,93.194) -- (60.469,94.499) -- (68.625,96.272) -- (76.781,98.469) -- (84.938,101.035) -- (93.094,103.907) -- (101.250,107.009) -- (109.406,110.258) -- (117.562,113.559) -- (125.719,116.811) -- (133.875,119.905) -- (142.031,122.732) -- (150.188,125.178) -- (158.344,127.131) -- (166.500,128.484) -- (174.656,129.136) -- (182.812,128.999) -- (190.969,127.994) -- (199.125,126.061) -- (207.281,123.154) -- (215.437,119.251) -- (223.594,114.347) -- (231.750,108.461) -- (239.906,101.634) -- (248.063,93.926) -- (249.858,92.120);
+\draw[Rust,very thick] (249.858,92.120) -- (256.219,85.422) -- (264.375,76.220) -- (272.531,66.441) -- (280.687,56.215) -- (288.844,45.684) -- (297.000,35.000);
+\draw[Rust,fill=white] (249.85753696833643,92.11986642890534) circle (2.4pt);
+\draw[Rust,fill=white] (297.0000000000001,35.00000000000001) circle (2.4pt);
+\node[Slate,anchor=center] at (164,9) {Material angle $\chi$};
+\node[Slate,anchor=center] at (379,127) {Outside the model};
+\node[Slate,anchor=center] at (379,111) {Dashed extension};
+\node[Rust,anchor=center] at (379,79) {Trapped region};
+\node[Rust,anchor=center] at (379,60) {Shaded wedge};
+\node[Ink,anchor=center] at (379,28) {Time increases up};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Example 09. Time runs upward. Read across a horizontal line to see which layers are trapped at a particular time. The solid sloping line marks the transition. The shaded side contains future trapped spheres.}
+
+\subhead{Follow a line across the graph}
+
+Start on the left at time 2.5. Move right until you meet the solid curve. Here one area has stopped growing. Keep going and both areas shrink. However soon after zero you try this, there is a narrow band of trapped spheres close enough to the seam.
+
+The central clock reaches a singularity at time \(\pi\), about 3.14. The central density grows without bound. Our model ends where the first clocks run out. The dashed curve continues a formula beyond that limit. Counting those points as observations in the model would give a wrong answer.
+
+{\bfseries\color{Ink}A moving boundary.} Two nearby events on the solid curve are too far apart for light to travel from one to the other in the available time. Physicists call this a spacelike boundary. Different layers reach the condition on their own schedules. No message travels along the boundary.
+
+\note{A trapped sphere tells us what two flashes do immediately. A black-hole event horizon concerns where light can ultimately go. This closed universe has no distant, flat exterior where an observer waits for an escaping flash.}
+
+\clearpage\sectionhead{7}{An electron as a visitor}
+
+Imagine an electron moving through this universe. We will ignore its electric interactions and its effect on gravity. This makes it a {\bfseries\color{Ink}probe}, a way of studying the geometry without changing the answer we just calculated.
+
+The Dirac equation is a rule for how a particle with the electron's kind of spin behaves. A spinor is a group of numbers that carries information about that spin. Comparing spinors in different laboratories requires a rule for carrying directions from one laboratory to the next. The geometry gives us that rule locally.
+
+\subhead{Two checks before using quantum theory}
+
+{\bfseries\color{Ink}Can we start at one time?} Choose a time and give the field values everywhere in space at that time. Every possible light or particle path that runs as far as it can in both time directions crosses that slice exactly once. So there is a place to give starting data. The dust clocks never loop back on themselves.
+
+{\bfseries\color{Ink}Do directions fit together?} In the projective version, a trip through the seam can return you to the starting point. The rule for comparing spinors around that loop has a choice of sign. We fix one choice throughout the book. Changing this convention can affect the quantum probe. It leaves the falling dust unchanged.
+
+These checks allow a free Dirac quantum field \citecode{G3}{https://arxiv.org/abs/1505.04298}, \citecode{D1}{https://arxiv.org/abs/2004.03300}. Its rules include the Pauli exclusion principle. Two identical fermions cannot occupy the very same one-particle state.
+
+\subhead{What else would we need?}
+
+The field can be prepared in many quantum states. The dust census does not choose one for us. If the field itself contributed appreciably to gravity, we would need a new calculation that lets the geometry and field affect each other.
+
+\note{The strong Mach result concerns how the classical matter fixes free fall. We have made no prediction of every quantum measurement from a list of dust particles.}
+
+\clearpage\sectionhead{8}{Four proofs that need more symmetry}
+
+A no-go theorem is a proof that a certain outcome is impossible under stated conditions. Imagine proving that a triangle's angles add to 180 degrees on flat paper. A triangle made from the equator and two lines of longitude can have three right angles. The flat-paper proof keeps its force where its assumptions hold.
+
+In this model gravity picks out the motion of the dust. Its density changes with position and its clock has a finite range. We can rotate a layer around the center. We cannot slide the whole history forward in time or exchange the center with just any other point while keeping the same geometry.
+
+\subhead{1. Coleman and Mandula \citecode{T1}{https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf}}
+
+This proof limits how the symmetries of spacetime and the internal properties of particles can combine in a collision theory. It needs the usual flat-spacetime symmetries of scattering. Our dust clock rules out the time shifts in that group. The free probe also supplies no interacting collisions.
+
+\subhead{2. Haag, Łopuszański and Sohnius \citecode{T2}{https://doi.org/10.1016/0550-3213(75)90279-5}}
+
+This proof allows special operations that can link two kinds of particles, bosons and fermions. Combining certain operations must give shifts in space and time. Our model has rotations around the center. It lacks the four independent shifts used by that algebra.
+
+\subhead{3. Weinberg and Witten \citecode{T3}{https://doi.org/10.1016/0370-2693(80)90212-9}}
+
+The two limits concern which massless particles can carry charge or energy and momentum. Their proof compares waves of nearly equal momentum using changes of moving frame called boosts. There are no matching global shifts and boosts to label and compare the waves that way. A tiny laboratory can still measure momentum.
+
+\subhead{5. Haag's interaction-picture argument \citecode{T6}{https://cds.cern.ch/record/212242/files/p1.pdf}, \citecode{T7}{https://gymarkiv.sdu.dk/MFM/kdvs/mfm\%2030-39/mfm-31-5.pdf}}
+
+Could we exactly match an interacting field to a free one at one time? A familiar proof extends a comparison to other times by using boosts. Pick two flashes far enough apart that light cannot travel between them in the time allowed. If their dust clocks show different times, no symmetry here can make those readings equal. The step fails. We have yet to construct any interacting theory.
+
+\note{The remaining theorem, number four in the research list, needs a different experiment. We must specify how to replace continuous space by a collection of points.}
+
+\clearpage\sectionhead{9}{The lattice test uses a computer grid}
+
+\subhead{4. Nielsen and Ninomiya \citecode{T4}{https://doi.org/10.1016/0550-3213(81)90361-8}, \citecode{T5}{https://arxiv.org/abs/hep-lat/9802011}}
+
+A computer can store field values at a set of points. A {\bfseries\color{Ink}link} connects two of the points. In some regular repeating grids a wave meant to describe one kind of particle appears in extra copies. This theorem explains why several desirable properties cannot all hold at once.
+
+One property is a precise symmetry between parts of a spinor called left and right chirality. Our graph has irregularly spaced points and no repeating pattern of translations. We can also change the calculation on each link by adding a correction called a Wilson term.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (160,154) {\textbf{Chiral symmetry defect per edge}};
+\draw[Rule] (38.000,37.000) -- (286.000,37.000);
+\node[Slate,anchor=east] at (35,37) {0};
+\draw[Rule] (38.000,80.636) -- (286.000,80.636);
+\node[Slate,anchor=east] at (35,80.63636363636363) {10};
+\draw[Rule] (38.000,124.273) -- (286.000,124.273);
+\node[Slate,anchor=east] at (35,124.27272727272727) {20};
+\node[Slate,anchor=center] at (38.0,25) {0};
+\node[Slate,anchor=center] at (108.85714285714285,25) {1};
+\node[Slate,anchor=center] at (179.7142857142857,25) {2};
+\node[Slate,anchor=center] at (250.57142857142856,25) {3};
+\draw[Slate] (38.000,133.000) -- (38.000,37.000) -- (286.000,37.000);
+\draw[Sea,thick] (44.990,37.000) -- (52.180,37.000) -- (59.770,37.000) -- (67.955,37.000) -- (76.922,37.000) -- (86.855,37.000) -- (97.925,37.000) -- (110.294,37.000) -- (124.110,37.000) -- (139.509,37.000) -- (156.610,37.000) -- (175.516,37.000) -- (196.314,37.000) -- (219.071,37.000) -- (243.835,37.000) -- (270.637,37.000);
+\fill[Sea] (44.990,37.000) circle (2pt);
+\fill[Sea] (52.180,37.000) circle (2pt);
+\fill[Sea] (59.770,37.000) circle (2pt);
+\fill[Sea] (67.955,37.000) circle (2pt);
+\fill[Sea] (76.922,37.000) circle (2pt);
+\fill[Sea] (86.855,37.000) circle (2pt);
+\fill[Sea] (97.925,37.000) circle (2pt);
+\fill[Sea] (110.294,37.000) circle (2pt);
+\fill[Sea] (124.110,37.000) circle (2pt);
+\fill[Sea] (139.509,37.000) circle (2pt);
+\fill[Sea] (156.610,37.000) circle (2pt);
+\fill[Sea] (175.516,37.000) circle (2pt);
+\fill[Sea] (196.314,37.000) circle (2pt);
+\fill[Sea] (219.071,37.000) circle (2pt);
+\fill[Sea] (243.835,37.000) circle (2pt);
+\fill[Sea] (270.637,37.000) circle (2pt);
+\draw[Rust,thick] (44.990,125.469) -- (52.180,80.609) -- (59.770,65.405) -- (67.955,57.644) -- (76.922,52.888) -- (86.855,49.658) -- (97.925,47.319) -- (110.294,45.554) -- (124.110,44.181) -- (139.509,43.092) -- (156.610,42.214) -- (175.516,41.497) -- (196.314,40.906) -- (219.071,40.415) -- (243.835,40.004) -- (270.637,39.658);
+\fill[Rust] (44.990,125.469) circle (2pt);
+\fill[Rust] (52.180,80.609) circle (2pt);
+\fill[Rust] (59.770,65.405) circle (2pt);
+\fill[Rust] (67.955,57.644) circle (2pt);
+\fill[Rust] (76.922,52.888) circle (2pt);
+\fill[Rust] (86.855,49.658) circle (2pt);
+\fill[Rust] (97.925,47.319) circle (2pt);
+\fill[Rust] (110.294,45.554) circle (2pt);
+\fill[Rust] (124.110,44.181) circle (2pt);
+\fill[Rust] (139.509,43.092) circle (2pt);
+\fill[Rust] (156.610,42.214) circle (2pt);
+\fill[Rust] (175.516,41.497) circle (2pt);
+\fill[Rust] (196.314,40.906) circle (2pt);
+\fill[Rust] (219.071,40.415) circle (2pt);
+\fill[Rust] (243.835,40.004) circle (2pt);
+\fill[Rust] (270.637,39.658) circle (2pt);
+\node[Slate,anchor=center] at (162,10) {Proper edge length};
+\node[Rust,anchor=center] at (376,123) {\textbf{Wilson on}};
+\node[Rust,anchor=center] at (376,103) {$2/d$};
+\node[Sea,anchor=center] at (376,75) {\textbf{Wilson off}};
+\node[Sea,anchor=center] at (376,55) {Zero};
+\node[Slate,anchor=center] at (376,26) {16 radial samples};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Example 10. Every length is tested twice. The bottom line shows exact agreement with the symmetry test when the correction is off. The upper curve shows how much it fails with the correction on.}
+
+\subhead{Try the shortest link}
+
+The symmetry test combines two operations in both orders and adds the answers. Exact symmetry requires zero. To measure the size of a nonzero answer we square the entries of a real number table, add the squares and take a square root.
+
+With the correction on, the score is \(2/d\), where \(d\) is the link length. Our shortest link has \(d\approx0.09865\). Dividing gives about \(20.27\). Doubling a link length would halve the score.
+
+\note{Here we deliberately give up exact symmetry. The spacetime did not force this choice. We would need further work to say how many copies of each particle the entire grid describes.}
+
+\clearpage\sectionhead{10}{Check three predictions yourself}
+
+\subhead{A. A layer with twice the mass}
+
+Suppose we double the amount of dust in every layer and keep all the fractions the same. What happens to the largest radius of the half-blue layer? Use \(2m/R_0=u\). Then predict the new crossing time for the 96 percent blue layer.
+
+{\bfseries\color{Ink}Check.} The weighted sum \(m\) doubles. To keep the ratio constant we must double \(R_0\) to about 5.657. All clock intervals stretch in the same proportion in this solution. The flash crossing moves from about 2.32033 to about 4.64066.
+
+\subhead{B. Which way does the outer flash go?}
+
+For a particular launch, the outward rate is \(-0.00758\) and the inward rate is \(-0.15448\). Over a very short time of 0.01 units, estimate the percentage change in each area. Would you call the sphere trapped?
+
+{\bfseries\color{Ink}Check.} Multiply each rate by 0.01 for the fractional change and then by 100 for percent. The areas drop by about 0.00758 percent and 0.15448 percent. Both signs are negative, so yes. This estimate becomes less reliable over longer intervals because the rates change.
+
+\subhead{C. How strong is the conclusion?}
+
+Imagine someone keeps the same layers but lets the outer ones stop expanding later. Could the dust census still determine exactly one history by our argument?
+
+{\bfseries\color{Ink}Check.} No. The second rule did essential work. There are now extra times to supply. This is why the result is a property of our proposed laws.
+
+\subhead{The numerical record}
+
+We ran five examples in six programming languages \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md}. In all, 3,780 numbers were checked against a calculation using 60 decimal digits. The largest difference was about one ten-trillionth in the chosen units. You can compare the tables yourself.
+
+\note{Agreement between programs checks the arithmetic. It cannot tell us whether dust in the real universe follows our two proposed rules. That would require evidence from observations.}
+
+\clearpage\sectionhead{11}{Who did what and where to look}
+
+{\bfseries\color{Ink}31 December 2026.} Prepared with OpenAI Codex as a student companion to the technical study. A pair of Google AI Mode answers inspired the original question. This dust model, its two selection rules and the five classroom calculations were developed for the present study. No telescope data were used. The proposal has not had independent peer review.
+
+\subhead{Follow the project}
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/701cc6ab2fba1896380f711f2c9290f88cb4e5d1}{The previous universe.} The earlier study used the same density everywhere at a given time and took the way space joins up as an input. It includes the review of the earlier proposals.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md}{All five experiments.} Open one folder to see its graph, six programs and six tables. Example 08 lets you check the two light fronts directly. Look at rows with indices 22, 23 and 24.
+
+\source{P3}{https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf}{Can dust determine spacetime?} The graduate companion gives the equations behind each page. Sections 02--05 explain the census. Sections 06--09 cover gravity. Sections 10--14 give the quantum and no-go arguments.
+
+\subhead{Scientific sources}
+
+\source{M1}{https://arxiv.org/abs/0803.4106}{Bičák, Katz and Lynden-Bell.} The meaning of Mach's principle depends on what information we are given.
+
+\source{L1}{https://arxiv.org/abs/gr-qc/0106096}{Krasiński and Hellaby.} Equations for a spherical universe filled with dust. Our rules choose particular solutions.
+
+\source{L3}{https://arxiv.org/abs/gr-qc/9408002}{Hayward.} How a sphere's area and gravitational mass tell us when both light fronts change in the same direction.
+
+\source{G3}{https://arxiv.org/abs/1505.04298}{Benini and Dappiaggi.} Quantum fields in curved spacetime. See also the existence argument by Murro and Volpe \citecode{D1}{https://arxiv.org/abs/2004.03300}.
+
+\source{T1}{https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf}{Coleman and Mandula.} Symmetries in scattering. Haag, Łopuszański and Sohnius \citecode{T2}{https://doi.org/10.1016/0550-3213(75)90279-5} examine a wider class of symmetry operations.
+
+\source{T3}{https://doi.org/10.1016/0370-2693(80)90212-9}{Weinberg and Witten.} Two limits on massless particles.
+
+\source{T4}{https://doi.org/10.1016/0550-3213(81)90361-8}{Nielsen and Ninomiya.} Extra particles on a lattice. Lüscher \citecode{T5}{https://arxiv.org/abs/hep-lat/9802011} lists the precise grid conditions tested in the companion.
+
+\source{T6}{https://cds.cern.ch/record/212242/files/p1.pdf}{Haag.} The problem of matching free and interacting quantum fields. Hall and Wightman \citecode{T7}{https://gymarkiv.sdu.dk/MFM/kdvs/mfm\%2030-39/mfm-31-5.pdf} explain the role of symmetry and analytic functions.
+
+\end{document}
