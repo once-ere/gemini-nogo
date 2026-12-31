@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (166,153) {\textbf{Time of first marginal sphere per shell}};
+\fill[Rust!15] (249.8575,92.1199) -- (256.2188,85.4216) -- (264.3750,76.2205) -- (272.5312,66.4408) -- (280.6875,56.2145) -- (288.8438,45.6842) -- (297.0000,35.0000) -- (297.0000,92.1199) -- cycle;
+\draw[Rule] (36.000,35.000) -- (297.000,35.000);
+\node[Slate,anchor=east] at (33,35) {0};
+\draw[Rule] (36.000,92.120) -- (297.000,92.120);
+\node[Slate,anchor=east] at (33,92.11986642890534) {$\pi$};
+\draw[Rule] (36.000,125.909) -- (297.000,125.909);
+\node[Slate,anchor=east] at (33,125.9090909090909) {5};
+\node[Slate,anchor=center] at (36,23) {0};
+\node[Slate,anchor=center] at (166.5,23) {$\pi/4$};
+\node[Slate,anchor=center] at (297,23) {$\pi/2$};
+\draw[Slate] (36.000,135.000) -- (36.000,35.000) -- (297.000,35.000);
+\draw[Ink] (36.000,92.120) -- (297.000,92.120);
+\draw[Slate,dashed,thick] (36.000,92.120) -- (44.156,92.392) -- (52.312,93.194) -- (60.469,94.499) -- (68.625,96.272) -- (76.781,98.469) -- (84.938,101.035) -- (93.094,103.907) -- (101.250,107.009) -- (109.406,110.258) -- (117.562,113.559) -- (125.719,116.811) -- (133.875,119.905) -- (142.031,122.732) -- (150.188,125.178) -- (158.344,127.131) -- (166.500,128.484) -- (174.656,129.136) -- (182.812,128.999) -- (190.969,127.994) -- (199.125,126.061) -- (207.281,123.154) -- (215.437,119.251) -- (223.594,114.347) -- (231.750,108.461) -- (239.906,101.634) -- (248.063,93.926) -- (249.858,92.120);
+\draw[Rust,very thick] (249.858,92.120) -- (256.219,85.422) -- (264.375,76.220) -- (272.531,66.441) -- (280.687,56.215) -- (288.844,45.684) -- (297.000,35.000);
+\draw[Rust,fill=white] (249.85753696833643,92.11986642890534) circle (2.4pt);
+\draw[Rust,fill=white] (297.0000000000001,35.00000000000001) circle (2.4pt);
+\node[Slate,anchor=center] at (164,9) {Material angle $\chi$};
+\node[Slate,anchor=center] at (379,127) {Outside the model};
+\node[Slate,anchor=center] at (379,111) {Dashed extension};
+\node[Rust,anchor=center] at (379,79) {Trapped region};
+\node[Rust,anchor=center] at (379,60) {Shaded wedge};
+\node[Ink,anchor=center] at (379,28) {Time increases up};
+\end{tikzpicture}

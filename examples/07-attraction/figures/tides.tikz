@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (154,153) {\textbf{Tidal response relative to attraction}};
+\draw[Rule] (41.000,38.000) -- (271.000,38.000);
+\node[Slate,anchor=east] at (38,38) {$-1$};
+\draw[Rule] (41.000,76.000) -- (271.000,76.000);
+\node[Slate,anchor=east] at (38,76.0) {$-0.5$};
+\draw[Rule] (41.000,114.000) -- (271.000,114.000);
+\node[Slate,anchor=east] at (38,114.0) {0};
+\draw[Rule] (41.000,133.000) -- (271.000,133.000);
+\node[Slate,anchor=east] at (38,133) {$0.25$};
+\node[Slate,anchor=center] at (41,26) {0};
+\node[Slate,anchor=center] at (156.0,26) {0.5};
+\node[Slate,anchor=center] at (271,26) {1};
+\draw[Slate] (41.000,133.000) -- (41.000,38.000) -- (271.000,38.000);
+\draw[Slate] (41.000,114.000) -- (271.000,114.000);
+\draw[Sea,very thick,dashed] (41.000,38.000) -- (271.000,38.000);
+\draw[Rust,very thick] (41.000,38.000) -- (55.375,65.636) -- (69.750,81.429) -- (84.125,91.647) -- (98.500,98.800) -- (112.875,104.087) -- (127.250,108.154) -- (141.625,111.379) -- (156.000,114.000) -- (170.375,116.171) -- (184.750,118.000) -- (199.125,119.561) -- (213.500,120.909) -- (227.875,122.085) -- (242.250,123.120) -- (256.625,124.038) -- (271.000,124.857);
+\fill[Ink] (156.000,114.000) circle (2.7pt);
+\node[Slate,anchor=center] at (156,10) {Composition fraction};
+\node[Rust,anchor=center] at (368,128) {\textbf{Radial}};
+\node[Ink,anchor=center] at (368,109) {Stretch above zero};
+\node[Sea,anchor=center] at (368,80) {\textbf{Tangential}};
+\node[Ink,anchor=center] at (368,62) {Squeeze everywhere};
+\node[Slate,anchor=center] at (368,29) {Volume focuses};
+\end{tikzpicture}

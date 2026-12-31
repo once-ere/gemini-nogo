@@ -1,0 +1,12 @@
+Tagged dust | five examples | 60 decimal digits in the reference
+Tolerance: absolute error <= 1e-10 for each of 630 values per implementation.
+Rows: E6=17, E7=17, E8=27, E9=33, E10=32. Keys and dimensions checked.
+Maximum absolute errors by example
+language      E6          E7          E8          E9         E10
+python       9.472e-16   4.847e-17   5.085e-16   1.089e-13   6.758e-15
+rust         6.472e-16   2.429e-17   5.932e-16   7.897e-14   5.020e-15
+c            9.472e-16   4.847e-17   5.085e-16   1.007e-13   6.758e-15
+wolfram      7.724e-16   1.826e-17   5.304e-16   9.993e-15   9.800e-16
+maple        4.627e-16   4.847e-17   4.944e-16   2.620e-14   4.980e-15
+matlab       9.472e-16   4.847e-17   5.085e-16   1.089e-13   5.020e-15
+PASS: 756 rows, 3780 values. Compactness, slab bounds and tube signature passed.
