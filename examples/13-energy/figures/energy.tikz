@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (172,154) {\textbf{Mean energy of the two-level system}};
+\draw[Rule] (45.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (42,37) {2};
+\draw[Rule] (45.000,75.400) -- (299.000,75.400);
+\node[Slate,anchor=east] at (42,75.4) {2.1};
+\draw[Rule] (45.000,113.800) -- (299.000,113.800);
+\node[Slate,anchor=east] at (42,113.80000000000001) {2.2};
+\draw[Rule] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=east] at (42,133) {2.25};
+\node[Slate,anchor=center] at (45.0,25) {0};
+\node[Slate,anchor=center] at (129.66666666666666,25) {0.5};
+\node[Slate,anchor=center] at (214.33333333333331,25) {1};
+\node[Slate,anchor=center] at (299.0,25) {1.5};
+\draw[Slate] (45.000,133.000) -- (45.000,37.000) -- (299.000,37.000);
+\draw[Sea,very thick] (45.000,37.000) -- (299.000,37.000);
+\draw[Rust,very thick] (45.000,133.000) -- (55.583,121.720) -- (66.167,111.765) -- (76.750,102.980) -- (87.333,95.227) -- (97.917,88.385) -- (108.500,82.347) -- (119.083,77.019) -- (129.667,72.316) -- (140.250,68.167) -- (150.833,64.504) -- (161.417,61.273) -- (172.000,58.420) -- (182.583,55.904) -- (193.167,53.682) -- (203.750,51.722) -- (214.333,49.992) -- (224.917,48.466) -- (235.500,47.118) -- (246.083,45.929) -- (256.667,44.880) -- (267.250,43.954) -- (277.833,43.137) -- (288.417,42.416) -- (299.000,41.780);
+\draw[Ink,dashed] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=center] at (380,129) {Initial energy};
+\node[Slate,anchor=center] at (380,113) {with mixing};
+\node[Rust,anchor=center] at (380,79) {\textbf{Mixing present}};
+\node[Rust,anchor=center] at (380,60) {Energy falls};
+\node[Sea,anchor=center] at (380,28) {\textbf{No mixing}};
+\end{tikzpicture}

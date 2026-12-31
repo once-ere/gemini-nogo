@@ -1,0 +1,717 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{244D97}
+\definecolor{Rust}{HTML}{AD411A}
+\definecolor{Pale}{HTML}{E8F0FC}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Can coherence gravitate?},pdfauthor={Prepared with OpenAI Codex},pdfsubject={Physics and applied mathematics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}QUANTUM MATTER AND GRAVITY\quad /\quad 3 + 1\hfil\color{Slate}GRADUATE EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}Physics and applied mathematics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 18}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{Can coherence gravitate?}{start}\opening{Can coherence gravitate?}
+
+{\bfseries\color{Ink}One clock for Dirac particles, quantum fields and a classical metric.} Suppose the universe progressively loses information about a relative flavor phase. Does the lost information have to show up as missing energy in Einstein's equation? Here is a case where the answer is no, followed by a nearby case where the answer is yes.
+
+\note{{\bfseries\color{Ink}Result.} A collective phase channel on two free Dirac fields preserves the full local gravitational source. It agrees exactly with a mixed-state law for a single particle wherever that sector is available. A homogeneous solution with quantum radiation exhibits feedback in the opposite direction. More radiation increases the expansion rate, shortens the interval on a physical scalar clock and leaves more coherence at late times.}
+
+\subhead{What kind of unification is this?}
+
+This is a proposed {\bfseries\color{Ink}semiclassical effective model}. Geometry and a physical clock are classical. The fermions are quantum. We change the rule for evolving quantum states, retain the Born rule and source the metric by a conserved renormalized expectation. The interaction between the sectors includes the field energy and the trace anomaly. Geometry in this model cannot read the particular flavor phase we erase.
+
+No result here establishes a fundamental quantum theory of the metric. We specify equations on general 3+1 backgrounds and prove a conditional construction there. We solve the coupled equations explicitly in a spatially flat expanding family. Free gravitational data remain admissible. The strong matter-only selection law of the preceding dust study \citecode{P1}{https://github.com/once-ere/gemini-nogo/tree/1f3465bb76d7b1b24c1b25b1d3037a7d7d9c18fe} would be an additional restriction.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Sections & \leavevmode\bfseries\color{Sea} Question & \leavevmode\bfseries\color{Sea} Main test\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 02--04 & What replaces pure-state evolution? & Positivity, probability and one-particle interference\\[3pt]
+\leavevmode\bfseries\color{Sea} 05--08 & Does the field theory agree? & Fermion signs, protected pairs and the local stress tensor\\[3pt]
+\leavevmode\bfseries\color{Sea} 09--13 & Is the metric actually sourced? & Quantum radiation, curvature correction and a finite clock interval\\[3pt]
+\leavevmode\bfseries\color{Sea} 14--18 & What would count against it? & Operational limitations, numerical checks and provenance\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+{\bfseries\color{Ink}Conventions.} We use \(c=\hbar=1\), signature \((-+++)\) and \(G_{ab}=R_{ab}-g_{ab}R/2\). This signature differs from the previous study. All numbers are model calculations. No parameter has been estimated from observations.
+
+\clearpage\sectionhead{2}{A physical standard of time}
+
+Let \(M\) be an oriented, time-oriented, globally hyperbolic spin four-manifold. Introduce a real, minimally coupled, canonically normalized massless scalar \(\phi\). On a region of interest assume its gradient is timelike and its increasing level sets are Cauchy surfaces. Set
+
+\[
+\tau=\sqrt{4\pi G/3}\,\phi,\qquad
+\Box_g\phi=0,\qquad
+T^\phi_{ab}=\nabla_a\phi\nabla_b\phi-\tfrac12g_{ab}\nabla_c\phi\nabla^c\phi .
+\]
+
+The numerical factor makes \(\tau\) dimensionless and fixes its normalization by the scalar kinetic term. The unit future normal is \(n_a=-\nabla_a\tau/\sqrt{-\nabla_c\tau\nabla^c\tau}\). In adapted coordinates the general line element is
+
+\[
+ds^2=-N^2d\tau^2+h_{ij}(dx^i+N^i d\tau)(dx^j+N^j d\tau).
+\]
+
+The lapse \(N\) is positive and \(h\) is positive definite. No spatial symmetry, preferred coordinate chart or static limit enters the quantum rule. The foliation is physical. A change of coordinates preserves the scalar readings. Arbitrarily replacing the scalar by another clock changes the model.
+
+\subhead{The other dynamical variables}
+
+Take a doublet \(\Psi=(\psi_A,\psi_B)\) of equal mass \(m\geq0\) with identical minimal gravitational couplings. A flavor rotation sends the two components through opposite phases. Denote the corresponding one-particle generator by \(q=\operatorname{diag}(1,-1)/2\). On the field algebra the rotation also acts on antiparticles with the opposite charges.
+
+The proposed extra parameter is a dimensionless rate \(\gamma\geq0\) per unit of \(\tau\). For consecutive surfaces let \(u=\tau_2-\tau_1\geq0\). A comoving detector observes a rate in its own proper time \(\lambda\) of \(\gamma\,d\tau/d\lambda\). This rule makes the clock an energetic source as well as a time standard.
+
+\note{{\bfseries\color{Ink}Domain.} A massless scalar need not stay monotone in a general solution. If its gradient becomes null or a level stops being Cauchy, this model needs new initial or matching information. Global hyperbolicity by itself does not guarantee such a scalar.}
+
+\clearpage\sectionhead{3}{First quantization with phase loss}
+
+Use gamma matrices with \(\{\gamma^a,\gamma^b\}=-2g^{ab}I\) and Dirac equation \((i\gamma^a\nabla_a-m)\Psi=0\). In a frame adapted to \(n\), \(\bar\Psi=\Psi^\dagger\gamma^{\hat 0}\). The flux norm is
+
+\[
+\|\Psi\|^2_\Sigma=-\int_\Sigma n_a\bar\Psi\gamma^a\Psi\,dV_\Sigma .
+\]
+
+The integrand is \(\Psi^\dagger\Psi\) in that frame. Conservation of the polarized current and well-posed Cauchy evolution \citecode{D1}{https://arxiv.org/abs/1505.04298} give a unitary propagator \(U_{21}\) between the completed data spaces. Use compactly supported smooth data first. Flavor degeneracy implies \(U_{21}q=qU_{21}\) with the appropriate copies on the two slices.
+
+\subhead{Modified quantum postulate}
+
+A normalized density operator \(\rho\) evolves by ordinary propagation followed by a common random rotation. The Gaussian measure \(\mu_u\) has mean zero and variance \(2\gamma u\). At zero variance it is the point mass at zero. Define
+
+\[
+\begin{aligned}
+\rho_2&=\mathcal D_u(U_{21}\rho_1U_{21}^\dagger),\\
+\mathcal D_u(\rho)&=\int_{\mathbb R}e^{-i\xi q}\rho\,e^{i\xi q}\,d\mu_u(\xi),\\
+(\mathcal D_u\rho)_{ij}&=e^{-\gamma u(q_i-q_j)^2}\rho_{ij}.
+\end{aligned}
+\]
+
+The last equality follows by a Gaussian Fourier transform, including when the entries are operators on wave packets. This average is the state law. Individual random histories are one mathematical representation of it. The measurement rule remains \(\Pr(E)=\operatorname{tr}(\rho E)\) for \(0\leq E\leq I\).
+
+Every integrand is a unitary channel even after adjoining an idle ancillary system. Averaging proves complete positivity and trace preservation. Gaussian variances add, so \(\mathcal D_v\mathcal D_u=\mathcal D_{u+v}\). In the interaction picture,
+
+\[
+\frac{d\rho}{d\tau}=-\gamma[q,[q,\rho]]
+=2\gamma\left(q\rho q-\tfrac12\{q^2,\rho\}\right).
+\]
+
+This is a bounded Lindblad generator \citecode{Q1}{https://link.springer.com/article/10.1007/BF01608499}. Ordinary quantum evolution is recovered at \(\gamma=0\). Continuing the dissipative law backwards can violate positivity.
+
+\clearpage\sectionhead{4}{A one-particle interference experiment}
+
+Prepare the same normalized packet in both flavors with internal state \((A+B)/\sqrt2\). Remove common propagation by transporting the analyzer. For its phase \(\delta\), project onto \((A+e^{i\delta}B)/\sqrt2\). With \(V=e^{-\gamma u}\) the state and signal are
+
+\[
+\rho_f=\tfrac12\begin{pmatrix}1&V\\V&1\end{pmatrix},\qquad
+P(\delta)=\tfrac12(1+V\cos\delta),\qquad
+\operatorname{tr}(\rho_f^2)=\tfrac12(1+V^2).
+\]
+
+The eigenvalues \((1\pm V)/2\) sum to one. Equal populations do not determine the visibility. Even after coherence has decayed, measuring \(A\) or \(B\) alone still gives equal probabilities.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (177,154) {\textbf{One-particle detection probability}};
+\draw[Rule] (35.000,37.000) -- (319.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,85.500) -- (319.000,85.500);
+\node[Slate,anchor=east] at (32,85.5) {0.5};
+\draw[Rule] (35.000,134.000) -- (319.000,134.000);
+\node[Slate,anchor=east] at (32,134) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (106.0,25) {0.5};
+\node[Slate,anchor=center] at (177.0,25) {1};
+\node[Slate,anchor=center] at (248.0,25) {1.5};
+\node[Slate,anchor=center] at (319.0,25) {2};
+\draw[Slate] (35.000,134.000) -- (35.000,37.000) -- (319.000,37.000);
+\draw[Rust,dashed,thick] (35.000,37.000) -- (42.100,41.615) -- (49.200,45.792) -- (56.300,49.570) -- (63.400,52.989) -- (70.500,56.083) -- (77.600,58.883) -- (84.700,61.416) -- (91.800,63.708) -- (98.900,65.781) -- (106.000,67.658) -- (113.100,69.356) -- (120.200,70.892) -- (127.300,72.282) -- (134.400,73.540) -- (141.500,74.678) -- (148.600,75.708) -- (155.700,76.640) -- (162.800,77.483) -- (169.900,78.246) -- (177.000,78.936) -- (184.100,79.561) -- (191.200,80.126) -- (198.300,80.637) -- (205.400,81.100) -- (212.500,81.519) -- (219.600,81.898) -- (226.700,82.241) -- (233.800,82.551) -- (240.900,82.831) -- (248.000,83.085) -- (255.100,83.315) -- (262.200,83.523) -- (269.300,83.711) -- (276.400,83.881) -- (283.500,84.035) -- (290.600,84.175) -- (297.700,84.301) -- (304.800,84.415) -- (311.900,84.518) -- (319.000,84.612);
+\draw[Rust,dashed,thick] (35.000,134.000) -- (42.100,129.385) -- (49.200,125.208) -- (56.300,121.430) -- (63.400,118.011) -- (70.500,114.917) -- (77.600,112.117) -- (84.700,109.584) -- (91.800,107.292) -- (98.900,105.219) -- (106.000,103.342) -- (113.100,101.644) -- (120.200,100.108) -- (127.300,98.718) -- (134.400,97.460) -- (141.500,96.322) -- (148.600,95.292) -- (155.700,94.360) -- (162.800,93.517) -- (169.900,92.754) -- (177.000,92.064) -- (184.100,91.439) -- (191.200,90.874) -- (198.300,90.363) -- (205.400,89.900) -- (212.500,89.481) -- (219.600,89.102) -- (226.700,88.759) -- (233.800,88.449) -- (240.900,88.169) -- (248.000,87.915) -- (255.100,87.685) -- (262.200,87.477) -- (269.300,87.289) -- (276.400,87.119) -- (283.500,86.965) -- (290.600,86.825) -- (297.700,86.699) -- (304.800,86.585) -- (311.900,86.482) -- (319.000,86.388);
+\draw[Sea,very thick] (35.000,134.000) -- (42.100,127.237) -- (49.200,117.625) -- (56.300,106.619) -- (63.400,95.546) -- (70.500,85.500) -- (77.600,77.275) -- (84.700,71.344) -- (91.800,67.870) -- (98.900,66.746) -- (106.000,67.658) -- (113.100,70.146) -- (120.200,73.682) -- (127.300,77.731) -- (134.400,81.804) -- (141.500,85.500) -- (148.600,88.526) -- (155.700,90.708) -- (162.800,91.986) -- (169.900,92.399) -- (177.000,92.064) -- (184.100,91.148) -- (191.200,89.848) -- (198.300,88.358) -- (205.400,86.860) -- (212.500,85.500) -- (219.600,84.387) -- (226.700,83.584) -- (233.800,83.114) -- (240.900,82.962) -- (248.000,83.085) -- (255.100,83.422) -- (262.200,83.901) -- (269.300,84.449) -- (276.400,85.000) -- (283.500,85.500) -- (290.600,85.910) -- (297.700,86.205) -- (304.800,86.378) -- (311.900,86.434) -- (319.000,86.388);
+\node[Slate,anchor=center] at (177,10) {Scalar clock interval};
+\node[Sea,anchor=center] at (395,126) {\textbf{Phase scan}};
+\node[Ink,anchor=center] at (395,108) {Solid line};
+\node[Rust,anchor=center] at (395,78) {\textbf{Envelope}};
+\node[Ink,anchor=center] at (395,60) {Dashed limits};
+\node[Slate,anchor=center] at (395,30) {$V=\exp(-2u)$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Example 11. The chosen analyzer follows \(\delta=2\pi u\) with \(\gamma=2\). Dashed limits are the largest and smallest outcomes possible at that clock reading when the phase is varied.}
+
+\subhead{An exact link to a state preparation}
+
+At \(u=1/2\) the packet has \(V=e^{-1}\). The analyzer points toward the orthogonal initial combination and clicks with probability \((1-e^{-1})/2\simeq0.31606\). The purity is about 0.56767. A unitary rotation of the isolated packet could move the fringe but could not lower its purity.
+
+The packet space of section 03 includes both frequency signs. A particle interpretation needs extra structure, for instance a fixed positive-frequency splitting transported from a chosen slice. The massless conformally flat case below supplies a natural comparison to Minkowski modes. On more general metrics the quantum field formulation carries the physics even when initial and final particle conventions disagree.
+
+\note{{\bfseries\color{Ink}Measurement assumption.} The interference experiment requires a flavor-sensitive phase standard. We treat preparation and final analysis as ideal boundary operations. A detector made entirely of degrees of freedom co-rotating with this noise can lose sensitivity to it.}
+
+\clearpage\sectionhead{5}{Second quantization of the same law}
+
+The canonical anticommutation relations (CAR) for antilinear annihilators are
+
+\(
+\{a(f),a(g)^*\}=(f,g)I,\qquad \{a(f),a(g)\}=0.
+\)
+
+The mode notation may use a Fock representation with a flavor-invariant polarization. More generally use the Cauchy CAR algebra and its free evolution isomorphisms \citecode{D1}{https://arxiv.org/abs/1505.04298}. Flavor rotations define automorphisms \(\alpha_\xi\) preserving support, the adjoint and the CAR.
+
+\subhead{A channel on the algebra}
+
+In the interaction picture define the Heisenberg map and state update by
+
+\[
+\mathcal E_u(B)=\int\alpha_\xi(B)\,d\mu_u(\xi),\qquad
+\omega_u(B)=\omega_0(\mathcal E_u B).
+\]
+
+This average is unital and completely positive by matrix positivity of every automorphism. It is defined first on finite field polynomials and extends by norm continuity to the CAR algebra. Free time transport commutes with \(\alpha_\xi\), hence with the average. This construction requires no global trace or unitary implementation in a particular curved-spacetime vacuum.
+
+In a particle and antiparticle basis with an invariant vacuum a formal charge on the finite-excitation domain is
+
+\[
+Q=\tfrac12(N_A-N_B-\bar N_A+\bar N_B).
+\]
+
+There \(\alpha_\xi(B)=e^{i\xi Q}B e^{-i\xi Q}\). The density operator equivalent uses the opposite sign in the left exponential. An operator of charge difference \(d\) acquires the factor \(e^{-\gamma u d^2}\). We use the bounded averaged map even when \(Q\) itself is unbounded or unavailable.
+
+\subhead{Check the one-particle sector}
+
+Embed a packet as \(Jf=a^\dagger(f)|0\rangle\). The CAR make \(J\) isometric and \(QJ=Jq\) on the particle doublet. In a transported polarization the field channel takes \(J\rho J^\dagger\) to \(J\mathcal D_u(\rho)J^\dagger\) after identifying the free data. The result follows inside the integral, before averaging. Counting a separate first-quantized source as well would double the energy.
+
+{\bfseries\color{Ink}Product warning.} Generally \(\mathcal E_u(B^*B)\ne\mathcal E_u(B)^*\mathcal E_u(B)\). Apply the map to the whole observable. Replacing each creation operator by its average and multiplying can destroy the CAR normalization.
+
+\clearpage\sectionhead{6}{Two fermions test the common phase}
+
+Use orthogonal wave packets \(L,R\) with one fermion in each. Fix creation order \(|ij\rangle=a^\dagger_{Li}a^\dagger_{Rj}|0\rangle\). Each mode carries a flavor qubit in this sector. In the order \(AA,AB,BA,BB\) the charge eigenvalues are \(1,0,0,-1\). Antisymmetry is already enforced by creation operators.
+
+For normalized plus combinations \(\Phi=(AA+BB)/\sqrt2\) and \(\Psi=(AB+BA)/\sqrt2\), define visibility as twice the modulus of the initially populated off-diagonal entry. Then
+
+\[
+V_\Phi=e^{-4\gamma u}=V^4,\qquad V_\Psi=1,\qquad
+V_{\rm independent}=e^{-2\gamma u}=V^2 .
+\]
+
+The last prediction uses independent rotations on the two packets, with the same one-particle variance. It applies to either pair. In the proposed theory the \(AB,BA\) subspace has one common charge and every state in it is protected \citecode{Q2}{https://arxiv.org/abs/quant-ph/9807004}.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (170,154) {\textbf{Visibility of two occupied modes}};
+\draw[Rule] (34.000,37.000) -- (305.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.500) -- (305.000,85.500);
+\node[Slate,anchor=east] at (31,85.5) {0.5};
+\draw[Rule] (34.000,134.000) -- (305.000,134.000);
+\node[Slate,anchor=east] at (31,134) {1};
+\node[Slate,anchor=center] at (34.0,25) {0};
+\node[Slate,anchor=center] at (101.75,25) {0.25};
+\node[Slate,anchor=center] at (169.5,25) {0.5};
+\node[Slate,anchor=center] at (237.25,25) {0.75};
+\node[Slate,anchor=center] at (305.0,25) {1};
+\draw[Slate] (34.000,134.000) -- (34.000,37.000) -- (305.000,37.000);
+\draw[Rust,very thick] (34.000,134.000) -- (42.469,112.544) -- (50.938,95.833) -- (59.406,82.820) -- (67.875,72.684) -- (76.344,64.791) -- (84.812,58.644) -- (93.281,53.856) -- (101.750,50.128) -- (110.219,47.224) -- (118.688,44.962) -- (127.156,43.201) -- (135.625,41.829) -- (144.094,40.761) -- (152.562,39.929) -- (161.031,39.281) -- (169.500,38.777) -- (177.969,38.384) -- (186.438,38.078) -- (194.906,37.839) -- (203.375,37.654) -- (211.844,37.509) -- (220.312,37.396) -- (228.781,37.309) -- (237.250,37.240) -- (245.719,37.187) -- (254.188,37.146) -- (262.656,37.114) -- (271.125,37.088) -- (279.594,37.069) -- (288.062,37.054) -- (296.531,37.042) -- (305.000,37.033);
+\draw[Sea,very thick] (34.000,134.000) -- (42.469,134.000) -- (50.938,134.000) -- (59.406,134.000) -- (67.875,134.000) -- (76.344,134.000) -- (84.812,134.000) -- (93.281,134.000) -- (101.750,134.000) -- (110.219,134.000) -- (118.688,134.000) -- (127.156,134.000) -- (135.625,134.000) -- (144.094,134.000) -- (152.562,134.000) -- (161.031,134.000) -- (169.500,134.000) -- (177.969,134.000) -- (186.438,134.000) -- (194.906,134.000) -- (203.375,134.000) -- (211.844,134.000) -- (220.312,134.000) -- (228.781,134.000) -- (237.250,134.000) -- (245.719,134.000) -- (254.188,134.000) -- (262.656,134.000) -- (271.125,134.000) -- (279.594,134.000) -- (288.062,134.000) -- (296.531,134.000) -- (305.000,134.000);
+\draw[Ink,thick,dashed] (34.000,134.000) -- (42.469,122.602) -- (50.938,112.544) -- (59.406,103.667) -- (67.875,95.833) -- (76.344,88.920) -- (84.812,82.820) -- (93.281,77.436) -- (101.750,72.684) -- (110.219,68.491) -- (118.688,64.791) -- (127.156,61.525) -- (135.625,58.644) -- (144.094,56.100) -- (152.562,53.856) -- (161.031,51.875) -- (169.500,50.128) -- (177.969,48.585) -- (186.438,47.224) -- (194.906,46.022) -- (203.375,44.962) -- (211.844,44.027) -- (220.312,43.201) -- (228.781,42.472) -- (237.250,41.829) -- (245.719,41.262) -- (254.188,40.761) -- (262.656,40.319) -- (271.125,39.929) -- (279.594,39.585) -- (288.062,39.281) -- (296.531,39.013) -- (305.000,38.777);
+\node[Slate,anchor=center] at (169,10) {Scalar clock interval};
+\node[Sea,anchor=center] at (384,133) {\textbf{Opposite flavors}};
+\node[Ink,anchor=center] at (384,115) {$AB+BA$};
+\node[Ink,anchor=center] at (384,84) {Independent phases};
+\node[Slate,anchor=center] at (384,68) {Dashed line};
+\node[Rust,anchor=center] at (384,40) {\textbf{Matching flavors}};
+\node[Ink,anchor=center] at (384,22) {$AA+BB$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. Example 12. At \(u=1/4\) with \(\gamma=2\), the protected, independent and matching-flavor visibilities are 1, 0.367879 and 0.135335 respectively.}
+
+A second check uses the ordinary two-qubit partial transpose within the fixed local occupancy encoding. Its spectrum for \(\Phi\) after the channel is \(1/2,1/2,V_\Phi/2,-V_\Phi/2\). The negativity, the sum of absolute negative eigenvalues, equals \(V_\Phi/2\). We make no basis-independent claim about partial transpose on arbitrary fermionic algebras.
+
+\note{This comparison probes the correlation of the phases. A classical fluctuating field shared by both packets could reproduce these three numbers. The signal alone cannot establish a gravitational origin or a fundamental modification of quantum mechanics.}
+
+\clearpage\sectionhead{7}{How the field sources geometry}
+
+Choose a Hadamard state \(\omega_0\) for the degenerate free doublet. Fix a covariant point-splitting prescription for its renormalized stress tensor, preserving conservation and the vector flavor symmetry \citecode{D2}{https://arxiv.org/abs/1210.4031}, \citecode{D3}{https://arxiv.org/abs/0904.0612}. Fix finite gravitational couplings once. The proposed metric equation is
+
+\[
+G_{ab}+\Lambda g_{ab}+b_1 I_{ab}+b_2 J_{ab}
+=8\pi G\left(T^\phi_{ab}+\langle T^\Psi_{ab}\rangle_{\rm ren}\right).
+\]
+
+Here \(I,J\) are the metric variations, divided by \(\sqrt{-g}\), of the integrals of \(R^2\) and \(C_{abcd}C^{abcd}\) with volume measure. Variation is with respect to \(g^{ab}\). The coefficients have units of length squared. These conserved local terms represent finite renormalization freedom. Count each coefficient only once across the two sides.
+
+\subhead{Why the conservation law survives}
+
+At a fixed clock reading extend the evolved Cauchy state by the ordinary free Dirac equation for the purpose of defining a local Wick observable. Each rotated two-point function differs from the universal Hadamard singularity by a smooth bispinor. The singular term is proportional to the identity in flavor. Constant rotations followed by a finite-dimensional flavor average preserve that form. Higher correlators can cease to be quasifree.
+
+The flavor trace of the point-split two-point function is unchanged identically, before coincidence and before the differential operator acts. The same holds for the subtraction and curvature terms. Thus for each point \(x\),
+
+\[
+\langle T^\Psi_{ab}(x)\rangle_{\omega_{u(x)},\,\rm ren}
+=\langle T^\Psi_{ab}(x)\rangle_{\omega_{\rm free},\,\rm ren}.
+\]
+
+The state on the right is the ordinary free continuation from the same initial data on the same metric. Equality as functions of \(x\) removes even the derivative of the clock-dependent weight. Consequently \(\nabla^a\langle T^\Psi_{ab}\rangle=0\). Also \(\nabla^aT^\phi_{ab}=(\Box_g\phi)\nabla_b\phi=0\). The contracted Bianchi identity is satisfied.
+
+\note{This prescription defines the source using instantaneous states. Differentiating noisy phase paths at two different times would define another observable and could introduce singular terms. We assume no such stochastic derivative in the stress tensor.}
+
+\clearpage\sectionhead{8}{Where conservation fails}
+
+The symmetry hypothesis has observable consequences. Consider a two-level control with dimensionless generator \(H_\epsilon=2I+\epsilon X\) and \(q=Z/2\), using Pauli matrices. In this test the Hamiltonian and the energy observable coincide in clock units. Start with the positive \(X\) eigenstate. The state stays diagonal in the \(X\) basis, so its Hamiltonian commutator vanishes.
+
+\[
+\begin{aligned}
+\dot\rho&=-i[H_\epsilon,\rho]-\gamma[q,[q,\rho]],\\
+\langle H_\epsilon\rangle&=2+\epsilon e^{-\gamma u},\qquad
+\frac{d\langle H_\epsilon\rangle}{du}=-\gamma\epsilon e^{-\gamma u}.
+\end{aligned}
+\]
+
+Here the dot denotes a derivative in \(u\). In general the extra power for constant \(H\) is \(-\gamma\langle[q,[q,H]]\rangle\). In finite dimensions it vanishes for every state at positive rate precisely when \([q,H]=0\), as seen in the \(q\) basis.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (172,154) {\textbf{Mean energy of the two-level system}};
+\draw[Rule] (45.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (42,37) {2};
+\draw[Rule] (45.000,75.400) -- (299.000,75.400);
+\node[Slate,anchor=east] at (42,75.4) {2.1};
+\draw[Rule] (45.000,113.800) -- (299.000,113.800);
+\node[Slate,anchor=east] at (42,113.80000000000001) {2.2};
+\draw[Rule] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=east] at (42,133) {2.25};
+\node[Slate,anchor=center] at (45.0,25) {0};
+\node[Slate,anchor=center] at (129.66666666666666,25) {0.5};
+\node[Slate,anchor=center] at (214.33333333333331,25) {1};
+\node[Slate,anchor=center] at (299.0,25) {1.5};
+\draw[Slate] (45.000,133.000) -- (45.000,37.000) -- (299.000,37.000);
+\draw[Sea,very thick] (45.000,37.000) -- (299.000,37.000);
+\draw[Rust,very thick] (45.000,133.000) -- (55.583,121.720) -- (66.167,111.765) -- (76.750,102.980) -- (87.333,95.227) -- (97.917,88.385) -- (108.500,82.347) -- (119.083,77.019) -- (129.667,72.316) -- (140.250,68.167) -- (150.833,64.504) -- (161.417,61.273) -- (172.000,58.420) -- (182.583,55.904) -- (193.167,53.682) -- (203.750,51.722) -- (214.333,49.992) -- (224.917,48.466) -- (235.500,47.118) -- (246.083,45.929) -- (256.667,44.880) -- (267.250,43.954) -- (277.833,43.137) -- (288.417,42.416) -- (299.000,41.780);
+\draw[Ink,dashed] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=center] at (380,129) {Initial energy};
+\node[Slate,anchor=center] at (380,113) {with mixing};
+\node[Rust,anchor=center] at (380,79) {\textbf{Mixing present}};
+\node[Rust,anchor=center] at (380,60) {Energy falls};
+\node[Sea,anchor=center] at (380,28) {\textbf{No mixing}};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. Example 13. For \(\epsilon=1/4\) and \(\gamma=2\) the orange curve starts at 2.25. The dashed line marks that initial value. The blue control has \(\epsilon=0\) and stays at 2.}
+
+At \(u=1\) the mixing case has lost \((1-e^{-2})/4\simeq0.216166\). Treating the loss as energy paid to another system would require its dynamics and local stress tensor. The free scalar already has a separately conserved stress and cannot absorb this deficit under its given equation.
+
+{\bfseries\color{Ink}Scope of the control.} A finite-system calculation detects a failed energy balance. Conservation of a total Hamiltonian alone would be too weak for Einstein's equation. Section 07 uses invariance of the local stress tensor itself. It covers the symmetric free doublet and leaves generic flavor-changing interactions outside its proof.
+
+\clearpage\sectionhead{9}{Radiation from a coherent quantum state}
+
+Specialize to \(ds^2=-dt^2+a(t)^2d\mathbf x^2\) on an interval times \(\mathbb R^3\), with \(a=1\) initially, \(\Lambda=0\) and two massless Dirac species. The conformal transformation \(d\eta=dt/a\), \(\psi=a^{-3/2}\psi_{\rm flat}\) removes the spin connection term \(3H/2\) \citecode{D4}{https://arxiv.org/abs/2108.11955}. Use flat-space momentum \(k\) in these conformal coordinates.
+
+Prepare a homogeneous isotropic quasifree state in the flavor basis \((A\pm B)/\sqrt2\). Give particles and antiparticles of both spins comoving occupation functions \(n_+=1/(e^x+1)\) and \(n_-=1/(e^{2x}+1)\), with \(x=k/T\). Here \(T\) is a comoving energy scale. Exponential ultraviolet decay makes the difference from the conformal vacuum smooth.
+
+The diagonal occupations in the \(A,B\) basis are both \((n_++n_-)/2\). The off-diagonal entry is \((n_+-n_-)V/2\). The same field that loses phase coherence therefore has a nonzero source. The state-dependent part of its energy density is
+
+\[
+\rho_{\rm rad}=\frac{4}{2\pi^2 a^4}\int_0^\infty k^3(n_++n_-)\,dk
+=\frac{7\pi^2 T^4}{60a^4}(1+2^{-4}).
+\]
+
+The factor four counts spin and antiparticles within each species. Expanding the Fermi factor in alternating exponentials gives \(\int_0^\infty x^3/(e^x+1)\,dx=7\pi^4/120\). Isotropy gives \(p_{\rm rad}=\rho_{\rm rad}/3\).
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (120,154) {\textbf{Occupation per mode}};
+\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per momentum step}};
+\draw[Rule] (36.000,37.000) -- (210.000,37.000);
+\node[Slate,anchor=east] at (33,37) {0};
+\draw[Rule] (36.000,85.000) -- (210.000,85.000);
+\node[Slate,anchor=east] at (33,85.0) {0.25};
+\draw[Rule] (36.000,133.000) -- (210.000,133.000);
+\node[Slate,anchor=east] at (33,133) {0.5};
+\node[Slate,anchor=center] at (36.0,25) {0};
+\node[Slate,anchor=center] at (94.0,25) {4};
+\node[Slate,anchor=center] at (152.0,25) {8};
+\node[Slate,anchor=center] at (210.0,25) {12};
+\draw[Slate] (36.000,133.000) -- (36.000,37.000) -- (210.000,37.000);
+\draw[Rule] (274.000,37.000) -- (448.000,37.000);
+\node[Slate,anchor=east] at (271,37) {0};
+\draw[Rule] (274.000,85.000) -- (448.000,85.000);
+\node[Slate,anchor=east] at (271,85.0) {0.08};
+\draw[Rule] (274.000,133.000) -- (448.000,133.000);
+\node[Slate,anchor=east] at (271,133) {0.16};
+\node[Slate,anchor=center] at (274.0,25) {0};
+\node[Slate,anchor=center] at (332.0,25) {4};
+\node[Slate,anchor=center] at (390.0,25) {8};
+\node[Slate,anchor=center] at (448.0,25) {12};
+\draw[Slate] (274.000,133.000) -- (274.000,37.000) -- (448.000,37.000);
+\draw[Sea,very thick] (36.000,133.000) -- (39.625,121.062) -- (43.250,109.488) -- (46.875,98.598) -- (50.500,88.637) -- (54.125,79.758) -- (57.750,72.026) -- (61.375,65.425) -- (65.000,59.887) -- (68.625,55.307) -- (72.250,51.565) -- (75.875,48.537) -- (79.500,46.106) -- (83.125,44.167) -- (86.750,42.628) -- (90.375,41.412) -- (94.000,40.453) -- (97.625,39.700) -- (101.250,39.109) -- (104.875,38.647) -- (108.500,38.285) -- (112.125,38.002) -- (115.750,37.781) -- (119.375,37.609) -- (123.000,37.475) -- (126.625,37.370) -- (130.250,37.288) -- (133.875,37.225) -- (137.500,37.175) -- (141.125,37.136) -- (144.750,37.106) -- (148.375,37.083) -- (152.000,37.064) -- (155.625,37.050) -- (159.250,37.039) -- (162.875,37.030) -- (166.500,37.024) -- (170.125,37.018) -- (173.750,37.014) -- (177.375,37.011) -- (181.000,37.009) -- (184.625,37.007) -- (188.250,37.005) -- (191.875,37.004) -- (195.500,37.003) -- (199.125,37.002) -- (202.750,37.002) -- (206.375,37.002) -- (210.000,37.001);
+\draw[Rust,very thick,dashed] (36.000,133.000) -- (39.625,109.488) -- (43.250,88.637) -- (46.875,72.026) -- (50.500,59.887) -- (54.125,51.565) -- (57.750,46.106) -- (61.375,42.628) -- (65.000,40.453) -- (68.625,39.109) -- (72.250,38.285) -- (75.875,37.781) -- (79.500,37.475) -- (83.125,37.288) -- (86.750,37.175) -- (90.375,37.106) -- (94.000,37.064) -- (97.625,37.039) -- (101.250,37.024) -- (104.875,37.014) -- (108.500,37.009) -- (112.125,37.005) -- (115.750,37.003) -- (119.375,37.002) -- (123.000,37.001) -- (126.625,37.001) -- (130.250,37.000) -- (133.875,37.000) -- (137.500,37.000) -- (141.125,37.000) -- (144.750,37.000) -- (148.375,37.000) -- (152.000,37.000) -- (155.625,37.000) -- (159.250,37.000) -- (162.875,37.000) -- (166.500,37.000) -- (170.125,37.000) -- (173.750,37.000) -- (177.375,37.000) -- (181.000,37.000) -- (184.625,37.000) -- (188.250,37.000) -- (191.875,37.000) -- (195.500,37.000) -- (199.125,37.000) -- (202.750,37.000) -- (206.375,37.000) -- (210.000,37.000);
+\node[Sea,anchor=center] at (161,113) {Warmer};
+\node[Rust,anchor=center] at (161,94) {Cooler};
+\fill[Sea!12] (274.0000,37.0000) -- (277.6250,37.8103) -- (281.2500,42.1399) -- (284.8750,50.5036) -- (288.5000,61.6876) -- (292.1250,74.0890) -- (295.7500,86.3409) -- (299.3750,97.4581) -- (303.0000,106.8065) -- (306.6250,114.0399) -- (310.2500,119.0405) -- (313.8750,121.8646) -- (317.5000,122.6914) -- (321.1250,121.7777) -- (324.7500,119.4198) -- (328.3750,115.9232) -- (332.0000,111.5810) -- (335.6250,106.6606) -- (339.2500,101.3948) -- (342.8750,95.9794) -- (346.5000,90.5726) -- (350.1250,85.2981) -- (353.7500,80.2476) -- (357.3750,75.4858) -- (361.0000,71.0546) -- (364.6250,66.9769) -- (368.2500,63.2611) -- (371.8750,59.9039) -- (375.5000,56.8939) -- (379.1250,54.2133) -- (382.7500,51.8409) -- (386.3750,49.7529) -- (390.0000,47.9245) -- (393.6250,46.3308) -- (397.2500,44.9477) -- (400.8750,43.7520) -- (404.5000,42.7222) -- (408.1250,41.8382) -- (411.7500,41.0819) -- (415.3750,40.4366) -- (419.0000,39.8876) -- (422.6250,39.4218) -- (426.2500,39.0275) -- (429.8750,38.6945) -- (433.5000,38.4139) -- (437.1250,38.1780) -- (440.7500,37.9799) -- (444.3750,37.8140) -- (448.0000,37.6753) -- (448.0000,37.0000) -- cycle;
+\draw[Sea,very thick] (274.000,37.000) -- (277.625,37.810) -- (281.250,42.140) -- (284.875,50.504) -- (288.500,61.688) -- (292.125,74.089) -- (295.750,86.341) -- (299.375,97.458) -- (303.000,106.806) -- (306.625,114.040) -- (310.250,119.041) -- (313.875,121.865) -- (317.500,122.691) -- (321.125,121.778) -- (324.750,119.420) -- (328.375,115.923) -- (332.000,111.581) -- (335.625,106.661) -- (339.250,101.395) -- (342.875,95.979) -- (346.500,90.573) -- (350.125,85.298) -- (353.750,80.248) -- (357.375,75.486) -- (361.000,71.055) -- (364.625,66.977) -- (368.250,63.261) -- (371.875,59.904) -- (375.500,56.894) -- (379.125,54.213) -- (382.750,51.841) -- (386.375,49.753) -- (390.000,47.924) -- (393.625,46.331) -- (397.250,44.948) -- (400.875,43.752) -- (404.500,42.722) -- (408.125,41.838) -- (411.750,41.082) -- (415.375,40.437) -- (419.000,39.888) -- (422.625,39.422) -- (426.250,39.028) -- (429.875,38.695) -- (433.500,38.414) -- (437.125,38.178) -- (440.750,37.980) -- (444.375,37.814) -- (448.000,37.675);
+\node[Slate,anchor=center] at (394,113) {Area $=0.64$};
+\node[Slate,anchor=center] at (394,96) {with tail};
+\node[Slate,anchor=center] at (235,10) {Dimensionless comoving momentum $x$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Example 14. Occupations fall monotonically, while the energy peaks at nonzero momentum because the integrand includes \(x^3\). The right panel uses the dimensionless radiation normalization of section 11. The integral includes the tail beyond 12.}
+
+At \(x=1\) and \(V=1/2\) the remaining off-diagonal entry is approximately 0.037435. The stress tensor sees the trace over flavor, which is independent of \(V\).
+
+\clearpage\sectionhead{10}{The vacuum also contributes}
+
+For this calculation choose a renormalization scheme with the net \(\Box R\) trace coefficient set to zero. Absorb the corresponding finite \(R^2\) choice consistently, leaving no separate \(I_{ab}\) contribution in this convention. The Weyl tensor vanishes on this background. A finite Weyl-squared term has zero variation here. Minkowski vacuum energy is normalized to zero.
+
+For one four-component massless Dirac field the Euler coefficient is \(11/360\) in units of \((4\pi)^{-2}\) \citecode{G1}{https://arxiv.org/abs/hep-th/9901119}. Write \(A=2(11/360)/(4\pi)^2\) for both fields. For our signature and expanding flat geometry,
+
+\[
+\begin{aligned}
+E_4&=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R^2=24H^2(H^2+\dot H),\\
+-\rho_A+3p_A&=-A E_4,\qquad H=\dot a/a .
+\end{aligned}
+\]
+
+Dots from here through section 13 denote proper time derivatives. The remaining traceless state-dependent term has already been assigned to the radiation integral.
+
+\subhead{Reconstructing the energy from the trace}
+
+Eliminate \(p_A\) from \(\dot\rho_A+3H(\rho_A+p_A)=0\). The resulting equation is
+
+\[
+\dot\rho_A+4H\rho_A=24A H^3(H^2+\dot H).
+\]
+
+Its homogeneous solution is proportional to \(a^{-4}\). Fix that integration constant by the conformal vacuum on \(\mathbb R^3\) with no extra radiation. With \(\beta=6A=11/(480\pi^2)\) the particular solution is
+
+\[
+\rho_A=\beta H^4,\qquad
+p_A=-\beta H^4-\tfrac43\beta H^2\dot H .
+\]
+
+Direct substitution gives both the trace and the conservation equation. Adding an arbitrary extra radiation constant at this step would change the prepared state. The anomaly does not follow from a loss of flavor coherence. It is present also at \(\gamma=0\).
+
+\note{{\bfseries\color{Ink}Renormalization matters.} In a scheme with a different physical higher-curvature coupling, higher derivatives can enter the cosmological equation. The algebraic constraint on the next page belongs to the specified net choice. Its two branches cannot be assumed universal.}
+
+\clearpage\sectionhead{11}{Solving the coupled metric equation}
+
+Choose a length \(L\) and write \(y=t/L\), \(h=LH\), \(g_*=8\pi G/(3L^2)\) and \(\alpha=g_*\beta\). A density has dimensionless weight \(g_* L^4\rho\). Integrating the scalar equation gives \(d\tau/dy=s/a^3\) with constant \(s>0\). In particular the clock itself contributes \(s^2/a^6\). Write
+
+\[
+r=g_*\,\frac{7\pi^2}{60}(LT)^4(1+2^{-4}),\qquad
+D(a)=\frac{s^2}{a^6}+\frac{r}{a^4}.
+\]
+
+The Einstein constraint is \(h^2=D+\alpha h^4\). On the expanding branch continuous at \(\alpha=0\) its stable solution and derivative are
+
+\[
+h=\sqrt{\frac{2D}{1+\sqrt{1-4\alpha D}}},\qquad
+\frac{dh}{dy}=-\frac{3s^2/a^6+2r/a^4}{1-2\alpha h^2}.
+\]
+
+Use \(da/dy=ah\) in taking the derivative. Inserting the pressure of section 10 reproduces the spatial Einstein equation. The other root has \(h^2\) of order \(1/\alpha\) as \(\alpha\to0\). We exclude it by the low-curvature branch condition.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (117,154) {\textbf{Expansion rate}};
+\node[Ink,anchor=center] at (353,154) {\textbf{Relative increase in ppm}};
+\draw[Rule] (36.000,37.000) -- (210.000,37.000);
+\node[Slate,anchor=east] at (33,37.0) {0};
+\draw[Rule] (36.000,84.525) -- (210.000,84.525);
+\node[Slate,anchor=east] at (33,84.52475247524752) {0.5};
+\draw[Rule] (36.000,132.050) -- (210.000,132.050);
+\node[Slate,anchor=east] at (33,132.04950495049505) {1};
+\node[Slate,anchor=center] at (36.0,25) {1};
+\node[Slate,anchor=center] at (79.5,25) {2};
+\node[Slate,anchor=center] at (123.0,25) {3};
+\node[Slate,anchor=center] at (166.5,25) {4};
+\node[Slate,anchor=center] at (210.0,25) {5};
+\draw[Slate] (36.000,133.000) -- (36.000,37.000) -- (210.000,37.000);
+\draw[Sea,very thick] (36.000,132.051) -- (41.438,109.208) -- (46.875,93.753) -- (52.312,82.813) -- (57.750,74.784) -- (63.188,68.715) -- (68.625,64.013) -- (74.062,60.295) -- (79.500,57.303) -- (84.938,54.857) -- (90.375,52.833) -- (95.812,51.137) -- (101.250,49.702) -- (106.688,48.477) -- (112.125,47.422) -- (117.562,46.507) -- (123.000,45.709) -- (128.438,45.008) -- (133.875,44.388) -- (139.312,43.838) -- (144.750,43.348) -- (150.188,42.909) -- (155.625,42.514) -- (161.062,42.158) -- (166.500,41.835) -- (171.938,41.542) -- (177.375,41.275) -- (182.812,41.031) -- (188.250,40.807) -- (193.688,40.601) -- (199.125,40.412) -- (204.562,40.237) -- (210.000,40.076);
+\fill[Sea] (36.000,132.051) circle (2.2pt);
+\fill[Sea] (57.750,74.784) circle (2.2pt);
+\fill[Sea] (79.500,57.303) circle (2.2pt);
+\fill[Sea] (101.250,49.702) circle (2.2pt);
+\fill[Sea] (123.000,45.709) circle (2.2pt);
+\fill[Sea] (144.750,43.348) circle (2.2pt);
+\fill[Sea] (166.500,41.835) circle (2.2pt);
+\fill[Sea] (188.250,40.807) circle (2.2pt);
+\fill[Sea] (210.000,40.076) circle (2.2pt);
+\draw[Rule] (270.000,37.000) -- (444.000,37.000);
+\node[Slate,anchor=east] at (267,37.0) {0};
+\draw[Rule] (270.000,85.000) -- (444.000,85.000);
+\node[Slate,anchor=east] at (267,85.0) {6};
+\draw[Rule] (270.000,133.000) -- (444.000,133.000);
+\node[Slate,anchor=east] at (267,133.0) {12};
+\node[Slate,anchor=center] at (270.0,25) {1};
+\node[Slate,anchor=center] at (313.5,25) {2};
+\node[Slate,anchor=center] at (357.0,25) {3};
+\node[Slate,anchor=center] at (400.5,25) {4};
+\node[Slate,anchor=center] at (444.0,25) {5};
+\draw[Slate] (270.000,133.000) -- (270.000,37.000) -- (444.000,37.000);
+\draw[Rust,very thick] (270.000,129.882) -- (275.438,90.603) -- (280.875,70.113) -- (286.312,58.577) -- (291.750,51.677) -- (297.188,47.341) -- (302.625,44.502) -- (308.062,42.579) -- (313.500,41.238) -- (318.938,40.278) -- (324.375,39.577) -- (329.812,39.055) -- (335.250,38.659) -- (340.688,38.354) -- (346.125,38.117) -- (351.562,37.929) -- (357.000,37.780) -- (362.438,37.659) -- (367.875,37.561) -- (373.312,37.481) -- (378.750,37.414) -- (384.188,37.359) -- (389.625,37.313) -- (395.062,37.274) -- (400.500,37.240) -- (405.938,37.212) -- (411.375,37.188) -- (416.812,37.167) -- (422.250,37.149) -- (427.688,37.133) -- (433.125,37.120) -- (438.562,37.108) -- (444.000,37.097);
+\fill[Rust] (270.000,129.882) circle (2.2pt);
+\fill[Rust] (291.750,51.677) circle (2.2pt);
+\fill[Rust] (313.500,41.238) circle (2.2pt);
+\fill[Rust] (335.250,38.659) circle (2.2pt);
+\fill[Rust] (357.000,37.780) circle (2.2pt);
+\fill[Rust] (378.750,37.414) circle (2.2pt);
+\fill[Rust] (400.500,37.240) circle (2.2pt);
+\fill[Rust] (422.250,37.149) circle (2.2pt);
+\fill[Rust] (444.000,37.097) circle (2.2pt);
+\node[Sea,anchor=center] at (130,114) {$h=LH$};
+\node[Rust,anchor=center] at (382,111) {$10^6(h/h_0-1)$};
+\node[Slate,anchor=center] at (235,10) {Scale factor $a$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Example 15. Set \(s=0.6\), \(r=0.64\), \(g_*=0.01\). On the right \(h_0=\sqrt D\) omits the anomaly. At \(a=1\) the fractional increase is 11.610191 parts per million. At \(a=2\) it is 0.529694.}
+
+{\bfseries\color{Ink}Existence in this family.} If \(4\alpha D(1)<1\), the discriminant stays positive for all \(a\geq1\). The positive smooth right side gives a unique solution by quadrature \(y-y_0=\int_1^a db/(b h(b))\). The integral diverges as \(a\to\infty\). This proves future evolution for every finite proper time. It supplies no continuation through a past branch merger.
+
+\clearpage\sectionhead{12}{How expansion preserves a fringe}
+
+The cumulative change of the scalar clock is a prediction. Set \(z=1/a\) and use \(d\tau/da=s/(a^4h)\). Changing variables gives
+
+\[
+\begin{aligned}
+u(z;r)&=\int_z^1\frac{s\,F(x;r)}{\sqrt{r+s^2x^2}}\,dx,\\
+F(x;r)&=\sqrt{\frac{1+\sqrt{1-4\alpha x^4(r+s^2x^2)}}{2}},\qquad
+V(z;r)=e^{-\gamma u(z;r)} .
+\end{aligned}
+\]
+
+The integrand is finite at \(x=0\) for \(r>0\). Although proper time is unlimited, the field traverses only a finite scalar interval. For fixed \(s\), increasing \(r\) increases the denominator and decreases \(F\) wherever the real branch exists. Thus \(u\) decreases and \(V\) increases strictly for \(z<1\) and \(\gamma>0\).
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (168,154) {\textbf{Visibility as space expands}};
+\draw[Rule] (35.000,37.000) -- (303.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,61.250) -- (303.000,61.250);
+\node[Slate,anchor=east] at (32,61.25) {0.25};
+\draw[Rule] (35.000,85.500) -- (303.000,85.500);
+\node[Slate,anchor=east] at (32,85.5) {0.5};
+\draw[Rule] (35.000,109.750) -- (303.000,109.750);
+\node[Slate,anchor=east] at (32,109.75) {0.75};
+\draw[Rule] (35.000,134.000) -- (303.000,134.000);
+\node[Slate,anchor=east] at (32,134) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (102.0,25) {0.25};
+\node[Slate,anchor=center] at (169.0,25) {0.5};
+\node[Slate,anchor=center] at (236.0,25) {0.75};
+\node[Slate,anchor=center] at (303.0,25) {1};
+\draw[Slate] (35.000,134.000) -- (35.000,37.000) -- (303.000,37.000);
+\draw[Rust,very thick,dashed] (35.000,134.000) -- (43.375,129.032) -- (51.750,124.217) -- (60.125,119.555) -- (68.500,115.045) -- (76.875,110.686) -- (85.250,106.479) -- (93.625,102.423) -- (102.000,98.516) -- (110.375,94.760) -- (118.750,91.151) -- (127.125,87.691) -- (135.500,84.378) -- (143.875,81.210) -- (152.250,78.187) -- (160.625,75.307) -- (169.000,72.569) -- (177.375,69.971) -- (185.750,67.511) -- (194.125,65.188) -- (202.500,62.997) -- (210.875,60.938) -- (219.250,59.007) -- (227.625,57.201) -- (236.000,55.516) -- (244.375,53.949) -- (252.750,52.495) -- (261.125,51.150) -- (269.500,49.910) -- (277.875,48.770) -- (286.250,47.723) -- (294.625,46.766) -- (303.000,45.892);
+\fill[Rust] (303.000,45.892) circle (2.7pt);
+\draw[Sea,very thick,solid] (35.000,134.000) -- (43.375,130.410) -- (51.750,126.915) -- (60.125,123.514) -- (68.500,120.207) -- (76.875,116.992) -- (85.250,113.870) -- (93.625,110.838) -- (102.000,107.897) -- (110.375,105.045) -- (118.750,102.281) -- (127.125,99.605) -- (135.500,97.015) -- (143.875,94.510) -- (152.250,92.089) -- (160.625,89.751) -- (169.000,87.495) -- (177.375,85.318) -- (185.750,83.221) -- (194.125,81.201) -- (202.500,79.256) -- (210.875,77.387) -- (219.250,75.590) -- (227.625,73.864) -- (236.000,72.207) -- (244.375,70.619) -- (252.750,69.097) -- (261.125,67.639) -- (269.500,66.243) -- (277.875,64.908) -- (286.250,63.633) -- (294.625,62.414) -- (303.000,61.250);
+\fill[Sea] (303.000,61.250) circle (2.7pt);
+\draw[Ink,very thick,densely dotted] (35.000,134.000) -- (43.375,131.891) -- (51.750,129.819) -- (60.125,127.786) -- (68.500,125.790) -- (76.875,123.831) -- (85.250,121.909) -- (93.625,120.024) -- (102.000,118.175) -- (110.375,116.361) -- (118.750,114.583) -- (127.125,112.839) -- (135.500,111.131) -- (143.875,109.456) -- (152.250,107.815) -- (160.625,106.208) -- (169.000,104.633) -- (177.375,103.092) -- (185.750,101.582) -- (194.125,100.104) -- (202.500,98.658) -- (210.875,97.242) -- (219.250,95.857) -- (227.625,94.502) -- (236.000,93.176) -- (244.375,91.880) -- (252.750,90.612) -- (261.125,89.373) -- (269.500,88.161) -- (277.875,86.977) -- (286.250,85.820) -- (294.625,84.689) -- (303.000,83.584);
+\fill[Ink] (303.000,83.584) circle (2.7pt);
+\node[Slate,anchor=center] at (169,10) {Expansion coordinate $1-1/a$};
+\node[Slate,anchor=center] at (383,140) {\textbf{Radiation}};
+\node[Slate,anchor=center] at (383,124) {Late visibility};
+\node[Ink,anchor=center] at (385,96) {$ 2.56\quad\to\quad 0.4803$};
+\node[Sea,anchor=center] at (385,66) {$ 0.64\quad\to\quad 0.2500$};
+\node[Rust,anchor=center] at (385,36) {$ 0.16\quad\to\quad 0.0917$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. Example 16. The horizontal coordinate increases from the starting slice to the infinite-future limit. The dotted, solid and dashed curves have \(r=2.56,0.64,0.16\). All use \(s=0.6\), \(g_*=0.01\) and \(\gamma=2\).}
+
+\subhead{A numerical reading}
+
+For the middle curve at \(a=2\) the scalar interval is 0.326421295 and the visibility is 0.520563922. As \(a\) grows without bound, \(u\) approaches 0.693145862 and \(V\) approaches 0.250000659. These are visibilities normalized to each preparation's initial off-diagonal amplitude.
+
+\note{{\bfseries\color{Ink}Feedback.} Changing the initial momentum distribution changes the field energy, which changes \(h\) and hence the clock interval between fixed values of \(a\). The interval changes the observed phase contrast. Varying \(\gamma\) alone at fixed energy leaves \(h\) unchanged. This asymmetry is testable within the model.}
+
+\clearpage\sectionhead{13}{Analytic checks and limiting cases}
+
+\subhead{Suppressing the anomaly as a comparison}
+
+For \(\alpha=0\) and \(r>0\) the primitive is elementary. Write \(\operatorname{arsinh}\) for the inverse hyperbolic sine. Then
+
+\[
+u_0(z;r)=\operatorname{arsinh}(s/\sqrt r)
+-\operatorname{arsinh}(sz/\sqrt r).
+\]
+
+Because \(F(1;r)\leq F(x;r)\leq1\), the exact result is bounded by
+
+\[
+F(1;r)u_0\leq u\leq u_0,\qquad
+e^{-\gamma u_0}\leq V\leq e^{-\gamma F(1;r)u_0}.
+\]
+
+For \(s=0.6\) and \(r=0.64\) the classical limit has \(s/\sqrt r=3/4\), so \(\operatorname{arsinh}(3/4)=\ln2\). The limiting visibility at \(\gamma=2\) is exactly \(1/4\) in this comparison. The small positive anomaly raises the limit by about \(6.59\times10^{-7}\).
+
+\subhead{Why even weak radiation matters}
+
+If \(r=0\), the late integrand behaves as \(1/x\) and the clock interval grows without bound. A formal test coherence would decay completely at positive \(\gamma\). The zero-temperature state of the doublet itself then has no initial thermal fringe. One must avoid claiming a measurable fringe in that vacuum.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Change & \leavevmode\bfseries\color{Sea} Consequence\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} \(\gamma=0\) & Free quantum evolution with the same self-consistent stress. All normalized visibilities are one.\\[3pt]
+\leavevmode\bfseries\color{Sea} \(s=0\) & No timelike scalar gradient in this family. The proposed clock ceases to define the evolution law.\\[3pt]
+\leavevmode\bfseries\color{Sea} \(4\alpha D=1\) & The two roots meet. With positive matter the formula for \(dh/dy\) diverges. No bounce has been demonstrated.\\[3pt]
+\leavevmode\bfseries\color{Sea} \(\gamma<0\) & Already the smaller one-particle eigenvalue becomes negative for positive \(u\). Exclude this case.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+At late times the \emph{absolute} density of particles also dilutes. A nonzero normalized contrast does not guarantee a high count rate or an operating detector in the infinite future.
+
+\clearpage\sectionhead{14}{What holds without spatial symmetry?}
+
+{\bfseries\color{Ink}Conditional lifting statement.} Fix a clock domain as in section 02 and a renormalization prescription as in section 07. Suppose a smooth metric, a scalar and an ordinary free doublet state solve the semiclassical equation with regular Hadamard data. Then for every \(\gamma\geq0\) the same metric and scalar, with the state family defined by section 05, solve the modified equations on that domain.
+
+{\bfseries\color{Ink}Proof.} On the given metric the free isomorphisms commute with the flavor rotations. Compose the free propagation and the channel from the initial slice. The resulting state family obeys the composition law on every pair of later slices. Complete positivity preserves the state condition. Section 07 identifies its renormalized stress point by point with the ordinary one. Both metric and clock equations remain satisfied.
+
+Conversely, from any solution of the modified initial-value prescription, propagate its initial data freely on its metric. The unchanged source gives an ordinary semiclassical solution. This argument uses forward propagation. It avoids applying an inverse dissipative map to arbitrary final data. Thus with fixed initial data on such a domain the construction transfers existence and uniqueness whenever the baseline problem has them.
+
+\subhead{What must still be supplied?}
+
+Initial spatial metric, extrinsic curvature, scalar value and normal derivative, spin structure and a suitable quantum state must satisfy the normal and mixed Einstein constraints. Higher-curvature terms may require further data. The added channel leaves those constraints and their conservation identities unchanged. The metric has genuine degrees of freedom even at fixed total energy.
+
+The Cauchy problem for renormalized stress involves state dependence and potentially nonlocal and higher derivative terms. Special existence results for other fields and cosmologies \citecode{G2}{https://arxiv.org/abs/2007.14665} cannot supply general existence here. The expanding family of sections 09--13 gives an explicit solution in this theory.
+
+\note{This is the extent of the general 3+1 claim. The field equation and channel can be stated without cosmological symmetry and the lifting proof needs none. A universal existence, stability or singularity-resolution theorem for arbitrary data has not been obtained.}
+
+\clearpage\sectionhead{15}{Causality, measurements and limits}
+
+\subhead{A shared fluctuation is a physical assumption}
+
+Two separated laboratories receive the same rotation angle for a common clock interval. This is a long-range correlation. On a fixed background the dual map preserves the support of each local polynomial because every rotation acts internally. In two separated mode laboratories its channel is an average of product unitaries \(U_L(\xi)\otimes U_R(\xi)\).
+
+A trace-preserving local operation in \(L\) before that channel cannot change the reduced state in \(R\). For each angle trace over \(L\) first, leaving \(U_R(\xi)\rho_R U_R(\xi)^\dagger\), then integrate. This proves a restricted no-signaling statement. Shared randomness can still create classical correlations at large separations. Such a law need not satisfy cluster independence \citecode{Q3}{https://arxiv.org/abs/0902.2361}.
+
+\subhead{What a detector would have to do}
+
+An observable invariant under the rotation cannot see the change. Sections 04 and 06 assume phase references with a specified response distinct from that of the doublet. A universal charge superselection rule would forbid the requisite comparisons. No such rule is imposed. An external analyzer, ordinary laboratory phase noise and a fundamental dephasing postulate can be observationally degenerate.
+
+The model assigns probabilities to final measurements. It uses the unconditioned state for the gravitational source. Inserting a selective collapse into a spacelike slice and instantly replacing the metric source by that branch has no justification here. A gravitating measuring apparatus would need a locally conserved stress and a causal dynamics of its own.
+
+\subhead{A limitation of mean gravity}
+
+For a prescribed metric the channel is linear. Solving the metric from the input state generally makes the combined map nonlinear. The previous reduced-state calculation therefore does not prove causality for arbitrary controlled interventions with dynamical gravity. Large stress fluctuations or macroscopic superpositions of incompatible mass distributions can also invalidate mean-field predictions \citecode{G3}{https://arxiv.org/abs/gr-qc/0211090}.
+
+\note{A credible further test would vary the radiation while keeping the prepared flavor contrast calibrated, compare one-particle and both pair visibilities, and independently check the expansion. A failure of the shared-phase ratios would reject this channel under those controls, even if the metric fit remained excellent.}
+
+\clearpage\sectionhead{16}{How the calculations were tested}
+
+Six directories contain six independent implementations each. All use the same units and initial values. Each numerical row has two integer keys followed by five real fields. The numerical reference uses 60 decimal digits. It deliberately takes a different route through several calculations \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md}.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Example & \leavevmode\bfseries\color{Sea} Sample choice & \leavevmode\bfseries\color{Sea} Additional check\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 11. Particle & \(u=k/20\), 41 rows & Direct projector expectation and density eigenvalues\\[3pt]
+\leavevmode\bfseries\color{Sea} 12. Pair & \(u=k/32\), 33 rows & Four annihilators on 16 occupation states, all CAR pairs and partial transpose\\[3pt]
+\leavevmode\bfseries\color{Sea} 13. Energy & \(u=k/16\), 25 rows & Matrix trace differentiated in clock time\\[3pt]
+\leavevmode\bfseries\color{Sea} 14. Radiation & \(x=k/4\), 49 rows & Integrate the full Fermi spectrum to infinity and compare with the analytic moment\\[3pt]
+\leavevmode\bfseries\color{Sea} 15. Expansion & \(a=1+k/8\), 33 rows & Solve the constraint by root finding and test the pressure and trace equations\\[3pt]
+\leavevmode\bfseries\color{Sea} 16. Visibility & \(z=1-k/32\), 33 rows & Change integration variable and verify analytic upper and lower bounds\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The reference for the last test uses \(w=\operatorname{arsinh}(sx/\sqrt r)\). Then \(dw=s\,dx/\sqrt{r+s^2x^2}\) and only the correction \(F\) remains under the integral. The independent C program uses paired Gauss nodes, Python and Rust use composite Simpson integration, and the three mathematics systems use their numerical integration routines.
+
+\subhead{Results and limits}
+
+Python, Cargo Rust, C17 with CMake and Clang in Ubuntu on WSL2, WolframScript, Maple and MATLAB produced 1,284 rows and 6,420 checked values. The two Maple interfaces agreed byte for byte. The largest absolute discrepancy was approximately \(7.01\times10^{-15}\) with a tolerance of \(10^{-10}\). The dimensionless spatial Einstein and trace residuals in the high-precision test were below \(10^{-50}\) at the 33 tested scale factors.
+
+Agreement does not exclude an error in a shared postulate. The tables test specified observables, with no frequency cutoff in the analytic source integral. They do not simulate the Cauchy problem on an arbitrary metric. Example 13 is intentionally outside the symmetry assumptions.
+
+\clearpage\sectionhead{17}{Provenance of the quantum proposal}
+
+{\bfseries\color{Ink}Research note, 31 December 2026.} Prepared with OpenAI Codex in response to a request for a common 3+1 description of gravity, first quantization and second quantization. The proposed combination of a gravitating scalar clock, collective phase loss and a conserved semiclassical source is a hypothesis for investigation. This work has no independent peer review, observational calibration or claim of first discovery.
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/1f3465bb76d7b1b24c1b25b1d3037a7d7d9c18fe}{Tagged dust study and earlier audits.} Previous repository revision. It used a free spinor probe on a geometry selected by classical matter laws. The new construction includes a quantum source, permits general gravitational data, changes the metric signature and replaces the dust by a scalar clock and the Dirac doublet.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md}{Computational record.} Program index, individual examples, results and instructions for reproducing this edition. The link follows the main branch. The accompanying archive fixes the exact sources by a content manifest.
+
+\subhead{Dynamical maps}
+
+\source{Q1}{https://link.springer.com/article/10.1007/BF01608499}{G. Lindblad.} \emph{On the generators of quantum dynamical semigroups} (1976). Background for the bounded generator in section 03. The infinite-field construction uses an explicit average on the algebra.
+
+\source{Q2}{https://arxiv.org/abs/quant-ph/9807004}{D. A. Lidar, I. L. Chuang and K. B. Whaley.} \emph{Decoherence Free Subspaces for Quantum Computation} (1998). Protection by a common action. Section 06 calculates the two-mode states and comparison rates directly.
+
+\source{Q3}{https://arxiv.org/abs/0902.2361}{J. Oppenheim and B. Reznik.} \emph{Fundamental destruction of information and conservation laws} (2009). Background on conservation, long-range correlations and locality. Neither their dynamical construction nor its consequences are assumed here.
+
+\subhead{Field algebra}
+
+\source{D1}{https://arxiv.org/abs/1505.04298}{M. Benini and C. Dappiaggi.} \emph{Models of free quantum field theories on curved backgrounds} (2015 preprint), sections 2 and 3.2. Cauchy propagation, Dirac fields and the CAR construction.
+
+\source{D2}{https://arxiv.org/abs/1210.4031}{J. Zahn.} \emph{The renormalized locally covariant Dirac field} (2012 preprint). Conserved local Wick observables and finite renormalization freedom. The symmetric choice for the two fields is part of the present setup.
+
+\clearpage\sectionhead{18}{Sources for stress, curvature and feedback}
+
+\source{D3}{https://arxiv.org/abs/0904.0612}{C. Dappiaggi, T.-P. Hack and N. Pinamonti.} \emph{The extended algebra of observables for Dirac fields and the trace anomaly of their stress-energy tensor} (2009). Framework for spinor Hadamard states, composite observables and stress conservation.
+
+\source{D4}{https://arxiv.org/abs/2108.11955}{C. Gérard and T. Stoskopf.} \emph{Hadamard property of the in and out states for Dirac fields on asymptotically static spacetimes} (2021 preprint), section 2. Conformal transformation of the spinor equation. We use the massless transformation only. The cosmology has no assumed static endpoints.
+
+\source{G1}{https://arxiv.org/abs/hep-th/9901119}{P. van Nieuwenhuizen, S. Nojiri and S. D. Odintsov.} \emph{Conformal anomaly for 2d and 4d dilaton coupled spinors} (1999), equation 44 and following discussion. We use the ordinary four-dimensional Dirac coefficients at constant dilaton with no external field. The scalar clock here has no dilaton coupling.
+
+\source{G2}{https://arxiv.org/abs/2007.14665}{P. Meda, N. Pinamonti and D. Siemssen.} \emph{Existence and uniqueness of solutions of the semiclassical Einstein equation in cosmological models} (2020 preprint). Illustrates the role of nonlocality and higher derivatives in the massive scalar case. The proof of section 11 is independent.
+
+\source{G3}{https://arxiv.org/abs/gr-qc/0211090}{B. L. Hu and E. Verdaguer.} \emph{Stochastic Gravity: A Primer with Applications} (2002 preprint). Stress fluctuations and the scope of mean-field gravity. We do not include an Einstein--Langevin noise kernel.
+
+\subhead{An audit of the word ``unified''}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Claim & \leavevmode\bfseries\color{Sea} Status in this work\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} One dynamics across particle numbers & Derived for the CAR channel and its compatible one-particle sector.\\[3pt]
+\leavevmode\bfseries\color{Sea} Conservation under the modified law & Proved for the invariant free doublet stress with the stated prescription.\\[3pt]
+\leavevmode\bfseries\color{Sea} Gravitational feedback & Solved for massless homogeneous radiation and the scalar clock.\\[3pt]
+\leavevmode\bfseries\color{Sea} Universal validity & Unknown. Interactions, measurement dynamics, strong stress fluctuations and metric quantization remain outside the result.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The main opportunity for refutation is the combination of a protected and a rapidly decaying coherence with an identical one-particle rate. Agreement with one of those observables would still leave several alternative physical explanations.
+
+\end{document}

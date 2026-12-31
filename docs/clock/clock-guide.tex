@@ -1,0 +1,562 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{244D97}
+\definecolor{Rust}{HTML}{AD411A}
+\definecolor{Pale}{HTML}{E8F0FC}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={A clock that slows with space},pdfauthor={Prepared with OpenAI Codex},pdfsubject={High school physics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}QUANTUM MATTER AND GRAVITY\quad /\quad 3 + 1\hfil\color{Slate}STUDENT EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}High school physics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 12}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{12}{16.1}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{A clock that slows with space}{start}\opening{A clock that slows with space}
+
+Imagine a detector with a dial. At one setting almost every particle clicks. Half a turn away hardly any do. You repeat the experiment after a long wait. The bright and dark parts of the pattern have faded toward gray.
+
+{\bfseries\color{Ink}Where did the pattern go? Did the particles lose energy? Would gravity notice?}
+
+In this book we try a new rule for what happens to quantum particles as time passes. We then use Einstein's equations to work out what happens to the universe containing those very particles. The surprise is that changing the expansion of space can help the pattern survive.
+
+\note{{\bfseries\color{Ink}Our prediction in one example.} Even after unlimited time on an ordinary clock, about a quarter of the original contrast remains. Another kind of particle pair keeps all its contrast. These are predictions of a proposed model. They have never been measured in the experiment described here.}
+
+\subhead{A route through the puzzle}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Pages & \leavevmode\bfseries\color{Sea} What you can find out\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 02--03 & How to measure a quantum pattern one click at a time\\[3pt]
+\leavevmode\bfseries\color{Sea} 04--05 & Why two particles can protect each other and how to spot a broken energy balance\\[3pt]
+\leavevmode\bfseries\color{Sea} 06--07 & How the energy in a quantum field changes the expansion of space\\[3pt]
+\leavevmode\bfseries\color{Sea} 08--09 & How a slowing clock saves part of a pattern\\[3pt]
+\leavevmode\bfseries\color{Sea} 10--12 & What could prove the idea wrong and how to check the work\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+Our universe on paper has {\bfseries\color{Ink}three directions in space and one in time}. You may see this abbreviated as 3+1. We allow the distances between freely moving observers to change. We treat the shape of spacetime using classical gravity and the particles using quantum theory.
+
+This combination is called \emph{semiclassical gravity}. It gives us a precise question to test. A complete account of what happens when spacetime itself behaves like a quantum object remains open.
+
+\clearpage\sectionhead{2}{A particle with two possibilities}
+
+Give a particle two internal possibilities called A and B. Physicists call this kind of label a {\bfseries\color{Ink}flavor}. Both choices have the same mass. A quantum particle can be prepared in a combination of A and B. This is a superposition.
+
+\subhead{The hand on an imaginary dial}
+
+Picture the two parts of the superposition as arrows on a dial. Their relative angle is the {\bfseries\color{Ink}phase}. When an instrument combines the parts, the phase controls how strongly they add or cancel. That is interference.
+
+Suppose you prepare many particles in exactly the same way. Send them one by one through an analyzer. It has a dial of its own. For each setting count the fraction of particles that make the detector click. The fraction estimates a probability.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Preparation & \leavevmode\bfseries\color{Sea} Best dial setting & \leavevmode\bfseries\color{Sea} Worst dial setting\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Perfect contrast & 100 clicks per 100 on average & 0 per 100\\[3pt]
+\leavevmode\bfseries\color{Sea} Half contrast & 75 per 100 & 25 per 100\\[3pt]
+\leavevmode\bfseries\color{Sea} No contrast & 50 per 100 & 50 per 100\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+In this setup the difference between the largest and smallest probabilities is the {\bfseries\color{Ink}visibility} \(V\). Writing 75 percent as 0.75 and 25 percent as 0.25 gives \(V=0.50\).
+
+\subhead{What we change in quantum theory}
+
+We propose that the phase wanders as a physical clock advances. On different runs the two arrows acquire different relative angles. Counting all the runs blurs the pattern. The chance of finding just A or just B remains one half in this experiment.
+
+\note{In ordinary quantum mechanics, an unnoticed environment can already blur a pattern. We ask what would happen if the clock itself set a basic rate of phase loss. A faded pattern alone cannot tell the two explanations apart.}
+
+\clearpage\sectionhead{3}{Predict the clicks}
+
+Let \(u\) be the change on our special clock since preparation. The model uses an exponential rule. For the calculations we choose a rate of 2. The highest and lowest click probabilities then follow from
+
+\[
+V=e^{-2u},\qquad P_{\rm high}=\frac{1+V}{2},\qquad P_{\rm low}=\frac{1-V}{2}.
+\]
+
+Here \(e\) is about 2.718. A calculator's exponential key will evaluate the first expression. Each extra half unit on this clock multiplies the remaining visibility by about 0.368. We keep the usual quantum rule for turning a state into measurement probabilities.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (177,154) {\textbf{One-particle detection probability}};
+\draw[Rule] (35.000,37.000) -- (319.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,85.500) -- (319.000,85.500);
+\node[Slate,anchor=east] at (32,85.5) {0.5};
+\draw[Rule] (35.000,134.000) -- (319.000,134.000);
+\node[Slate,anchor=east] at (32,134) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (106.0,25) {0.5};
+\node[Slate,anchor=center] at (177.0,25) {1};
+\node[Slate,anchor=center] at (248.0,25) {1.5};
+\node[Slate,anchor=center] at (319.0,25) {2};
+\draw[Slate] (35.000,134.000) -- (35.000,37.000) -- (319.000,37.000);
+\draw[Rust,dashed,thick] (35.000,37.000) -- (42.100,41.615) -- (49.200,45.792) -- (56.300,49.570) -- (63.400,52.989) -- (70.500,56.083) -- (77.600,58.883) -- (84.700,61.416) -- (91.800,63.708) -- (98.900,65.781) -- (106.000,67.658) -- (113.100,69.356) -- (120.200,70.892) -- (127.300,72.282) -- (134.400,73.540) -- (141.500,74.678) -- (148.600,75.708) -- (155.700,76.640) -- (162.800,77.483) -- (169.900,78.246) -- (177.000,78.936) -- (184.100,79.561) -- (191.200,80.126) -- (198.300,80.637) -- (205.400,81.100) -- (212.500,81.519) -- (219.600,81.898) -- (226.700,82.241) -- (233.800,82.551) -- (240.900,82.831) -- (248.000,83.085) -- (255.100,83.315) -- (262.200,83.523) -- (269.300,83.711) -- (276.400,83.881) -- (283.500,84.035) -- (290.600,84.175) -- (297.700,84.301) -- (304.800,84.415) -- (311.900,84.518) -- (319.000,84.612);
+\draw[Rust,dashed,thick] (35.000,134.000) -- (42.100,129.385) -- (49.200,125.208) -- (56.300,121.430) -- (63.400,118.011) -- (70.500,114.917) -- (77.600,112.117) -- (84.700,109.584) -- (91.800,107.292) -- (98.900,105.219) -- (106.000,103.342) -- (113.100,101.644) -- (120.200,100.108) -- (127.300,98.718) -- (134.400,97.460) -- (141.500,96.322) -- (148.600,95.292) -- (155.700,94.360) -- (162.800,93.517) -- (169.900,92.754) -- (177.000,92.064) -- (184.100,91.439) -- (191.200,90.874) -- (198.300,90.363) -- (205.400,89.900) -- (212.500,89.481) -- (219.600,89.102) -- (226.700,88.759) -- (233.800,88.449) -- (240.900,88.169) -- (248.000,87.915) -- (255.100,87.685) -- (262.200,87.477) -- (269.300,87.289) -- (276.400,87.119) -- (283.500,86.965) -- (290.600,86.825) -- (297.700,86.699) -- (304.800,86.585) -- (311.900,86.482) -- (319.000,86.388);
+\draw[Sea,very thick] (35.000,134.000) -- (42.100,127.237) -- (49.200,117.625) -- (56.300,106.619) -- (63.400,95.546) -- (70.500,85.500) -- (77.600,77.275) -- (84.700,71.344) -- (91.800,67.870) -- (98.900,66.746) -- (106.000,67.658) -- (113.100,70.146) -- (120.200,73.682) -- (127.300,77.731) -- (134.400,81.804) -- (141.500,85.500) -- (148.600,88.526) -- (155.700,90.708) -- (162.800,91.986) -- (169.900,92.399) -- (177.000,92.064) -- (184.100,91.148) -- (191.200,89.848) -- (198.300,88.358) -- (205.400,86.860) -- (212.500,85.500) -- (219.600,84.387) -- (226.700,83.584) -- (233.800,83.114) -- (240.900,82.962) -- (248.000,83.085) -- (255.100,83.422) -- (262.200,83.901) -- (269.300,84.449) -- (276.400,85.000) -- (283.500,85.500) -- (290.600,85.910) -- (297.700,86.205) -- (304.800,86.378) -- (311.900,86.434) -- (319.000,86.388);
+\node[Slate,anchor=center] at (177,10) {Scalar clock interval};
+\node[Sea,anchor=center] at (395,126) {\textbf{Phase scan}};
+\node[Ink,anchor=center] at (395,108) {Solid line};
+\node[Rust,anchor=center] at (395,78) {\textbf{Envelope}};
+\node[Ink,anchor=center] at (395,60) {Dashed limits};
+\node[Slate,anchor=center] at (395,30) {$V=\exp(-2u)$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Example 11. Turn the detector dial once per clock unit. The solid curve shows the chance of a click. The dashed curves give the highest and lowest probabilities available if you try all dial settings at that time.}
+
+\subhead{Pause the dial at half a turn}
+
+At \(u=0.5\) the visibility is \(e^{-1}\approx0.368\). The dial is at the low setting. The probability of a click is
+
+\[
+P_{\rm low}\approx(1-0.368)/2=0.316 .
+\]
+
+In a thousand repetitions we expect about 316 clicks. A real count would fluctuate. Turning the analyzer to its best setting at the same time would give about 684 clicks per thousand.
+
+\note{{\bfseries\color{Ink}First quantization} means we follow a particle with a specified set of quantum possibilities. Here we use a table called a density matrix. It keeps track of the chances for A and B and how much interference between them is still possible.}
+
+\clearpage\sectionhead{4}{Two particles can keep a secret}
+
+{\bfseries\color{Ink}Second quantization} describes a quantum field with many possible places and wave patterns for particles to occupy. It can deal with different particle counts. The particles we use are fermions. Two identical fermions cannot occupy exactly the same one-particle state.
+
+Choose two distinct wave patterns called left and right. Put one particle in each. The letters AB mean A on the left and B on the right. We prepare two experiments, each with a superposition of two possibilities.
+
+{\bfseries\color{Ink}Opposite flavors, AB and BA.} A turns forward by half the random angle. B turns backward by the same amount. In either arrangement the two turns cancel. The relative phase between AB and BA survives.
+
+{\bfseries\color{Ink}Matching flavors, AA and BB.} Both turns now add. AA turns one way and BB turns the other. Their relative angle wanders twice as far as a single particle's. The strength of this kind of random disturbance depends on the square of the angle multiplier. Twice the angle gives four times the decay rate.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (170,154) {\textbf{Visibility of two occupied modes}};
+\draw[Rule] (34.000,37.000) -- (305.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.500) -- (305.000,85.500);
+\node[Slate,anchor=east] at (31,85.5) {0.5};
+\draw[Rule] (34.000,134.000) -- (305.000,134.000);
+\node[Slate,anchor=east] at (31,134) {1};
+\node[Slate,anchor=center] at (34.0,25) {0};
+\node[Slate,anchor=center] at (101.75,25) {0.25};
+\node[Slate,anchor=center] at (169.5,25) {0.5};
+\node[Slate,anchor=center] at (237.25,25) {0.75};
+\node[Slate,anchor=center] at (305.0,25) {1};
+\draw[Slate] (34.000,134.000) -- (34.000,37.000) -- (305.000,37.000);
+\draw[Rust,very thick] (34.000,134.000) -- (42.469,112.544) -- (50.938,95.833) -- (59.406,82.820) -- (67.875,72.684) -- (76.344,64.791) -- (84.812,58.644) -- (93.281,53.856) -- (101.750,50.128) -- (110.219,47.224) -- (118.688,44.962) -- (127.156,43.201) -- (135.625,41.829) -- (144.094,40.761) -- (152.562,39.929) -- (161.031,39.281) -- (169.500,38.777) -- (177.969,38.384) -- (186.438,38.078) -- (194.906,37.839) -- (203.375,37.654) -- (211.844,37.509) -- (220.312,37.396) -- (228.781,37.309) -- (237.250,37.240) -- (245.719,37.187) -- (254.188,37.146) -- (262.656,37.114) -- (271.125,37.088) -- (279.594,37.069) -- (288.062,37.054) -- (296.531,37.042) -- (305.000,37.033);
+\draw[Sea,very thick] (34.000,134.000) -- (42.469,134.000) -- (50.938,134.000) -- (59.406,134.000) -- (67.875,134.000) -- (76.344,134.000) -- (84.812,134.000) -- (93.281,134.000) -- (101.750,134.000) -- (110.219,134.000) -- (118.688,134.000) -- (127.156,134.000) -- (135.625,134.000) -- (144.094,134.000) -- (152.562,134.000) -- (161.031,134.000) -- (169.500,134.000) -- (177.969,134.000) -- (186.438,134.000) -- (194.906,134.000) -- (203.375,134.000) -- (211.844,134.000) -- (220.312,134.000) -- (228.781,134.000) -- (237.250,134.000) -- (245.719,134.000) -- (254.188,134.000) -- (262.656,134.000) -- (271.125,134.000) -- (279.594,134.000) -- (288.062,134.000) -- (296.531,134.000) -- (305.000,134.000);
+\draw[Ink,thick,dashed] (34.000,134.000) -- (42.469,122.602) -- (50.938,112.544) -- (59.406,103.667) -- (67.875,95.833) -- (76.344,88.920) -- (84.812,82.820) -- (93.281,77.436) -- (101.750,72.684) -- (110.219,68.491) -- (118.688,64.791) -- (127.156,61.525) -- (135.625,58.644) -- (144.094,56.100) -- (152.562,53.856) -- (161.031,51.875) -- (169.500,50.128) -- (177.969,48.585) -- (186.438,47.224) -- (194.906,46.022) -- (203.375,44.962) -- (211.844,44.027) -- (220.312,43.201) -- (228.781,42.472) -- (237.250,41.829) -- (245.719,41.262) -- (254.188,40.761) -- (262.656,40.319) -- (271.125,39.929) -- (279.594,39.585) -- (288.062,39.281) -- (296.531,39.013) -- (305.000,38.777);
+\node[Slate,anchor=center] at (169,10) {Scalar clock interval};
+\node[Sea,anchor=center] at (384,133) {\textbf{Opposite flavors}};
+\node[Ink,anchor=center] at (384,115) {$AB+BA$};
+\node[Ink,anchor=center] at (384,84) {Independent phases};
+\node[Slate,anchor=center] at (384,68) {Dashed line};
+\node[Rust,anchor=center] at (384,40) {\textbf{Matching flavors}};
+\node[Ink,anchor=center] at (384,22) {$AA+BB$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. Example 12. The top line stays at one. The lower solid curve is the matching pair. The dashed line shows what would happen if each particle got its own independent random turn.}
+
+\subhead{A test with three answers}
+
+If the one-particle visibility is \(1/2\), then the opposite pair keeps 1, the matching pair keeps \((1/2)^4=1/16\) and the independent comparison keeps \((1/2)^2=1/4\).
+
+The key assumption is that the two particles experience the {\bfseries\color{Ink}same} phase disturbance. A measurement on only one particle cannot test that assumption.
+
+\clearpage\sectionhead{5}{Where did the energy go?}
+
+Einstein's theory needs a consistent account of energy and momentum in every small region. Energy can flow out of a region or change through work. A rule that makes energy disappear without explaining where it went would leave a gap in the equations.
+
+Our two flavors have the same energy for the same motion. Changing their relative angle leaves that energy unchanged. The same is true of their contribution to momentum and pressure in the free-field model. This allows us to combine our new rule with the gravity equations.
+
+\subhead{Deliberately break the rule}
+
+Imagine a device in which A and B can change into one another. We give this mixing a strength of one quarter. Now the energy depends on how well the two parts line up. Use the same phase loss as before. The energy in our test units becomes
+
+\[
+E=2+\frac{V}{4}.
+\]
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (172,154) {\textbf{Mean energy of the two-level system}};
+\draw[Rule] (45.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (42,37) {2};
+\draw[Rule] (45.000,75.400) -- (299.000,75.400);
+\node[Slate,anchor=east] at (42,75.4) {2.1};
+\draw[Rule] (45.000,113.800) -- (299.000,113.800);
+\node[Slate,anchor=east] at (42,113.80000000000001) {2.2};
+\draw[Rule] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=east] at (42,133) {2.25};
+\node[Slate,anchor=center] at (45.0,25) {0};
+\node[Slate,anchor=center] at (129.66666666666666,25) {0.5};
+\node[Slate,anchor=center] at (214.33333333333331,25) {1};
+\node[Slate,anchor=center] at (299.0,25) {1.5};
+\draw[Slate] (45.000,133.000) -- (45.000,37.000) -- (299.000,37.000);
+\draw[Sea,very thick] (45.000,37.000) -- (299.000,37.000);
+\draw[Rust,very thick] (45.000,133.000) -- (55.583,121.720) -- (66.167,111.765) -- (76.750,102.980) -- (87.333,95.227) -- (97.917,88.385) -- (108.500,82.347) -- (119.083,77.019) -- (129.667,72.316) -- (140.250,68.167) -- (150.833,64.504) -- (161.417,61.273) -- (172.000,58.420) -- (182.583,55.904) -- (193.167,53.682) -- (203.750,51.722) -- (214.333,49.992) -- (224.917,48.466) -- (235.500,47.118) -- (246.083,45.929) -- (256.667,44.880) -- (267.250,43.954) -- (277.833,43.137) -- (288.417,42.416) -- (299.000,41.780);
+\draw[Ink,dashed] (45.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=center] at (380,129) {Initial energy};
+\node[Slate,anchor=center] at (380,113) {with mixing};
+\node[Rust,anchor=center] at (380,79) {\textbf{Mixing present}};
+\node[Rust,anchor=center] at (380,60) {Energy falls};
+\node[Sea,anchor=center] at (380,28) {\textbf{No mixing}};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. Example 13. The blue system has no mixing. The orange system starts at the dashed line and loses energy. Neither system has been given anywhere to put the lost energy.}
+
+At first \(V=1\), so the orange system starts at 2.25. When \(V=1/2\), its energy is 2.125. We owe the rest of the theory an explanation for the missing 0.125.
+
+\note{{\bfseries\color{Ink}What fails?} We cannot add this mixing device to the closed model and keep the same equations. A more complete theory would have to describe what receives the energy. Simply calling it heat would leave the problem unsolved.}
+
+\clearpage\sectionhead{6}{Make the quantum field weigh in}
+
+In the earlier dust universe \citecode{P1}{https://github.com/once-ere/gemini-nogo/tree/1f3465bb76d7b1b24c1b25b1d3037a7d7d9c18fe} the quantum particle was a visitor. This time we let the energy in the quantum field help decide how space expands. The calculation uses particles with zero rest mass. They still carry energy and momentum.
+
+Imagine sorting the particles by momentum. At each value there are two combinations of flavors. One combination has the sort of distribution you get at a higher temperature. We call it warmer. The other has half that temperature.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (120,154) {\textbf{Occupation per mode}};
+\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per momentum step}};
+\draw[Rule] (36.000,37.000) -- (210.000,37.000);
+\node[Slate,anchor=east] at (33,37) {0};
+\draw[Rule] (36.000,85.000) -- (210.000,85.000);
+\node[Slate,anchor=east] at (33,85.0) {0.25};
+\draw[Rule] (36.000,133.000) -- (210.000,133.000);
+\node[Slate,anchor=east] at (33,133) {0.5};
+\node[Slate,anchor=center] at (36.0,25) {0};
+\node[Slate,anchor=center] at (94.0,25) {4};
+\node[Slate,anchor=center] at (152.0,25) {8};
+\node[Slate,anchor=center] at (210.0,25) {12};
+\draw[Slate] (36.000,133.000) -- (36.000,37.000) -- (210.000,37.000);
+\draw[Rule] (274.000,37.000) -- (448.000,37.000);
+\node[Slate,anchor=east] at (271,37) {0};
+\draw[Rule] (274.000,85.000) -- (448.000,85.000);
+\node[Slate,anchor=east] at (271,85.0) {0.08};
+\draw[Rule] (274.000,133.000) -- (448.000,133.000);
+\node[Slate,anchor=east] at (271,133) {0.16};
+\node[Slate,anchor=center] at (274.0,25) {0};
+\node[Slate,anchor=center] at (332.0,25) {4};
+\node[Slate,anchor=center] at (390.0,25) {8};
+\node[Slate,anchor=center] at (448.0,25) {12};
+\draw[Slate] (274.000,133.000) -- (274.000,37.000) -- (448.000,37.000);
+\draw[Sea,very thick] (36.000,133.000) -- (39.625,121.062) -- (43.250,109.488) -- (46.875,98.598) -- (50.500,88.637) -- (54.125,79.758) -- (57.750,72.026) -- (61.375,65.425) -- (65.000,59.887) -- (68.625,55.307) -- (72.250,51.565) -- (75.875,48.537) -- (79.500,46.106) -- (83.125,44.167) -- (86.750,42.628) -- (90.375,41.412) -- (94.000,40.453) -- (97.625,39.700) -- (101.250,39.109) -- (104.875,38.647) -- (108.500,38.285) -- (112.125,38.002) -- (115.750,37.781) -- (119.375,37.609) -- (123.000,37.475) -- (126.625,37.370) -- (130.250,37.288) -- (133.875,37.225) -- (137.500,37.175) -- (141.125,37.136) -- (144.750,37.106) -- (148.375,37.083) -- (152.000,37.064) -- (155.625,37.050) -- (159.250,37.039) -- (162.875,37.030) -- (166.500,37.024) -- (170.125,37.018) -- (173.750,37.014) -- (177.375,37.011) -- (181.000,37.009) -- (184.625,37.007) -- (188.250,37.005) -- (191.875,37.004) -- (195.500,37.003) -- (199.125,37.002) -- (202.750,37.002) -- (206.375,37.002) -- (210.000,37.001);
+\draw[Rust,very thick,dashed] (36.000,133.000) -- (39.625,109.488) -- (43.250,88.637) -- (46.875,72.026) -- (50.500,59.887) -- (54.125,51.565) -- (57.750,46.106) -- (61.375,42.628) -- (65.000,40.453) -- (68.625,39.109) -- (72.250,38.285) -- (75.875,37.781) -- (79.500,37.475) -- (83.125,37.288) -- (86.750,37.175) -- (90.375,37.106) -- (94.000,37.064) -- (97.625,37.039) -- (101.250,37.024) -- (104.875,37.014) -- (108.500,37.009) -- (112.125,37.005) -- (115.750,37.003) -- (119.375,37.002) -- (123.000,37.001) -- (126.625,37.001) -- (130.250,37.000) -- (133.875,37.000) -- (137.500,37.000) -- (141.125,37.000) -- (144.750,37.000) -- (148.375,37.000) -- (152.000,37.000) -- (155.625,37.000) -- (159.250,37.000) -- (162.875,37.000) -- (166.500,37.000) -- (170.125,37.000) -- (173.750,37.000) -- (177.375,37.000) -- (181.000,37.000) -- (184.625,37.000) -- (188.250,37.000) -- (191.875,37.000) -- (195.500,37.000) -- (199.125,37.000) -- (202.750,37.000) -- (206.375,37.000) -- (210.000,37.000);
+\node[Sea,anchor=center] at (161,113) {Warmer};
+\node[Rust,anchor=center] at (161,94) {Cooler};
+\fill[Sea!12] (274.0000,37.0000) -- (277.6250,37.8103) -- (281.2500,42.1399) -- (284.8750,50.5036) -- (288.5000,61.6876) -- (292.1250,74.0890) -- (295.7500,86.3409) -- (299.3750,97.4581) -- (303.0000,106.8065) -- (306.6250,114.0399) -- (310.2500,119.0405) -- (313.8750,121.8646) -- (317.5000,122.6914) -- (321.1250,121.7777) -- (324.7500,119.4198) -- (328.3750,115.9232) -- (332.0000,111.5810) -- (335.6250,106.6606) -- (339.2500,101.3948) -- (342.8750,95.9794) -- (346.5000,90.5726) -- (350.1250,85.2981) -- (353.7500,80.2476) -- (357.3750,75.4858) -- (361.0000,71.0546) -- (364.6250,66.9769) -- (368.2500,63.2611) -- (371.8750,59.9039) -- (375.5000,56.8939) -- (379.1250,54.2133) -- (382.7500,51.8409) -- (386.3750,49.7529) -- (390.0000,47.9245) -- (393.6250,46.3308) -- (397.2500,44.9477) -- (400.8750,43.7520) -- (404.5000,42.7222) -- (408.1250,41.8382) -- (411.7500,41.0819) -- (415.3750,40.4366) -- (419.0000,39.8876) -- (422.6250,39.4218) -- (426.2500,39.0275) -- (429.8750,38.6945) -- (433.5000,38.4139) -- (437.1250,38.1780) -- (440.7500,37.9799) -- (444.3750,37.8140) -- (448.0000,37.6753) -- (448.0000,37.0000) -- cycle;
+\draw[Sea,very thick] (274.000,37.000) -- (277.625,37.810) -- (281.250,42.140) -- (284.875,50.504) -- (288.500,61.688) -- (292.125,74.089) -- (295.750,86.341) -- (299.375,97.458) -- (303.000,106.806) -- (306.625,114.040) -- (310.250,119.041) -- (313.875,121.865) -- (317.500,122.691) -- (321.125,121.778) -- (324.750,119.420) -- (328.375,115.923) -- (332.000,111.581) -- (335.625,106.661) -- (339.250,101.395) -- (342.875,95.979) -- (346.500,90.573) -- (350.125,85.298) -- (353.750,80.248) -- (357.375,75.486) -- (361.000,71.055) -- (364.625,66.977) -- (368.250,63.261) -- (371.875,59.904) -- (375.500,56.894) -- (379.125,54.213) -- (382.750,51.841) -- (386.375,49.753) -- (390.000,47.924) -- (393.625,46.331) -- (397.250,44.948) -- (400.875,43.752) -- (404.500,42.722) -- (408.125,41.838) -- (411.750,41.082) -- (415.375,40.437) -- (419.000,39.888) -- (422.625,39.422) -- (426.250,39.028) -- (429.875,38.695) -- (433.500,38.414) -- (437.125,38.178) -- (440.750,37.980) -- (444.375,37.814) -- (448.000,37.675);
+\node[Slate,anchor=center] at (394,113) {Area $=0.64$};
+\node[Slate,anchor=center] at (394,96) {with tail};
+\node[Slate,anchor=center] at (235,10) {Dimensionless comoving momentum $x$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Example 14. The left graph shows the probability of occupying each available state. The right graph adds up contributions to the energy. Both horizontal axes use the same momentum scale.}
+
+\subhead{Why is there a hill on the right?}
+
+At very small momentum the chance of occupying any particular state is fairly high. But there are few states in each small momentum range, and an individual particle there carries little energy. The total contribution is small.
+
+At very large momentum there are plenty of possible states, but almost all are empty. Somewhere in between, the contribution peaks. Our largest sampled contribution occurs near 3 on the horizontal axis.
+
+Add the area under the right curve, including the unseen tail, and you obtain the radiation number \(r\). The choice in this graph gives \(r=0.64\).
+
+\note{This field really has interference to lose. When the warmer and cooler combinations are populated differently, a phase-sensitive analyzer can see a contrast. Gravity in our model uses their combined energy. The total stays the same when we blur the relative phase at a fixed stage of expansion.}
+
+\clearpage\sectionhead{7}{The speed of expansion}
+
+Put two marks on a ruler that stretches with the universe. Call their initial separation one unit in our calculation. When the separation is twice as big, the {\bfseries\color{Ink}scale factor} \(a\) is 2. A small solid laboratory ruler can still keep its usual length.
+
+The expansion rate measures how quickly a large distance grows compared with its current size. Einstein's equation relates this rate to the energy present. In our units the square of the rate, before a small quantum correction, is
+
+\[
+h_0^2=\frac{0.36}{a^6}+\frac{0.64}{a^4}.
+\]
+
+The first term comes from the special clock. The second comes from the quantum radiation. Both become smaller as space expands.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (117,154) {\textbf{Expansion rate}};
+\node[Ink,anchor=center] at (353,154) {\textbf{Relative increase in ppm}};
+\draw[Rule] (36.000,37.000) -- (210.000,37.000);
+\node[Slate,anchor=east] at (33,37.0) {0};
+\draw[Rule] (36.000,84.525) -- (210.000,84.525);
+\node[Slate,anchor=east] at (33,84.52475247524752) {0.5};
+\draw[Rule] (36.000,132.050) -- (210.000,132.050);
+\node[Slate,anchor=east] at (33,132.04950495049505) {1};
+\node[Slate,anchor=center] at (36.0,25) {1};
+\node[Slate,anchor=center] at (79.5,25) {2};
+\node[Slate,anchor=center] at (123.0,25) {3};
+\node[Slate,anchor=center] at (166.5,25) {4};
+\node[Slate,anchor=center] at (210.0,25) {5};
+\draw[Slate] (36.000,133.000) -- (36.000,37.000) -- (210.000,37.000);
+\draw[Sea,very thick] (36.000,132.051) -- (41.438,109.208) -- (46.875,93.753) -- (52.312,82.813) -- (57.750,74.784) -- (63.188,68.715) -- (68.625,64.013) -- (74.062,60.295) -- (79.500,57.303) -- (84.938,54.857) -- (90.375,52.833) -- (95.812,51.137) -- (101.250,49.702) -- (106.688,48.477) -- (112.125,47.422) -- (117.562,46.507) -- (123.000,45.709) -- (128.438,45.008) -- (133.875,44.388) -- (139.312,43.838) -- (144.750,43.348) -- (150.188,42.909) -- (155.625,42.514) -- (161.062,42.158) -- (166.500,41.835) -- (171.938,41.542) -- (177.375,41.275) -- (182.812,41.031) -- (188.250,40.807) -- (193.688,40.601) -- (199.125,40.412) -- (204.562,40.237) -- (210.000,40.076);
+\fill[Sea] (36.000,132.051) circle (2.2pt);
+\fill[Sea] (57.750,74.784) circle (2.2pt);
+\fill[Sea] (79.500,57.303) circle (2.2pt);
+\fill[Sea] (101.250,49.702) circle (2.2pt);
+\fill[Sea] (123.000,45.709) circle (2.2pt);
+\fill[Sea] (144.750,43.348) circle (2.2pt);
+\fill[Sea] (166.500,41.835) circle (2.2pt);
+\fill[Sea] (188.250,40.807) circle (2.2pt);
+\fill[Sea] (210.000,40.076) circle (2.2pt);
+\draw[Rule] (270.000,37.000) -- (444.000,37.000);
+\node[Slate,anchor=east] at (267,37.0) {0};
+\draw[Rule] (270.000,85.000) -- (444.000,85.000);
+\node[Slate,anchor=east] at (267,85.0) {6};
+\draw[Rule] (270.000,133.000) -- (444.000,133.000);
+\node[Slate,anchor=east] at (267,133.0) {12};
+\node[Slate,anchor=center] at (270.0,25) {1};
+\node[Slate,anchor=center] at (313.5,25) {2};
+\node[Slate,anchor=center] at (357.0,25) {3};
+\node[Slate,anchor=center] at (400.5,25) {4};
+\node[Slate,anchor=center] at (444.0,25) {5};
+\draw[Slate] (270.000,133.000) -- (270.000,37.000) -- (444.000,37.000);
+\draw[Rust,very thick] (270.000,129.882) -- (275.438,90.603) -- (280.875,70.113) -- (286.312,58.577) -- (291.750,51.677) -- (297.188,47.341) -- (302.625,44.502) -- (308.062,42.579) -- (313.500,41.238) -- (318.938,40.278) -- (324.375,39.577) -- (329.812,39.055) -- (335.250,38.659) -- (340.688,38.354) -- (346.125,38.117) -- (351.562,37.929) -- (357.000,37.780) -- (362.438,37.659) -- (367.875,37.561) -- (373.312,37.481) -- (378.750,37.414) -- (384.188,37.359) -- (389.625,37.313) -- (395.062,37.274) -- (400.500,37.240) -- (405.938,37.212) -- (411.375,37.188) -- (416.812,37.167) -- (422.250,37.149) -- (427.688,37.133) -- (433.125,37.120) -- (438.562,37.108) -- (444.000,37.097);
+\fill[Rust] (270.000,129.882) circle (2.2pt);
+\fill[Rust] (291.750,51.677) circle (2.2pt);
+\fill[Rust] (313.500,41.238) circle (2.2pt);
+\fill[Rust] (335.250,38.659) circle (2.2pt);
+\fill[Rust] (357.000,37.780) circle (2.2pt);
+\fill[Rust] (378.750,37.414) circle (2.2pt);
+\fill[Rust] (400.500,37.240) circle (2.2pt);
+\fill[Rust] (422.250,37.149) circle (2.2pt);
+\fill[Rust] (444.000,37.097) circle (2.2pt);
+\node[Sea,anchor=center] at (130,114) {$h=LH$};
+\node[Rust,anchor=center] at (382,111) {$10^6(h/h_0-1)$};
+\node[Slate,anchor=center] at (235,10) {Scale factor $a$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Example 15. On the left is the corrected rate. The right graph magnifies the increase over the simple formula above. The unit ppm means parts per million.}
+
+\subhead{Work it out at twice the size}
+
+At \(a=1\) the two numbers sum to 1. At \(a=2\) the clock contributes \(0.36/64=0.005625\) and radiation contributes \(0.64/16=0.04\). Taking the square root of their sum gives about 0.2136.
+
+Even a quantum field with no ordinary particles can respond to curved space. One such effect is called the {\bfseries\color{Ink}trace anomaly}. It slightly raises the expansion rate in this calculation. At the start it adds about 11.61 parts per million. By \(a=2\) it adds about 0.53 parts per million.
+
+This effect is distinct from phase loss. Turning off our new phase rule would leave this small correction in place.
+
+\clearpage\sectionhead{8}{The clock that nearly stops}
+
+Imagine a number written at every place and time. Physicists call this a {\bfseries\color{Ink}scalar field}. For our expanding universe this number is the same everywhere at a given cosmic time. We use its steady increase to order events. Its change since the start is \(u\).
+
+Our special clock has its own energy and obeys its own equation. In our chosen units its rate compared with ordinary time is \(0.6/a^3\). When space doubles in size, the clock runs eight times slower. When space grows fourfold, the clock runs 64 times slower.
+
+\subhead{Why extra radiation helps}
+
+More radiation gives a higher expansion rate at the same size. The universe takes less ordinary time to reach the next size. During that shorter time the scalar clock advances less. A smaller clock change means less phase wandering.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (168,154) {\textbf{Visibility as space expands}};
+\draw[Rule] (35.000,37.000) -- (303.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,61.250) -- (303.000,61.250);
+\node[Slate,anchor=east] at (32,61.25) {0.25};
+\draw[Rule] (35.000,85.500) -- (303.000,85.500);
+\node[Slate,anchor=east] at (32,85.5) {0.5};
+\draw[Rule] (35.000,109.750) -- (303.000,109.750);
+\node[Slate,anchor=east] at (32,109.75) {0.75};
+\draw[Rule] (35.000,134.000) -- (303.000,134.000);
+\node[Slate,anchor=east] at (32,134) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (102.0,25) {0.25};
+\node[Slate,anchor=center] at (169.0,25) {0.5};
+\node[Slate,anchor=center] at (236.0,25) {0.75};
+\node[Slate,anchor=center] at (303.0,25) {1};
+\draw[Slate] (35.000,134.000) -- (35.000,37.000) -- (303.000,37.000);
+\draw[Rust,very thick,dashed] (35.000,134.000) -- (43.375,129.032) -- (51.750,124.217) -- (60.125,119.555) -- (68.500,115.045) -- (76.875,110.686) -- (85.250,106.479) -- (93.625,102.423) -- (102.000,98.516) -- (110.375,94.760) -- (118.750,91.151) -- (127.125,87.691) -- (135.500,84.378) -- (143.875,81.210) -- (152.250,78.187) -- (160.625,75.307) -- (169.000,72.569) -- (177.375,69.971) -- (185.750,67.511) -- (194.125,65.188) -- (202.500,62.997) -- (210.875,60.938) -- (219.250,59.007) -- (227.625,57.201) -- (236.000,55.516) -- (244.375,53.949) -- (252.750,52.495) -- (261.125,51.150) -- (269.500,49.910) -- (277.875,48.770) -- (286.250,47.723) -- (294.625,46.766) -- (303.000,45.892);
+\fill[Rust] (303.000,45.892) circle (2.7pt);
+\draw[Sea,very thick,solid] (35.000,134.000) -- (43.375,130.410) -- (51.750,126.915) -- (60.125,123.514) -- (68.500,120.207) -- (76.875,116.992) -- (85.250,113.870) -- (93.625,110.838) -- (102.000,107.897) -- (110.375,105.045) -- (118.750,102.281) -- (127.125,99.605) -- (135.500,97.015) -- (143.875,94.510) -- (152.250,92.089) -- (160.625,89.751) -- (169.000,87.495) -- (177.375,85.318) -- (185.750,83.221) -- (194.125,81.201) -- (202.500,79.256) -- (210.875,77.387) -- (219.250,75.590) -- (227.625,73.864) -- (236.000,72.207) -- (244.375,70.619) -- (252.750,69.097) -- (261.125,67.639) -- (269.500,66.243) -- (277.875,64.908) -- (286.250,63.633) -- (294.625,62.414) -- (303.000,61.250);
+\fill[Sea] (303.000,61.250) circle (2.7pt);
+\draw[Ink,very thick,densely dotted] (35.000,134.000) -- (43.375,131.891) -- (51.750,129.819) -- (60.125,127.786) -- (68.500,125.790) -- (76.875,123.831) -- (85.250,121.909) -- (93.625,120.024) -- (102.000,118.175) -- (110.375,116.361) -- (118.750,114.583) -- (127.125,112.839) -- (135.500,111.131) -- (143.875,109.456) -- (152.250,107.815) -- (160.625,106.208) -- (169.000,104.633) -- (177.375,103.092) -- (185.750,101.582) -- (194.125,100.104) -- (202.500,98.658) -- (210.875,97.242) -- (219.250,95.857) -- (227.625,94.502) -- (236.000,93.176) -- (244.375,91.880) -- (252.750,90.612) -- (261.125,89.373) -- (269.500,88.161) -- (277.875,86.977) -- (286.250,85.820) -- (294.625,84.689) -- (303.000,83.584);
+\fill[Ink] (303.000,83.584) circle (2.7pt);
+\node[Slate,anchor=center] at (169,10) {Expansion coordinate $1-1/a$};
+\node[Slate,anchor=center] at (383,140) {\textbf{Radiation}};
+\node[Slate,anchor=center] at (383,124) {Late visibility};
+\node[Ink,anchor=center] at (385,96) {$ 2.56\quad\to\quad 0.4803$};
+\node[Sea,anchor=center] at (385,66) {$ 0.64\quad\to\quad 0.2500$};
+\node[Rust,anchor=center] at (385,36) {$ 0.16\quad\to\quad 0.0917$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. Example 16. The left end is the initial size. The middle is twice the initial size. The right end represents the limit of endless expansion. Dots there give the contrast remaining in that limit.}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Radiation number & \leavevmode\bfseries\color{Sea} Visibility at double size & \leavevmode\bfseries\color{Sea} Limiting visibility\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 0.16 & 36.67 percent & 9.17 percent\\[3pt]
+\leavevmode\bfseries\color{Sea} 0.64 & 52.06 percent & 25.00 percent\\[3pt]
+\leavevmode\bfseries\color{Sea} 2.56 & 69.73 percent & 48.03 percent\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+\note{We compare the fraction of the original contrast left in each experiment. In a very large universe the particles are also spread far apart. A strong pattern can still take a long time to detect.}
+
+\clearpage\sectionhead{9}{How can endless time add up to less than one?}
+
+Start with a strip of paper. Color half of it. Color half the remaining white part, then half of what remains again. Keep going. After four steps the colored fraction is
+
+\[
+\frac12+\frac14+\frac18+\frac1{16}=\frac{15}{16}.
+\]
+
+There is no final step, but the colored fraction approaches one. An endless series of changes can have a finite sum.
+
+\subhead{Back to the clocks}
+
+The changes on the scalar clock become small enough to have a finite total. We checked this by adding the changes from the gravity equation. The paper exercise explains how a limit is possible. The actual clock does not have to slow by exactly half at each step.
+
+With radiation number 0.64, our calculation gives the following readings.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Scale factor & \leavevmode\bfseries\color{Sea} Clock change & \leavevmode\bfseries\color{Sea} Remaining visibility\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 1 & 0 & 1\\[3pt]
+\leavevmode\bfseries\color{Sea} 2 & 0.326421 & 0.520564\\[3pt]
+\leavevmode\bfseries\color{Sea} 4 & 0.506727 & 0.362963\\[3pt]
+\leavevmode\bfseries\color{Sea} Increasing forever & 0.693146 & 0.250001\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+\subhead{A calculator check}
+
+Leave out the tiny correction from the quantum vacuum for a moment. Now the last clock change is exactly \(\ln 2\). The natural logarithm \(\ln 2\) is the number you must put in the exponent to get \(e^{\ln 2}=2\). The visibility formula then gives
+
+\[
+e^{-2\ln 2}=\frac{1}{2^2}=\frac14 .
+\]
+
+Keeping the small correction raises the result to approximately 0.250000659. That difference is far too small to see on the previous graph.
+
+\note{A clock must continue to put events in order while we use it. This clock advances at every finite time in the calculation. In other universes a scalar field could turn around and cease to work as our clock.}
+
+\clearpage\sectionhead{10}{Could this idea be wrong?}
+
+A useful scientific model should tell us what would count against it. Imagine a laboratory with a way to prepare the two flavors and a phase standard that does not wander along with them.
+
+\subhead{Three tests to try}
+
+{\bfseries\color{Ink}Test the particle count.} Study one particle and then two. If we find one-particle visibility 0.5, our rule predicts visibility 1 for the opposite pair and 0.0625 for the matching pair. If both pairs instead give 0.25, independent disturbances explain the result better.
+
+{\bfseries\color{Ink}Test the energy balance.} Hold the motion fixed. Check whether the energy in the two free flavors depends on their phase. If it does, the conservation argument in this model fails. Example 13 shows how a small extra interaction can cause trouble.
+
+{\bfseries\color{Ink}Test the clock.} Compare the normalized contrast left after the same amount of expansion in universes with more and less radiation. Our calculation predicts more remaining contrast with more radiation when the clock starts at the same rate. This comparison is a mathematical experiment. We cannot turn a dial to change the radiation content of the real universe.
+
+\subhead{Three reasons to stay cautious}
+
+Noise from an ordinary shared environment could give the same pair result. The reference used to measure a phase might itself be affected by the proposed law. Also, changing the field while recording a measurement could affect the gravity we are trying to predict.
+
+There is another difficulty. Gravity in this model responds to average energy. Suppose a heavy object has two possible widely separated locations. The field predicted by averaging those possibilities can differ from what a detector in a single run sees. We have not solved that measurement problem.
+
+\note{A successful calculation for a free quantum field in an expanding universe is a step toward a common model. It leaves the quantum behavior of spacetime and the gravity of the measuring apparatus unresolved.}
+
+\clearpage\sectionhead{11}{A short laboratory notebook}
+
+You can check the next three answers with a calculator. For a larger investigation use the six programs in each experiment folder \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md}. They use different programming languages to compute the same quantities.
+
+\subhead{A. Find the visibility}
+
+The best setting gives 820 clicks per thousand attempts. The worst gives 180. Estimate the visibility. Predict the matching-pair visibility if the single-particle value is exact.
+
+{\bfseries\color{Ink}Answer.} The difference is \(0.82-0.18=0.64\). Square it twice. You should get about 0.168. Independent noise would give about 0.410. In a real test the two click counts have statistical uncertainty.
+
+\subhead{B. Locate a missing contribution}
+
+Take the orange system of page 05. How much energy is unaccounted for when \(V=0.2\)?
+
+{\bfseries\color{Ink}Answer.} It starts at 2.25. The new energy is \(2+0.2/4=2.05\). The difference is 0.20 in our test units. We would need to identify a process carrying away that energy.
+
+\subhead{C. Read an unfamiliar horizontal axis}
+
+The graph on page 08 uses \(1-1/a\) along the bottom so that endless expansion fits on the page. Which scale factor gives a horizontal position of 0.75? What contrast remains on the middle curve there?
+
+{\bfseries\color{Ink}Answer.} Set \(1/a=0.25\) and obtain \(a=4\). The table on page 09 gives about 36.3 percent.
+
+\subhead{What the computers checked}
+
+Python, Rust, C, Wolfram Language, Maple and MATLAB together produced 1,284 lines of results. We checked 6,420 numbers against calculations using 60 decimal digits. The biggest difference was smaller than one hundred-trillionth in our chosen units.
+
+For the pair experiment we also checked the rules that keep two identical fermions from occupying the same state. For the universe calculation we checked the equation for pressure as well as the equation for expansion. A computer can tell us whether the numbers fit the equations. Observations would have to tell us whether the equations fit nature.
+
+\clearpage\sectionhead{12}{Where the ideas came from}
+
+{\bfseries\color{Ink}31 December 2026.} Prepared with OpenAI Codex as a companion to the graduate study. The new proposal ties a shared loss of phase to a physical clock that also contributes to gravity. The examples are calculations for an imagined universe. No observations were fitted, and this proposal has not had independent scientific review.
+
+\subhead{Explore the project}
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/1f3465bb76d7b1b24c1b25b1d3037a7d7d9c18fe}{The earlier dust universe.} A first attempt to let matter determine the geometry. The quantum particle in that calculation contributed no energy to gravity.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md}{All six experiments.} Each folder contains an explanation, the graph, six programs and six result tables. To check page 04, look in example 12 at the line with index 8. The two pair values and the independent comparison are printed together.
+
+\source{P3}{https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-technical.pdf}{Can coherence gravitate?} The graduate companion gives the derivations and full scientific sources. Sections 03--08 explain quantum theory. Sections 09--13 solve the universe example. Sections 14--15 give the limits of the argument.
+
+\subhead{Follow the science}
+
+\source{Q1}{https://link.springer.com/article/10.1007/BF01608499}{G. Lindblad.} How quantum probabilities can evolve when information is lost. Lidar, Chuang and Whaley \citecode{Q2}{https://arxiv.org/abs/quant-ph/9807004} study combinations that are protected from shared disturbances.
+
+\source{Q3}{https://arxiv.org/abs/0902.2361}{J. Oppenheim and B. Reznik.} Why it is difficult to combine loss of information with conservation and locality.
+
+\source{D1}{https://arxiv.org/abs/1505.04298}{M. Benini and C. Dappiaggi.} Quantum fields in curved spacetime. Zahn \citecode{D2}{https://arxiv.org/abs/1210.4031} explains how to define conserved quantities for Dirac fields.
+
+\source{G1}{https://arxiv.org/abs/hep-th/9901119}{P. van Nieuwenhuizen and colleagues.} The quantum correction used for the trace of the energy and pressure equations.
+
+\source{G3}{https://arxiv.org/abs/gr-qc/0211090}{B. L. Hu and E. Verdaguer.} Why fluctuations in matter can affect gravity even when its average is known.
+
+\note{{\bfseries\color{Ink}The central question remains open.} We can make a consistent budget for this particular loss of phase. A theory of all matter and quantum spacetime would have to pass many more tests.}
+
+\end{document}

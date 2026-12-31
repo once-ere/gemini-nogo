@@ -1,5 +1,15 @@
 # Dirac fields on a twisted universe
 
+## Can coherence gravitate?
+
+[Graduate PDF, 18 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-technical.pdf) · [High school PDF, 12 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/clock) · [Download the complete study](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/quantum-clock.zip)
+
+**A 3+1 semiclassical proposal.** A physical scalar clock sets the rate at which a pair of Dirac fields loses relative phase information. The one-particle and quantum-field descriptions agree in their common sector. The new channel preserves local stress in the symmetric free model. The quantum field's energy affects the expansion, which affects the clock and hence the remaining contrast.
+
+The general construction is conditional on an ordinary semiclassical solution. We solve a homogeneous expanding family with quantum radiation and its trace anomaly. The central example retains about 25 percent of the original visibility at late times. One two-particle state is protected from shared phase noise. A deliberately incompatible mixing term exposes an energy deficit. The metric remains classical, and no claim of a complete theory of quantum gravity follows.
+
+[Examples 11–16](https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md) · [Verification of 36 programs](https://github.com/once-ere/gemini-nogo/blob/main/examples/clock-comparison.txt) · [Sources and build procedure](https://github.com/once-ere/gemini-nogo/blob/main/docs/clock/PROVENANCE.md)
+
 ## Can dust determine spacetime?
 
 [Graduate PDF, 17 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf) · [High school PDF, 11 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/mach) · [Download both books, programs and results](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/mach-dust.zip)

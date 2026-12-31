@@ -1,0 +1,13 @@
+Scalar clock | six examples | 60 decimal digits in the reference
+Tolerance: absolute error <= 1e-10 for each of 1070 values per implementation.
+Rows: E11=41, E12=33, E13=25, E14=49, E15=33, E16=33. Keys and dimensions checked.
+Maximum absolute errors by example
+language     E11         E12         E13         E14         E15         E16
+python       8.628e-17   1.318e-16   6.441e-16   7.009e-17   2.789e-15   6.980e-15
+rust         1.004e-16   1.218e-16   4.493e-16   3.403e-17   2.050e-15   7.010e-15
+c            1.163e-16   9.714e-17   6.441e-16   8.476e-17   3.050e-15   3.713e-16
+wolfram      8.628e-17   9.714e-17   2.605e-16   2.684e-17   6.963e-16   9.358e-17
+maple        4.978e-17   4.994e-17   4.875e-16   4.700e-17   2.789e-15   4.986e-17
+matlab       1.163e-16   1.318e-16   6.441e-16   7.009e-17   2.789e-15   1.455e-16
+PASS: 1284 rows, 6420 values. CAR, spectral integral, Einstein pressure, trace and clock bounds passed.
+PASS: Gaussian moments, positive channel matrices, trace preservation and one-particle restriction.

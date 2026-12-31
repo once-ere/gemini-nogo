@@ -1,0 +1,580 @@
+{
+  "pages": {
+    "clock-guide": 12,
+    "clock-technical": 18
+  },
+  "citations": {
+    "D1": "https://arxiv.org/abs/1505.04298",
+    "D2": "https://arxiv.org/abs/1210.4031",
+    "D3": "https://arxiv.org/abs/0904.0612",
+    "D4": "https://arxiv.org/abs/2108.11955",
+    "G1": "https://arxiv.org/abs/hep-th/9901119",
+    "G2": "https://arxiv.org/abs/2007.14665",
+    "G3": "https://arxiv.org/abs/gr-qc/0211090",
+    "P1": "https://github.com/once-ere/gemini-nogo/tree/1f3465bb76d7b1b24c1b25b1d3037a7d7d9c18fe",
+    "P2": "https://github.com/once-ere/gemini-nogo/blob/main/examples/CLOCK.md",
+    "P3": "https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-technical.pdf",
+    "Q1": "https://link.springer.com/article/10.1007/BF01608499",
+    "Q2": "https://arxiv.org/abs/quant-ph/9807004",
+    "Q3": "https://arxiv.org/abs/0902.2361"
+  },
+  "text": "CRLF normalized to LF. PDFs and PNGs use exact file bytes.",
+  "files": {
+    "LICENSE": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "docs/clock/PROVENANCE.md": {
+      "bytes": 9898,
+      "sha256": "69df92b0fbc2587c375d8c5343e97e9188e8c8fcc9fbeb794b6678f46af23b07"
+    },
+    "docs/clock/clock-guide.md": {
+      "bytes": 21165,
+      "sha256": "01b5e58372b9f293345ba2c06e9cf944abcff198d0fac2951e0820d1ac18af9c"
+    },
+    "docs/clock/clock-guide.tex": {
+      "bytes": 48525,
+      "sha256": "2733cf932a94ec4541e3e78f2af8511d28379b5f725cdd4784a809dcac9cc69f"
+    },
+    "docs/clock/clock-technical.md": {
+      "bytes": 36540,
+      "sha256": "667ba24c2fd1c3a13d847fecbb8f4a5403615aa8f9bc0aaa39ad9deea3b053dd"
+    },
+    "docs/clock/clock-technical.tex": {
+      "bytes": 64839,
+      "sha256": "53ecc3902d297dd147ebbc0c4ee4b7ed72ec6cbf5f60b0de66e911ad4380b445"
+    },
+    "docs/clock/figures/energy.png": {
+      "bytes": 34754,
+      "sha256": "3d504d120aa4b7591a39ddfa022c43705eff00c6d685a9a8a4280b7b4a595c42"
+    },
+    "docs/clock/figures/expansion.png": {
+      "bytes": 36563,
+      "sha256": "f863e2976597204aaf07951e4eb7cafc9ab71bdcb20ec02b111147d35b033f98"
+    },
+    "docs/clock/figures/pairs.png": {
+      "bytes": 49372,
+      "sha256": "8fce0c16f4d79b269fd5b77e1b1383831973f1f829ac8dde4caa9c637909f40f"
+    },
+    "docs/clock/figures/particle.png": {
+      "bytes": 45489,
+      "sha256": "bf34ea6aa8a2631c24041fa5db0bc8d5adfd1b19e18db27cc9de57e1be9e0ff1"
+    },
+    "docs/clock/figures/radiation.png": {
+      "bytes": 51320,
+      "sha256": "8b7a8299f36d6e1e19660fde8b8f2650e16b4be5e3b3164279082e7093dc9dc8"
+    },
+    "docs/clock/figures/visibility.png": {
+      "bytes": 57072,
+      "sha256": "00403ee81248e8958542070eb24b0b877209ba9bfac8584650d52d8e4893836d"
+    },
+    "examples/.gitattributes": {
+      "bytes": 54,
+      "sha256": "3590f816816c920b58a49f6117f269de0f42b4228a5eebbf34839c145a35991a"
+    },
+    "examples/11-particle/README.md": {
+      "bytes": 3105,
+      "sha256": "b648fe3752bd35a96bdf9b021f2c931a958387ae32f5e97aabb9f5c6ecba5aca"
+    },
+    "examples/11-particle/code/c/CMakeLists.txt": {
+      "bytes": 510,
+      "sha256": "bf105de0d4b0b2328358a31152760f43eddb199a8ec0a0624ec888d68cf42645"
+    },
+    "examples/11-particle/code/c/main.c": {
+      "bytes": 511,
+      "sha256": "801f505faad57cada33c3c0d93dae699bd68f5fa03158cdda455fddef5445256"
+    },
+    "examples/11-particle/code/maple/main.mpl": {
+      "bytes": 527,
+      "sha256": "49c87e39aafcf5c024403ed8e687148ebbddefc4e9d2f6224c234b0eae9d3c01"
+    },
+    "examples/11-particle/code/matlab/clock_particle.m": {
+      "bytes": 545,
+      "sha256": "ee48a1d5c151e25e57aa9bbe14656903d99444ea840c204fedf955e1a350a931"
+    },
+    "examples/11-particle/code/python/main.py": {
+      "bytes": 346,
+      "sha256": "618a09b8b03a3c2ddeaf1c5d26fe23f46d5c8a3df47c709e729f760eace83ec3"
+    },
+    "examples/11-particle/code/python/plot.py": {
+      "bytes": 2508,
+      "sha256": "0d42fbdfcdecf9738a574ba399944bbd6d0069f39eb3566a4fc5af4e6204df9e"
+    },
+    "examples/11-particle/code/rust/Cargo.lock": {
+      "bytes": 158,
+      "sha256": "c71011e5cac0ee2e0ca88732a7cd2c806a790399a0a67028f6f54e7029beb539"
+    },
+    "examples/11-particle/code/rust/Cargo.toml": {
+      "bytes": 114,
+      "sha256": "6a312b47d521a13886cef0dfbd62442d752108eef1248a35b15dc39ccff0c8e1"
+    },
+    "examples/11-particle/code/rust/src/main.rs": {
+      "bytes": 632,
+      "sha256": "059892879fca3d40335c4b6868d12900dc97b191181ac08d4c74a102169d7f09"
+    },
+    "examples/11-particle/code/wolfram/main.wls": {
+      "bytes": 621,
+      "sha256": "285c4a84b257e2feb3ccb23c1b391344a2e77b0e315ccc5853e904fefc05727b"
+    },
+    "examples/11-particle/figures/draw.tex": {
+      "bytes": 473,
+      "sha256": "29e5725a0fa8b41c8a3bd496c9eec8bef3a7acf37c5a2e15616c94a276f7b291"
+    },
+    "examples/11-particle/figures/particle.tikz": {
+      "bytes": 3655,
+      "sha256": "45d67d814831551bd73993e01f37872467de4ba45bfe2adf13a80f57eeda6ae3"
+    },
+    "examples/11-particle/results/c.csv": {
+      "bytes": 3401,
+      "sha256": "a5dc180636a95032b5a9b97143f3af41db7c30b919f9b143e80c21bb996359eb"
+    },
+    "examples/11-particle/results/maple.csv": {
+      "bytes": 3397,
+      "sha256": "9ace7553b4d9915488886224030be48841e324ba2b43a9546a3d0c1031b3b2e0"
+    },
+    "examples/11-particle/results/matlab.csv": {
+      "bytes": 3399,
+      "sha256": "8365e4dbcbcb714b6cc190a0c717e9847d53096416fa4689a433007306bc7adf"
+    },
+    "examples/11-particle/results/python.csv": {
+      "bytes": 3402,
+      "sha256": "72baf661909d673c370bd03e8715105eb03c0d7a5af2519af5d567367e72e11e"
+    },
+    "examples/11-particle/results/rust.csv": {
+      "bytes": 4720,
+      "sha256": "ae05a3ea56bcc30d9b8473e72aa185fdfa46a14ce371542e7a1cc66f559ad17c"
+    },
+    "examples/11-particle/results/wolfram.csv": {
+      "bytes": 3451,
+      "sha256": "c2e9e2dc7f61b4f59d54145f8231a9ee30cb313177a21b938e27bc7996c068af"
+    },
+    "examples/12-pairs/README.md": {
+      "bytes": 3339,
+      "sha256": "0242d949f2984a53480ad8d7a07b0ee762f64bdf4f2d5bc24e103519b9e1070c"
+    },
+    "examples/12-pairs/code/c/CMakeLists.txt": {
+      "bytes": 489,
+      "sha256": "b8909f00c38e38977a6864280814ba4a476cc3391a128af16140b7abcdb6de7f"
+    },
+    "examples/12-pairs/code/c/main.c": {
+      "bytes": 730,
+      "sha256": "c54130311e031224e2033e9901768dc17ad811428e5000a68d9851a862359790"
+    },
+    "examples/12-pairs/code/maple/main.mpl": {
+      "bytes": 491,
+      "sha256": "a4d8c63fdc68248a058c9c713981e923ced2cb1ef32d32647bbe541cb1b6faa1"
+    },
+    "examples/12-pairs/code/matlab/clock_pairs.m": {
+      "bytes": 579,
+      "sha256": "cbe69d29b54d125c5299d1719af9806ba8ee865ea3a27718f4eb6e7d90926c92"
+    },
+    "examples/12-pairs/code/python/main.py": {
+      "bytes": 599,
+      "sha256": "17b13111dde907a0fb06103d4d532b05d7a2cefabb21994f8ec4e334faaae1ab"
+    },
+    "examples/12-pairs/code/python/plot.py": {
+      "bytes": 2510,
+      "sha256": "20e950b2d432efb278432c147fb44f1f1e5d77ec86cfe8b368e85e5bbc88be08"
+    },
+    "examples/12-pairs/code/rust/Cargo.lock": {
+      "bytes": 155,
+      "sha256": "7cc328cd67842032e5a654ed0a6e32b396cb737c20a15fd667dc98d9869828b4"
+    },
+    "examples/12-pairs/code/rust/Cargo.toml": {
+      "bytes": 111,
+      "sha256": "4aa20889ab11218accb4b93ce7ba0b00dad73e275b4921a19d4c59c761f949bf"
+    },
+    "examples/12-pairs/code/rust/src/main.rs": {
+      "bytes": 709,
+      "sha256": "f23e93a85154fb30061ba38cfe4772400b32771f6d67fed5c2cb41ead25fe8a7"
+    },
+    "examples/12-pairs/code/wolfram/main.wls": {
+      "bytes": 614,
+      "sha256": "a0c4f777533e0c30a5e4ac579ea24b28506c5229c3352540c5841115c4aab370"
+    },
+    "examples/12-pairs/figures/draw.tex": {
+      "bytes": 470,
+      "sha256": "dba8ba2d579bb80f6b7ff61bbbd728829d0b7121b8971a16e62a85a704ac55ca"
+    },
+    "examples/12-pairs/figures/pairs.tikz": {
+      "bytes": 3266,
+      "sha256": "94ceae5dff4f94e95c3066eb0434a6de541700e45baacdaf7a54e19683142c10"
+    },
+    "examples/12-pairs/results/c.csv": {
+      "bytes": 2410,
+      "sha256": "6c30c84d58b9ca0f4091c0ead1f5632cff9f2c644675fb9ba98593aa3edece97"
+    },
+    "examples/12-pairs/results/maple.csv": {
+      "bytes": 2411,
+      "sha256": "21a7fc3231277065d2c3f401534c5afbf84d652aa9f79d43fbfafc504132ffa8"
+    },
+    "examples/12-pairs/results/matlab.csv": {
+      "bytes": 2412,
+      "sha256": "f9859fbc5d237ddd0b5a9a9060ac4460a561a4a47ce941b01d47ddc126aef34f"
+    },
+    "examples/12-pairs/results/python.csv": {
+      "bytes": 2410,
+      "sha256": "92f21ed0e6a2edebaf868038968b488c7c091a074dc3a00f9acfb5746a1d4051"
+    },
+    "examples/12-pairs/results/rust.csv": {
+      "bytes": 3781,
+      "sha256": "49cd943e188027da09a6e7fa19f92b1df3d5f321ff862836ca62484a43af7972"
+    },
+    "examples/12-pairs/results/wolfram.csv": {
+      "bytes": 2493,
+      "sha256": "809af5cbbd3223329497dab4523a863f8a6eb0031ff9c5cd049943f6addb1174"
+    },
+    "examples/13-energy/README.md": {
+      "bytes": 3242,
+      "sha256": "afc99f133566207383017e1df6c81fa1f8a612af0e6fcaaaafc495c136774208"
+    },
+    "examples/13-energy/code/c/CMakeLists.txt": {
+      "bytes": 496,
+      "sha256": "5fdeabba5ebb7506e2e1d257b99b187eb25991efb191e6d16cf90022fe71fdf7"
+    },
+    "examples/13-energy/code/c/main.c": {
+      "bytes": 588,
+      "sha256": "00a15fb18556beafc7cb321504838043d43b2f9d76cedfc998f22105b42b4907"
+    },
+    "examples/13-energy/code/maple/main.mpl": {
+      "bytes": 521,
+      "sha256": "fbcf154ca0818cdad4220cbc9397d9b5dddd72bb887f5037c2b1027d76a02385"
+    },
+    "examples/13-energy/code/matlab/clock_energy.m": {
+      "bytes": 739,
+      "sha256": "383f7b739e38aa24d75f50b8f6a4d00ce612a24c6702cd2cc85cfd1e5c02e7ad"
+    },
+    "examples/13-energy/code/python/main.py": {
+      "bytes": 484,
+      "sha256": "6dc65cc277d923ada8959a98938a27329b5749b1cd1a1bb0048c681d82fa88e0"
+    },
+    "examples/13-energy/code/python/plot.py": {
+      "bytes": 2479,
+      "sha256": "5921c503ebe5315613e8bf6bff534b8c55adf3b8ae2bdb61ade67836b19b1a1b"
+    },
+    "examples/13-energy/code/rust/Cargo.lock": {
+      "bytes": 156,
+      "sha256": "dfe0ff8dee7726132b31e17b8e73f648c84e53bd7ca7269e3028729f2e963622"
+    },
+    "examples/13-energy/code/rust/Cargo.toml": {
+      "bytes": 112,
+      "sha256": "d37cc969b9f635e3008dbfacb4c4f715386cae61cda4e47eebc240559fc4274b"
+    },
+    "examples/13-energy/code/rust/src/main.rs": {
+      "bytes": 653,
+      "sha256": "cfb840d4247793fe91454e99fb8b1a368d3b1f5ae0434f75eff35dced755843d"
+    },
+    "examples/13-energy/code/wolfram/main.wls": {
+      "bytes": 682,
+      "sha256": "a1049e3853f17a53216efa771bd9f9ac112c48a1b740e99fefa35847ad143e8b"
+    },
+    "examples/13-energy/figures/draw.tex": {
+      "bytes": 471,
+      "sha256": "d0c1cbc9e20367426e29768372e18fd10308eb46f2b0e9e02e3ab7a920792d82"
+    },
+    "examples/13-energy/figures/energy.tikz": {
+      "bytes": 1816,
+      "sha256": "89dbdde7477379e6790cfe21d792ad581440b90a1c0242cdb86fce4893b29252"
+    },
+    "examples/13-energy/results/c.csv": {
+      "bytes": 1727,
+      "sha256": "febc727f2f44935975d6ce4d26abafa30ef92e35077ae277b80a5ff85f5dccc9"
+    },
+    "examples/13-energy/results/maple.csv": {
+      "bytes": 1730,
+      "sha256": "8f4c0811de75ed9a382067259f7e596e22a65f9768acbcfcc6bc7ed0afa3ad4a"
+    },
+    "examples/13-energy/results/matlab.csv": {
+      "bytes": 1727,
+      "sha256": "2d1f7587dcf74d5a3fbb52d12d7c73b49b890b55034c633602fbc966c5111001"
+    },
+    "examples/13-energy/results/python.csv": {
+      "bytes": 1729,
+      "sha256": "d0c6a371befdcdb28e329ef236601af5d7f189868aad5b6f466207ca68d35375"
+    },
+    "examples/13-energy/results/rust.csv": {
+      "bytes": 2854,
+      "sha256": "9ab2e025a70c4d20dded486fd03c7e2b6a526b6c1f6e8135b00cc39ba230be7a"
+    },
+    "examples/13-energy/results/wolfram.csv": {
+      "bytes": 1796,
+      "sha256": "c4c48775052c2c12df378c3a56edf9667f1c95e9788b5c51e69805c5a03cafd8"
+    },
+    "examples/14-radiation/README.md": {
+      "bytes": 3330,
+      "sha256": "bd9e5ad2f784b46d1d3c6c75d4e752f7cabecc39f9103c641f08ce7fb4aa179c"
+    },
+    "examples/14-radiation/code/c/CMakeLists.txt": {
+      "bytes": 517,
+      "sha256": "30d942722406163bb30f748ed66e4fa86c08f7af2e7de8941d1755ed892b80b0"
+    },
+    "examples/14-radiation/code/c/main.c": {
+      "bytes": 572,
+      "sha256": "44456ca8923008a637cebf9074853dcfa4d6249c74de04c5494d0e2e02a938ef"
+    },
+    "examples/14-radiation/code/maple/main.mpl": {
+      "bytes": 564,
+      "sha256": "dfc6f24ece9ee215e0f71700cb9acdc85505e933340fe5ba3838cc26eb40c7cc"
+    },
+    "examples/14-radiation/code/matlab/clock_radiation.m": {
+      "bytes": 560,
+      "sha256": "127c8d38baa63822fc6d204d5486f42b6d55a859fe4fbaf170140eeecb1232c4"
+    },
+    "examples/14-radiation/code/python/main.py": {
+      "bytes": 431,
+      "sha256": "697be73a0b28d2a1cde399aa62859cc25c98e696f9a27b7ea5d4390a9bb77f6f"
+    },
+    "examples/14-radiation/code/python/plot.py": {
+      "bytes": 2746,
+      "sha256": "8969a4b15ad8ea96198216b5f3c79de6f684bee8a81e792b23a224641d6f77ac"
+    },
+    "examples/14-radiation/code/rust/Cargo.lock": {
+      "bytes": 159,
+      "sha256": "3395d291ed8db1ef7560a517289ef8893f5ddb3f89f3fb4925d880f99303e2e3"
+    },
+    "examples/14-radiation/code/rust/Cargo.toml": {
+      "bytes": 115,
+      "sha256": "0f960227aea428f26dd62fa035a4054d3baae97029c804fc8d97ffd8c8a58bfb"
+    },
+    "examples/14-radiation/code/rust/src/main.rs": {
+      "bytes": 664,
+      "sha256": "665da123ecd6c97247cdbf6f95d178f49ab6aa5439128993f316ac7c140589cc"
+    },
+    "examples/14-radiation/code/wolfram/main.wls": {
+      "bytes": 577,
+      "sha256": "3d4b4cc65bc670aa5b3a33cde475a4a42ee2588c3b65119a6555f697d7d75514"
+    },
+    "examples/14-radiation/figures/draw.tex": {
+      "bytes": 474,
+      "sha256": "12246ede750bbbf71fd2e45f4bb2180cd4e9190acb36965d48322b4ccaecaef6"
+    },
+    "examples/14-radiation/figures/radiation.tikz": {
+      "bytes": 5758,
+      "sha256": "029a9836fc49ab5a74c31995cd43384d7e675362c313d186076c761abda5abc8"
+    },
+    "examples/14-radiation/results/c.csv": {
+      "bytes": 4497,
+      "sha256": "1e7c2427a8055e3adca9e369c903a01a587c7be0447b4b5811571b27a390bcb6"
+    },
+    "examples/14-radiation/results/maple.csv": {
+      "bytes": 4502,
+      "sha256": "fe6db35f048b27524c59fe6cdc73f8581d6c39584080026cdb498d197cf89109"
+    },
+    "examples/14-radiation/results/matlab.csv": {
+      "bytes": 4501,
+      "sha256": "0be3e84bd29fc69e09c2bcc13b5fe3af858007082f69f3f59e15272e743f5c0c"
+    },
+    "examples/14-radiation/results/python.csv": {
+      "bytes": 4500,
+      "sha256": "8d80bf13d7c75de3d8d20b0e479522911b09e42d464318090ad6f50e42a47fd0"
+    },
+    "examples/14-radiation/results/rust.csv": {
+      "bytes": 5633,
+      "sha256": "5bf578b977e6397a964f5bc33f05496cba46721bab13487bccefae2d93124125"
+    },
+    "examples/14-radiation/results/wolfram.csv": {
+      "bytes": 4595,
+      "sha256": "9d5daacf96db053dfb6c312ea14bf04f4d8f32733bbb8d95da2dbb44c69e19c3"
+    },
+    "examples/15-expansion/README.md": {
+      "bytes": 3289,
+      "sha256": "e614af8f5a52c9d189a6954961d6ef0870b6c2596cf331a4f8f4a042d690e3dd"
+    },
+    "examples/15-expansion/code/c/CMakeLists.txt": {
+      "bytes": 517,
+      "sha256": "1a55096a07c53ef7adcb471b868f30f1032863c7abc8d6d86337aacb61c9c2ec"
+    },
+    "examples/15-expansion/code/c/main.c": {
+      "bytes": 735,
+      "sha256": "0328bca4f23938fbc2fe712347494a67592aa848851d21611d643e29989798ae"
+    },
+    "examples/15-expansion/code/maple/main.mpl": {
+      "bytes": 653,
+      "sha256": "3839c9b44863c850e1943e3582538fd2b67ac574d20c19a67de640f7b1924918"
+    },
+    "examples/15-expansion/code/matlab/clock_expansion.m": {
+      "bytes": 660,
+      "sha256": "663e14ff2fcba3e3da37fa972f9adb4af6c9f489f53123528adb7fa7ef1f236c"
+    },
+    "examples/15-expansion/code/python/main.py": {
+      "bytes": 521,
+      "sha256": "a13863bcd3b6f80d1422d65411e71e9a916a1b4c44c6da6c85bb8c5ca31266d7"
+    },
+    "examples/15-expansion/code/python/plot.py": {
+      "bytes": 2563,
+      "sha256": "0288de51025201074e0c02194d3f89b20b6b9f43db3846151a1c95d128adf881"
+    },
+    "examples/15-expansion/code/rust/Cargo.lock": {
+      "bytes": 159,
+      "sha256": "4534edbc634b8c4c487f137b0e6de1bb79860b147bd0103fb791b77994644c74"
+    },
+    "examples/15-expansion/code/rust/Cargo.toml": {
+      "bytes": 115,
+      "sha256": "6637035469d0996b354f57b165ee8c1ce88fde5a999c004cf9137de1e7638050"
+    },
+    "examples/15-expansion/code/rust/src/main.rs": {
+      "bytes": 854,
+      "sha256": "ed6b40847da7d82e36fa61c6a77f5182b28059c3eb467a41b17e16213d92ec3d"
+    },
+    "examples/15-expansion/code/wolfram/main.wls": {
+      "bytes": 657,
+      "sha256": "ff4fab951419604a4738f885d09123c453c401d31beaa977e1f12759e0fc5ed6"
+    },
+    "examples/15-expansion/figures/draw.tex": {
+      "bytes": 474,
+      "sha256": "5f70ee7a634cadd4b0a45fe9ce7293366ce6f0bc437d6fafa8ef026ff63b5961"
+    },
+    "examples/15-expansion/figures/expansion.tikz": {
+      "bytes": 3781,
+      "sha256": "a2a9a2d4c7af0e446bcc8634612c15081c1182c5d2303f8301d41792648d2dc7"
+    },
+    "examples/15-expansion/results/c.csv": {
+      "bytes": 2935,
+      "sha256": "5555a3160f6a754b47e7e84f66b4b07d7cea78e9067a28d06160f15dd90abd9a"
+    },
+    "examples/15-expansion/results/maple.csv": {
+      "bytes": 2937,
+      "sha256": "18de714cb913c7ef97cb72e8748cf98f864b451c1e93e5d7c0e90bf266c44f8e"
+    },
+    "examples/15-expansion/results/matlab.csv": {
+      "bytes": 2938,
+      "sha256": "007bca171825742473a603f2eab6d5ba109cb72247104a5aeae0348cb7da8cbd"
+    },
+    "examples/15-expansion/results/python.csv": {
+      "bytes": 2939,
+      "sha256": "c75bd0a5a46968aaa211602d4097f088bb96f3aaa5251bd50dfa2265022e50ff"
+    },
+    "examples/15-expansion/results/rust.csv": {
+      "bytes": 3808,
+      "sha256": "f5ab1a7e41b1695fa6eb386330be405da591c1c6079767d8f5035d53f96de740"
+    },
+    "examples/15-expansion/results/wolfram.csv": {
+      "bytes": 2998,
+      "sha256": "b285b1a184a7bacf6490e10b9db800f50c928c1db600f815118a4782cc0d6b18"
+    },
+    "examples/16-visibility/README.md": {
+      "bytes": 3294,
+      "sha256": "52d07c880ea11323284ed92189439f2320afb99c0216c2815b8e776a57dd31bc"
+    },
+    "examples/16-visibility/code/c/CMakeLists.txt": {
+      "bytes": 524,
+      "sha256": "76c8c3c62551b9a77b0dc06d2bba3c37af6c3bb6c83554802b927ff6b438a332"
+    },
+    "examples/16-visibility/code/c/main.c": {
+      "bytes": 1157,
+      "sha256": "ead5acebaf5734e5d4685d48c2df9d26da90bd9ff8cb588ec50876394bea3435"
+    },
+    "examples/16-visibility/code/maple/main.mpl": {
+      "bytes": 748,
+      "sha256": "a11dfe9fea987927f8fd51c1473aa90d5bac4b2607310c80e31169faa5e998cc"
+    },
+    "examples/16-visibility/code/matlab/clock_visibility.m": {
+      "bytes": 769,
+      "sha256": "e36e9e5eefd3f58b62de6a1ae96ca760db4eef341d378536a59ff8f3caa6f07a"
+    },
+    "examples/16-visibility/code/python/main.py": {
+      "bytes": 698,
+      "sha256": "0cc536a845b0c8a9984d8194c7f7c59374ae41ba77d4cd480ad7749b20cc5b58"
+    },
+    "examples/16-visibility/code/python/plot.py": {
+      "bytes": 2626,
+      "sha256": "b1faa97c7ce96d7af45e9655cf568a6a6bf891e913cb43931a09c5e34e822389"
+    },
+    "examples/16-visibility/code/rust/Cargo.lock": {
+      "bytes": 160,
+      "sha256": "ae97b25f45a67de1f4c2f3dc9f461fcbe77589f9e17770563268d9faf2b0947f"
+    },
+    "examples/16-visibility/code/rust/Cargo.toml": {
+      "bytes": 116,
+      "sha256": "29766cdec1e70323c4430ea5b63077518d98ef62a3b05cd7ca4cb0f0eea34219"
+    },
+    "examples/16-visibility/code/rust/src/main.rs": {
+      "bytes": 1142,
+      "sha256": "b77324a69d2eac1e7280e3e6daff589278f7885bab6cc36c02df3e365ee4ed93"
+    },
+    "examples/16-visibility/code/wolfram/main.wls": {
+      "bytes": 747,
+      "sha256": "a8e7fd7c0eebd7df60c1d4cf813d6aea63499e080a8885cd57e934d09aa44558"
+    },
+    "examples/16-visibility/figures/draw.tex": {
+      "bytes": 475,
+      "sha256": "7c7f1d0e07e7c8faa0c0941f8fd58b3ec11f5f3c37d2686f5b60513d875e8e35"
+    },
+    "examples/16-visibility/figures/visibility.tikz": {
+      "bytes": 3602,
+      "sha256": "c2e01afbb20e2461fe5dc73f8da996a579a8ab4487cb5f0202e3fdac64911be4"
+    },
+    "examples/16-visibility/results/c.csv": {
+      "bytes": 2848,
+      "sha256": "ec78dbf3402fbe744e4c8ccc3c2af27c2e1424db2d24a2e550e921619ec1bdd5"
+    },
+    "examples/16-visibility/results/maple.csv": {
+      "bytes": 2852,
+      "sha256": "a9454aa1903531c40212ef5e587e63cd2d0a4672ebacfbf13a61e6ba6e10d514"
+    },
+    "examples/16-visibility/results/matlab.csv": {
+      "bytes": 2854,
+      "sha256": "3b9758cb7c67aa22c5593f9bbff3ce2f5b30d7fa82c3d0a1c7ae308155351261"
+    },
+    "examples/16-visibility/results/python.csv": {
+      "bytes": 2845,
+      "sha256": "0bc415ee603f1a4d75a4738e744a9eeb1c8c80f77ee9180d7bc4743d1554ea72"
+    },
+    "examples/16-visibility/results/rust.csv": {
+      "bytes": 3812,
+      "sha256": "8c426a0dc2c0192ff84370816cc13ba8e06b3982cc57566c0c8d246d0e37bfd9"
+    },
+    "examples/16-visibility/results/wolfram.csv": {
+      "bytes": 2890,
+      "sha256": "e9ea1ae23c0ebc78d9c0282c7990d41936f08840e4b74da9fbdcf9bc4006e038"
+    },
+    "examples/CLOCK.md": {
+      "bytes": 2463,
+      "sha256": "35b55fb4ebde4fa598960d4e6e913613ac06f6695470177465cd99c8a0184c1a"
+    },
+    "examples/clock-comparison.txt": {
+      "bytes": 1041,
+      "sha256": "3c1ca394a209c54fc372d600f5eae20462f316dd5febefc3ea7e011d16bc0265"
+    },
+    "output/pdf/clock-guide.pdf": {
+      "bytes": 298622,
+      "sha256": "79f23ef18093a1660d0e73ea80c0139c3a937cef2799a63a937b0f38032db2e0"
+    },
+    "output/pdf/clock-technical.pdf": {
+      "bytes": 430580,
+      "sha256": "529499e69663e7f12c42616f46252852e1554a591a1f45e95bdabf2eac5a49cf"
+    },
+    "tools/clock/.gitattributes": {
+      "bytes": 17,
+      "sha256": "1d5d71dcc6ccd28ab46a335349ecc74742ca4b81f4fcad212f8d134f70f1f13e"
+    },
+    "tools/clock/build-c.sh": {
+      "bytes": 796,
+      "sha256": "97b6e6ddbbcae126a37ddf9e36ea9197cf63c85e257f7145d11f16eaf3a2ca92"
+    },
+    "tools/clock/check.py": {
+      "bytes": 8108,
+      "sha256": "07d1fe4f6f41140ea81a55a109aee1bd55b3773471f3e09206241200349dfd7c"
+    },
+    "tools/clock/package.py": {
+      "bytes": 4825,
+      "sha256": "8bc50d6face4a31d65fb2798ff185c202634e6f0fbfa83de120279cd2547ca1c"
+    },
+    "tools/clock/publish.py": {
+      "bytes": 1574,
+      "sha256": "6e47583e36c250712d42c9b0b601e3926285e80d14c28e4d741cfc529752d24f"
+    },
+    "tools/clock/requirements.txt": {
+      "bytes": 14,
+      "sha256": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645"
+    },
+    "tools/clock/run.py": {
+      "bytes": 3482,
+      "sha256": "e1d8e97c9f581b57b07256d5b56f58767df33e8624050cdb7fbbfe8bb2a0db18"
+    },
+    "tools/edition.py": {
+      "bytes": 9459,
+      "sha256": "83d24a9b49822bf99147874c132ae84ca8152e5fbd4f191271e915f188bca95f"
+    }
+  }
+}
