@@ -1,0 +1,655 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{00635F}
+\definecolor{Rust}{HTML}{A0361D}
+\definecolor{Pale}{HTML}{E7F4F1}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={A light echo in projective space},pdfauthor={Prepared with OpenAI Codex},pdfsubject={Physics and applied mathematics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}PROJECTIVE SPACE\quad /\quad 3 + 1\hfil\color{Slate}GRADUATE EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}Physics and applied mathematics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 15}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{A light echo in projective space}{start}\opening{A light echo in projective space}
+
+{\bfseries\color{Ink}A 3+1-dimensional construction with matter-determined expansion and a quantized spinor.} Can matter fix the inertial geometry of a universe that supports a Dirac field while familiar particle-physics impossibility proofs lose their premises?
+
+\note{{\bfseries\color{Ink}Answer.} Yes for a stated cosmological version of Mach's principle and the standard flat-space arguments specified below. The stronger universal demand fails. One of the five results is a question about a regulator, and an elementary impossibility proof still works on this very spacetime.}
+
+\subhead{The proposed model}
+
+Use three spatial dimensions of positive curvature. Identify antipodal points on each round three-sphere. Give the resulting projective space a scale determined by conserved dust and radiation data. Keep time open. Couple a test Dirac field to the fourth root of the radiation density. Then the rescaled spinor has an exactly time-independent Hamiltonian even as its physical mass changes.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (105,154) {\textbf{One spatial circuit}};
+\fill[Pale] (108,87) circle (46);
+\draw[Sea,thick] (108,87) circle (46);
+\draw[Sea,dashed] (62,87) arc (180:0:46 and 13);
+\draw[Sea,very thick,->] (62,87) arc (180:312:46 and 13);
+\draw[Sea,very thick] (108,74) arc (270:360:46 and 13);
+\fill[Rust] (62.000,87.000) circle (2.7pt);
+\fill[Rust] (154.000,87.000) circle (2.7pt);
+\node[Rust,anchor=east] at (53,87) {$q$};
+\node[Rust,anchor=west] at (163,87) {$-q$};
+\node[Slate,anchor=center] at (107,21) {One place, two lifts};
+\draw[Rule] (214.000,16.000) -- (214.000,154.000);
+\node[Ink,anchor=center] at (343,154) {\textbf{Two different events}};
+\draw[Slate,->] (262.000,26.000) -- (262.000,135.000);
+\node[Slate,anchor=east] at (256,131) {$\eta$};
+\draw[Rule,dashed] (268.000,38.000) -- (405.000,38.000);
+\draw[Rule,dashed] (293.000,118.000) -- (431.000,118.000);
+\draw[Sea,thick] (293.000,26.000) -- (293.000,133.000);
+\draw[Sea,thick] (405.000,26.000) -- (405.000,133.000);
+\draw[Rust,very thick,->] (293.000,38.000) -- (405.000,118.000);
+\fill[Rust] (293.000,38.000) circle (2.7pt);
+\fill[Rust] (405.000,118.000) circle (2.7pt);
+\node[Rust,anchor=center] at (302,26) {send};
+\node[Rust,anchor=center] at (404,131) {receive};
+\node[Rust,anchor=center] at (331,97) {light};
+\node[Slate,anchor=center] at (343,10) {Same observer at both edges};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Left, a lower-dimensional picture of the spatial double cover. Right, one circuit unrolled horizontally. The two edges denote the same comoving place. Time increases upwards. The light ray returns later.}
+
+{\bfseries\color{Ink}Two predictions.} A family of returning rays determines both homogeneous matter parameters from a delay and a redshift derivative. For zero spinor mass every spatial mode has the same evolution matrix over one circuit in conformal time. A radiation-induced mass spoils this exact recurrence.
+
+{\bfseries\color{Ink}Reading map.} Sections 02--05 construct and test the geometry. Sections 06--09 quantize the spinor and derive its spectrum. Sections 10--12 examine the five theorems. Sections 13--15 give numerical tests, sources and scope. Units have \(\hbar=c=1\), signature \((+---)\) and \(G>0\). The topology and the two-fluid solution are established ingredients. The proposal here is their combination with this mass law and paired echo tests. No priority claim is made.
+
+\clearpage\sectionhead{2}{A precise spacetime and a physical clock}
+
+Take the unit quaternions \(S^3=SU(2)\) with their round metric of sectional curvature \(+1\). The central subgroup \(\{1,-1\}\) acts freely by isometries. The quotient and physical spacetime are
+
+\[
+\Sigma=S^3/\{\pm 1\}=\mathbb{RP}^3\simeq SO(3),\qquad
+M=(0,\eta_f)\times\Sigma,\qquad
+g=a^2(\eta)(d\eta^2-h).
+\]
+
+Here \(h\) is the induced unit round metric. The quotient is smooth, orientable and compact. The double cover gives \(V_0=\mathrm{Vol}_h(\Sigma)=\pi^2\). Its shortest noncontractible closed geodesic has length \(\pi\). Indeed a lift must join \(q\) to \(-q\), and a great semicircle attains the distance. The derivative of the antipodal map matches its end tangent to its initial tangent. Each round geodesic closes this way.
+
+\subhead{Time is a real coordinate}
+
+For \(a>0\), the metric has one positive and three negative directions. Proper time on a comoving worldline obeys \(dt=a\,d\eta\), with \(u=\partial_t=a^{-1}\partial_\eta\) future unit. Constant-\(\eta\) slices have spatial volume \(V_0 a^3\). The gradient of \(\eta\) is timelike. The coordinate exists globally even though its range is bounded.
+
+Parametrize a future causal curve by \(\eta\). Its \(h\)-speed is at most one. If its limiting time lay in the open interval, its spatial projection would be Cauchy and have a limit by completeness. Continuing vertically would extend the curve. Thus every inextendible causal curve meets each slice exactly once. This proves global hyperbolicity directly \citecode{G1}{https://arxiv.org/abs/gr-qc/0401112}. There is no identification in time. The singular endpoints found below are excluded.
+
+\subhead{Spin and transport}
+
+A left-invariant frame on \(SU(2)\) descends and gives a global frame on \(\Sigma\). Adding \(u\) and scaling the spatial frame by \(a^{-1}\) gives a time-oriented tetrad. The tangent bundle is trivial, so spin structures exist. Relative to this frame they differ by \(\mathrm{Hom}(\pi_1\Sigma,\mathbb Z_2)=\mathbb Z_2\). We must specify a sign \(\epsilon=\pm1\). The classical fluids cannot distinguish these two choices.
+
+The physical connection is Levi-Civita. The bracket of an invariant frame need not vanish. Its nonzero bracket is compatible with zero torsion. No extra independent connection, torsion source, twisted time or nonlocal product enters the construction.
+
+\clearpage\sectionhead{3}{Let matter set the scale}
+
+{\bfseries\color{Ink}Theory sector.} Require round homogeneous and isotropic slices, a common comoving velocity, no cosmological constant and no sources other than separately conserved noninteracting pressureless dust and radiation. This is a restriction of general relativity. It excludes free gravitational waves before any matter measurements are made. The Dirac probe in section 06 is omitted from the source.
+
+For a perfect fluid \(T_{\alpha\beta}=(\rho+p)u_\alpha u_\beta-pg_{\alpha\beta}\), conservation gives \(\dot\rho+3H(\rho+p)=0\), where \(H=\dot a/a\) and a dot denotes a proper-time derivative. With \(p_d=0\) and \(p_r=\rho_r/3\) the two constants are
+
+\[
+M_d=V_0 a^3\rho_d,\qquad Q=V_0 a^4\rho_r,\qquad
+A=\frac{4\pi G M_d}{3V_0},\qquad B^2=\frac{8\pi G Q}{3V_0}.
+\]
+
+Take \(A,B>0\). Dust rest mass is \(M_d\). The radiation's total energy is \(Q/a\), so \(Q\) is a conserved radiation parameter. Both \(A\) and \(B\) have dimensions of length. The curvature normalization fixes the meaning of \(a\). Time \(\eta\) is dimensionless. These integrated data contain information beyond local density measurements at an unspecified time.
+
+\subhead{Einstein equations and the unique maximal history}
+
+With primes for conformal derivatives, the Friedmann and acceleration equations give
+
+\[
+H^2+\frac1{a^2}=\frac{8\pi G}{3}(\rho_d+\rho_r),\quad
+(a')^2+a^2=2Aa+B^2,\quad
+a''+a=A .
+\]
+
+The last relation follows also at a turning point from \(a''=a(\dot a^2+a\ddot a)\) and \(\ddot a/a=-4\pi G(\rho_d+2\rho_r)/3\). Dividing a differentiated constraint by \(a'\) would lose precisely that point. Compare the two-fluid framework in \citecode{C1}{https://arxiv.org/abs/2107.12488}.
+
+Every oscillator solution has center \(A\) and amplitude \(C=\sqrt{A^2+B^2}\) by the constraint. Translate the past zero to \(\eta=0\). The expanding slope there is \(B\). The unique positive arch and its comoving age are
+
+\[
+a=A(1-\cos\eta)+B\sin\eta,\qquad
+t=A(\eta-\sin\eta)+B(1-\cos\eta).
+\]
+
+The zero is a limiting value of this explicit formula. No regular initial slice at zero size is assumed.
+
+\clearpage\sectionhead{4}{What is Machian here?}
+
+{\bfseries\color{Ink}Conditional result.} Fix the laws and topology of sections 02--03. For each positive pair \((M_d,Q)\) there is one maximal connected positive scale-factor history up to time origin and spatial isometry. It determines the metric and inertial connection up to diffeomorphism. The proof is the oscillator constraint in section 03. The term ``Mach's principle'' covers several inequivalent criteria \citecode{M1}{https://arxiv.org/abs/0803.4106} \citecode{M2}{https://arxiv.org/abs/0806.2085}.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Question & \leavevmode\bfseries\color{Sea} Result and reason\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Can the sector be empty? & No. With both sources absent, \((a')^2+a^2=0\) permits no real positive scale factor.\\[3pt]
+\leavevmode\bfseries\color{Sea} Can the same sources select another expansion history? & Within the specified sector only by changing the time origin. Marking one instant by density alone leaves two branches.\\[3pt]
+\leavevmode\bfseries\color{Sea} Does matter determine topology or spin? & No. Projective topology, the spin sign and the restriction to round sections are additional inputs.\\[3pt]
+\leavevmode\bfseries\color{Sea} Does matter select all axes? & No. Isotropy leaves an arbitrary initial rotation. Inertial transport after that choice is determined.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+\subhead{A measurable meaning of inertia}
+
+The total fluid has \(\rho+p>0\). Its future unit timelike eigenvector specifies \(u\) uniquely. The flow is geodesic, hypersurface orthogonal and shear-free. In proper time, for any time-independent spatial frame \(\bar E_i\) orthonormal for \(h\), the Christoffel term is \(\nabla_u\bar E_i=H\bar E_i\). Consequently \(E_i=a^{-1}\bar E_i\) is parallel along the fluid worldlines. A freely carried gyroscope keeps its components relative to these axes. The relative acceleration of nearby comoving points separated by \(\ell=a\,\delta\chi\) is
+
+\[
+\frac{\ddot\ell}{\ell}=-\frac{A}{a^3}-\frac{B^2}{a^4}.
+\]
+
+This is tidal focusing determined by matter. Homogeneity permits no independent rotating current here. It cannot test exact dragging by arbitrarily moving sources.
+
+\note{{\bfseries\color{Ink}Boundary of the claim.} The postulate selecting the sector does substantial work. In unrestricted gravity free curvature data can remain. Even in this sector the radiation coupling and quantum state need a choice. The construction proves a restricted form of inertial determination, with no claim that all physics follows from matter alone.}
+
+\clearpage\sectionhead{5}{E1 and E2. A return before recollapse ends}
+
+Write \(\phi=\arctan(A/B)\), so \(0<\phi<\pi/2\) and \(a=A+C\sin(\eta-\phi)\). Then \(\eta_f=\pi+2\phi\), the peak is at \(\eta_*=\eta_f/2\) and \(a_*=A+C\). There \(\ddot a=-C/a_*^2<0\). This is a maximum. At the two ends the radiation density diverges, proper time is finite and the comoving geodesics are incomplete. The spatial slices have no boundary.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (162,154) {\textbf{Size through one lifetime}};
+\draw[Rule] (32.000,37.000) -- (294.000,37.000);
+\node[Slate,anchor=east] at (29,37) {0};
+\draw[Rule] (32.000,86.500) -- (294.000,86.500);
+\node[Slate,anchor=east] at (29,86.5) {4};
+\draw[Rule] (32.000,136.000) -- (294.000,136.000);
+\node[Slate,anchor=east] at (29,136) {8};
+\node[Slate,anchor=center] at (32,25) {0};
+\node[Slate,anchor=center] at (163.0,25) {2.214};
+\node[Slate,anchor=center] at (294,25) {4.429};
+\draw[Slate] (32.000,136.000) -- (32.000,37.000) -- (294.000,37.000);
+\node[Slate,anchor=center] at (160,10) {Conformal time $\eta$};
+\draw[Sea,very thick] (32.000,37.000) -- (36.094,40.511) -- (40.188,44.184) -- (44.281,47.999) -- (48.375,51.940) -- (52.469,55.987) -- (56.562,60.120) -- (60.656,64.321) -- (64.750,68.568) -- (68.844,72.842) -- (72.938,77.123) -- (77.031,81.389) -- (81.125,85.620) -- (85.219,89.796) -- (89.312,93.897) -- (93.406,97.904) -- (97.500,101.796) -- (101.594,105.557) -- (105.688,109.166) -- (109.781,112.609) -- (113.875,115.866) -- (117.969,118.925) -- (122.062,121.768) -- (126.156,124.384) -- (130.250,126.759) -- (134.344,128.882) -- (138.438,130.743) -- (142.531,132.333) -- (146.625,133.645) -- (150.719,134.672) -- (154.812,135.408) -- (158.906,135.852) -- (163.000,136.000) -- (167.094,135.852) -- (171.188,135.408) -- (175.281,134.672) -- (179.375,133.645) -- (183.469,132.333) -- (187.562,130.743) -- (191.656,128.882) -- (195.750,126.759) -- (199.844,124.384) -- (203.938,121.768) -- (208.031,118.925) -- (212.125,115.866) -- (216.219,112.609) -- (220.312,109.166) -- (224.406,105.557) -- (228.500,101.796) -- (232.594,97.904) -- (236.688,93.897) -- (240.781,89.796) -- (244.875,85.620) -- (248.969,81.389) -- (253.062,77.123) -- (257.156,72.842) -- (261.250,68.568) -- (265.344,64.321) -- (269.438,60.120) -- (273.531,55.987) -- (277.625,51.940) -- (281.719,47.999) -- (285.812,44.184) -- (289.906,40.511) -- (294.000,37.000);
+\draw[Rust,dashed] (163.000,37.000) -- (163.000,136.000);
+\fill[Rust] (163.000,136.000) circle (2.7pt);
+\draw[Sea,thick,fill=white] (32.0,37.0) circle (3pt);
+\draw[Sea,thick,fill=white] (294.0,37.00000000000003) circle (3pt);
+\node[Rust,anchor=west] at (315,131) {\textbf{Maximum size}};
+\node[Ink,anchor=west] at (315,111) {$a=8,\ a'=0$};
+\node[Sea,anchor=west] at (315,81) {\textbf{Proper lifetime}};
+\node[Ink,anchor=west] at (315,61) {$21.286$ length units};
+\node[Slate,anchor=west] at (315,30) {Open ends are limits};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. E1 uses \(A=3\), \(B=4\), hence \(C=5\). Proper time is the area under the curve. A zero of the expansion at positive density is possible here because curvature enters the constraint.}
+
+\subhead{First returning null ray}
+
+Changing a metric conformally preserves unparametrized null geodesics. On the cylinder a null ray traverses a unit-speed great circle. Its first return to a comoving emitter occurs at \(\eta_r=\eta_e+\pi\), provided \(0<\eta_e<2\phi\). There is never time for a second circuit. For pure radiation \(A=0\) the available interval is exactly \(\pi\) and even the first circuit fails for any interior emission.
+
+Put \(d=\eta_e-\phi\). Since \(t(\eta)=A\eta+B-a'(\eta)\), light emitted at size \(a_e\) and received at \(a_r\) satisfies
+
+\[
+a_e=A+C\sin d,\qquad a_r=A-C\sin d,\qquad
+\Delta t=A\pi+2C\cos d,\qquad
+1+z=\frac{a_r}{a_e}.
+\]
+
+Successive pulses have \(d\eta_r=d\eta_e\), hence \(dt_r/dt_e=a_r/a_e\). This proves the redshift formula for identical reference clocks. A detector whose own frequency varies with the spinor mass would need calibration. Section 06 uses this relation to infer the matter content.
+
+\clearpage\sectionhead{6}{Recovering matter and setting the mass}
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (116,155) {\textbf{Sizes at send and return}};
+\draw[Rule] (32.000,39.000) -- (198.000,39.000);
+\node[Slate,anchor=east] at (29,39) {0};
+\draw[Rule] (32.000,84.500) -- (198.000,84.500);
+\node[Slate,anchor=east] at (29,84.5) {3};
+\draw[Rule] (32.000,130.000) -- (198.000,130.000);
+\node[Slate,anchor=east] at (29,130) {6};
+\node[Slate,anchor=center] at (32,27) {$-0.60$};
+\node[Slate,anchor=center] at (115.0,27) {0};
+\node[Slate,anchor=center] at (198,27) {$0.60$};
+\draw[Slate] (32.000,130.000) -- (32.000,39.000) -- (198.000,39.000);
+\node[Ink,anchor=center] at (359,155) {\textbf{Elapsed proper time}};
+\draw[Rule] (275.000,39.000) -- (441.000,39.000);
+\node[Slate,anchor=east] at (272,39) {17.5};
+\draw[Rule] (275.000,84.500) -- (441.000,84.500);
+\node[Slate,anchor=east] at (272,84.5) {18.5};
+\draw[Rule] (275.000,130.000) -- (441.000,130.000);
+\node[Slate,anchor=east] at (272,130) {19.5};
+\node[Slate,anchor=center] at (275,27) {$-0.60$};
+\node[Slate,anchor=center] at (358.0,27) {0};
+\node[Slate,anchor=center] at (441,27) {$0.60$};
+\draw[Slate] (275.000,130.000) -- (275.000,39.000) -- (441.000,39.000);
+\draw[Sea,very thick] (32.000,41.476) -- (37.533,44.022) -- (43.067,46.633) -- (48.600,49.305) -- (54.133,52.035) -- (59.667,54.816) -- (65.200,57.646) -- (70.733,60.519) -- (76.267,63.431) -- (81.800,66.378) -- (87.333,69.353) -- (92.867,72.353) -- (98.400,75.372) -- (103.933,78.407) -- (109.467,81.451) -- (115.000,84.500) -- (120.533,87.549) -- (126.067,90.593) -- (131.600,93.628) -- (137.133,96.647) -- (142.667,99.647) -- (148.200,102.622) -- (153.733,105.569) -- (159.267,108.481) -- (164.800,111.354) -- (170.333,114.184) -- (175.867,116.965) -- (181.400,119.695) -- (186.933,122.367) -- (192.467,124.978) -- (198.000,127.524);
+\fill[Ink] (115.000,84.500) circle (2.7pt);
+\draw[Rust,very thick,dashed] (32.000,127.524) -- (37.533,124.978) -- (43.067,122.367) -- (48.600,119.695) -- (54.133,116.965) -- (59.667,114.184) -- (65.200,111.354) -- (70.733,108.481) -- (76.267,105.569) -- (81.800,102.622) -- (87.333,99.647) -- (92.867,96.647) -- (98.400,93.628) -- (103.933,90.593) -- (109.467,87.549) -- (115.000,84.500) -- (120.533,81.451) -- (126.067,78.407) -- (131.600,75.372) -- (137.133,72.353) -- (142.667,69.353) -- (148.200,66.378) -- (153.733,63.431) -- (159.267,60.519) -- (164.800,57.646) -- (170.333,54.816) -- (175.867,52.035) -- (181.400,49.305) -- (186.933,46.633) -- (192.467,44.022) -- (198.000,41.476);
+\fill[Ink] (115.000,84.500) circle (2.7pt);
+\draw[Sea,very thick] (275.000,46.260) -- (280.533,56.336) -- (286.067,65.790) -- (291.600,74.607) -- (297.133,82.772) -- (302.667,90.271) -- (308.200,97.094) -- (313.733,103.228) -- (319.267,108.665) -- (324.800,113.394) -- (330.333,117.409) -- (335.867,120.702) -- (341.400,123.269) -- (346.933,125.106) -- (352.467,126.209) -- (358.000,126.577) -- (363.533,126.209) -- (369.067,125.106) -- (374.600,123.269) -- (380.133,120.702) -- (385.667,117.409) -- (391.200,113.394) -- (396.733,108.665) -- (402.267,103.228) -- (407.800,97.094) -- (413.333,90.271) -- (418.867,82.772) -- (424.400,74.607) -- (429.933,65.790) -- (435.467,56.336) -- (441.000,46.260);
+\fill[Ink] (358.000,126.577) circle (2.7pt);
+\node[Sea,anchor=center] at (70,10) {Send};
+\node[Rust,anchor=center] at (152,10) {Return};
+\node[Slate,anchor=center] at (357,10) {Emission offset $d$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. E2 samples 31 emission offsets \(d\) for the same universe as E1. Both horizontal axes use \(d\). The return changes from redshift to blueshift at the delay maximum. Outer ticks are rounded.}
+
+\subhead{A two-parameter inverse problem}
+
+Suppose an observer knows the topology and recognizes the first return, with nearby pulses labeled by their emission proper times. The zero of \(z\) occurs only at \(d=0\). Measure the delay \(L\) there and the negative slope \(K=-dz/dt_e\) there. Since \(dt_e/dd=a_e\),
+
+\[
+L=\pi A+2C,\quad K=2C/A^2,\qquad
+A=\frac{2L}{\pi+\sqrt{\pi^2+4KL}},\quad C=KA^2/2,\quad B=\sqrt{C^2-A^2}.
+\]
+
+The positive root is unique. Require \(C>A>0\). Data with \(KA\le2\) fail this strictly two-fluid model. E2 gives \(L=3\pi+10\), \(K=10/9\) and recovers \((3,4)\). The measurement uses a family of pulses, since a single pulse supplies no derivative. It measures parameters conditional on the laws and the path identification. No claim about detecting cosmic topology in our sky is implied.
+
+\subhead{A radiation-dependent test fermion}
+
+Introduce an external scalar mass with dimensionless coupling \(y\ge0\),
+
+\[
+m(\eta)=y\,\rho_r^{1/4}=\mu/a,\qquad \mu=y(Q/V_0)^{1/4}.
+\]
+
+This is a phenomenological choice motivated by the radiation energy scale. It makes \(am\) constant without a preferred coordinate in the mass prescription. It does not derive the electron mass or the value of \(y\). For \(\mu=2\) at the E1 peak the physical mass is \(1/4\) in inverse length units. A varying external mass allows energy exchange. A self-consistent source would require the fluid response and a renormalized stress tensor.
+
+\clearpage\sectionhead{7}{An exact free Dirac quantum theory}
+
+Write \(\bar g=d\eta^2-h\) and distinguish the Dirac operator of each metric by a subscript. Use gamma matrices satisfying \(\{\gamma^a,\gamma^b\}=2\,\mathrm{diag}(1,-1,-1,-1)^{ab}I\). With spin frames identified by conformal rescaling, the four-dimensional transformation law \citecode{G4}{https://arxiv.org/abs/2108.11955} gives
+
+\[
+(i\not{\nabla}_g-m)\psi
+=a^{-5/2}(i\not{\nabla}_{\bar g}-\mu)\chi,\qquad
+\chi=a^{3/2}\psi .
+\]
+
+The time derivative before rescaling contains \(3a'/(2a)\). The factor \(a^{3/2}\) removes it and preserves the positive Dirac norm since \(dV_{a^2h}=a^3dV_h\). On the two copies of the rank-two spatial spin bundle \(S_\epsilon\), in a constant choice of spin basis,
+
+\[
+i\partial_\eta\chi=H_\mu\chi,\quad
+H_\mu=\begin{pmatrix}\mu&D_\epsilon\\D_\epsilon&-\mu\end{pmatrix},
+\quad H_\mu^2=(D_\epsilon^2+\mu^2)I_2.
+\]
+
+The spatial operator is self-adjoint on \(H^1\) by ellipticity on a closed spin manifold. The evolution \(U(s)=\exp(-isH_\mu)\) is unitary on \(\mathcal K=L^2(\Sigma,S_\epsilon\oplus S_\epsilon;dV_h)\). Its physical-time generator for rescaled data is \(H_\mu/a\). The conformal energy \(E\) labels a mode. Its proper-time phase rate is \(E/a\).
+
+\subhead{Algebra, state and causality}
+
+Use the complex CAR algebra on \(\mathcal K\), with \(b(f)\) antilinear and \((f,g)\) linear in \(g\). Define the gauge-invariant quasifree state by
+
+\[
+\{b(f),b(g)^*\}=(f,g)I,\qquad \{b(f),b(g)\}=0,\qquad
+\langle b(f)b(g)^*\rangle=(f,\mathbf1_{(0,\infty)}(H_\mu)g).
+\]
+
+The complementary covariance and Wick rule determine the other moments. Section 08 excludes zero modes. The projection gives a pure state. It is obtained by restriction from the static cylinder vacuum and conformal transport. The static Hadamard property and its preservation under this transformation apply on the open interval \citecode{G4}{https://arxiv.org/abs/2108.11955}. No smooth extension through a singular end is used.
+
+Green hyperbolicity and causal propagation \citecode{G3}{https://arxiv.org/abs/1505.04298} give graded locality for the spacetime field and ordinary locality for even observables. Identifying spatial points creates additional null routes. It introduces no instantaneous interaction or closed timelike curve.
+
+\clearpage\sectionhead{8}{E3. Spectrum of the two spin structures}
+
+Work in the descended left frame. Let \(X_i\) be left-invariant fields generated by \(-i\sigma_i\) on \(SU(2)\), where \(\sigma_i\) are Pauli matrices. Then \([X_i,X_j]=2\epsilon_{ijk}X_k\) and \(\nabla_{X_i}X_j=\epsilon_{ijk}X_k\) for the bi-invariant unit metric. With \(c_i=i\sigma_i\), the oriented Clifford product \(c_1c_2c_3=I\) gives
+
+\[
+D_\epsilon=\sum_i c_i X_i+\tfrac14\sum_{ijk}\epsilon_{ijk}c_ic_jc_k
+=\sum_i i\sigma_i X_i+\tfrac32 I,\qquad f(-q)=\epsilon f(q).
+\]
+
+Here the three-index symbol is the alternating tensor. The scalar sign \(\epsilon\) labels the gluing in this frame. Reversing Clifford conventions can reverse the spectral signs. Compare the general lens-space multiplicity problem in \citecode{C2}{https://arxiv.org/abs/1412.2599}.
+
+\subhead{Count before taking the quotient}
+
+By the Peter--Weyl decomposition, matrix coefficients of spin \(j=l/2\) for integer \(l\ge0\) have a spectator multiplicity \(l+1\). Differentiating right multiplication acts on the other factor by \(-2iJ_i\). The differential term becomes \(4\mathbf S\cdot\mathbf J\) with \(\mathbf S=\boldsymbol\sigma/2\). On total spin \(f=j\pm1/2\) it contributes \(2[f(f+1)-j(j+1)-3/4]\).
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Branch & \leavevmode\bfseries\color{Sea} Eigenvalue and multiplicity on the cover\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Upper, all \(l\) & \(l+3/2\) with multiplicity \((l+1)(l+2)\)\\[3pt]
+\leavevmode\bfseries\color{Sea} Lower, \(l\ge1\) & \(-(l+1/2)\) with multiplicity \((l+1)l\)\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The central element acts by \((-1)^l\). Keep only \((-1)^l=\epsilon\). For fixed magnitude \(n+3/2\), the upper candidate has \(l=n\) and the lower has \(l=n+1\). Exactly one survives. The entire quotient spectrum is therefore
+
+\[
+\lambda_n=\epsilon(-1)^n(n+3/2),\qquad
+d_n=(n+1)(n+2),\qquad n=0,1,\ldots .
+\]
+
+For each spatial eigenvector the four-component evolution has two energies \(\pm E_n\), \(E_n=\sqrt{\mu^2+\lambda_n^2}\). Both signs have multiplicity \(d_n\). The spin choice changes the signed spatial operator. An energy measurement alone cannot tell the two choices apart.
+
+\clearpage\sectionhead{9}{E4. The spinor returns with a phase}
+
+Consider a conformal interval of length \(\pi\) entirely inside the history. Let \(\tau_i\) denote the Pauli matrices acting on the two copies of \(S_\epsilon\). In the mode of index \(n\),
+
+\[
+U_n(s)=\cos(E_ns)I-i\frac{\sin(E_ns)}{E_n}
+(\lambda_n\tau_1+\mu\tau_3).
+\]
+
+The exact formula follows from \(H_n^2=E_n^2I\). For \(\mu=0\), \(\cos(\pi E_n)=0\) and \(\sin(\pi E_n)=(-1)^{n+1}\). The signs in section 08 cancel the alternation. Completeness gives an identity on the entire rescaled Cauchy space,
+
+\[
+U(\pi)=i\epsilon\tau_1,\qquad
+\psi(\eta+\pi)=\left(\frac{a(\eta)}{a(\eta+\pi)}\right)^{3/2}
+i\epsilon\tau_1\psi(\eta) .
+\]
+
+The equality uses comoving frame identification. The volume change cancels the real prefactor in the norm. There is no requirement that the data equal themselves after a spatial circuit. The two times are different.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (158,155) {\textbf{Transfer weight after one circuit}};
+\draw[Rule] (36.000,37.000) -- (281.000,37.000);
+\node[Slate,anchor=east] at (33,37) {0};
+\draw[Rule] (36.000,87.000) -- (281.000,87.000);
+\node[Slate,anchor=east] at (33,87.0) {0.5};
+\draw[Rule] (36.000,137.000) -- (281.000,137.000);
+\node[Slate,anchor=east] at (33,137) {1};
+\node[Slate,anchor=center] at (36.0,25) {0};
+\node[Slate,anchor=center] at (71.0,25) {1};
+\node[Slate,anchor=center] at (106.0,25) {2};
+\node[Slate,anchor=center] at (141.0,25) {3};
+\node[Slate,anchor=center] at (176.0,25) {4};
+\node[Slate,anchor=center] at (211.0,25) {5};
+\node[Slate,anchor=center] at (246.0,25) {6};
+\node[Slate,anchor=center] at (281.0,25) {7};
+\draw[Slate] (36.000,137.000) -- (36.000,37.000) -- (281.000,37.000);
+\draw[Rust,line width=6pt] (36.000,37.000) -- (36.000,73.000);
+\fill[Sea] (36.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (71.000,37.000) -- (71.000,58.352);
+\fill[Sea] (71.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (106.000,37.000) -- (106.000,37.719);
+\fill[Sea] (106.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (141.000,37.000) -- (141.000,41.619);
+\fill[Sea] (141.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (176.000,37.000) -- (176.000,54.679);
+\fill[Sea] (176.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (211.000,37.000) -- (211.000,68.361);
+\fill[Sea] (211.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (246.000,37.000) -- (246.000,80.139);
+\fill[Sea] (246.000,137.000) circle (2.7pt);
+\draw[Rust,line width=6pt] (281.000,37.000) -- (281.000,89.687);
+\fill[Sea] (281.000,137.000) circle (2.7pt);
+\node[Slate,anchor=center] at (158,11) {Mode index};
+\node[Ink,anchor=center] at (374,124) {\textbf{Mass parameter}};
+\node[Sea,anchor=center] at (374,101) {$\mu=0$  (dots)};
+\node[Rust,anchor=center] at (374,80) {$\mu=2$  (bars)};
+\node[Slate,anchor=center] at (374,43) {First bar is 0.36};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Transfer from the first block to the second for two mass laws as a function of index \(n\). The massless points all lie at one.}
+
+\subhead{What the numbers measure}
+
+For initial column \((1,0)\), the squared second component is \(P_n=\lambda_n^2\sin^2(\pi E_n)/E_n^2\). With \(\mu=2\), \(E_0=5/2\) and \(P_0=9/25\). The next weight is approximately \(0.213516\). The uniform exchange is lost. This is a basis-specific test of the propagator. It is independent of \(\epsilon\) and does not measure pair production. In fact \(U\) commutes with the positive-energy projection of section 07. A claim to observe the overall spin sign would need a specified interference experiment.
+
+\clearpage\sectionhead{10}{What happens to scattering symmetries?}
+
+{\bfseries\color{Ink}Logical test.} A theorem proves \(H\Rightarrow C\). If this universe lacks a premise, that argument supplies no inference to \(C\) for the model. It also supplies no inference to \(\neg C\). One must identify the physical object an alleged exception would realize. There are five different questions.
+
+\subhead{1. Coleman--Mandula}
+
+In the ordinary massive setting of \citecode{T1}{https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf}, a connected symmetry of nontrivial scattering contains Poincaré transformations, respects one-particle states, acts appropriately on multiparticle states and commutes with the S-matrix. The proof also uses a finite number of species below each finite mass, regular generator kernels and analyticity with genuine scattering away from exceptional energies. It yields a local direct product with internal symmetries.
+
+Our comoving observer has finite proper lifetime. Neither end supplies a Minkowski scattering region. The compact spatial spectrum supplies no continuous three-momentum mass shell. The probe is free. In particular, there is no nontrivial particle scattering to satisfy the assumption concerning incident pairs. The auxiliary static cylinder defines a polarization. It cannot furnish the missing physical scattering experiment.
+
+{\bfseries\color{Ink}Direct check.} The constant phase transformation of the spinor commutes with every complex-linear spin lift of an orientation-preserving spatial isometry. A commuting internal symmetry thus survives despite the failure of the hypotheses. A new mixed symmetry would need actual generators.
+
+\subhead{2. Haag--Łopuszański--Sohnius}
+
+The graded classification \citecode{T2}{https://doi.org/10.1016/0550-3213(75)90279-5} concerns symmetries acting on relativistic scattering states with a graded addition rule. In the standard massive setting the allowed odd generators have spinorial character. Their anticommutators can produce translation generators and admissible central charges. Supersymmetry is among the allowed possibilities.
+
+There is no physical representation of four commuting Minkowski translations on asymptotic particle states here, and the fluid background supplies no superpartner multiplet. The off-diagonal matrix in section 09 exchanges blocks of a single spinor. It is an even evolution operator, with no boson-to-fermion action.
+
+\note{{\bfseries\color{Ink}A distinct restriction survives.} Verch \citecode{G7}{https://arxiv.org/abs/math-ph/0102035} proves a spin-statistics result for suitably locally covariant field families on spin spacetimes, with causal propagation and standard Minkowski behavior. Our one background alone does not implement all those axioms. The result illustrates why loss of a flat scattering proof cannot license arbitrary statistics.}
+
+\clearpage\sectionhead{11}{Energy, helicity and the lattice test}
+
+\subhead{3. Weinberg--Witten}
+
+The two statements in \citecode{T3}{https://doi.org/10.1016/0370-2693(80)90212-9} use Lorentz-covariant conserved operators with appropriate matrix elements on physical massless helicity states. The forward limit must reproduce the relevant charge or four-momentum. A current cannot endow helicity magnitude greater than \(1/2\) with such a nonzero charge. A stress tensor cannot supply such momentum above helicity magnitude one. No interacting S-matrix is needed for this argument.
+
+The missing ingredient is the global Minkowski momentum and helicity representation. A comoving observer measures a local orthonormal frame, and the massless field remains locally relativistic. Yet discrete levels on \(\Sigma\) cannot be boosted into the family of null momentum eigenstates in that proof. The conformal generator \(H_\mu\) is no Poincaré four-vector. The model produces no massless high-spin carrier.
+
+\subhead{4. Nielsen--Ninomiya}
+
+The spatial quotient is continuous. It defines neither a mesh nor a lattice Dirac symbol. The original net-chirality result \citecode{T4}{https://doi.org/10.1016/0550-3213(81)90361-8} and the free Euclidean formulation in \citecode{T5}{https://arxiv.org/abs/hep-lat/9802011} constrain specific regulators. In the latter case one cannot combine an analytic periodic symbol, correct linear continuum behavior, a single zero and exact naive chiral anticommutation.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (150,155) {\textbf{How many corners have this weight?}};
+\draw[Rule] (29.000,36.000) -- (270.000,36.000);
+\node[Slate,anchor=east] at (26,36) {0};
+\draw[Rule] (29.000,84.000) -- (270.000,84.000);
+\node[Slate,anchor=east] at (26,84.0) {3};
+\draw[Rule] (29.000,132.000) -- (270.000,132.000);
+\node[Slate,anchor=east] at (26,132) {6};
+\node[Slate,anchor=center] at (29.0,24) {0};
+\node[Slate,anchor=center] at (89.25,24) {1};
+\node[Slate,anchor=center] at (149.5,24) {2};
+\node[Slate,anchor=center] at (209.75,24) {3};
+\node[Slate,anchor=center] at (270.0,24) {4};
+\draw[Slate] (29.000,132.000) -- (29.000,36.000) -- (270.000,36.000);
+\fill[Sea] (29.000,44.000) circle (5pt);
+\fill[Rust] (89.250,44.000) circle (5pt);
+\fill[Rust] (89.250,60.000) circle (5pt);
+\fill[Rust] (89.250,76.000) circle (5pt);
+\fill[Rust] (89.250,92.000) circle (5pt);
+\fill[Sea] (149.500,44.000) circle (5pt);
+\fill[Sea] (149.500,60.000) circle (5pt);
+\fill[Sea] (149.500,76.000) circle (5pt);
+\fill[Sea] (149.500,92.000) circle (5pt);
+\fill[Sea] (149.500,108.000) circle (5pt);
+\fill[Sea] (149.500,124.000) circle (5pt);
+\fill[Rust] (209.750,44.000) circle (5pt);
+\fill[Rust] (209.750,60.000) circle (5pt);
+\fill[Rust] (209.750,76.000) circle (5pt);
+\fill[Rust] (209.750,92.000) circle (5pt);
+\fill[Sea] (270.000,44.000) circle (5pt);
+\node[Slate,anchor=center] at (148,10) {Number of $\pi$ components};
+\node[Sea,anchor=west] at (296,130) {8 positive orientations};
+\node[Rust,anchor=west] at (296,110) {8 negative orientations};
+\node[Slate,anchor=west] at (296,81) {Naive zeros};
+\node[Ink,anchor=west] at (296,62) {16 of 16};
+\node[Slate,anchor=west] at (296,39) {Wilson zeros};
+\node[Ink,anchor=west] at (296,20) {1 of 16};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. E5 is a separate flat Euclidean regulator test. Each dot is one corner, with counts 1, 4, 6, 4, 1. This graph uses four momentum coordinates and makes no causal claim about a discrete time.}
+
+Take dimensionless momentum \(u_\nu\) modulo \(2\pi\). The central-difference symbol \(i\sum\gamma_\nu\sin u_\nu\) vanishes at all sixteen corners. With \(h\) entries equal to \(\pi\), orientation is \((-1)^h\). Adding a scalar Wilson term \(W=\sum(1-\cos u_\nu)\) gives \(D^\dagger D=(\sum\sin^2u_\nu+W^2)I\) and removes all zeros except the origin. It changes the chiral anticommutator to \(2W\gamma_5\). No chiral lattice realization on the curved manifold has been established.
+
+\clearpage\sectionhead{12}{Interacting fields and a surviving no-go proof}
+
+\subhead{5. Haag and the Hall--Wightman argument}
+
+Consider the representative scalar Minkowski version \citecode{T6}{https://cds.cern.ch/record/212242/files/p1.pdf} \citecode{T7}{https://gymarkiv.sdu.dk/MFM/kdvs/mfm\%2030-39/mfm-31-5.pdf}. Assume a unitary identifying sufficiently well-defined equal-time canonical data, irreducibility on the slice, Euclidean covariance and uniqueness of the invariant vacuum, with the relativistic spectrum, covariance and locality assumptions. Equal-time vacuum correlations then agree. Boosts and analytic continuation constrain the spacetime correlations. In the usual free comparison case one cannot obtain a genuinely interacting field through that exact identification.
+
+In this universe there are Cauchy slices. What fails is the global boost argument that carries suitable spacelike configurations to equal times, together with the joint Minkowski translation spectrum it uses. The spinor construction supplies no interacting second theory. Its conformal field redefinition compares linear equations with related masses. It is no construction of the interaction picture.
+
+{\bfseries\color{Ink}Compactness leaves infinitely many modes.} The list in section 08 is unbounded. Finite spatial volume cannot justify using uniqueness statements for a finite number of canonical degrees of freedom. The following argument needs no boost, no global time translation and no S-matrix.
+
+\subhead{Proposition. No exact finite-dimensional representation}
+
+Suppose the unital CAR algebra of section 07 acted on a nonzero finite-dimensional Hilbert space of dimension \(D\). Choose any \(N\) orthonormal modes and set \(b_j=b(f_j)\). The projections \(p_j=b_j^* b_j\) commute. Simultaneous diagonalization decomposes the space into the \(2^N\) possible occupation sectors.
+
+The self-adjoint operator \(b_j+b_j^*\) squares to the identity. It interchanges occupations zero and one for mode \(j\) and commutes with every other occupation projection. It gives an isomorphism between any two sectors differing at that bit. Thus all sectors have the same positive dimension and \(2^N\) divides \(D\). Since \(N\) is arbitrary, this is impossible.
+
+\note{{\bfseries\color{Ink}Why the universal request fails.} This elementary no-go statement holds on the proposed spacetime itself and, more broadly, for continuum fields with arbitrarily many orthogonal CAR modes. It is independent of the five named theorems. A finite numerical cutoff can approximate a limited set of observables, at the cost of changing the algebra.}
+
+\clearpage\sectionhead{13}{Numerical tests and their limits}
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (162,154) {\textbf{Signed spatial eigenvalues}};
+\draw[Rule] (36.000,37.000) -- (281.000,37.000);
+\node[Slate,anchor=east] at (33,37) {$-9$};
+\draw[Rule] (36.000,87.000) -- (281.000,87.000);
+\node[Slate,anchor=east] at (33,87.0) {0};
+\draw[Rule] (36.000,137.000) -- (281.000,137.000);
+\node[Slate,anchor=east] at (33,137) {9};
+\node[Slate,anchor=center] at (36.0,25) {0};
+\node[Slate,anchor=center] at (71.0,25) {1};
+\node[Slate,anchor=center] at (106.0,25) {2};
+\node[Slate,anchor=center] at (141.0,25) {3};
+\node[Slate,anchor=center] at (176.0,25) {4};
+\node[Slate,anchor=center] at (211.0,25) {5};
+\node[Slate,anchor=center] at (246.0,25) {6};
+\node[Slate,anchor=center] at (281.0,25) {7};
+\draw[Slate] (36.000,137.000) -- (36.000,37.000) -- (281.000,37.000);
+\draw[Sea] (36.000,87.000) -- (36.000,95.333);
+\fill[Sea] (36.000,95.333) circle (2.7pt);
+\draw[Rust] (36.000,87.000) -- (36.000,78.667);
+\fill[Rust] (36.000,78.667) circle (2.7pt);
+\draw[Sea] (71.000,87.000) -- (71.000,73.111);
+\fill[Sea] (71.000,73.111) circle (2.7pt);
+\draw[Rust] (71.000,87.000) -- (71.000,100.889);
+\fill[Rust] (71.000,100.889) circle (2.7pt);
+\draw[Sea] (106.000,87.000) -- (106.000,106.444);
+\fill[Sea] (106.000,106.444) circle (2.7pt);
+\draw[Rust] (106.000,87.000) -- (106.000,67.556);
+\fill[Rust] (106.000,67.556) circle (2.7pt);
+\draw[Sea] (141.000,87.000) -- (141.000,62.000);
+\fill[Sea] (141.000,62.000) circle (2.7pt);
+\draw[Rust] (141.000,87.000) -- (141.000,112.000);
+\fill[Rust] (141.000,112.000) circle (2.7pt);
+\draw[Sea] (176.000,87.000) -- (176.000,117.556);
+\fill[Sea] (176.000,117.556) circle (2.7pt);
+\draw[Rust] (176.000,87.000) -- (176.000,56.444);
+\fill[Rust] (176.000,56.444) circle (2.7pt);
+\draw[Sea] (211.000,87.000) -- (211.000,50.889);
+\fill[Sea] (211.000,50.889) circle (2.7pt);
+\draw[Rust] (211.000,87.000) -- (211.000,123.111);
+\fill[Rust] (211.000,123.111) circle (2.7pt);
+\draw[Sea] (246.000,87.000) -- (246.000,128.667);
+\fill[Sea] (246.000,128.667) circle (2.7pt);
+\draw[Rust] (246.000,87.000) -- (246.000,45.333);
+\fill[Rust] (246.000,45.333) circle (2.7pt);
+\draw[Sea] (281.000,87.000) -- (281.000,39.778);
+\fill[Sea] (281.000,39.778) circle (2.7pt);
+\draw[Rust] (281.000,87.000) -- (281.000,134.222);
+\fill[Rust] (281.000,134.222) circle (2.7pt);
+\node[Slate,anchor=center] at (158,11) {Mode index};
+\node[Ink,anchor=center] at (374,118) {\textbf{Two spin choices}};
+\node[Sea,anchor=center] at (374,94) {$\epsilon=+1$};
+\node[Rust,anchor=center] at (374,70) {$\epsilon=-1$};
+\node[Slate,anchor=center] at (374,41) {Same energy scale};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. The E3 spectrum. At every index, changing spin structure reverses the spatial eigenvalue. Squaring removes the sign. These are eight points from an infinite analytic spectrum.}
+
+\subhead{Five independent experiments in six languages}
+
+All samples use the units of section 01. E1--E2 take \(A=3\), \(B=4\). In E3--E4 the massive case fixes \(y\) so \(\mu=2\). E5 uses lattice spacing one. Each row carries a case key and five numerical fields. In the project, open the folder for that example in \citecode{P2}{https://github.com/once-ere/gemini-nogo/tree/main/examples}, then its code folder and the desired language.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Test & \leavevmode\bfseries\color{Sea} Reproducible check\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} E1. History, 65 rows & The clock runs for \(3(\pi+2\phi)+8=21.2857846\) units. The conformal constraint residual vanishes analytically.\\[3pt]
+\leavevmode\bfseries\color{Sea} E2. Echo, 31 rows & For \(d=\pm\phi/2\), both delays are \(18.911611\). The two redshifts are about \(-0.690282\) and \(2.228744\), respectively.\\[3pt]
+\leavevmode\bfseries\color{Sea} E3. Levels, 16 rows & The first two multiplicities are 2 and 6. The corresponding massive energies are \(5/2\) and \(\sqrt{41}/2\).\\[3pt]
+\leavevmode\bfseries\color{Sea} E4. Return, 32 rows & For \(n=0\), \(\epsilon=+1\), \(\mu=2\) the first column is \((-4i/5,-3i/5)\) at one circuit.\\[3pt]
+\leavevmode\bfseries\color{Sea} E5. Corners, 16 rows & The Wilson mass takes values \(0,2,4,6,8\). Only one corner retains zero norm.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+{\bfseries\color{Ink}Verification.} Python, Rust, C, Wolfram Language, Maple and MATLAB agreed with a 60-digit calculation to absolute error below \(2.4\times10^{-14}\) across 4,800 fields. The reference uses quadrature, a weight count from angular momentum addition and a matrix exponential. It also checks the echo inversion. The tolerance was \(10^{-10}\). The sources and repository record how to repeat the tests. Agreement cannot prove a global theorem or validate the model against nature.
+
+\clearpage\sectionhead{14}{Provenance of the physical construction}
+
+{\bfseries\color{Ink}Research note of 31 December 2026.} OpenAI Codex prepared this analysis in response to the request for a universe with three spatial directions and one time direction. The construction is a proposal for investigation. It has received no independent peer review. The numbers are computed predictions for dimensionless or explicitly scaled inputs, with no fit to observations.
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/3cbdf93c36b78ffdbd1dfdf84602face7bddf445}{Prior review of two Google AI Mode responses.} The earlier repository revision records the mapping-torus and teleparallel proposals, including the limits of the surviving source material. It motivated three design decisions here. Open time preserves Cauchy evolution. A nondegenerate round metric supplies actual spatial distances. Both Einstein equations are checked at the turning point. The present combined model and derivations are our response to the question.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/tree/main/examples}{Computational examples.} Each numbered folder contains its own six programs, computed results, plotting script and TikZ source. The project provenance record identifies the local software, validation procedure and limits. The printed links to this collection follow the repository's main branch. The archived edition includes the actual sources used.
+
+\subhead{Geometry, cosmology and spin}
+
+\source{C1}{https://arxiv.org/abs/2107.12488}{V. Faraoni, S. Jose and S. Dussault.} \emph{Multi-fluid cosmology in Einstein gravity: analytical solutions} (2021). See the conservation and Friedmann equations in section 2 and the historical discussion in section 5.5. Section 03 derives the positive-curvature solution directly.
+
+\source{C2}{https://arxiv.org/abs/1412.2599}{S. Boldt and E. A. Lauret.} \emph{An explicit formula for the Dirac multiplicities on lens spaces}, Journal of Geometric Analysis 27 (2017), 689--725. General framework for spin lens spaces. Section 08 derives the order-two quotient in an explicit Clifford convention.
+
+\source{G1}{https://arxiv.org/abs/gr-qc/0401112}{A. N. Bernal and M. Sánchez.} \emph{Smoothness of time functions and the metric splitting of globally hyperbolic spacetimes} (2005), Theorem 1.1. Background on real Cauchy time. Section 02 includes a direct causal-curve proof.
+
+\source{M1}{https://arxiv.org/abs/0803.4106}{J. Bičák, J. Katz and D. Lynden-Bell.} \emph{Cosmological perturbation theory, instantaneous gauges and local inertial frames} (2008). The choice of data matters when formulating a Machian condition.
+
+\source{M2}{https://arxiv.org/abs/0806.2085}{C. Schmid.} \emph{Mach's Principle: Exact Frame-Dragging by Energy Currents in the Universe} (2008 preprint). The perturbative dragging question differs from the background uniqueness proved in section 04.
+
+\clearpage\sectionhead{15}{Sources for fields and impossibility results}
+
+\subhead{Spinor quantization}
+
+\source{G3}{https://arxiv.org/abs/1505.04298}{M. Benini and C. Dappiaggi.} \emph{Models of free quantum field theories on curved backgrounds} (2015 preprint), sections 2 and 3.2. Green operators, the Dirac equation and the CAR algebra.
+
+\source{G4}{https://arxiv.org/abs/2108.11955}{C. Gérard and T. Stoskopf.} \emph{Hadamard property of the in and out states for Dirac fields on asymptotically static spacetimes} (2021 preprint). Sections 2.2, 2.3.7 and 2.4 supply the conformal transformation rules and static vacuum result. We use the cylinder vacuum locally on the interval. The physical metric does not have static ends.
+
+\source{G7}{https://arxiv.org/abs/math-ph/0102035}{R. Verch.} \emph{A spin-statistics theorem for quantum fields on curved spacetime manifolds in a generally covariant framework} (2001). This result needs a family of fields obeying additional covariance and propagation axioms.
+
+\subhead{Precise scope of the five tests}
+
+\source{T1}{https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf}{S. Coleman and J. Mandula.} \emph{All Possible Symmetries of the S Matrix}, Physical Review 159 (1967), 1251--1256. The opening theorem states the scattering assumptions and local product conclusion.
+
+\source{T2}{https://doi.org/10.1016/0550-3213(75)90279-5}{R. Haag, J. T. Łopuszański and M. Sohnius.} \emph{All possible generators of supersymmetries of the S-matrix}, Nuclear Physics B 88 (1975), 257--274. Sections 1--2 discuss the graded framework and conditions.
+
+\source{T3}{https://doi.org/10.1016/0370-2693(80)90212-9}{S. Weinberg and E. Witten.} \emph{Limits on massless particles}, Physics Letters B 96 (1980), 59--62. The two bounds concern different conserved operators.
+
+\source{T4}{https://doi.org/10.1016/0550-3213(81)90361-8}{H. B. Nielsen and M. Ninomiya.} \emph{Absence of neutrinos on a lattice. I. Proof by homotopy theory}, Nuclear Physics B 185 (1981), 20--40. Net chirality in a class of lattice theories.
+
+\source{T5}{https://arxiv.org/abs/hep-lat/9802011}{M. Lüscher.} \emph{Exact chiral symmetry on the lattice and the Ginsparg-Wilson relation} (1998), section 2. The four conditions refer to a free Euclidean symbol. Section 11 uses a Wilson term as a diagnostic.
+
+\source{T6}{https://cds.cern.ch/record/212242/files/p1.pdf}{R. Haag.} \emph{On quantum field theories}, Matematisk-fysiske Meddelelser 29, no. 12 (1955). Motivation for the interaction-picture question.
+
+\source{T7}{https://gymarkiv.sdu.dk/MFM/kdvs/mfm\%2030-39/mfm-31-5.pdf}{D. Hall and A. S. Wightman.} \emph{A theorem on invariant analytic functions with applications to relativistic quantum field theory}, Matematisk-fysiske Meddelelser 31, no. 5 (1957). The application to vacuum functions supplies the analytic setting of section 12. We make no assertion covering every version of Haag's theorem.
+
+\end{document}
