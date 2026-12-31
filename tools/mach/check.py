@@ -19,7 +19,7 @@ def require(condition, msg):
 
 
 def reference():
-    """Integrate mass directly, differentiate R at fixed time and exponentiate no fitted data."""
+    """Use quadrature, derivatives, identities and explicit matrices for the reference."""
     P = mp.pi
     def mass(x):
         # Proper shell mass is w dx, gravitational mass is weighted by cos(x).
@@ -78,6 +78,47 @@ def reference():
         yield (10,k),(x,r,d,mp.norm(link),mp.norm(ch*link+link*ch))
 
 
+def gravity_residuals():
+    """Check E6–E9 between samples, including away from synchronous rest.
+
+    Reconstruct R and X at fixed proper time, then differentiate them numerically.
+    Use the full spherical Einstein tensor, independently of the first integral.
+    """
+    def metric(t, x):
+        u = mp.sin(x)**2
+        scale = 1 + 2*u
+        phase = mp.findroot(lambda a: a+mp.sin(a)-t/scale, t/(2*scale))
+        f = 1 + mp.cos(phase)
+        return (scale*mp.sin(x)*f,
+                scale*f + 4*u*(f + t/scale*mp.tan(phase/2)))
+
+    worst = mp.mpf(0)
+    for fraction in ('0.12', '0.59', '0.96'):
+        u = mp.mpf(fraction)
+        x = mp.asin(mp.sqrt(u))
+        for instant in ('-2.7', '0', '1.6', '2.7'):
+            t = mp.mpf(instant)
+            R, X = metric(t, x)
+            def deriv(i, dt, dx):
+                return mp.diff(lambda a,b: metric(a,b)[i], (t,x), (dt,dx))
+            v, a, h, q = deriv(0,1,0), deriv(0,2,0), deriv(1,1,0), deriv(1,2,0)
+            rx, xx = deriv(0,0,1), deriv(1,0,1)
+            p = rx/X
+            px = (deriv(0,0,2) - p*xx)/X
+            curvature = (1 + v*v - p*p)/R**2
+            mixed_rate = (h*v - px)/(X*R)
+            rho8 = 2*u*(3+10*u)/(R*R*X)
+            errors = (curvature + 2*mixed_rate - rho8,       # G_tt - 8 pi G rho
+                      -2*(deriv(0,1,1) - p*h)/R,           # G_tchi
+                      -2*a/R - curvature,                   # G_chichi / X^2
+                      -q/X - a/R - mixed_rate,              # G_thetatheta / R^2
+                      p-mp.cos(x))
+            require(R>0 and X>0 and rho8>0, "dust regularity")
+            worst = max(worst, *map(abs,errors))
+    require(worst < mp.mpf('1e-48'), "Einstein equations off grid")
+    return "PASS: spherical Einstein equations and radial scale at 12 points, residuals < 1e-48."
+
+
 def gather(fresh):
     data={}
     for number,task in enumerate(TASKS,1):
@@ -115,6 +156,7 @@ def verify(source):
                 errors[key[0]-6] = max(errors[key[0]-6],d)
         report.append(f"{name:10}"+ "".join(f"{float(d):12.3e}" for d in errors))
     report.append("PASS: 756 rows, 3780 values. Compactness, slab bounds and tube signature passed.")
+    report.append(gravity_residuals())
     return "\n".join(report)+"\n"
 
 
@@ -125,6 +167,8 @@ if __name__ == "__main__":
     data=gather(args.collect)
     report=verify({lang:"".join(group[lang] for group in data.values()) for lang in NAMES})
     print(report,end="")
+    if not args.collect:
+        require(report == (DATA/"mach-comparison.txt").read_text(encoding="ascii"), "stale verification report")
     if args.collect:
         for task,group in data.items():
             folder=DATA/task/"results"

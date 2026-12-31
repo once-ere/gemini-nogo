@@ -4,6 +4,8 @@
 
 [High school PDF](../output/pdf/mach-guide.pdf) · [Student guide](../docs/mach/mach-guide.md) · [Standalone TeX](../docs/mach/mach-guide.tex)
 
+[Provenance and complete build instructions](../docs/mach/PROVENANCE.md) · [Manifest](../docs/mach/manifest.json)
+
 Every numbered folder is independent. Each contains exactly six language directories inside its own `code/`, plus a sibling `results/` and `figures/`. The same physical model supplies the inputs. We measure lengths and times in the recovered central length unit, set the profile parameter to 2 and set the speed of light to 1.
 
 | Example | Read or run | Test |
@@ -23,4 +25,4 @@ python -m pip install -r tools/mach/requirements.txt
 python tools/mach/check.py
 ```
 
-The verifier reconstructs all 630 values per language with 60 decimal digits and checks the row identifiers and dimensions. The figures come from each example's recorded Python output. The counts and rates are model predictions. Their numerical agreement tests the implementations and leaves the postulates open to criticism.
+The verifier reconstructs all 630 values per language with 60 decimal digits and checks the row identifiers and dimensions. It also differentiates the metric and checks the Einstein equations at 12 points across the expanding and contracting phases, including the instant of rest. The figures come from each example's recorded Python output. The counts and rates are model predictions. Their numerical agreement tests the implementations and leaves the postulates open to criticism.

@@ -10,3 +10,4 @@ wolfram      7.724e-16   1.826e-17   5.304e-16   9.993e-15   9.800e-16
 maple        4.627e-16   4.847e-17   4.944e-16   2.620e-14   4.980e-15
 matlab       9.472e-16   4.847e-17   5.085e-16   1.089e-13   5.020e-15
 PASS: 756 rows, 3780 values. Compactness, slab bounds and tube signature passed.
+PASS: spherical Einstein equations and radial scale at 12 points, residuals < 1e-48.

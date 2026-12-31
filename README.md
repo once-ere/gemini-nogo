@@ -1,6 +1,16 @@
 # Dirac fields on a twisted universe
 
-## New 3+1 model and five standalone examples
+## Can dust determine spacetime?
+
+[Graduate PDF, 17 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf) · [High school PDF, 11 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/mach) · [Download both books, programs and results](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/mach-dust.zip)
+
+**A stronger 3+1 model.** Given a full census of tagged dust, the proposed laws select the spatial topology, metric and inertial connection. They allow no nondegenerate empty solution. This implements a strong Mach criterion within a restricted theory. The extra laws tie binding energy to composition and synchronize the time of maximum expansion. A free quantum Dirac field probes this background. Its gravitational backreaction is outside the model.
+
+A cloud of freely falling particles can stretch radially while shrinking in volume. On the layer with 96 percent of the first tag, the outward light front stops gaining area at time 2.320331865 in the stated units. The book derives the spacelike boundary of the future trapped round spheres and identifies a failed premise in each of five no-go arguments. The lattice calculation needs an explicit Wilson term. None of these tests disproves a theorem.
+
+[Examples 06–10](https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md) · [Six-language verification](https://github.com/once-ere/gemini-nogo/blob/main/examples/mach-comparison.txt) · [Sources and reproducibility](https://github.com/once-ere/gemini-nogo/blob/main/docs/mach/PROVENANCE.md)
+
+## Previous 3+1 model and five standalone examples
 
 [A light echo in projective space](https://github.com/once-ere/gemini-nogo/tree/main/examples) develops a matter-constrained universe with a free Dirac field, calculates two kinds of return and tests all five no-go claims. The result satisfies a restricted cosmological version of Mach's principle. It supplies no universal exemption from no-go proofs.
 

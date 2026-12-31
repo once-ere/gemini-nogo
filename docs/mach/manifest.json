@@ -1,0 +1,505 @@
+{
+  "pages": {
+    "mach-guide": 11,
+    "mach-technical": 17
+  },
+  "citations": {
+    "D1": "https://arxiv.org/abs/2004.03300",
+    "G3": "https://arxiv.org/abs/1505.04298",
+    "G7": "https://arxiv.org/abs/math-ph/0102035",
+    "L1": "https://arxiv.org/abs/gr-qc/0106096",
+    "L2": "https://arxiv.org/abs/1804.06944",
+    "L3": "https://arxiv.org/abs/gr-qc/9408002",
+    "M1": "https://arxiv.org/abs/0803.4106",
+    "M2": "https://arxiv.org/abs/0806.2085",
+    "P1": "https://github.com/once-ere/gemini-nogo/tree/701cc6ab2fba1896380f711f2c9290f88cb4e5d1",
+    "P2": "https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md",
+    "P3": "https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf",
+    "T1": "https://courses.physics.ucsd.edu/2014/Fall/physics215a/project/susy-CM.pdf",
+    "T2": "https://doi.org/10.1016/0550-3213(75)90279-5",
+    "T3": "https://doi.org/10.1016/0370-2693(80)90212-9",
+    "T4": "https://doi.org/10.1016/0550-3213(81)90361-8",
+    "T5": "https://arxiv.org/abs/hep-lat/9802011",
+    "T6": "https://cds.cern.ch/record/212242/files/p1.pdf",
+    "T7": "https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2030-39/mfm-31-5.pdf"
+  },
+  "text": "CRLF normalized to LF. PDFs and PNGs use exact file bytes.",
+  "files": {
+    "LICENSE": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "docs/mach/PROVENANCE.md": {
+      "bytes": 8790,
+      "sha256": "f90cf22cb3f0239767bf2c25b59afa1c0e5bbfa0f299ce164b48771ab8539785"
+    },
+    "docs/mach/figures/matter.png": {
+      "bytes": 35264,
+      "sha256": "134230ef3b8a413c1406fff3f5d554c9a4b7899467c3262921a454920e5b97a2"
+    },
+    "docs/mach/figures/tides.png": {
+      "bytes": 39280,
+      "sha256": "81337cc2b9a33ef55af01c2195929bc0f72d4fed1e24f71827f7f810940262fd"
+    },
+    "docs/mach/figures/trapped.png": {
+      "bytes": 34588,
+      "sha256": "7e2a675aece9678eb40e947e0051c83cc3fad4bb5ec2e5783d8885009b308197"
+    },
+    "docs/mach/figures/tube.png": {
+      "bytes": 43139,
+      "sha256": "6b571a362c230e833152c0eb8febab70d895f60ef4fc7afcb8eeca38dbfb5c62"
+    },
+    "docs/mach/figures/wilson.png": {
+      "bytes": 36614,
+      "sha256": "2e703be0cbacba38839159475fb0f6eba3b75a2be91fbae95a5daadf789abf75"
+    },
+    "docs/mach/mach-guide.md": {
+      "bytes": 20854,
+      "sha256": "7aeb722ac246c3b55587770d8e060aa411862638aada4dd9cfbd08e6572d57de"
+    },
+    "docs/mach/mach-guide.tex": {
+      "bytes": 37915,
+      "sha256": "3fbee30e49c6772bad024835cf6c96a39823b0f674eb0da917479387c94848b0"
+    },
+    "docs/mach/mach-technical.md": {
+      "bytes": 35250,
+      "sha256": "2d2b1a62f3caff432ec58a335422f0c7a714e6f65f668eb9d71479e66d108b91"
+    },
+    "docs/mach/mach-technical.tex": {
+      "bytes": 54951,
+      "sha256": "9a97f8404eb24956e759a94c9a08a06be6e68a925960e8c850e5cdaeddd5a2d5"
+    },
+    "examples/.gitattributes": {
+      "bytes": 54,
+      "sha256": "3590f816816c920b58a49f6117f269de0f42b4228a5eebbf34839c145a35991a"
+    },
+    "examples/06-matter/README.md": {
+      "bytes": 3241,
+      "sha256": "dc75d49206c930f90dbe5f092aa1141b7961a70d071f4256d32a1c29c55cf79b"
+    },
+    "examples/06-matter/code/c/CMakeLists.txt": {
+      "bytes": 495,
+      "sha256": "92d21bdc94bf47dd9503e80de05c57b94fbb034cb7a47462de6d4ba89f0d362e"
+    },
+    "examples/06-matter/code/c/main.c": {
+      "bytes": 444,
+      "sha256": "f67e261622540e1c629118e6eb2ec1e8ce64776ec4229bdf9caa7962f118279d"
+    },
+    "examples/06-matter/code/maple/main.mpl": {
+      "bytes": 523,
+      "sha256": "0cebaa4023612a2d24b8caa69b240ec704428e7e62c4d4cddd7d5c7af8986e16"
+    },
+    "examples/06-matter/code/matlab/mach_matter.m": {
+      "bytes": 613,
+      "sha256": "c6db319f6658efba1c6db5ddcce96e7543f13c318c79711727fd2c0195a970ef"
+    },
+    "examples/06-matter/code/python/main.py": {
+      "bytes": 348,
+      "sha256": "5f38550d4c11574ceec85ff9366a506b493b9a73563f716103f818692fc2e554"
+    },
+    "examples/06-matter/code/python/plot.py": {
+      "bytes": 1996,
+      "sha256": "65d6f30ddaacbddd02153bf2016567572fc5aa29030bde1d9ed84d231b1c698a"
+    },
+    "examples/06-matter/code/rust/Cargo.lock": {
+      "bytes": 155,
+      "sha256": "9b32c38a50d2d3fc5ab5ca197cfe17ff6a06d227f26e5eebbb09d21e4917bebe"
+    },
+    "examples/06-matter/code/rust/Cargo.toml": {
+      "bytes": 111,
+      "sha256": "7558d49e8cfa0f3515e9ac1a57891986ea6b140066a2ed5d15a96a6e5aa75fec"
+    },
+    "examples/06-matter/code/rust/src/main.rs": {
+      "bytes": 573,
+      "sha256": "cff640ae1698233f5a8e04cc820bf7a676a8db0071676908923277e8a0a7bd8b"
+    },
+    "examples/06-matter/code/wolfram/main.wls": {
+      "bytes": 563,
+      "sha256": "bcbd54b8e875a13acbdee941117596c327100176516c0dc530c64ddae4924c7d"
+    },
+    "examples/06-matter/figures/draw.tex": {
+      "bytes": 471,
+      "sha256": "64959637037e8e9f3af6a5335549cdb512e424a7fe2b596222d0da0e23b11545"
+    },
+    "examples/06-matter/figures/matter.tikz": {
+      "bytes": 2586,
+      "sha256": "05ac749315eb27204dbc35a9e693449e7cb9a6b05dee4182e908d0f70bc47a3b"
+    },
+    "examples/06-matter/results/c.csv": {
+      "bytes": 871,
+      "sha256": "4721d3062b8a5acb0507967d268adb812f36ed929e98e2f2efca0f5269aea6c4"
+    },
+    "examples/06-matter/results/maple.csv": {
+      "bytes": 871,
+      "sha256": "4e28d9af1f823f36cf83aa3ee13bbaf87e4e3cf5370c2e780a80b670df7709e0"
+    },
+    "examples/06-matter/results/matlab.csv": {
+      "bytes": 872,
+      "sha256": "a3a72e0430ab0112e393771a7bb6bc4493a1b3f0b86ad562581f5572fe8e3aa0"
+    },
+    "examples/06-matter/results/python.csv": {
+      "bytes": 871,
+      "sha256": "4721d3062b8a5acb0507967d268adb812f36ed929e98e2f2efca0f5269aea6c4"
+    },
+    "examples/06-matter/results/rust.csv": {
+      "bytes": 1889,
+      "sha256": "747f1a39d34bac4065c90619669b4966d1d4ccfa5494a2cdaeb8717f6a80edd4"
+    },
+    "examples/06-matter/results/wolfram.csv": {
+      "bytes": 898,
+      "sha256": "4dcffeb9eee3702c93a4e092ee41dfa941de321f11895cf90d1e0038132bb2b4"
+    },
+    "examples/07-attraction/README.md": {
+      "bytes": 3231,
+      "sha256": "f84b56ea8ea878f1f904e77528c0179a6cbd3ea73e0ef8cde89f7119b4284b69"
+    },
+    "examples/07-attraction/code/c/CMakeLists.txt": {
+      "bytes": 488,
+      "sha256": "72c4a414e89f4aba01f36cf6fe49389202b46e6c1f8e99f3ad7b11bbb0be6220"
+    },
+    "examples/07-attraction/code/c/main.c": {
+      "bytes": 521,
+      "sha256": "a3973dd5bbc2d1e9b368b88821b46a5ba22d9ba8226342c9307e736be01c9b94"
+    },
+    "examples/07-attraction/code/maple/main.mpl": {
+      "bytes": 594,
+      "sha256": "325fc7c9798e7b5f039207183137537f3c318ac13dc0177f4adf391f7bf6d83e"
+    },
+    "examples/07-attraction/code/matlab/mach_tides.m": {
+      "bytes": 611,
+      "sha256": "44f0ce23cde762278c78ff4de7877b6edede22b0b2e4fa4ac8fcc40dc30afb07"
+    },
+    "examples/07-attraction/code/python/main.py": {
+      "bytes": 398,
+      "sha256": "c6295a9d44cf135ce3bf80497a068023e33db2d93d7feaebec44298e17977647"
+    },
+    "examples/07-attraction/code/python/plot.py": {
+      "bytes": 2028,
+      "sha256": "0eed81a3f13529c67d080e83da0f10a4dd7243d103775dde66296c664126dfab"
+    },
+    "examples/07-attraction/code/rust/Cargo.lock": {
+      "bytes": 154,
+      "sha256": "2abc4b975ba8e4e80dc474f9c0e853eeae0ade34fecb5ef1e6892b007a4d8ece"
+    },
+    "examples/07-attraction/code/rust/Cargo.toml": {
+      "bytes": 110,
+      "sha256": "90790ec64a9fa5468def3698d0bcdfcda6856f4af8d39cbe49c5a90da08e4864"
+    },
+    "examples/07-attraction/code/rust/src/main.rs": {
+      "bytes": 702,
+      "sha256": "3e7b6ae4b48ab93df5cbd4460994fd9a3329b59dfa00c4963f21bb5b7f75594a"
+    },
+    "examples/07-attraction/code/wolfram/main.wls": {
+      "bytes": 538,
+      "sha256": "e764c6c9655b704dd72f8f9260a9ab5b047a9e9aee173199c68436c552f7d6ea"
+    },
+    "examples/07-attraction/figures/draw.tex": {
+      "bytes": 470,
+      "sha256": "059ccc42a3cd29f17eb1a64b629cba30aa968845689cf2f7bbc7e09bbe626fe0"
+    },
+    "examples/07-attraction/figures/tides.tikz": {
+      "bytes": 1695,
+      "sha256": "250e0e408d33c87a5dac1bcef026000f7d56b3f8d3cc7750928bbe23c5abb710"
+    },
+    "examples/07-attraction/results/c.csv": {
+      "bytes": 1440,
+      "sha256": "09cfcbcf5d71e5a1be9891eded98b9e7f7f4b9e133573782d67536749f690a84"
+    },
+    "examples/07-attraction/results/maple.csv": {
+      "bytes": 1439,
+      "sha256": "7c65ca6e5317143457b387f504acc234ea236578ba868d649d318ca8ba46b3d4"
+    },
+    "examples/07-attraction/results/matlab.csv": {
+      "bytes": 1441,
+      "sha256": "79cbe95d138da6d7ef73248ea73faee04e03ad1dd3160d7c3e4026bd227cba4a"
+    },
+    "examples/07-attraction/results/python.csv": {
+      "bytes": 1438,
+      "sha256": "50925a757008275d9f40050063f8c5e0560b9977972e86b15a7966d5c0a8f4e0"
+    },
+    "examples/07-attraction/results/rust.csv": {
+      "bytes": 1966,
+      "sha256": "d9785e2a4d3a6de99c0691aa6cceed2f200a12bf6a6957f4c1def389d5959101"
+    },
+    "examples/07-attraction/results/wolfram.csv": {
+      "bytes": 1479,
+      "sha256": "781a370063c51820ecb3745d633852300d6dde811ed43799aa1935ca9af72ef4"
+    },
+    "examples/08-trapped-spheres/README.md": {
+      "bytes": 3223,
+      "sha256": "4fb1a6ec170a0312392cb42bf7eddc9c99744e0ec013d6370bc3f4331d218ec6"
+    },
+    "examples/08-trapped-spheres/code/c/CMakeLists.txt": {
+      "bytes": 502,
+      "sha256": "7a124217e7801cf44218e64faa6cfe34854ec86cc015f78347f98052f416e886"
+    },
+    "examples/08-trapped-spheres/code/c/main.c": {
+      "bytes": 599,
+      "sha256": "f001a37d7af29b5cbaeb391d50b0f4233e275f985b261c32fda1968d00ea4bec"
+    },
+    "examples/08-trapped-spheres/code/maple/main.mpl": {
+      "bytes": 593,
+      "sha256": "fbb230e01cb821160d6761fcbe7ce665c1382fad6c24b7e48065c033914d67c3"
+    },
+    "examples/08-trapped-spheres/code/matlab/mach_trapped.m": {
+      "bytes": 649,
+      "sha256": "758991653356bc75588864beb89907c7764ab493784859462088ce8080382460"
+    },
+    "examples/08-trapped-spheres/code/python/main.py": {
+      "bytes": 472,
+      "sha256": "447d065e0bd19d1a382cafcc3101b751297df0fd64c917a64af36cbe1776bba3"
+    },
+    "examples/08-trapped-spheres/code/python/plot.py": {
+      "bytes": 2117,
+      "sha256": "4a7a4dc5a76895611f0480ed09b106a3132cf89b8ad5e70991c91128c8b5bb87"
+    },
+    "examples/08-trapped-spheres/code/rust/Cargo.lock": {
+      "bytes": 156,
+      "sha256": "7dc710616a1d9fd20a6534071ddc6e7d21f9e1b23f3f214e676c1eb0e39e85b8"
+    },
+    "examples/08-trapped-spheres/code/rust/Cargo.toml": {
+      "bytes": 112,
+      "sha256": "d130e36bc63bce7050a68cfe94a7b838e1a8b5fc29cf8ce0ae2b4e442566a80a"
+    },
+    "examples/08-trapped-spheres/code/rust/src/main.rs": {
+      "bytes": 722,
+      "sha256": "c5149d3bedc935a8c29c858917d14b1baf52bcfac93d48eb2e81e887ac0e3652"
+    },
+    "examples/08-trapped-spheres/code/wolfram/main.wls": {
+      "bytes": 610,
+      "sha256": "72494e581c0da8ff49e826ee59c850c275213327583a8feaeb6acfaead86bdb8"
+    },
+    "examples/08-trapped-spheres/figures/draw.tex": {
+      "bytes": 472,
+      "sha256": "3d099a2d50f248211f220fc2a33edc014f324b3f8ac1ac3705ddee4ec0a8902a"
+    },
+    "examples/08-trapped-spheres/figures/trapped.tikz": {
+      "bytes": 2502,
+      "sha256": "d2a0803b26743d7b669808f7ee1f82587e1bd43dec19ef4133f8b66cea328f81"
+    },
+    "examples/08-trapped-spheres/results/c.csv": {
+      "bytes": 2667,
+      "sha256": "594294b7cd9b66dc22e7218ff1d60013a3676c5ef103657a3e8862b27f5d6623"
+    },
+    "examples/08-trapped-spheres/results/maple.csv": {
+      "bytes": 2665,
+      "sha256": "213d2bd407b5f1595b27e8da6ac3e86ebe8b143c1cbced66def386b82ab5708d"
+    },
+    "examples/08-trapped-spheres/results/matlab.csv": {
+      "bytes": 2667,
+      "sha256": "594294b7cd9b66dc22e7218ff1d60013a3676c5ef103657a3e8862b27f5d6623"
+    },
+    "examples/08-trapped-spheres/results/python.csv": {
+      "bytes": 2706,
+      "sha256": "f3717ccaa519beb2e9a68bb46dfe35b2288c9d9b79bcf6125a8484c64fbdf514"
+    },
+    "examples/08-trapped-spheres/results/rust.csv": {
+      "bytes": 3103,
+      "sha256": "b8b40f828ae27ddd279d0ae5e60170c052df5b24f719d1be0152952378b07936"
+    },
+    "examples/08-trapped-spheres/results/wolfram.csv": {
+      "bytes": 2717,
+      "sha256": "a9331cd84c778c210c55010aec6d7920b2d0d097dfaa8586d2a44946465d5444"
+    },
+    "examples/09-trapping-tube/README.md": {
+      "bytes": 3419,
+      "sha256": "c9ec9e228d5120f9cf2fe9e5571b712e44511be9e05154fe3d229df7b695d46f"
+    },
+    "examples/09-trapping-tube/code/c/CMakeLists.txt": {
+      "bytes": 481,
+      "sha256": "6aaa12c3b3b39a4d43368161bd88be0d65d4e6f97b32ec2c172e8cc6a731147e"
+    },
+    "examples/09-trapping-tube/code/c/main.c": {
+      "bytes": 518,
+      "sha256": "bf02811de3c5dd0cd5839ea1a999df5aa5ded0c75cad3ce32e0507713509c52b"
+    },
+    "examples/09-trapping-tube/code/maple/main.mpl": {
+      "bytes": 642,
+      "sha256": "0c3750c15ed8bb7b786049b81fb924f4f2284e865d3a57f165bc166985241b73"
+    },
+    "examples/09-trapping-tube/code/matlab/mach_tube.m": {
+      "bytes": 633,
+      "sha256": "6434f87d625b9810bfa6b249f6f1fd58fd4879b7d8d1788a2d487fdd695e49fe"
+    },
+    "examples/09-trapping-tube/code/python/main.py": {
+      "bytes": 456,
+      "sha256": "05799c752fc7fbe74ae02496e3ebb158c09beebdfe84958663b2d5414b47a948"
+    },
+    "examples/09-trapping-tube/code/python/plot.py": {
+      "bytes": 2556,
+      "sha256": "8fbf46dc3757e06c296253834c04436d123170b3dc0310cff9347c5425d157db"
+    },
+    "examples/09-trapping-tube/code/rust/Cargo.lock": {
+      "bytes": 153,
+      "sha256": "0b5a8ab4c2db75746bcb4eb7d6e3be71002f3f39d5dd2295fdc9523533acb2c4"
+    },
+    "examples/09-trapping-tube/code/rust/Cargo.toml": {
+      "bytes": 109,
+      "sha256": "b53b79149b693801817e558dc6cc1770e6e6b353d86132bde09b9f06dbbffe18"
+    },
+    "examples/09-trapping-tube/code/rust/src/main.rs": {
+      "bytes": 694,
+      "sha256": "b9ff322b0909c6be9dc908c8f9c09761cd3737f74db652bdabbdeb8d380edff9"
+    },
+    "examples/09-trapping-tube/code/wolfram/main.wls": {
+      "bytes": 641,
+      "sha256": "85597a55bf96a95423189153cfdc99164849e7f560f558b0fba7d8fb51228c84"
+    },
+    "examples/09-trapping-tube/figures/draw.tex": {
+      "bytes": 469,
+      "sha256": "34863c6b588b558ad97ee8c1d1bea896189ec78881073f80a99e8dfbb46e2e66"
+    },
+    "examples/09-trapping-tube/figures/tube.tikz": {
+      "bytes": 2252,
+      "sha256": "3c6c4ac10aba127a36ac074494a6e886d99a799c9d3b7fdc56bcd9dda41452ad"
+    },
+    "examples/09-trapping-tube/results/c.csv": {
+      "bytes": 3050,
+      "sha256": "7a68cb17a5d78331e7511a1c6579a49a2f2e2b48cde05c9cbf5d7354ec16de30"
+    },
+    "examples/09-trapping-tube/results/maple.csv": {
+      "bytes": 3034,
+      "sha256": "55a3164ae7179832345efcabda030bd59f8c2bb349461cfa026258b458d32c35"
+    },
+    "examples/09-trapping-tube/results/matlab.csv": {
+      "bytes": 3047,
+      "sha256": "39d33a609b3dc0c968ca8ebbd5a36138d6c8d05e1c2b6481381dd75498e81e46"
+    },
+    "examples/09-trapping-tube/results/python.csv": {
+      "bytes": 3046,
+      "sha256": "379b2098836dbdc71b2572be85114c1e1c19110394936a002bea2f01dc67afc1"
+    },
+    "examples/09-trapping-tube/results/rust.csv": {
+      "bytes": 3665,
+      "sha256": "f2747a74dcf62a219f7e982affb8d2e06adf26d7407f486d74ba6d4c38fa84de"
+    },
+    "examples/09-trapping-tube/results/wolfram.csv": {
+      "bytes": 3118,
+      "sha256": "af196a9f33b5b35648b704408155637dcd98afde61e3bb6196705d935520392b"
+    },
+    "examples/10-wilson-graph/README.md": {
+      "bytes": 3415,
+      "sha256": "6b121ef4aa744e149f777d759251a66ee5bc9c79c40fdff802d31541549c7143"
+    },
+    "examples/10-wilson-graph/code/c/CMakeLists.txt": {
+      "bytes": 495,
+      "sha256": "47072595ef471f790ee7f7a8516d1835325f88fda917ebb6cf6aa86e8dcf957b"
+    },
+    "examples/10-wilson-graph/code/c/main.c": {
+      "bytes": 722,
+      "sha256": "e5ac63e324dec77d0e23add89aa935309b2d49c231371fcda6815ad1d7c4dc53"
+    },
+    "examples/10-wilson-graph/code/maple/main.mpl": {
+      "bytes": 796,
+      "sha256": "f21679f2e5b152f8de63a7202547d46481f2ae220b32a690101eb0bad44495ec"
+    },
+    "examples/10-wilson-graph/code/matlab/mach_wilson.m": {
+      "bytes": 762,
+      "sha256": "b09a3cb2763d16909da7dff4639b25501a18c9c9b63136861a6ecf6c5d67101d"
+    },
+    "examples/10-wilson-graph/code/python/main.py": {
+      "bytes": 664,
+      "sha256": "4aa89b761e899798bfac25f785aba20ae2f6a967d20bb303ef875ad13f78e5eb"
+    },
+    "examples/10-wilson-graph/code/python/plot.py": {
+      "bytes": 1990,
+      "sha256": "3f41cc87fc27340f786ac7a4bb90e915c2bd17d165e6956b3c48b91ae6ac63da"
+    },
+    "examples/10-wilson-graph/code/rust/Cargo.lock": {
+      "bytes": 155,
+      "sha256": "01b49e0c4d7d927f9a3bd6bd7ff2f9fb7ef904a2731392c15df48adc0c56ed16"
+    },
+    "examples/10-wilson-graph/code/rust/Cargo.toml": {
+      "bytes": 111,
+      "sha256": "1d19cc652b52cd90947ed07e0291c1a6961a7a464b8d8d1d180759bdd4d59d13"
+    },
+    "examples/10-wilson-graph/code/rust/src/main.rs": {
+      "bytes": 581,
+      "sha256": "ca2066d9bb2631068c8a589e91586162e32e9baa64a5ea313ecf438fe6cf9332"
+    },
+    "examples/10-wilson-graph/code/wolfram/main.wls": {
+      "bytes": 783,
+      "sha256": "d1fb0c169c2b92eabfa62a8d68ba5cb355042f732e5fca7bf19b5512c2b1e202"
+    },
+    "examples/10-wilson-graph/figures/draw.tex": {
+      "bytes": 471,
+      "sha256": "620a684338f7dede0ed41e6db3a51ce76ebeeecc6c72afc4256a89526a5b90e8"
+    },
+    "examples/10-wilson-graph/figures/wilson.tikz": {
+      "bytes": 3149,
+      "sha256": "db9eb0fa61d49d3617b27648a4441a69f85715e8e36f9b8044c9146f7c41883a"
+    },
+    "examples/10-wilson-graph/results/c.csv": {
+      "bytes": 2357,
+      "sha256": "a9b3176b95a172053bbe6430a26db6663f5e2e5112ad83df53178c614522c175"
+    },
+    "examples/10-wilson-graph/results/maple.csv": {
+      "bytes": 2360,
+      "sha256": "fddbc60389df17625b4fd0eca4cf3cfc9419009f1995ca5ab92dc6ae05f7dfbc"
+    },
+    "examples/10-wilson-graph/results/matlab.csv": {
+      "bytes": 2358,
+      "sha256": "5ef43a290694ae42f72c3c71156d32a5076780dab2a86a37b0c67c4ea2d0dd80"
+    },
+    "examples/10-wilson-graph/results/python.csv": {
+      "bytes": 2355,
+      "sha256": "28628b2c91fc4bb2f114eac7dbdb5a717fb04112dfdc7f610183dd90994288b1"
+    },
+    "examples/10-wilson-graph/results/rust.csv": {
+      "bytes": 3608,
+      "sha256": "13925367fee2aea00549788b2be18c1afc0969cf976f40a43085748c29c911ee"
+    },
+    "examples/10-wilson-graph/results/wolfram.csv": {
+      "bytes": 2458,
+      "sha256": "13e8203d00c0d86362559ef0e93e983d12fccf28676183cb5e230bfdc0099a01"
+    },
+    "examples/MACH.md": {
+      "bytes": 2216,
+      "sha256": "9e330a0a969504719077d0fa0e134888a4bb23a224a98d2ea04e711a6d859ab3"
+    },
+    "examples/mach-comparison.txt": {
+      "bytes": 906,
+      "sha256": "9cbb0a3f335d278be3fc335dd5ab18156fdd6504316054463aa4d1ab3c3ce621"
+    },
+    "output/pdf/mach-guide.pdf": {
+      "bytes": 244845,
+      "sha256": "59f84f5c2bc35d06af5f4fb49323548099fcbdd20ccb4907cd89caa1384a9db3"
+    },
+    "output/pdf/mach-technical.pdf": {
+      "bytes": 381491,
+      "sha256": "31627e3b8b2f59a33d9441d1ffb559a9592ee96ed28e0488332951c28657c2ed"
+    },
+    "tools/edition.py": {
+      "bytes": 9459,
+      "sha256": "83d24a9b49822bf99147874c132ae84ca8152e5fbd4f191271e915f188bca95f"
+    },
+    "tools/mach/.gitattributes": {
+      "bytes": 17,
+      "sha256": "1d5d71dcc6ccd28ab46a335349ecc74742ca4b81f4fcad212f8d134f70f1f13e"
+    },
+    "tools/mach/build-c.sh": {
+      "bytes": 780,
+      "sha256": "65f4b69ca09c74948d375608936ced350d4b898c4e3eec5da71245776496ed73"
+    },
+    "tools/mach/check.py": {
+      "bytes": 7595,
+      "sha256": "9b50ee0f0bf192d46547f66c855a06e9d836de38d90bd1d308fdf167c608edf9"
+    },
+    "tools/mach/package.py": {
+      "bytes": 4808,
+      "sha256": "77b7a765e9891354a2dcfeee8604dd843fbcd00925d1607a6d881513a9415184"
+    },
+    "tools/mach/publish.py": {
+      "bytes": 1515,
+      "sha256": "f61f5995fa5a90c0d30ebb41e54464eb44db549d7675a7151cd4911c0f1ca835"
+    },
+    "tools/mach/requirements.txt": {
+      "bytes": 14,
+      "sha256": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645"
+    },
+    "tools/mach/run.py": {
+      "bytes": 3314,
+      "sha256": "0898f96e88f4cf5c90897ea05d1441433ce34cb230aa854b138ef424f3fad880"
+    }
+  }
+}
