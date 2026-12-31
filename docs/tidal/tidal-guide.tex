@@ -1,0 +1,625 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{604197}
+\definecolor{Rust}{HTML}{00705F}
+\definecolor{Pale}{HTML}{EEEAF9}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Can gravity carry a message?},pdfauthor={Prepared with OpenAI Codex},pdfsubject={High school physics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}QUANTIZED TIDES AND MEASUREMENT\quad /\quad 3 + 1\hfil\color{Slate}STUDENT EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}High school physics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 14}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{12}{16.1}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{Can gravity carry a message?}{start}\opening{Can gravity carry a message?}
+
+Imagine two tiny devices floating side by side in a laboratory. One holds an answer, either plus or minus. The other starts out blank. Between them is a gravitational wave that can vibrate like a very delicate spring.
+
+The devices interact with the wave. By the time the experiment ends, the wave is back where it started. Could the second device still remember the answer?
+
+{\bfseries\color{Ink}Yes, in a carefully chosen model.} We can even calculate how often the detector will make a mistake when we replace the one vibration by a whole range of frequencies.
+
+\note{{\bfseries\color{Ink}The big change.} In our last study, gravity responded to average energy. This time the ripples of gravity themselves obey quantum rules. Both the object and the detector can leave their mark on the ripples. We can follow what becomes of the energy and of the information.}
+
+\subhead{Seven experiments on paper}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Pages & \leavevmode\bfseries\color{Sea} What happens\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 02--04 & A single vibration carries a message. A stronger reading changes the source more.\\[3pt]
+\leavevmode\bfseries\color{Sea} 05--07 & A lost pattern partly returns. Energy moves between matter and a wave. Distance changes the result.\\[3pt]
+\leavevmode\bfseries\color{Sea} 08--10 & Very fast waves cause trouble. A gentler measurement makes fewer mistakes.\\[3pt]
+\leavevmode\bfseries\color{Sea} 11--14 & We record a result and try to undo the recording. We test the arithmetic and ask what remains uncertain.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The numbers are predictions of a model. No one has built the apparatus described in these pages. We have chosen convenient units so we can do the calculations. We do not know whether real gravitational waves could produce a signal strong enough for this device to measure.
+
+Our setting has three directions in space and one direction in time. We describe only small gravitational ripples. A theory that also works at every distance and in the most extreme gravitational fields would have to explain much more.
+
+\clearpage\sectionhead{2}{What moves inside a falling laboratory?}
+
+Float two beads in a falling box. They share the motion of the box. If gravity is a little stronger at one bead than the other, their separation can still change. This difference in the pull of gravity is a {\bfseries\color{Ink}tide}. The ocean tides on Earth also arise from differences in gravity across a distance.
+
+Imagine a passing gravitational wave. For part of a cycle it tends to stretch a collection of beads along one direction and squeeze it along another. A device with most of its mass arranged horizontally can respond differently from one with its mass arranged vertically.
+
+\subhead{Set up the experiment}
+
+{\bfseries\color{Ink}A is our source.} It has two possible shapes, which we label plus and minus. We design the model so these shapes have the same ordinary energy but respond differently to a tide. This is essential. Two labels glued onto exactly the same arrangement of mass would be invisible to this experiment.
+
+{\bfseries\color{Ink}B is our pointer.} It also has two internal possibilities. Think of the relative angle between the two parts of its quantum state as the direction of a tiny needle. At the start the needle points halfway between the two possible readings.
+
+{\bfseries\color{Ink}The gravitational field is the link.} One pattern of vibration is called a mode. In quantum theory it can hold zero, one, two or more units of excitation. We call a unit in a gravitational wave a graviton. We start the calculation with zero.
+
+\subhead{Why use a quantum wave?}
+
+A quantum state can contain several alternatives at once. If the source is prepared in a combination of both shapes, the wave can respond differently to the two parts. The pointer can then become linked to the shape.
+
+\note{We calculate the change caused by the vibrating part of gravity. In a real experiment other forces could turn the needle too. A successful reading alone would not tell us which force did it.}
+
+\clearpage\sectionhead{3}{A wave that ends where it began}
+
+Prepare the source in the plus shape. Let both devices interact with a single vibration for exactly one cycle. During that cycle the field gains energy, then gives it back. The pointer changes as well.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (117,153) {\textbf{One orbit of the field}};
+\draw[Slate,->] (42.000,88.000) -- (197.000,88.000);
+\draw[Rule] (170.000,26.000) -- (170.000,147.000);
+\draw[Sea,very thick] (170.000,88.000) -- (169.039,78.245) -- (166.194,68.866) -- (161.573,60.221) -- (155.355,52.645) -- (147.779,46.427) -- (139.134,41.806) -- (129.755,38.961) -- (120.000,38.000) -- (110.245,38.961) -- (100.866,41.806) -- (92.221,46.427) -- (84.645,52.645) -- (78.427,60.221) -- (73.806,68.866) -- (70.961,78.245) -- (70.000,88.000) -- (70.961,97.755) -- (73.806,107.134) -- (78.427,115.779) -- (84.645,123.355) -- (92.221,129.573) -- (100.866,134.194) -- (110.245,137.039) -- (120.000,138.000) -- (129.755,137.039) -- (139.134,134.194) -- (147.779,129.573) -- (155.355,123.355) -- (161.573,115.779) -- (166.194,107.134) -- (169.039,97.755) -- (170.000,88.000);
+\fill[Rust] (170.000,88.000) circle (3pt);
+\node[Slate,anchor=center] at (189,74) {0};
+\node[Slate,anchor=center] at (55,74) {$-1$};
+\draw[Sea,very thick,->] (139.134,41.806) -- (129.755,38.961) -- (120.000,38.000);
+\node[Slate,anchor=center] at (116,11) {Complex displacement};
+\node[Ink,anchor=center] at (345,153) {\textbf{What remains?}};
+\draw[Rule] (260.000,37.000) -- (442.000,37.000);
+\node[Slate,anchor=east] at (257,37) {0};
+\draw[Rule] (260.000,85.000) -- (442.000,85.000);
+\node[Slate,anchor=east] at (257,85.0) {0.5};
+\draw[Rule] (260.000,133.000) -- (442.000,133.000);
+\node[Slate,anchor=east] at (257,133) {1};
+\node[Slate,anchor=center] at (260,25) {0};
+\node[Slate,anchor=center] at (351.0,25) {$\pi$};
+\node[Slate,anchor=center] at (442,25) {$2\pi$};
+\draw[Slate] (260.000,133.000) -- (260.000,37.000) -- (442.000,37.000);
+\draw[Sea,thick,dashed] (260.000,37.000) -- (265.688,37.461) -- (271.375,38.827) -- (277.062,41.045) -- (282.750,44.029) -- (288.438,47.666) -- (294.125,51.816) -- (299.812,56.318) -- (305.500,61.000) -- (311.188,65.682) -- (316.875,70.184) -- (322.562,74.334) -- (328.250,77.971) -- (333.938,80.955) -- (339.625,83.173) -- (345.312,84.539) -- (351.000,85.000) -- (356.688,84.539) -- (362.375,83.173) -- (368.062,80.955) -- (373.750,77.971) -- (379.438,74.334) -- (385.125,70.184) -- (390.812,65.682) -- (396.500,61.000) -- (402.188,56.318) -- (407.875,51.816) -- (413.562,47.666) -- (419.250,44.029) -- (424.938,41.045) -- (430.625,38.827) -- (436.312,37.461) -- (442.000,37.000);
+\draw[Rust,very thick] (260.000,37.000) -- (265.688,37.030) -- (271.375,37.236) -- (277.062,37.770) -- (282.750,38.746) -- (288.438,40.227) -- (294.125,42.225) -- (299.812,44.713) -- (305.500,47.633) -- (311.188,50.908) -- (316.875,54.461) -- (322.562,58.214) -- (328.250,62.104) -- (333.938,66.076) -- (339.625,70.094) -- (345.312,74.131) -- (351.000,78.173) -- (356.688,82.215) -- (362.375,86.261) -- (368.062,90.320) -- (373.750,94.401) -- (379.438,98.514) -- (385.125,102.662) -- (390.812,106.834) -- (396.500,111.005) -- (402.188,115.122) -- (407.875,119.105) -- (413.562,122.844) -- (419.250,126.205) -- (424.938,129.036) -- (430.625,131.190) -- (436.312,132.540) -- (442.000,133.000);
+\node[Slate,anchor=center] at (351,10) {Time in radians};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Example 17. On the left the green dot is both the start and finish. The two axes describe the size and timing of a wave. On the right the dashed line counts excitations on average. The solid line shows the pointer signal.}
+
+\subhead{Reading the two pictures}
+
+The circle is a map of how a vibration changes. It does not show the path of a particle through the laboratory. Two waves of the same size can reach their highest points at different times. The two numbers on this map keep track of both features.
+
+Halfway around, the dashed line reaches 0.5. That means an average of half a graviton over many experiments. An individual count still comes in whole units.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Stage & \leavevmode\bfseries\color{Sea} Average count & \leavevmode\bfseries\color{Sea} Mean pointer signal\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Start & 0 & 0\\[3pt]
+\leavevmode\bfseries\color{Sea} Half a cycle & 0.5 & About 0.429\\[3pt]
+\leavevmode\bfseries\color{Sea} Full cycle & 0 & 1\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The pointer signal is the average of readings labeled plus one and minus one. A mean of zero means the two are equally likely. A mean of one means every ideal reading gives plus one.
+
+\note{A trip around the loop changes the relative angle of the two parts of the pointer. That angle can remain changed even when the vibration returns to its starting point. A minus-shaped source turns the needle the other way.}
+
+\clearpage\sectionhead{4}{A sharper reading costs contrast}
+
+Now prepare the source in a mix of two quantum possibilities that can interfere. If we try many analyzer settings, the detector clicks more often at some settings than at others. The strength of this pattern is called {\bfseries\color{Ink}contrast}.
+
+We can tune how strongly the pointer responds to the vibration. A weak setting tells us little about the shape. A strong setting gives a clear result, while leaving less interference in the source when we ignore the pointer.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (167,153) {\textbf{Information and disturbance}};
+\draw[Rule] (34.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.000) -- (299.000,85.000);
+\node[Slate,anchor=east] at (31,85.0) {0.5};
+\draw[Rule] (34.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=east] at (31,133) {1};
+\node[Slate,anchor=center] at (34,25) {0};
+\node[Slate,anchor=center] at (166.5,25) {0.125};
+\node[Slate,anchor=center] at (299,25) {0.25};
+\draw[Slate] (34.000,133.000) -- (34.000,37.000) -- (299.000,37.000);
+\draw[Sea,very thick] (34.000,37.000) -- (42.281,41.710) -- (50.562,46.410) -- (58.844,51.086) -- (67.125,55.729) -- (75.406,60.326) -- (83.688,64.867) -- (91.969,69.341) -- (100.250,73.738) -- (108.531,78.045) -- (116.812,82.254) -- (125.094,86.354) -- (133.375,90.335) -- (141.656,94.187) -- (149.938,97.902) -- (158.219,101.470) -- (166.500,104.882) -- (174.781,108.131) -- (183.062,111.209) -- (191.344,114.108) -- (199.625,116.821) -- (207.906,119.342) -- (216.188,121.664) -- (224.469,123.783) -- (232.750,125.692) -- (241.031,127.388) -- (249.312,128.866) -- (257.594,130.123) -- (265.875,131.155) -- (274.156,131.961) -- (282.438,132.538) -- (290.719,132.884) -- (299.000,133.000);
+\draw[Rust,thick,dashed] (34.000,133.000) -- (42.281,132.884) -- (50.562,132.538) -- (58.844,131.961) -- (67.125,131.155) -- (75.406,130.123) -- (83.688,128.866) -- (91.969,127.388) -- (100.250,125.692) -- (108.531,123.783) -- (116.812,121.664) -- (125.094,119.342) -- (133.375,116.821) -- (141.656,114.108) -- (149.938,111.209) -- (158.219,108.131) -- (166.500,104.882) -- (174.781,101.470) -- (183.062,97.902) -- (191.344,94.187) -- (199.625,90.335) -- (207.906,86.354) -- (216.188,82.254) -- (224.469,78.045) -- (232.750,73.738) -- (241.031,69.341) -- (249.312,64.867) -- (257.594,60.326) -- (265.875,55.729) -- (274.156,51.086) -- (282.438,46.410) -- (290.719,41.710) -- (299.000,37.000);
+\fill[Ink] (166.500,104.882) circle (2.7pt);
+\node[Slate,anchor=center] at (166,10) {Pointer coupling};
+\node[Sea,anchor=center] at (382,128) {\textbf{Readout strength}};
+\node[Ink,anchor=center] at (382,110) {Solid line};
+\node[Rust,anchor=center] at (382,78) {\textbf{Retained contrast}};
+\node[Ink,anchor=center] at (382,60) {Dashed line};
+\node[Slate,anchor=center] at (382,27) {Equal at midpoint};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. Example 18. Solid purple measures how well the device distinguishes plus from minus. Dashed green gives the fraction of the original contrast retained by the source. Both run between zero and one.}
+
+\subhead{Try a familiar piece of geometry}
+
+Call the strength of the reading \(m\) and the retained fraction \(v\). For this device they obey the rule for two sides of a right triangle whose longest side has length one,
+
+\[
+m^2+v^2=1 .
+\]
+
+If the two numbers are equal, each is about 0.707. On the graph this happens at the midpoint of the horizontal axis. If we turn the strength all the way up to one, no contrast remains in the source alone.
+
+\subhead{When the answer is uncertain}
+
+Suppose the initial chance of plus is 80 percent. At the midpoint setting the chance of the pointer saying plus is about 71.2 percent. Once we see that reading, the chance of plus on a subsequent ideal check of the source is about 95.9 percent.
+
+The pointer has changed what we can predict about the source. We need separate calculations for what we expect before reading it and what we expect once the result is known.
+
+\clearpage\sectionhead{5}{A fading pattern can come back}
+
+Our previous study \citecode{P1}{https://github.com/once-ere/gemini-nogo/tree/7022a93b203b4a69050ae248308a7f6f10a18298} tried a simple rule. In each equal step on a special clock, the interference pattern lost the same fraction of its remaining contrast. It could only get fainter.
+
+Now we allow many gravitational vibrations to interact with the source. Each has its own frequency. We choose a range in which the fastest vibrations have very little influence. We ask what interference remains when we look only at the source.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (163,153) {\textbf{One-particle visibility}};
+\draw[Rule] (35.000,37.000) -- (295.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,85.000) -- (295.000,85.000);
+\node[Slate,anchor=east] at (32,85.0) {0.5};
+\draw[Rule] (35.000,133.000) -- (295.000,133.000);
+\node[Slate,anchor=east] at (32,133) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (100.0,25) {1};
+\node[Slate,anchor=center] at (165.0,25) {2};
+\node[Slate,anchor=center] at (230.0,25) {3};
+\node[Slate,anchor=center] at (295.0,25) {4};
+\draw[Slate] (35.000,133.000) -- (35.000,37.000) -- (295.000,37.000);
+\draw[Sea,very thick] (35.000,133.000) -- (41.500,126.784) -- (48.000,112.373) -- (54.500,97.404) -- (61.000,86.221) -- (67.500,79.393) -- (74.000,75.956) -- (80.500,74.794) -- (87.000,75.028) -- (93.500,76.028) -- (100.000,77.363) -- (106.500,78.756) -- (113.000,80.049) -- (119.500,81.169) -- (126.000,82.093) -- (132.500,82.832) -- (139.000,83.410) -- (145.500,83.853) -- (152.000,84.189) -- (158.500,84.441) -- (165.000,84.629) -- (171.500,84.767) -- (178.000,84.868) -- (184.500,84.941) -- (191.000,84.994) -- (197.500,85.031) -- (204.000,85.056) -- (210.500,85.073) -- (217.000,85.084) -- (223.500,85.090) -- (230.000,85.093) -- (236.500,85.094) -- (243.000,85.093) -- (249.500,85.090) -- (256.000,85.087) -- (262.500,85.084) -- (269.000,85.080) -- (275.500,85.076) -- (282.000,85.072) -- (288.500,85.068) -- (295.000,85.064);
+\draw[Rust,thick,dashed] (35.000,133.000) -- (41.500,126.571) -- (48.000,120.573) -- (54.500,114.976) -- (61.000,109.754) -- (67.500,104.882) -- (74.000,100.336) -- (80.500,96.095) -- (87.000,92.138) -- (93.500,88.445) -- (100.000,85.000) -- (106.500,81.786) -- (113.000,78.786) -- (119.500,75.988) -- (126.000,73.377) -- (132.500,70.941) -- (139.000,68.668) -- (145.500,66.547) -- (152.000,64.569) -- (158.500,62.723) -- (165.000,61.000) -- (171.500,59.393) -- (178.000,57.893) -- (184.500,56.494) -- (191.000,55.189) -- (197.500,53.971) -- (204.000,52.834) -- (210.500,51.774) -- (217.000,50.784) -- (223.500,49.861) -- (230.000,49.000) -- (236.500,48.196) -- (243.000,47.447) -- (249.500,46.747) -- (256.000,46.094) -- (262.500,45.485) -- (269.000,44.917) -- (275.500,44.387) -- (282.000,43.892) -- (288.500,43.431) -- (295.000,43.000);
+\fill[Sea] (87.000,75.028) circle (2.7pt);
+\node[Slate,anchor=center] at (165,10) {Time in cutoff units};
+\node[Sea,anchor=center] at (382,122) {\textbf{Tidal continuum}};
+\node[Ink,anchor=center] at (382,103) {Partial recovery};
+\node[Rust,anchor=center] at (382,70) {\textbf{Constant rate}};
+\node[Ink,anchor=center] at (382,51) {Steady loss};
+\node[Slate,anchor=center] at (382,23) {Late tidal limit $1/2$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. Example 19. The solid curve comes from many gravitational vibrations. The dashed comparison loses half its remaining contrast per time unit. We chose the two models independently.}
+
+\subhead{A small recovery}
+
+At time 0.8 in this example, about 39.6 percent of the pattern is visible. At time 1.6 it is about 48.3 percent. At much later times it settles near 50 percent.
+
+What happened? A wave can carry information about which shape the source has. The more clearly the wave distinguishes the shapes, the less the two alternatives interfere when we look only at the source. Later the two possible wave patterns can become more alike. Some interference returns.
+
+\note{The whole system can keep track of information that is missing from a picture of one part. When we leave the field out, its past can still influence what we see next.}
+
+The recovery depends on the distribution of frequencies. It is a prediction of this particular choice. It would take an experiment to find out which pattern, if either, occurs in nature.
+
+\clearpage\sectionhead{6}{The missing energy has an address}
+
+Let the source start in a higher-energy state. This time its interaction with the field can switch it to a lower-energy state. The field can pick up the difference. We must also count energy that belongs to the interaction between them.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (118,153) {\textbf{Transition probability}};
+\node[Ink,anchor=center] at (351,153) {\textbf{Energy balance}};
+\draw[Rule] (34.000,37.000) -- (213.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.000) -- (213.000,85.000);
+\node[Slate,anchor=east] at (31,85.0) {0.4};
+\draw[Rule] (34.000,133.000) -- (213.000,133.000);
+\node[Slate,anchor=east] at (31,133) {0.8};
+\node[Slate,anchor=center] at (34.0,25) {0};
+\node[Slate,anchor=center] at (93.66666666666666,25) {2};
+\node[Slate,anchor=center] at (153.33333333333331,25) {4};
+\node[Slate,anchor=center] at (213.0,25) {6};
+\draw[Slate] (34.000,133.000) -- (34.000,37.000) -- (213.000,37.000);
+\draw[Rule] (267.000,37.000) -- (446.000,37.000);
+\node[Slate,anchor=east] at (264,37) {0};
+\draw[Rule] (267.000,85.000) -- (446.000,85.000);
+\node[Slate,anchor=east] at (264,85.0) {0.5};
+\draw[Rule] (267.000,133.000) -- (446.000,133.000);
+\node[Slate,anchor=east] at (264,133) {1};
+\node[Slate,anchor=center] at (267.0,25) {0};
+\node[Slate,anchor=center] at (326.6666666666667,25) {2};
+\node[Slate,anchor=center] at (386.3333333333333,25) {4};
+\node[Slate,anchor=center] at (446.0,25) {6};
+\draw[Slate] (267.000,133.000) -- (267.000,37.000) -- (446.000,37.000);
+\draw[Rust,thick,dashed] (34.000,37.000) -- (41.458,37.300) -- (48.917,38.195) -- (56.375,39.675) -- (63.833,41.721) -- (71.292,44.307) -- (78.750,47.401) -- (86.208,50.965) -- (93.667,54.954) -- (101.125,59.318) -- (108.583,64.002) -- (116.042,68.949) -- (123.500,74.097) -- (130.958,79.380) -- (138.417,84.734) -- (145.875,90.091) -- (153.333,95.384) -- (160.792,100.548) -- (168.250,105.517) -- (175.708,110.231) -- (183.167,114.629) -- (190.625,118.657) -- (198.083,122.266) -- (205.542,125.408) -- (213.000,128.046);
+\draw[Sea,very thick] (34.000,37.000) -- (41.458,37.299) -- (48.917,38.187) -- (56.375,39.640) -- (63.833,41.621) -- (71.292,44.094) -- (78.750,47.027) -- (86.208,50.392) -- (93.667,54.161) -- (101.125,58.301) -- (108.583,62.766) -- (116.042,67.494) -- (123.500,72.406) -- (130.958,77.418) -- (138.417,82.447) -- (145.875,87.419) -- (153.333,92.277) -- (160.792,96.974) -- (168.250,101.469) -- (175.708,105.718) -- (183.167,109.664) -- (190.625,113.240) -- (198.083,116.370) -- (205.542,118.983) -- (213.000,121.026);
+\draw[Sea,very thick] (267.000,37.000) -- (274.458,37.240) -- (281.917,37.959) -- (289.375,39.153) -- (296.833,40.813) -- (304.292,42.920) -- (311.750,45.441) -- (319.208,48.336) -- (326.667,51.554) -- (334.125,55.040) -- (341.583,58.744) -- (349.042,62.617) -- (356.500,66.616) -- (363.958,70.700) -- (371.417,74.825) -- (378.875,78.941) -- (386.333,82.991) -- (393.792,86.916) -- (401.250,90.654) -- (408.708,94.152) -- (416.167,97.365) -- (423.625,100.263) -- (431.083,102.821) -- (438.542,105.017) -- (446.000,106.828);
+\draw[Rust,thick,dashed] (267.000,37.000) -- (274.458,37.047) -- (281.917,37.181) -- (289.375,37.381) -- (296.833,37.623) -- (304.292,37.891) -- (311.750,38.185) -- (319.208,38.520) -- (326.667,38.921) -- (334.125,39.409) -- (341.583,39.992) -- (349.042,40.657) -- (356.500,41.374) -- (363.958,42.101) -- (371.417,42.804) -- (378.875,43.462) -- (386.333,44.075) -- (393.792,44.659) -- (401.250,45.236) -- (408.708,45.818) -- (416.167,46.392) -- (423.625,46.927) -- (431.083,47.374) -- (438.542,47.686) -- (446.000,47.837);
+\node[Rust,anchor=center] at (86,116) {Simplified};
+\node[Sea,anchor=center] at (78,99) {Full};
+\node[Sea,anchor=center] at (313,116) {Field};
+\node[Rust,anchor=center] at (315,99) {Interaction};
+\node[Slate,anchor=center] at (235,10) {Elapsed time in oscillator units};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Example 20. On the left a simplified calculation predicts too many transitions. On the right the energy in the field is solid purple. The energy in the interaction is dashed green.}
+
+\subhead{Check the last point}
+
+The source releases 1.2 units when it makes the transition. At time 6 the calculated chance of finding it in the lower state is about 0.70022. Its average loss of energy is therefore
+
+\[
+1.2\times0.70022\approx0.84026 .
+\]
+
+Now add the two entries at the right edge of the energy graph,
+
+\[
+0.72738+0.11289=0.84027 .
+\]
+
+The tiny difference comes from rounding the printed numbers. Using the full calculation, the energy balances.
+
+\subhead{Why are there two predictions on the left?}
+
+The simplified model tracks just two arrangements. The fuller version can also visit arrangements with more units of vibration. These extra possibilities matter even though the experiment starts with no vibration quanta.
+
+We computed the result allowing 32 arrangements and checked it again with 40. We also proved a small upper bound on how much the discarded part can change the transition probability during this experiment. The bound depends on the starting state, the strength and the duration.
+
+\clearpage\sectionhead{7}{How far apart are the devices?}
+
+Stand two people in a pool as a gentle wave goes by. Close together, they will often bob up and down together. Half a wavelength apart in the direction of travel, one can rise while the other falls.
+
+Gravitational waves stretch space in a more complicated pattern. We have to average over the directions the waves can travel and account for the orientation of each device.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (116,153) {\textbf{Field correlation}};
+\node[Ink,anchor=center] at (351,153) {\textbf{Pair visibility}};
+\draw[Rule] (38.000,37.000) -- (212.000,37.000);
+\node[Slate,anchor=east] at (35,37) {$-0.6$};
+\draw[Rule] (38.000,73.000) -- (212.000,73.000);
+\node[Slate,anchor=east] at (35,73.0) {0};
+\draw[Rule] (38.000,133.000) -- (212.000,133.000);
+\node[Slate,anchor=east] at (35,133) {1};
+\node[Slate,anchor=center] at (38,25) {0};
+\node[Slate,anchor=center] at (81.5,25) {$\pi$};
+\node[Slate,anchor=center] at (125.0,25) {$2\pi$};
+\node[Slate,anchor=center] at (168.5,25) {$3\pi$};
+\node[Slate,anchor=center] at (212,25) {$4\pi$};
+\draw[Slate] (38.000,133.000) -- (38.000,37.000) -- (212.000,37.000);
+\draw[Rule] (269.000,37.000) -- (443.000,37.000);
+\node[Slate,anchor=east] at (266,37) {0};
+\draw[Rule] (269.000,61.000) -- (443.000,61.000);
+\node[Slate,anchor=east] at (266,61.0) {0.25};
+\draw[Rule] (269.000,133.000) -- (443.000,133.000);
+\node[Slate,anchor=east] at (266,133) {1};
+\node[Slate,anchor=center] at (269,25) {0};
+\node[Slate,anchor=center] at (312.5,25) {$\pi$};
+\node[Slate,anchor=center] at (356.0,25) {$2\pi$};
+\node[Slate,anchor=center] at (399.5,25) {$3\pi$};
+\node[Slate,anchor=center] at (443,25) {$4\pi$};
+\draw[Slate] (269.000,133.000) -- (269.000,37.000) -- (443.000,37.000);
+\draw[Ink,thick] (38.000,133.000) -- (43.438,130.598) -- (48.875,123.648) -- (54.312,112.887) -- (59.750,99.443) -- (65.188,84.711) -- (70.625,70.185) -- (76.062,57.291) -- (81.500,47.223) -- (86.938,40.823) -- (92.375,38.486) -- (97.812,40.142) -- (103.250,45.276) -- (108.688,53.011) -- (114.125,62.229) -- (119.562,71.716) -- (125.000,80.310) -- (130.438,87.042) -- (135.875,91.241) -- (141.312,92.597) -- (146.750,91.185) -- (152.188,87.423) -- (157.625,82.005) -- (163.062,75.790) -- (168.500,69.680) -- (173.938,64.502) -- (179.375,60.902) -- (184.812,59.268) -- (190.250,59.694) -- (195.688,61.985) -- (201.125,65.702) -- (206.562,70.231) -- (212.000,74.882);
+\draw[Sea,very thick] (269.000,43.000) -- (274.438,43.342) -- (279.875,44.447) -- (285.312,46.549) -- (290.750,50.028) -- (296.188,55.310) -- (301.625,62.613) -- (307.062,71.502) -- (312.500,80.537) -- (317.938,87.477) -- (323.375,90.276) -- (328.812,88.277) -- (334.250,82.542) -- (339.688,75.088) -- (345.125,67.782) -- (350.562,61.723) -- (356.000,57.270) -- (361.438,54.350) -- (366.875,52.746) -- (372.312,52.260) -- (377.750,52.767) -- (383.188,54.198) -- (388.625,56.492) -- (394.062,59.502) -- (399.500,62.914) -- (404.938,66.207) -- (410.375,68.740) -- (415.812,69.961) -- (421.250,69.638) -- (426.688,67.955) -- (432.125,65.408) -- (437.562,62.586) -- (443.000,59.979);
+\draw[Rust,thick,dashed] (269.000,133.000) -- (274.438,127.818) -- (279.875,114.345) -- (285.312,97.318) -- (290.750,81.213) -- (296.188,68.458) -- (301.625,59.489) -- (307.062,53.695) -- (312.500,50.230) -- (317.938,48.411) -- (323.375,47.812) -- (328.812,48.233) -- (334.250,49.648) -- (339.688,52.123) -- (345.125,55.712) -- (350.562,60.298) -- (356.000,65.416) -- (361.438,70.198) -- (366.875,73.580) -- (372.312,74.745) -- (377.750,73.533) -- (383.188,70.492) -- (388.625,66.551) -- (394.062,62.598) -- (399.500,59.228) -- (404.938,56.722) -- (410.375,55.148) -- (415.812,54.475) -- (421.250,54.648) -- (426.688,55.607) -- (432.125,57.276) -- (437.562,59.513) -- (443.000,62.066);
+\node[Rust,anchor=center] at (391,119) {Opposite};
+\node[Sea,anchor=center] at (391,101) {Matching};
+\node[Slate,anchor=center] at (235,10) {Separation in phase units $x=\omega d$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Example 21. The horizontal axis counts distance in parts of a wavelength. The mark \(\pi\) represents half a wavelength. The left graph measures how closely two tides vary together. The right graph shows how much interference survives.}
+
+\subhead{Which pair keeps its pattern?}
+
+Compare two possible changes of shape. Their effects on the field can add together or have opposite signs. At the same location the opposite changes cancel perfectly. The dashed curve starts at one. Matching changes reinforce each other and only one sixteenth of the contrast remains.
+
+Half a wavelength apart, the situation reverses. About 45 percent survives for matching changes and 14 percent for opposite changes. At much larger separations both approach 25 percent in this calculation.
+
+\note{The protection we found for opposite changes depends on both devices feeling the same tide. Moving one device can remove it. These curves measure shared fluctuations. They cannot tell us how fast a message travels.}
+
+\clearpage\sectionhead{8}{What if we include faster waves?}
+
+A calculation can be very accurate and still leave out an important effect. Here we test a tempting shortcut. Imagine shrinking a detector to a point while keeping its response to tides the same, even for waves too short to cover a real detector.
+
+We start by allowing only waves below a chosen frequency, called the {\bfseries\color{Ink}cutoff}. We raise the cutoff and see whether the prediction settles down.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (120,153) {\textbf{Sudden switching}};
+\node[Ink,anchor=center] at (358,153) {\textbf{Smooth switching}};
+\draw[Rule] (45.000,37.000) -- (215.000,37.000);
+\node[Slate,anchor=east] at (42,37) {0};
+\draw[Rule] (45.000,84.500) -- (215.000,84.500);
+\node[Slate,anchor=east] at (42,84.5) {170};
+\draw[Rule] (45.000,132.000) -- (215.000,132.000);
+\node[Slate,anchor=east] at (42,132) {340};
+\node[Slate,anchor=center] at (45.0,25) {0};
+\node[Slate,anchor=center] at (87.5,25) {2};
+\node[Slate,anchor=center] at (130.0,25) {4};
+\node[Slate,anchor=center] at (172.5,25) {6};
+\node[Slate,anchor=center] at (215.0,25) {8};
+\draw[Slate] (45.000,132.000) -- (45.000,37.000) -- (215.000,37.000);
+\draw[Sea,very thick] (45.000,37.000) -- (50.312,37.000) -- (55.625,37.001) -- (60.938,37.007) -- (66.250,37.022) -- (71.562,37.054) -- (76.875,37.113) -- (82.188,37.209) -- (87.500,37.356) -- (92.812,37.570) -- (98.125,37.869) -- (103.438,38.272) -- (108.750,38.801) -- (114.062,39.481) -- (119.375,40.337) -- (124.688,41.397) -- (130.000,42.692) -- (135.312,44.254) -- (140.625,46.118) -- (145.938,48.319) -- (151.250,50.897) -- (156.562,53.892) -- (161.875,57.346) -- (167.188,61.306) -- (172.500,65.816) -- (177.812,70.928) -- (183.125,76.691) -- (188.438,83.158) -- (193.750,90.386) -- (199.062,98.431) -- (204.375,107.353) -- (209.688,117.212) -- (215.000,128.074);
+\draw[Rule] (270.000,37.000) -- (440.000,37.000);
+\node[Slate,anchor=east] at (267,37) {0};
+\draw[Rule] (270.000,84.500) -- (440.000,84.500);
+\node[Slate,anchor=east] at (267,84.5) {0.5};
+\draw[Rule] (270.000,132.000) -- (440.000,132.000);
+\node[Slate,anchor=east] at (267,132) {1};
+\node[Slate,anchor=center] at (270.0,25) {0};
+\node[Slate,anchor=center] at (312.5,25) {2};
+\node[Slate,anchor=center] at (355.0,25) {4};
+\node[Slate,anchor=center] at (397.5,25) {6};
+\node[Slate,anchor=center] at (440.0,25) {8};
+\draw[Slate] (270.000,132.000) -- (270.000,37.000) -- (440.000,37.000);
+\draw[Rust,very thick] (270.000,37.000) -- (275.312,37.004) -- (280.625,37.205) -- (285.938,38.859) -- (291.250,44.629) -- (296.562,56.665) -- (301.875,74.113) -- (307.188,93.113) -- (312.500,109.380) -- (317.812,120.649) -- (323.125,127.089) -- (328.438,130.166) -- (333.750,131.408) -- (339.062,131.834) -- (344.375,131.960) -- (349.688,131.992) -- (355.000,131.998) -- (360.312,132.000) -- (365.625,132.000) -- (370.938,132.000) -- (376.250,132.000) -- (381.562,132.000) -- (386.875,132.000) -- (392.188,132.000) -- (397.500,132.000) -- (402.812,132.000) -- (408.125,132.000) -- (413.438,132.000) -- (418.750,132.000) -- (424.062,132.000) -- (429.375,132.000) -- (434.688,132.000) -- (440.000,132.000);
+\node[Sea,anchor=center] at (113,111) {Quartic growth};
+\node[Rust,anchor=center] at (381,96) {Converges to 1};
+\node[Slate,anchor=center] at (236,10) {Frequency cutoff in common units};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. Example 22. Higher values mean greater loss of contrast. Check the scales. The left side reaches 340 while the right reaches only 1. Each curve describes a different way of turning on the interaction.}
+
+\subhead{Two ways to switch}
+
+{\bfseries\color{Ink}Suddenly.} Turn on the response instantly and turn it off again after a long wait. Doubling the cutoff from 4 to 8 multiplies the loss exponent by 16. The contrast is \(e\) raised to the negative of this exponent. At 8 it is practically zero.
+
+{\bfseries\color{Ink}Gradually.} Use a smooth bell-shaped pulse. The exponent approaches one. About 37 percent of the original pattern remains.
+
+A gentle switch helps with this prediction. Other calculations, including the angle through which the pointer turns, can still depend on the details inside the detector. To predict them we need information about the device at small distances.
+
+\clearpage\sectionhead{9}{A gentler way to read the answer}
+
+A single vibration can complete a cycle and return exactly to its starting point. A whole band of frequencies is harder to handle. Any ordinary pulse that starts and ends in a finite time and actually does something must disturb at least some frequencies in the band.
+
+Instead we try bell-shaped pulses with long, fading tails. We allow for the size of the detectors. We adjust the strength of each pulse to turn the pointer through the required angle. We assume that both devices sample the same field.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (167,154) {\textbf{A slower measurement}};
+\draw[Rule] (46.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (43,37.0) {$10^{-5}$};
+\draw[Rule] (46.000,69.667) -- (299.000,69.667);
+\node[Slate,anchor=east] at (43,69.66666666666666) {$10^{-3}$};
+\draw[Rule] (46.000,102.333) -- (299.000,102.333);
+\node[Slate,anchor=east] at (43,102.33333333333333) {$10^{-1}$};
+\draw[Rule] (46.000,135.000) -- (299.000,135.000);
+\node[Slate,anchor=east] at (43,135.0) {$10^{1}$};
+\node[Slate,anchor=center] at (46.0,25) {0};
+\node[Slate,anchor=center] at (109.25,25) {2};
+\node[Slate,anchor=center] at (172.5,25) {4};
+\node[Slate,anchor=center] at (235.75,25) {6};
+\node[Slate,anchor=center] at (299.0,25) {8};
+\draw[Slate] (46.000,135.000) -- (46.000,37.000) -- (299.000,37.000);
+\draw[Rust,very thick,dashed] (61.812,123.970) -- (69.719,118.893) -- (77.625,114.127) -- (85.531,109.509) -- (93.438,105.045) -- (101.344,100.773) -- (109.250,96.721) -- (117.156,92.899) -- (125.062,89.304) -- (132.969,85.926) -- (140.875,82.751) -- (148.781,79.761) -- (156.688,76.942) -- (164.594,74.279) -- (172.500,71.757) -- (180.406,69.364) -- (188.312,67.089) -- (196.219,64.922) -- (204.125,62.854) -- (212.031,60.876) -- (219.938,58.982) -- (227.844,57.166) -- (235.750,55.421) -- (243.656,53.742) -- (251.562,52.124) -- (259.469,50.564) -- (267.375,49.058) -- (275.281,47.602) -- (283.188,46.192) -- (291.094,44.827) -- (299.000,43.504);
+\fill[Rust] (61.812,123.970) circle (1.8pt);
+\fill[Rust] (101.344,100.773) circle (1.8pt);
+\fill[Rust] (140.875,82.751) circle (1.8pt);
+\fill[Rust] (180.406,69.364) circle (1.8pt);
+\fill[Rust] (219.938,58.982) circle (1.8pt);
+\fill[Rust] (259.469,50.564) circle (1.8pt);
+\fill[Rust] (299.000,43.504) circle (1.8pt);
+\draw[Sea,very thick,solid] (61.812,111.789) -- (69.719,109.380) -- (77.625,106.534) -- (85.531,103.408) -- (93.438,100.150) -- (101.344,96.884) -- (109.250,93.695) -- (117.156,90.633) -- (125.062,87.720) -- (132.969,84.962) -- (140.875,82.356) -- (148.781,79.894) -- (156.688,77.566) -- (164.594,75.363) -- (172.500,73.274) -- (180.406,71.291) -- (188.312,69.403) -- (196.219,67.604) -- (204.125,65.886) -- (212.031,64.243) -- (219.938,62.669) -- (227.844,61.158) -- (235.750,59.707) -- (243.656,58.310) -- (251.562,56.964) -- (259.469,55.666) -- (267.375,54.413) -- (275.281,53.201) -- (283.188,52.028) -- (291.094,50.891) -- (299.000,49.789);
+\fill[Sea] (61.812,111.789) circle (1.8pt);
+\fill[Sea] (101.344,96.884) circle (1.8pt);
+\fill[Sea] (140.875,82.356) circle (1.8pt);
+\fill[Sea] (180.406,71.291) circle (1.8pt);
+\fill[Sea] (219.938,62.669) circle (1.8pt);
+\fill[Sea] (259.469,55.666) circle (1.8pt);
+\fill[Sea] (299.000,49.789) circle (1.8pt);
+\node[Slate,anchor=center] at (170,10) {Pulse width};
+\node[Sea,anchor=center] at (383,127) {\textbf{Readout error}};
+\node[Ink,anchor=center] at (383,107) {Solid line};
+\node[Rust,anchor=center] at (383,76) {\textbf{Radiated energy}};
+\node[Ink,anchor=center] at (383,56) {Dashed line};
+\node[Slate,anchor=center] at (383,25) {Logarithmic axis};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 7. Example 23. Going down one labeled step divides the value by 100. Purple shows a probability. Green shows the average energy carried away, measured in our chosen unit. They describe different things.}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Pulse width & \leavevmode\bfseries\color{Sea} Wrong readings per million, on average & \leavevmode\bfseries\color{Sea} Energy carried away\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 1 & 180,803 & 0.5273\\[3pt]
+\leavevmode\bfseries\color{Sea} 2 & 29,589 & 0.04533\\[3pt]
+\leavevmode\bfseries\color{Sea} 4 & 1,663 & 0.001343\\[3pt]
+\leavevmode\bfseries\color{Sea} 8 & 61 & 0.00002501\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+At width 8 the predicted chance of a wrong reading is about 0.0061 percent. These are calculations for an ideal instrument. The width is measured in model time units. We have no reason to assume that a width of 8 means eight seconds in a laboratory.
+
+\clearpage\sectionhead{10}{How much does patience buy us?}
+
+The numbers in the last table drop especially quickly near the bottom. We can work out a rule for the trend. Call the width \(T\). For very wide pulses, the chance of a mistake approaches a simple formula in the sense that the ratio of the two tends to one,
+
+\[
+\text{chance of a mistake}\ \approx\ \frac{2\pi}{3T^5}.
+\]
+
+\subhead{Check before trusting the shortcut}
+
+At width 8, multiply 8 by itself five times to get 32,768. Dividing \(2\pi/3\) by that gives about 0.000064. That is roughly 64 mistakes per million. The fuller calculation gives about 61.
+
+At width 1, the shortcut predicts more than two mistakes per reading. That is impossible. A useful rule can give nonsense when used outside the range where it was derived.
+
+\subhead{Double the width}
+
+For very wide pulses, doubling the width divides the predicted chance of error by about \(2^5=32\). The energy carried away falls even faster, by a factor approaching \(2^6=64\). The energy comes from the control that turns the interaction on and off.
+
+\subhead{An error that waiting cannot fix}
+
+Suppose a stray force rotates the pointer an extra amount. In the equations for this instrument, an error of one degree in the coupling angle gives a limiting mistake rate of about 305 per million. We found that number by squaring the sine of one degree. Waiting longer does not remove the stray rotation.
+
+\note{A good detector would need a way to calibrate the angle, check for other forces and control the pulse. A perfect bell curve has tails that reach forever. A laboratory can only approximate it.}
+
+Our energy calculation also leaves out the cost of preparing the devices, recording the answer and getting ready to run the next test.
+
+\clearpage\sectionhead{11}{When does a reading become a record?}
+
+Imagine connecting the needle to a memory with two distinguishable settings. Start with the memory at zero. Arrange for a minus reading to flip it to one. A plus reading leaves it alone. A friend can now read the memory later, even after the gravity experiment ends.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Source in an ideal test & \leavevmode\bfseries\color{Sea} Pointer after the pulse & \leavevmode\bfseries\color{Sea} Memory after copying\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Plus & Plus & Zero\\[3pt]
+\leavevmode\bfseries\color{Sea} Minus & Minus & One\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+In quantum mechanics the source can start in a combination of both possibilities. The same equations then give a combination of two complete stories. In one, the source, pointer and memory agree on plus. In the other, all three agree on minus.
+
+\subhead{What a friend can predict}
+
+The usual probability rule for quantum mechanics is called the {\bfseries\color{Ink}Born rule}. In this case each story has a number called an amplitude. Square the size of that number to get the probability of the corresponding record.
+
+Suppose the amplitudes have sizes 0.8 and 0.6. The probabilities are \(0.8^2=0.64\) and \(0.6^2=0.36\). They add to one. Once a friend reads zero, the model predicts that an immediate ideal check of the unchanged source will give plus.
+
+\subhead{A question left open}
+
+The calculation shows how a record becomes correlated with the source. It tells us how often to expect each answer under the Born rule. If we ask why exactly one story should become physically real, the equations we used still carry both possibilities.
+
+\note{We can explain agreement between a pointer and a record without assuming that gravity picks a winner. The extra claim that gravity physically selects one outcome would need its own law and a way to test it.}
+
+\clearpage\sectionhead{12}{Could we undo the recording?}
+
+Take the apparatus from page 04 and add the memory from page 11. Use the strongest setting. The chance of the plus answer is 80 percent and the chance of the minus answer is 20 percent.
+
+Now leave the memory alone for a while. Before anybody looks, run every step of the recording process backward. This requires extraordinary control. We must even undo the copying operation. Finally, test whether the whole setup has returned to its original quantum state.
+
+\subhead{Two possible rules for the waiting period}
+
+{\bfseries\color{Ink}Rule A.} The ordinary quantum equations keep both possibilities together. If we can reverse the experiment perfectly, the chance of passing the final test is 100 percent.
+
+{\bfseries\color{Ink}Rule B.} Imagine that a random event sometimes chooses one record and removes the other possibility. We have added this rule to the model to see what it would predict. It assumes the usual chances for the two results.
+
+Suppose an event definitely happened. When plus was chosen, the reversed state passes the test with probability 0.8. When minus was chosen, it passes with probability 0.2. Weighting each chance by how often it occurs gives
+
+\[
+0.8\times0.8+0.2\times0.2=0.68 .
+\]
+
+If an event occurs in only half the trials, the prediction is halfway between 68 and 100 percent, or 84 percent.
+
+\note{A real difference between two rules should show up somewhere in the predictions. Here it shows up when we try to undo the recording. Simply reading the memory in the usual way would give identical statistics.}
+
+\subhead{Why this is a difficult test}
+
+A single stray copy of the answer could spoil the reversal. Ordinary interference with the environment could imitate the new rule. To claim we had discovered a basic change in quantum physics, we would need to account for all those effects.
+
+We can also change the way waves interact with one another. The graduate book shows how to add a wide range of interactions while keeping a lowest possible energy bound. Many choices pass that test. More evidence would be needed to decide which one nature uses.
+
+\clearpage\sectionhead{13}{Try to break the argument}
+
+\subhead{Three quick challenges}
+
+{\bfseries\color{Ink}1. A detector trade.} Suppose the reading strength on page 04 is 0.6. How much of the original contrast remains if we ignore the result?
+
+{\bfseries\color{Ink}2. Energy accounting.} At the last point on page 06, a student counts only the energy in the vibrating field. How much of the source's lost energy seems to be missing?
+
+{\bfseries\color{Ink}3. A surprise in a small sample.} Suppose we repeat the width 8 test a thousand times independently. Would zero wrong readings be surprising?
+
+\subhead{Answers}
+
+{\bfseries\color{Ink}1.} Square 0.6 and subtract the result from one. The square root of 0.64 is 0.8. We keep 80 percent of the contrast in this particular device.
+
+{\bfseries\color{Ink}2.} Subtract about 0.7274 from 0.8403. The missing 0.1129 belongs to the interaction. We need all three entries to see that energy is conserved.
+
+{\bfseries\color{Ink}3.} The chance of a correct reading is about 0.9999393. Multiply this number by itself a thousand times. The chance of no mistakes is about 94 percent. A thousand perfect readings would tell us very little about whether the true error is exactly zero.
+
+\subhead{How we checked the numbers}
+
+Each example has six programs \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/TIDAL.md}. A separate calculation used 60 digits of working precision and checked 6,870 numbers. For the last experiment we also calculated the pointer's readings directly at three widths and compared them with the shorter formulas.
+
+Agreement helps find arithmetic mistakes. It cannot prove that a simplified picture of gravity describes the real world. In particular, two different theories can agree about small waves and disagree about what happens when the waves interact strongly.
+
+\clearpage\sectionhead{14}{Where the ideas came from}
+
+{\bfseries\color{Ink}Study record, 31 December 2026.} OpenAI Codex wrote these guides and programs for this project. This is an exploratory calculation. The detector is hypothetical. The work has not been independently peer reviewed.
+
+\subhead{Explore this project}
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/7022a93b203b4a69050ae248308a7f6f10a18298}{The earlier study.} A clock and a rule for fading interference led to a puzzle about energy. Page 06 shows how the new calculation tracks the missing energy.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/TIDAL.md}{The seven experiments.} Open a numbered folder for its input settings, data, graph and six versions of the program.
+
+\source{P3}{https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/tidal-technical.pdf}{Graduate companion.} Pages 04--07 explain the single vibration and pointer. Pages 14--17 derive the formulas for the gentler detector, including what happens after reading either answer. Sections 18 and 19 cover extra interactions and the reversal test.
+
+\subhead{Research behind the story}
+
+\source{G4}{https://arxiv.org/abs/2210.14921}{Perche, Ragula and Martín-Martínez.} How a detector's shape can couple to a quantum gravitational tide. The pointer and pulses in this guide use a different measurement design.
+
+\source{Q2}{https://arxiv.org/abs/quant-ph/0212079}{Wineland and colleagues.} How forces acting on a shared vibration can link two quantum systems. The original work studies trapped ions.
+
+\source{Q3}{https://arxiv.org/abs/1505.01083}{Ozawa.} How to describe an indirect measurement, including the state left after a reading.
+
+\source{Q4}{https://arxiv.org/abs/2303.18213}{Nacke and colleagues.} How interference can partly recover in certain environments with many frequencies.
+
+\source{G1}{https://arxiv.org/abs/gr-qc/9405057}{Donoghue on quantum gravity.} Why quantum gravity can make predictions at accessible energies while leaving open what happens at extremely small distances.
+
+\source{G2}{https://arxiv.org/abs/1507.06118}{Bern and colleagues.} What changes when the ripples of gravity themselves interact.
+
+\source{Q6}{https://doi.org/10.1103/PhysRevD.34.470}{Ghirardi, Rimini and Weber.} An early proposal for random events in quantum mechanics. Page 12 tests a different rule for this particular memory.
+
+These are technical papers. The earlier pages explain the ideas needed to read the graphs without having to work through those papers first.
+
+\end{document}

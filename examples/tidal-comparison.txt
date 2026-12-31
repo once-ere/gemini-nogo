@@ -1,0 +1,15 @@
+Quantized tides | seven examples | 60 decimal digits in the reference
+Tolerance: absolute error <= 1e-10 for each of 1145 values per implementation.
+Rows: E17=33, E18=33, E19=41, E20=25, E21=33, E22=33, E23=31. Keys and dimensions checked.
+Maximum absolute errors by example
+language     E17         E18         E19         E20         E21         E22         E23
+python       7.803e-16   4.247e-16   6.246e-16   5.432e-16   8.254e-14   4.941e-13   2.842e-16
+rust         7.221e-16   2.156e-16   1.362e-15   9.414e-16   1.644e-15   3.981e-13   7.479e-16
+c            7.803e-16   2.414e-16   1.540e-15   4.252e-15   5.356e-15   4.941e-13   1.148e-15
+wolfram      7.803e-16   9.857e-17   2.396e-16   8.209e-17   1.201e-15   4.352e-13   1.521e-16
+maple        4.769e-16   4.946e-17   4.604e-16   4.939e-17   4.644e-15   4.941e-13   2.842e-16
+matlab       7.803e-16   2.256e-16   6.246e-16   1.224e-15   4.644e-15   4.941e-13   1.148e-15
+PASS: 1374 rows, 6870 values. Energies, pointer completeness and disturbance checked.
+PASS: continuum and TT kernels, 32/40 chain comparison, cutoff and pulse quadratures.
+PASS: E18 record reversal at 33 couplings and 3 event probabilities by 8-state evolution.
+PASS: selective pulse maps at T=0.5, 2, 8 from Gaussian averages of complex pointer amplitudes.

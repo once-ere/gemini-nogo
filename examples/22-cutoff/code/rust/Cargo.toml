@@ -1,0 +1,9 @@
+[package]
+name = "tidal-cutoff"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+
+[workspace]

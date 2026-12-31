@@ -1,5 +1,15 @@
 # Dirac fields on a twisted universe
 
+## Reading a quantum tide
+
+[Graduate PDF, 22 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/tidal-technical.pdf) · [High school PDF, 14 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/tidal-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/tidal) · [Download the complete study](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/tidal-measurement.zip)
+
+**Can a quantum gravitational wave leave a record after the wave returns to its starting state?** One mode can do so exactly. In a continuous frequency band, a nonzero finite pulse cannot close every displacement in this model. A calibrated family of smooth pulses approaches an ideal readout with error falling as the inverse fifth power of pulse width.
+
+The new 3+1 weak-field calculation includes the source, both gravitational polarizations and a detector. It accounts for energy exchange, proves stability for a class of nonlinear interactions and derives an experimental distinction between reversible recording and a proposed random projection of the record. The projection rule is an extra hypothesis. The model leaves the short-distance completion of nonlinear Einstein gravity undetermined.
+
+[Seven examples, 17–23](https://github.com/once-ere/gemini-nogo/blob/main/examples/TIDAL.md) · [Verification of 42 programs](https://github.com/once-ere/gemini-nogo/blob/main/examples/tidal-comparison.txt) · [Sources and build procedure](https://github.com/once-ere/gemini-nogo/blob/main/docs/tidal/PROVENANCE.md)
+
 ## Can coherence gravitate?
 
 [Graduate PDF, 18 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-technical.pdf) · [High school PDF, 12 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/clock-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/clock) · [Download the complete study](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/quantum-clock.zip)

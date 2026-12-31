@@ -1,0 +1,41 @@
+# E20. A noncommuting matter interaction. Maple 2025.
+if not assigned('destination') then destination := "maple.csv" end if:
+Digits := 35:
+fd := fopen(destination,WRITE,TEXT):
+emit := proc(k,values)
+  global fd;
+  fprintf(fd,"20,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n",k,op(evalf(values)));
+end proc:
+state:=Array(0..31,fill=0.0): state[0]:=1.0:
+v:=Array(-1..32,fill=0.0): nxt:=Array(0..31):
+diagE:=Array(0..31): link:=Array(0..32):
+for j from 0 to 31 do
+    link[j]:=evalf(sqrt(j)/5):
+    diagE[j]:=j+1.2*(1-irem(j,2)):
+end do:
+link[32]:=0:
+for k from 0 to 24 do
+    t:=k/4:
+    ng:=0: pg:=0: corr:=0:
+    for j from 0 to 31 do
+        pr:=evalf(abs(state[j])^2):
+        ng:=ng+j*pr:
+        if irem(j,2)=1 then pg:=pg+pr end if:
+        if j>0 then corr:=corr+2*link[j]*Re(conjugate(state[j-1])*state[j]) end if:
+    end do:
+    emit(k,[t,pg,4*sin(t/sqrt(20))^2/5,ng,corr]):
+    # Four Horner steps exp(-iH/16), degree 36, per quarter unit.
+    for substep from 1 to 4 do
+        for j from 0 to 31 do v[j]:=state[j] end do:
+        for taylorIndex from 36 by -1 to 1 do
+            for j from 0 to 31 do
+                tmp:=diagE[j]*v[j]+link[j]*v[j-1]+link[j+1]*v[j+1]:
+                nxt[j]:=state[j]-I*tmp/(16*taylorIndex)
+            end do:
+            for j from 0 to 31 do v[j]:=nxt[j] end do:
+        end do:
+        for j from 0 to 31 do state[j]:=v[j] end do:
+    end do
+end do:
+fclose(fd):
+printf("%s | E20 | 25 cases\n",kernelopts(version)):

@@ -1,0 +1,827 @@
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
+\usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{604197}
+\definecolor{Rust}{HTML}{00705F}
+\definecolor{Pale}{HTML}{EEEAF9}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\hypersetup{urlcolor=Sea,linkcolor=Sea,pdftitle={Reading a quantum tide},pdfauthor={Prepared with OpenAI Codex},pdfsubject={Physics and applied mathematics}}
+\setlength{\textwidth}{476pt}
+\setlength{\textheight}{650pt}
+\setlength{\oddsidemargin}{-3pt}
+\setlength{\evensidemargin}{-3pt}
+\setlength{\topmargin}{-37pt}
+\setlength{\headheight}{18pt}
+\setlength{\headsep}{18pt}
+\setlength{\footskip}{32pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\emergencystretch=2em
+\raggedbottom
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\bfseries\fontsize{9}{11}\selectfont
+\color{Sea}QUANTIZED TIDES AND MEASUREMENT\quad /\quad 3 + 1\hfil\color{Slate}GRADUATE EDITION}
+\vskip6pt\color{Rule}\hrule height .5pt}}
+\def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
+\sffamily\fontsize{9.5}{11}\selectfont\color{Slate}Physics and applied mathematics\hfill
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 22}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
+\newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
+{\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
+\newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\par\addvspace{10pt}{\sffamily\bfseries\color{Sea}\fontsize{13.2}{15.3}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\note}[1]{\par\addvspace{9pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{Pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\color{Ink}\raggedright #1}}\endgroup\par}
+\newcommand{\captionline}[1]{\par\vspace{-4pt}{\sffamily\color{Slate}\fontsize{10}{12}\selectfont\raggedright #1\par}}
+\newcommand{\citecode}[2]{\href{#2}{\textsf{\textbf{[#1]}}}}
+\newcommand{\source}[3]{\par\noindent\hangindent=32pt\hangafter=1%
+\makebox[32pt][l]{\color{Rust}\sffamily\bfseries #1}\href{#2}{\textsf{\bfseries #3}}}
+\begin{document}
+\color{Ink}\maintext
+
+
+\pdfbookmark[0]{Reading a quantum tide}{start}\opening{Reading a quantum tide}
+
+{\bfseries\color{Ink}A 3+1 model of a source, a gravitational field and a measuring device.} A quantum system changes the gravitational field. A second quantum system responds to the change. When the field returns to its original state, can the second system retain a faithful record of the first? We construct such a measurement for one radiative mode, prove why exact return fails on a frequency band and derive a controlled alternative.
+
+\note{{\bfseries\color{Ink}Principal result.} With a specified extended quadrupole coupling to a continuum of quantized tidal modes, a family of smooth pulses approaches a projective readout. In the chosen units the error falls as \(2\pi/(3T^5)\) and the energy left in the field as \(5\pi^{3/2}/(4T^6)\). Both estimates assume a calibrated coherent phase and a pulse of width \(T\).}
+
+\subhead{Three questions with different answers}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Question & \leavevmode\bfseries\color{Sea} Established here & \leavevmode\bfseries\color{Sea} Boundary of the argument\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Can the gravitational mediator be quantum? & Two helicities of the weak Einstein field in three spatial dimensions, with calculable response & No completion of nonlinear quantum gravity at all energies\\[3pt]
+\leavevmode\bfseries\color{Sea} Can interactions change the matter state? & Energy exchange, bounded matter couplings and stabilized polynomial interactions & No theorem for unrestricted interacting continuum matter and gravity\\[3pt]
+\leavevmode\bfseries\color{Sea} Can the detector be dynamical? & Pointer, back action, energy, recording and a test of a proposed jump rule & The Born rule and the existence of a recorded outcome remain postulates\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The previous model \citecode{P1}{https://github.com/once-ere/gemini-nogo/tree/7022a93b203b4a69050ae248308a7f6f10a18298} prescribed a collective phase channel on a classical spacetime. Here the closed source, field and pointer evolve unitarily. Loss of coherence follows from ignoring field degrees of freedom. The previous exponential law becomes a testable alternative. Sections 02--07 derive the device. Sections 08--13 test its limits. Sections 14--16 construct the continuum measurement. Sections 17--22 test robustness, extend the dynamics and document the checks.
+
+We use \(\hbar=c=1\) and metric signature \((-+++)\). Numerical values are dimensionless unless units are displayed. The protocols are mathematical tests with no claim of laboratory feasibility.
+
+\clearpage\sectionhead{2}{From Einstein geometry to a quantum tide}
+
+Begin with a local laboratory on a timelike reference geodesic in a weakly perturbed, nearly flat region of a 3+1 spacetime. Use a parallel transported spatial triad and proper time \(t\). Separate the propagating gravitational field from the fields determined by the linearized constraints. We abbreviate transverse traceless as TT. In this frame the electric tidal curvature is
+
+\[
+E_{ij}=R_{0i0j}=-\tfrac12\partial_t^2 h^{\rm TT}_{ij},\qquad
+\ddot X^i=-E^i{}_jX^j .
+\]
+
+For a freely falling laboratory the leading term of the Fermi metric is \(g_{00}=-1-E_{ij}X^iX^j+\cdots\). Expanding the massive particle action gives a tidal potential \(mE_{ij}X^iX^j/2\). Summing over constituents about the center of mass gives
+
+\[
+H_{\rm tide}=\tfrac12 E_{ij}\mathcal Q^{ij},\qquad
+\mathcal Q^{ij}=\int d^3X\,\rho_m(\mathbf X)
+\left(X^i X^j-\delta^{ij}|\mathbf X|^2/3\right).
+\]
+
+Trace subtraction is harmless in the vacuum TT sector. Replace the mass quadrupole by its matrix elements in localized states. A finite spatial response smears the curvature. This approximation requires slow internal motion, weak fields and a justified multipole expansion over the active wavelengths \citecode{G4}{https://arxiv.org/abs/2210.14921}, \citecode{G5}{https://arxiv.org/abs/2010.08208}.
+
+\subhead{The observable and its limits}
+
+The linearized Riemann tensor on flat space is invariant under \(h_{ab}\mapsto h_{ab}+\partial_a\xi_b+\partial_b\xi_a\). Substitution cancels commuting third derivatives. A frame reading of this tensor has a concrete meaning. A bare metric component at a named coordinate point need not have that meaning in nonlinear gravity \citecode{G3}{https://arxiv.org/abs/1607.01025}.
+
+{\bfseries\color{Ink}Physical assumption.} Direct static interactions, supports and pre-existing backgrounds must be included in a matched matter Hamiltonian or independently controlled. The numerical model isolates the radiative coupling and sets residual direct interactions to zero. An observed two-body phase would not, by itself, isolate radiation or even establish a quantum gravitational origin.
+
+\clearpage\sectionhead{3}{A Hamiltonian with a precise domain}
+
+For \(\omega=|\mathbf k|\) use a one-graviton space of square-integrable amplitudes over \(\mathbb R^3\) with two polarizations. Let \(H_g=d\Gamma(\omega)\) on its bosonic Fock space and let \(a(f)\) satisfy the usual bosonic commutation relations. In a finite matter and detector space put
+
+\[
+H=H_m\otimes I+I\otimes H_g+\sum_{j=1}^p F_j\otimes\varphi(f_j),
+\qquad \varphi(f)=a(f)+a^\dagger(f).
+\]
+
+Here \(H_m,F_j\) are arbitrary Hermitian matrices. No mutual commutation is assumed. Require both \(f_j\) and \(f_j/\sqrt{\omega}\) to be square integrable. Spatial profiles, polarization contractions, gravitational coupling and translation phases belong in \(f_j\). The density \(J(\nu)=\sum_\lambda\int d^3k\,|f_\lambda(\mathbf k)|^2\delta(\nu-\omega)\) fixes our spectral convention.
+
+\subhead{Existence without a graviton count cutoff}
+
+For a vector \(\Psi\) in the free energy domain, Cauchy--Schwarz in momentum with weights \(\omega\) gives
+
+\[
+\|a(f)\Psi\|\leq\|f/\sqrt\omega\|\,\|H_g^{1/2}\Psi\|,\qquad
+\|a^\dagger(f)\Psi\|^2=\|a(f)\Psi\|^2+\|f\|^2\|\Psi\|^2 .
+\]
+
+Tensor identities are suppressed. Using \(\sqrt{x}\leq\epsilon x+1/(4\epsilon)\) shows infinitesimal operator boundedness relative to \(H_g\). Kato--Rellich gives self-adjointness on \(D(H_g)\). The corresponding quadratic form estimate, bounding the interaction by \(\epsilon\langle H_g\rangle+C_\epsilon\|\Psi\|^2\), gives a lower bound. Compare the wider class in \citecode{Q1}{https://arxiv.org/abs/1405.6570}.
+
+Thus the fixed Hamiltonian has unitary evolution, conserved total energy for finite-energy states and no assumption of a preferred number of gravitons. For time-dependent controls we use explicit propagators or piecewise constant products. Energy supplied by controls is counted separately. This proof concerns extended sources with finite response. It cannot justify removing the spatial form factor.
+
+\clearpage\sectionhead{4}{One particle, a field and a pointer}
+
+Let \(A\) label the source and \(B\) the pointer. Each has two levels, eigenstates of \(Z\) with eigenvalues \(\pm1\). These must differ in their tidal response. Degenerate internal flavors with identical stress in \citecode{P1}{https://github.com/once-ere/gemini-nogo/tree/7022a93b203b4a69050ae248308a7f6f10a18298} would give no such distinction. We use distinct quadrupole shapes and idealize their free energies as degenerate during readout.
+
+\subhead{The fermionic realization}
+
+In first quantization an internal observable is a two by two Hermitian matrix \(M\). In a localized pair of orthonormal fermion modes write
+
+\[
+\widehat M=\sum_{ij}M_{ij}c_i^\dagger c_j,\qquad
+\widehat M c_k^\dagger|0\rangle=\sum_i M_{ik} c_i^\dagger|0\rangle .
+\]
+
+The identity follows from \(\{c_j,c_k^\dagger\}=\delta_{jk}\). With two disjoint mode pairs and one fermion in each, the even bilinears commute across the pairs. Fix creation order \(A\) before \(B\). The sector realizes two distinguishable encoded qubits with Pauli matrices \(X,Y,Z\). The full finite fermionic algebra also permits hopping, density interactions and parity-preserving pairing. Some terms take states out of this encoding.
+
+\subhead{Select one normal mode}
+
+Take a single oscillator of angular frequency \(\omega_0\) and absorb \(\omega_0\) into the energy unit. Time now means \(\omega_0 t_{\rm physical}\). During the pulse the dimensionless Hamiltonian and collective force are
+
+\[
+H=b^\dagger b+F(b+b^\dagger),\qquad
+F=g_A Z_A+g_B Z_B,\qquad [b,b^\dagger]=1.
+\]
+
+Take real couplings, as for a standing mode. We subtract the zero-point energy. In a force eigensector \(f\), completion of the square gives \(H_f=(b^\dagger+f)(b+f)-f^2\). Hence the spectrum is bounded below. Conditional oscillator trajectories generate a relative phase by an established mechanism also used in trapped-ion control \citecode{Q2}{https://arxiv.org/abs/quant-ph/0212079}.
+
+\note{This is an exact normal-mode model. Isolating a single gravitational mode in a real apparatus is a separate physical assumption. It does not describe communication between spacelike laboratories.}
+
+\clearpage\sectionhead{5}{A record survives the return of the field}
+
+Let \(D(\alpha)=\exp(\alpha b^\dagger-\bar\alpha b)\). Completing the square, rotating the displacement and using the Weyl product gives
+
+\[
+e^{-itH_f}=e^{if^2(t-\sin t)}D\!\left(f(e^{-it}-1)\right)e^{-it b^\dagger b}.
+\]
+
+At \(2\pi\) both oscillator factors become identity on every number state. The remaining matter unitary, up to a scalar phase, is
+
+\[
+U_{AB}=e^{i\theta Z_AZ_B},\qquad \theta=4\pi g_Ag_B.
+\]
+
+For \(g_A=g_B=1/4\) this gives \(\theta=\pi/4\). Any initial field state returns after a period. The interaction has left a controlled phase on the matter.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (117,153) {\textbf{One orbit of the field}};
+\draw[Slate,->] (42.000,88.000) -- (197.000,88.000);
+\draw[Rule] (170.000,26.000) -- (170.000,147.000);
+\draw[Sea,very thick] (170.000,88.000) -- (169.039,78.245) -- (166.194,68.866) -- (161.573,60.221) -- (155.355,52.645) -- (147.779,46.427) -- (139.134,41.806) -- (129.755,38.961) -- (120.000,38.000) -- (110.245,38.961) -- (100.866,41.806) -- (92.221,46.427) -- (84.645,52.645) -- (78.427,60.221) -- (73.806,68.866) -- (70.961,78.245) -- (70.000,88.000) -- (70.961,97.755) -- (73.806,107.134) -- (78.427,115.779) -- (84.645,123.355) -- (92.221,129.573) -- (100.866,134.194) -- (110.245,137.039) -- (120.000,138.000) -- (129.755,137.039) -- (139.134,134.194) -- (147.779,129.573) -- (155.355,123.355) -- (161.573,115.779) -- (166.194,107.134) -- (169.039,97.755) -- (170.000,88.000);
+\fill[Rust] (170.000,88.000) circle (3pt);
+\node[Slate,anchor=center] at (189,74) {0};
+\node[Slate,anchor=center] at (55,74) {$-1$};
+\draw[Sea,very thick,->] (139.134,41.806) -- (129.755,38.961) -- (120.000,38.000);
+\node[Slate,anchor=center] at (116,11) {Complex displacement};
+\node[Ink,anchor=center] at (345,153) {\textbf{What remains?}};
+\draw[Rule] (260.000,37.000) -- (442.000,37.000);
+\node[Slate,anchor=east] at (257,37) {0};
+\draw[Rule] (260.000,85.000) -- (442.000,85.000);
+\node[Slate,anchor=east] at (257,85.0) {0.5};
+\draw[Rule] (260.000,133.000) -- (442.000,133.000);
+\node[Slate,anchor=east] at (257,133) {1};
+\node[Slate,anchor=center] at (260,25) {0};
+\node[Slate,anchor=center] at (351.0,25) {$\pi$};
+\node[Slate,anchor=center] at (442,25) {$2\pi$};
+\draw[Slate] (260.000,133.000) -- (260.000,37.000) -- (442.000,37.000);
+\draw[Sea,thick,dashed] (260.000,37.000) -- (265.688,37.461) -- (271.375,38.827) -- (277.062,41.045) -- (282.750,44.029) -- (288.438,47.666) -- (294.125,51.816) -- (299.812,56.318) -- (305.500,61.000) -- (311.188,65.682) -- (316.875,70.184) -- (322.562,74.334) -- (328.250,77.971) -- (333.938,80.955) -- (339.625,83.173) -- (345.312,84.539) -- (351.000,85.000) -- (356.688,84.539) -- (362.375,83.173) -- (368.062,80.955) -- (373.750,77.971) -- (379.438,74.334) -- (385.125,70.184) -- (390.812,65.682) -- (396.500,61.000) -- (402.188,56.318) -- (407.875,51.816) -- (413.562,47.666) -- (419.250,44.029) -- (424.938,41.045) -- (430.625,38.827) -- (436.312,37.461) -- (442.000,37.000);
+\draw[Rust,very thick] (260.000,37.000) -- (265.688,37.030) -- (271.375,37.236) -- (277.062,37.770) -- (282.750,38.746) -- (288.438,40.227) -- (294.125,42.225) -- (299.812,44.713) -- (305.500,47.633) -- (311.188,50.908) -- (316.875,54.461) -- (322.562,58.214) -- (328.250,62.104) -- (333.938,66.076) -- (339.625,70.094) -- (345.312,74.131) -- (351.000,78.173) -- (356.688,82.215) -- (362.375,86.261) -- (368.062,90.320) -- (373.750,94.401) -- (379.438,98.514) -- (385.125,102.662) -- (390.812,106.834) -- (396.500,111.005) -- (402.188,115.122) -- (407.875,119.105) -- (413.562,122.844) -- (419.250,126.205) -- (424.938,129.036) -- (430.625,131.190) -- (436.312,132.540) -- (442.000,133.000);
+\node[Slate,anchor=center] at (351,10) {Time in radians};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 1. Example 17. A source in \(Z_A=+1\), pointer in \(X_B=+1\) and field vacuum. Left, the displacement of the \(f=1/2\) branch in the complex plane. Right, the dashed mean graviton count returns to zero as the solid pointer signal reaches one.}
+
+The two pointer components experience forces \(1/2\) and 0. The first has amplitude \(\alpha=(e^{-it}-1)/2\). Averaging their occupation gives \(n=|\alpha|^2/2=(1-\cos t)/4\). Interaction energy is \(\operatorname{Re}\alpha/2=-n\). Their sum stays zero, including at half a period when \(n=1/2\).
+
+The overlap with vacuum is \(V=e^{-n}\). In the \(-Y_B\) readout the mean signal is \(V\sin[(t-\sin t)/4]\). At \(t=\pi\) it equals 0.428882. At return it equals one.
+
+{\bfseries\color{Ink}Switching.} In this preparation the interaction expectation is zero at both boundaries, so sudden coupling changes cost zero mean work there. That statement does not bound fluctuations, preparation costs or the work of a realistic controller.
+
+\clearpage\sectionhead{6}{A measurement instrument for gravity}
+
+Prepare \(B\) in \(|+x\rangle\) and measure \(-Y_B\) with labels \(s=\pm1\) after one orbit. Project the joint state on the corresponding eigenvectors. The operator on \(A\) for each result and its positive effect are
+
+\[
+K_s=\frac{1+is}{2}(\cos\theta\,I+s\sin\theta\,Z_A),\qquad
+E_s=K_s^\dagger K_s=\tfrac12(I+s\,m Z_A),\quad m=\sin 2\theta .
+\]
+
+The effects sum to identity. For initial density \(\rho\), \(p_s=\operatorname{tr}(\rho E_s)\) and the conditional state is \(K_s\rho K_s^\dagger/p_s\) when \(p_s>0\). This gives a quantum instrument in the sense of indirect measurement theory \citecode{Q3}{https://arxiv.org/abs/1505.01083}. At \(\theta=\pi/4\) it is projective in \(Z_A\) up to phases. A second ideal reading of that eigenstate repeats the answer.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (167,153) {\textbf{Information and disturbance}};
+\draw[Rule] (34.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.000) -- (299.000,85.000);
+\node[Slate,anchor=east] at (31,85.0) {0.5};
+\draw[Rule] (34.000,133.000) -- (299.000,133.000);
+\node[Slate,anchor=east] at (31,133) {1};
+\node[Slate,anchor=center] at (34,25) {0};
+\node[Slate,anchor=center] at (166.5,25) {0.125};
+\node[Slate,anchor=center] at (299,25) {0.25};
+\draw[Slate] (34.000,133.000) -- (34.000,37.000) -- (299.000,37.000);
+\draw[Sea,very thick] (34.000,37.000) -- (42.281,41.710) -- (50.562,46.410) -- (58.844,51.086) -- (67.125,55.729) -- (75.406,60.326) -- (83.688,64.867) -- (91.969,69.341) -- (100.250,73.738) -- (108.531,78.045) -- (116.812,82.254) -- (125.094,86.354) -- (133.375,90.335) -- (141.656,94.187) -- (149.938,97.902) -- (158.219,101.470) -- (166.500,104.882) -- (174.781,108.131) -- (183.062,111.209) -- (191.344,114.108) -- (199.625,116.821) -- (207.906,119.342) -- (216.188,121.664) -- (224.469,123.783) -- (232.750,125.692) -- (241.031,127.388) -- (249.312,128.866) -- (257.594,130.123) -- (265.875,131.155) -- (274.156,131.961) -- (282.438,132.538) -- (290.719,132.884) -- (299.000,133.000);
+\draw[Rust,thick,dashed] (34.000,133.000) -- (42.281,132.884) -- (50.562,132.538) -- (58.844,131.961) -- (67.125,131.155) -- (75.406,130.123) -- (83.688,128.866) -- (91.969,127.388) -- (100.250,125.692) -- (108.531,123.783) -- (116.812,121.664) -- (125.094,119.342) -- (133.375,116.821) -- (141.656,114.108) -- (149.938,111.209) -- (158.219,108.131) -- (166.500,104.882) -- (174.781,101.470) -- (183.062,97.902) -- (191.344,94.187) -- (199.625,90.335) -- (207.906,86.354) -- (216.188,82.254) -- (224.469,78.045) -- (232.750,73.738) -- (241.031,69.341) -- (249.312,64.867) -- (257.594,60.326) -- (265.875,55.729) -- (274.156,51.086) -- (282.438,46.410) -- (290.719,41.710) -- (299.000,37.000);
+\fill[Ink] (166.500,104.882) circle (2.7pt);
+\node[Slate,anchor=center] at (166,10) {Pointer coupling};
+\node[Sea,anchor=center] at (382,128) {\textbf{Readout strength}};
+\node[Ink,anchor=center] at (382,110) {Solid line};
+\node[Rust,anchor=center] at (382,78) {\textbf{Retained contrast}};
+\node[Ink,anchor=center] at (382,60) {Dashed line};
+\node[Slate,anchor=center] at (382,27) {Equal at midpoint};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 2. Example 18. Hold \(g_A=1/4\) and vary \(g_B\). The solid curve measures the readout strength. The dashed curve shows the ratio of final to initial coherence after discarding the record.}
+
+Write \(z=\langle Z_A\rangle\). For the plus result \(p_+=(1+m z)/2\) and \(z_+=(z+m)/(1+m z)\). Summing the two conditional maps multiplies off-diagonals by \(\cos2\theta\). For \(0\leq\theta\leq\pi/4\) the retained fraction \(v\) satisfies \(m^2+v^2=1\).
+
+{\bfseries\color{Ink}Worked reading.} Start with real amplitudes \(\sqrt{0.8},\sqrt{0.2}\), giving \(z=0.6\) and \(\langle X_A\rangle=0.8\). With \(g_B=1/8\), the plus result has probability 0.712132. Its posterior polarization is 0.917742. Discarding the record leaves \(\langle X_A\rangle=0.565685\). The conditional and unconditioned states answer different questions.
+
+\clearpage\sectionhead{7}{Accounts for records and interactions}
+
+\subhead{A record is another physical system}
+
+Couple the pointer after the pulse to a memory initially in \(|0\rangle_R\). For the two orthogonal pointer states choose a controlled operation \(|s\rangle_B|0\rangle_R\mapsto |s\rangle_B|r_s\rangle_R\). If the record states are orthogonal, a later reader can distinguish them perfectly. Overlap \(\langle r_-|r_+\rangle\) multiplies the corresponding off-diagonal block of the reduced pointer.
+
+For an ideal record use \(H_{\rm copy}=\Omega P_-^B\otimes X_R\) for duration \(\pi/(2\Omega)\), where \(P_-^B\) selects the minus outcome. The extra phase on the flipped branch is known. Degenerate free memory and pointer energies allow a copy with zero change in their bare energy. Switching and resetting real memories require separate accounting. Copying distinguishable records does not clone an arbitrary superposition.
+
+Tracing out the pointer and memory yields the nonselective channel of section 06. Conditioning on a recorded label yields its selective map. The closed unitary itself produces correlations among alternatives. It supplies neither a stochastic choice of a unique outcome nor a derivation of the Born rule.
+
+\subhead{Why the previous quantum modification must change}
+
+Let a single state-independent channel \(\mathcal C\) on a finite system conserve the mean of {\bfseries\color{Ink}every} Hermitian Hamiltonian for {\bfseries\color{Ink}every} input state without including a reservoir. Then
+
+\[
+\operatorname{tr}\!\left[H(\mathcal C(\rho)-\rho)\right]=0
+\quad\hbox{for every Hermitian }H .
+\]
+
+Taking \(H=\mathcal C(\rho)-\rho\) forces the squared Hilbert--Schmidt norm of the difference to vanish. Thus \(\mathcal C\) is the identity. For a fixed generator \(-\gamma[Q,[Q,\rho]]\) the extra power is \(-\gamma\langle[Q,[Q,H]]\rangle\). In the charge basis this double commutator multiplies \(H_{ij}\) by \((q_i-q_j)^2\).
+
+\note{A universal, isolated dephasing rule cannot retain that conservation demand. With an explicit field, the reduced map can depend on the Hamiltonian and the matter can exchange energy. Only the closed time-independent total Hamiltonian has to conserve its expectation.}
+
+\clearpage\sectionhead{8}{A continuum can restore contrast}
+
+For a fixed matter operator \(F\) commuting with the free matter Hamiltonian, turn the linear force on at zero and off at time \(t\). Start with the field vacuum. The difference between coherent displacements of branches \(f,f'\) gives a visibility factor \(\exp[-(f-f')^2\chi(t)]\) with
+
+\[
+\chi(t)=\int_0^\infty J(\omega)\frac{1-\cos\omega t}{\omega^2}\,d\omega .
+\]
+
+The power \(\omega^5\) for a tidal spectrum comes from the three-dimensional mode measure, two time derivatives of the metric in each amplitude and vacuum normalization, as detailed in section 11. Choose an exponential spatial response in frequency units with \(J(\omega)=(\ln2/6)\omega^5e^{-\omega}\). The factor sets the asymptotic contrast for a unit charge difference. With \(x\) the time in inverse cutoff units,
+
+\[
+\chi(x)=\ln2\left[1-\operatorname{Re}(1-ix)^{-4}\right].
+\]
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (163,153) {\textbf{One-particle visibility}};
+\draw[Rule] (35.000,37.000) -- (295.000,37.000);
+\node[Slate,anchor=east] at (32,37) {0};
+\draw[Rule] (35.000,85.000) -- (295.000,85.000);
+\node[Slate,anchor=east] at (32,85.0) {0.5};
+\draw[Rule] (35.000,133.000) -- (295.000,133.000);
+\node[Slate,anchor=east] at (32,133) {1};
+\node[Slate,anchor=center] at (35.0,25) {0};
+\node[Slate,anchor=center] at (100.0,25) {1};
+\node[Slate,anchor=center] at (165.0,25) {2};
+\node[Slate,anchor=center] at (230.0,25) {3};
+\node[Slate,anchor=center] at (295.0,25) {4};
+\draw[Slate] (35.000,133.000) -- (35.000,37.000) -- (295.000,37.000);
+\draw[Sea,very thick] (35.000,133.000) -- (41.500,126.784) -- (48.000,112.373) -- (54.500,97.404) -- (61.000,86.221) -- (67.500,79.393) -- (74.000,75.956) -- (80.500,74.794) -- (87.000,75.028) -- (93.500,76.028) -- (100.000,77.363) -- (106.500,78.756) -- (113.000,80.049) -- (119.500,81.169) -- (126.000,82.093) -- (132.500,82.832) -- (139.000,83.410) -- (145.500,83.853) -- (152.000,84.189) -- (158.500,84.441) -- (165.000,84.629) -- (171.500,84.767) -- (178.000,84.868) -- (184.500,84.941) -- (191.000,84.994) -- (197.500,85.031) -- (204.000,85.056) -- (210.500,85.073) -- (217.000,85.084) -- (223.500,85.090) -- (230.000,85.093) -- (236.500,85.094) -- (243.000,85.093) -- (249.500,85.090) -- (256.000,85.087) -- (262.500,85.084) -- (269.000,85.080) -- (275.500,85.076) -- (282.000,85.072) -- (288.500,85.068) -- (295.000,85.064);
+\draw[Rust,thick,dashed] (35.000,133.000) -- (41.500,126.571) -- (48.000,120.573) -- (54.500,114.976) -- (61.000,109.754) -- (67.500,104.882) -- (74.000,100.336) -- (80.500,96.095) -- (87.000,92.138) -- (93.500,88.445) -- (100.000,85.000) -- (106.500,81.786) -- (113.000,78.786) -- (119.500,75.988) -- (126.000,73.377) -- (132.500,70.941) -- (139.000,68.668) -- (145.500,66.547) -- (152.000,64.569) -- (158.500,62.723) -- (165.000,61.000) -- (171.500,59.393) -- (178.000,57.893) -- (184.500,56.494) -- (191.000,55.189) -- (197.500,53.971) -- (204.000,52.834) -- (210.500,51.774) -- (217.000,50.784) -- (223.500,49.861) -- (230.000,49.000) -- (236.500,48.196) -- (243.000,47.447) -- (249.500,46.747) -- (256.000,46.094) -- (262.500,45.485) -- (269.000,44.917) -- (275.500,44.387) -- (282.000,43.892) -- (288.500,43.431) -- (295.000,43.000);
+\fill[Sea] (87.000,75.028) circle (2.7pt);
+\node[Slate,anchor=center] at (165,10) {Time in cutoff units};
+\node[Sea,anchor=center] at (382,122) {\textbf{Tidal continuum}};
+\node[Ink,anchor=center] at (382,103) {Partial recovery};
+\node[Rust,anchor=center] at (382,70) {\textbf{Constant rate}};
+\node[Ink,anchor=center] at (382,51) {Steady loss};
+\node[Slate,anchor=center] at (382,23) {Late tidal limit $1/2$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 3. Example 19. A unit force difference gives the solid line. The dashed comparison \(2^{-x}\) uses an independently chosen constant rate. The two models have different initial slopes and different long-time behavior.}
+
+The result follows by integrating \(\omega^3e^{-(1-ix)\omega}\). Near the origin \(\chi=10\ln2\,x^2+O(x^4)\). At \(x=0.8\) the visibility is 0.396125 and the derivative of \(\chi\) is negative. Later the visibility approaches \(1/2\). Partial recovery can occur with a positive spectral density \citecode{Q4}{https://arxiv.org/abs/2303.18213}.
+
+{\bfseries\color{Ink}Implication.} Each fixed-time reduced map is completely positive. On intervals where contrast recovers, a dephasing map from the earlier reduced state alone would have to amplify coherence above its earlier factor. A system-only divisible dephasing semigroup cannot implement this evolution. The earlier exponential law would require a further approximation or a different reservoir.
+
+\clearpage\sectionhead{9}{Allowing transitions and energy exchange}
+
+The general Hamiltonian of section 03 permits noncommuting couplings. Consider one matter excitation exchanging energy with a single mode. In oscillator units,
+
+\[
+H=b^\dagger b+1.2\,|e\rangle\langle e|+0.2\,X(b+b^\dagger).
+\]
+
+Start in \(|e,0\rangle\). The interaction flips the matter and changes the graviton count by one. The reachable chain is \(|e,0\rangle,|g,1\rangle,|e,2\rangle,\ldots\). Its diagonal entries are \(n+1.2\) at even \(n\) and \(n\) at odd \(n\). Adjacent entries are \(0.2\sqrt{n+1}\).
+
+Discarding the counter-rotating terms leaves only the first two states for this input. The resulting rotating-wave prediction is \(P_g^{\rm RW}=0.8\sin^2(t/\sqrt{20})\). Keeping them tests the error of that simplification.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (118,153) {\textbf{Transition probability}};
+\node[Ink,anchor=center] at (351,153) {\textbf{Energy balance}};
+\draw[Rule] (34.000,37.000) -- (213.000,37.000);
+\node[Slate,anchor=east] at (31,37) {0};
+\draw[Rule] (34.000,85.000) -- (213.000,85.000);
+\node[Slate,anchor=east] at (31,85.0) {0.4};
+\draw[Rule] (34.000,133.000) -- (213.000,133.000);
+\node[Slate,anchor=east] at (31,133) {0.8};
+\node[Slate,anchor=center] at (34.0,25) {0};
+\node[Slate,anchor=center] at (93.66666666666666,25) {2};
+\node[Slate,anchor=center] at (153.33333333333331,25) {4};
+\node[Slate,anchor=center] at (213.0,25) {6};
+\draw[Slate] (34.000,133.000) -- (34.000,37.000) -- (213.000,37.000);
+\draw[Rule] (267.000,37.000) -- (446.000,37.000);
+\node[Slate,anchor=east] at (264,37) {0};
+\draw[Rule] (267.000,85.000) -- (446.000,85.000);
+\node[Slate,anchor=east] at (264,85.0) {0.5};
+\draw[Rule] (267.000,133.000) -- (446.000,133.000);
+\node[Slate,anchor=east] at (264,133) {1};
+\node[Slate,anchor=center] at (267.0,25) {0};
+\node[Slate,anchor=center] at (326.6666666666667,25) {2};
+\node[Slate,anchor=center] at (386.3333333333333,25) {4};
+\node[Slate,anchor=center] at (446.0,25) {6};
+\draw[Slate] (267.000,133.000) -- (267.000,37.000) -- (446.000,37.000);
+\draw[Rust,thick,dashed] (34.000,37.000) -- (41.458,37.300) -- (48.917,38.195) -- (56.375,39.675) -- (63.833,41.721) -- (71.292,44.307) -- (78.750,47.401) -- (86.208,50.965) -- (93.667,54.954) -- (101.125,59.318) -- (108.583,64.002) -- (116.042,68.949) -- (123.500,74.097) -- (130.958,79.380) -- (138.417,84.734) -- (145.875,90.091) -- (153.333,95.384) -- (160.792,100.548) -- (168.250,105.517) -- (175.708,110.231) -- (183.167,114.629) -- (190.625,118.657) -- (198.083,122.266) -- (205.542,125.408) -- (213.000,128.046);
+\draw[Sea,very thick] (34.000,37.000) -- (41.458,37.299) -- (48.917,38.187) -- (56.375,39.640) -- (63.833,41.621) -- (71.292,44.094) -- (78.750,47.027) -- (86.208,50.392) -- (93.667,54.161) -- (101.125,58.301) -- (108.583,62.766) -- (116.042,67.494) -- (123.500,72.406) -- (130.958,77.418) -- (138.417,82.447) -- (145.875,87.419) -- (153.333,92.277) -- (160.792,96.974) -- (168.250,101.469) -- (175.708,105.718) -- (183.167,109.664) -- (190.625,113.240) -- (198.083,116.370) -- (205.542,118.983) -- (213.000,121.026);
+\draw[Sea,very thick] (267.000,37.000) -- (274.458,37.240) -- (281.917,37.959) -- (289.375,39.153) -- (296.833,40.813) -- (304.292,42.920) -- (311.750,45.441) -- (319.208,48.336) -- (326.667,51.554) -- (334.125,55.040) -- (341.583,58.744) -- (349.042,62.617) -- (356.500,66.616) -- (363.958,70.700) -- (371.417,74.825) -- (378.875,78.941) -- (386.333,82.991) -- (393.792,86.916) -- (401.250,90.654) -- (408.708,94.152) -- (416.167,97.365) -- (423.625,100.263) -- (431.083,102.821) -- (438.542,105.017) -- (446.000,106.828);
+\draw[Rust,thick,dashed] (267.000,37.000) -- (274.458,37.047) -- (281.917,37.181) -- (289.375,37.381) -- (296.833,37.623) -- (304.292,37.891) -- (311.750,38.185) -- (319.208,38.520) -- (326.667,38.921) -- (334.125,39.409) -- (341.583,39.992) -- (349.042,40.657) -- (356.500,41.374) -- (363.958,42.101) -- (371.417,42.804) -- (378.875,43.462) -- (386.333,44.075) -- (393.792,44.659) -- (401.250,45.236) -- (408.708,45.818) -- (416.167,46.392) -- (423.625,46.927) -- (431.083,47.374) -- (438.542,47.686) -- (446.000,47.837);
+\node[Rust,anchor=center] at (86,116) {Simplified};
+\node[Sea,anchor=center] at (78,99) {Full};
+\node[Sea,anchor=center] at (313,116) {Field};
+\node[Rust,anchor=center] at (315,99) {Interaction};
+\node[Slate,anchor=center] at (235,10) {Elapsed time in oscillator units};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 4. Example 20. Left, the solid full-chain prediction falls below the dashed two-state calculation. Right, the solid field energy and dashed interaction energy together replace the energy lost by the matter. The latter need not be positive in general.}
+
+At \(t=6\) the ground probability is 0.700220 versus 0.758720 in the rotating-wave comparison. The matter and oscillator exchange energy. Conservation of the full Hamiltonian gives
+
+\[
+1.2P_g=\langle b^\dagger b\rangle+\langle H_{\rm int}\rangle .
+\]
+
+Numerically \(1.2(0.7002196704)=0.7273769240+0.1128866805\) to rounding. The detector can lose energy without violating the conservation law. Discarding interaction energy would create an artificial deficit.
+
+This sector includes arbitrarily many virtual transitions. It is an explicit repair of the energy accounting problem in a model with exchange. It does not reproduce the precise exponential loss postulated in the previous edition.
+
+\clearpage\sectionhead{10}{How much of the infinite chain is enough?}
+
+A numerical comparison between two truncations can miss a common error. Here the oscillator vacuum permits an independent analytic state-norm estimate. Put \(g=0.2\) and truncate to \(n=0,\ldots,N-1\). Write \(\psi_N\) for the solution embedded by zero extension in the full space.
+
+\subhead{Majorizing paths}
+
+In the interaction picture of the diagonal part, the link from \(j\) to \(j+1\) has modulus \(g\sqrt{j+1}\). Take absolute values in the ordered Dyson integrals and add all paths, including those above the cutoff. The time-simplex factor is \(t^l/l!\) at order \(l\). The nonnegative comparison matrix is \(g(b+b^\dagger)\). Acting on vacuum, its exponential gives
+
+\[
+|\langle n|\psi_N(t)\rangle|\leq
+\langle n|e^{gt(b+b^\dagger)}|0\rangle
+=e^{(gt)^2/2}\frac{(gt)^n}{\sqrt{n!}} .
+\]
+
+The exponential on the right bounds the absolute amplitudes. The last identity follows by ordering the creation operator to the left. The comparison series on vacuum converges for every finite \(t\).
+
+\subhead{Only the top link can leak}
+
+Duhamel's formula propagates the defect with the exact unitary. Only the omitted link at \(N-1\) contributes, giving
+
+\[
+\|\psi(t)-\psi_N(t)\|
+\leq g\sqrt N\int_0^t |\langle N-1|\psi_N(s)\rangle|\,ds
+\leq e^{(gt)^2/2}\frac{(gt)^N}{\sqrt{N!}} .
+\]
+
+For \(N=32\) and \(0\leq t\leq6\) this is at most \(1.370\times10^{-15}\). Twice this value bounds the error in the expectation of an operator of norm at most one, including the ground projector.
+
+\note{{\bfseries\color{Ink}Limits of the estimate.} It controls truncation for this preparation and time range. It does not count floating-point or integrator error. The number operator is unbounded. For that observable the verification separately compares chains of length 32 and 40 using 60-digit arithmetic and checks the conserved energy.}
+
+\clearpage\sectionhead{11}{Spatial separation in three dimensions}
+
+For a direction \(\mathbf n\) let \(P=I-\mathbf n\mathbf n^T\). The TT projector sends a symmetric quadrupole \(D\) to \(PDP-P\operatorname{tr}(PD)/2\) \citecode{G4}{https://arxiv.org/abs/2210.14921}. Take identical parallel quadrupoles \(D=\operatorname{diag}(1,-1,0)/\sqrt2\) separated along the third axis. Write \(\mu=n_z\) and azimuth \(\varphi\). The squared projected norm and its azimuthal average are
+
+\[
+W=\mu^2+\tfrac14(1-\mu^2)^2\cos^2(2\varphi),\qquad
+w(\mu)=\frac{1+6\mu^2+\mu^4}{8},\qquad
+\int_0^1 w\,d\mu=\frac25 .
+\]
+
+In the plane-wave expansion \(h\) carries a factor proportional to \(\sqrt G/\sqrt\omega\). Each curvature amplitude adds \(\omega^2\). The three-dimensional density of modes adds \(\omega^2d\omega\). For an isotropic response the resulting tidal density is \(C\omega^5\) times squared spatial response. We absorb constants and quadrupole magnitudes in \(C\).
+
+Let \(d\) be the separation and set \(x=\omega d\). For a narrow frequency band, the normalized correlation is \(B(x)=(5/2)\int_0^1 w(\mu)\cos(x\mu)d\mu\). The two eigenvalues of the correlation matrix are \(1\pm B\). Both are nonnegative by the integral bound.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (116,153) {\textbf{Field correlation}};
+\node[Ink,anchor=center] at (351,153) {\textbf{Pair visibility}};
+\draw[Rule] (38.000,37.000) -- (212.000,37.000);
+\node[Slate,anchor=east] at (35,37) {$-0.6$};
+\draw[Rule] (38.000,73.000) -- (212.000,73.000);
+\node[Slate,anchor=east] at (35,73.0) {0};
+\draw[Rule] (38.000,133.000) -- (212.000,133.000);
+\node[Slate,anchor=east] at (35,133) {1};
+\node[Slate,anchor=center] at (38,25) {0};
+\node[Slate,anchor=center] at (81.5,25) {$\pi$};
+\node[Slate,anchor=center] at (125.0,25) {$2\pi$};
+\node[Slate,anchor=center] at (168.5,25) {$3\pi$};
+\node[Slate,anchor=center] at (212,25) {$4\pi$};
+\draw[Slate] (38.000,133.000) -- (38.000,37.000) -- (212.000,37.000);
+\draw[Rule] (269.000,37.000) -- (443.000,37.000);
+\node[Slate,anchor=east] at (266,37) {0};
+\draw[Rule] (269.000,61.000) -- (443.000,61.000);
+\node[Slate,anchor=east] at (266,61.0) {0.25};
+\draw[Rule] (269.000,133.000) -- (443.000,133.000);
+\node[Slate,anchor=east] at (266,133) {1};
+\node[Slate,anchor=center] at (269,25) {0};
+\node[Slate,anchor=center] at (312.5,25) {$\pi$};
+\node[Slate,anchor=center] at (356.0,25) {$2\pi$};
+\node[Slate,anchor=center] at (399.5,25) {$3\pi$};
+\node[Slate,anchor=center] at (443,25) {$4\pi$};
+\draw[Slate] (269.000,133.000) -- (269.000,37.000) -- (443.000,37.000);
+\draw[Ink,thick] (38.000,133.000) -- (43.438,130.598) -- (48.875,123.648) -- (54.312,112.887) -- (59.750,99.443) -- (65.188,84.711) -- (70.625,70.185) -- (76.062,57.291) -- (81.500,47.223) -- (86.938,40.823) -- (92.375,38.486) -- (97.812,40.142) -- (103.250,45.276) -- (108.688,53.011) -- (114.125,62.229) -- (119.562,71.716) -- (125.000,80.310) -- (130.438,87.042) -- (135.875,91.241) -- (141.312,92.597) -- (146.750,91.185) -- (152.188,87.423) -- (157.625,82.005) -- (163.062,75.790) -- (168.500,69.680) -- (173.938,64.502) -- (179.375,60.902) -- (184.812,59.268) -- (190.250,59.694) -- (195.688,61.985) -- (201.125,65.702) -- (206.562,70.231) -- (212.000,74.882);
+\draw[Sea,very thick] (269.000,43.000) -- (274.438,43.342) -- (279.875,44.447) -- (285.312,46.549) -- (290.750,50.028) -- (296.188,55.310) -- (301.625,62.613) -- (307.062,71.502) -- (312.500,80.537) -- (317.938,87.477) -- (323.375,90.276) -- (328.812,88.277) -- (334.250,82.542) -- (339.688,75.088) -- (345.125,67.782) -- (350.562,61.723) -- (356.000,57.270) -- (361.438,54.350) -- (366.875,52.746) -- (372.312,52.260) -- (377.750,52.767) -- (383.188,54.198) -- (388.625,56.492) -- (394.062,59.502) -- (399.500,62.914) -- (404.938,66.207) -- (410.375,68.740) -- (415.812,69.961) -- (421.250,69.638) -- (426.688,67.955) -- (432.125,65.408) -- (437.562,62.586) -- (443.000,59.979);
+\draw[Rust,thick,dashed] (269.000,133.000) -- (274.438,127.818) -- (279.875,114.345) -- (285.312,97.318) -- (290.750,81.213) -- (296.188,68.458) -- (301.625,59.489) -- (307.062,53.695) -- (312.500,50.230) -- (317.938,48.411) -- (323.375,47.812) -- (328.812,48.233) -- (334.250,49.648) -- (339.688,52.123) -- (345.125,55.712) -- (350.562,60.298) -- (356.000,65.416) -- (361.438,70.198) -- (366.875,73.580) -- (372.312,74.745) -- (377.750,73.533) -- (383.188,70.492) -- (388.625,66.551) -- (394.062,62.598) -- (399.500,59.228) -- (404.938,56.722) -- (410.375,55.148) -- (415.812,54.475) -- (421.250,54.648) -- (426.688,55.607) -- (432.125,57.276) -- (437.562,59.513) -- (443.000,62.066);
+\node[Rust,anchor=center] at (391,119) {Opposite};
+\node[Sea,anchor=center] at (391,101) {Matching};
+\node[Slate,anchor=center] at (235,10) {Separation in phase units $x=\omega d$};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 5. Example 21. At one-packet visibility \(1/2\), matching and opposite charge differences give \(V_\pm=2^{-2(1\pm B)}\). Solid purple indicates matching and dashed green indicates opposite. Both approach \(1/4\) after angular decorrelation.}
+
+At zero separation the opposite pair is protected. At \(x=\pi\) the correlation is approximately \(-0.42961\), so matching visibility is 0.45351 versus 0.13781 for the opposite pair. A common phase across every region of space is therefore an additional assumption. This calculation tests correlations, without treating them as a retarded signaling amplitude.
+
+\clearpage\sectionhead{12}{Removing a cutoff is a physical test}
+
+Consider a point quadrupole with trial spectrum \(J=C\omega^5\) through frequency \(\Lambda\). This is a diagnostic extrapolation of the multipole law. A real source ceases to be pointlike. The norms of section 03 diverge as the cutoff is lifted.
+
+\subhead{A response with three local subtractions}
+
+At positive Euclidean frequency \(z\) define the oscillator response by integrating the free kernel \(2\omega/(\omega^2+z^2)\). Polynomial division gives
+
+\[
+\frac{K_\Lambda(z)}{2C}
+=\int_0^\Lambda\frac{\omega^6}{\omega^2+z^2}\,d\omega
+=\frac{\Lambda^5}{5}-\frac{z^2\Lambda^3}{3}+z^4\Lambda
+-z^5\arctan(\Lambda/z).
+\]
+
+Subtracting the first three terms leaves a limit \(-\pi z^5/2\) for \(z>0\). Even extension gives \(-\pi |z|^5/2\). Local coefficients at orders zero, two and four in frequency still require matching. In particular a finite contact coupling between overlapping detectors could change the phase used for readout.
+
+\subhead{An independent test using the lost contrast}
+
+For a real externally chosen envelope \(f(t)\) write \(\widetilde f(\omega)=\int f(t)e^{i\omega t}dt\). The vacuum exponent for a unit difference of force eigenvalues is \(\chi=\tfrac12\int J|\widetilde f|^2d\omega\). For a square pulse, take the duration to infinity at fixed cutoff. The cosine term averages away, leaving \(C\Lambda^4/4\).
+
+For a Gaussian \(f(t)=e^{-t^2/(2\sigma^2)}\) the exponent becomes
+
+\[
+\chi_\sigma=\frac{\pi C}{\sigma^4}
+\left[1-e^{-y^2}(1+y^2+y^4/2)\right],\qquad y=\Lambda\sigma .
+\]
+
+At fixed positive width this tends to a finite value. It diverges when the width subsequently tends to zero with fixed peak amplitude and unbounded bandwidth.
+
+\note{The local phase subtractions do not subtract the positive displacement norm. Smooth control improves one observable without defining the unsmeared point Hamiltonian. These two tests have distinct physical content.}
+
+\clearpage\sectionhead{13}{What prevents a fundamental claim?}
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (120,153) {\textbf{Sudden switching}};
+\node[Ink,anchor=center] at (358,153) {\textbf{Smooth switching}};
+\draw[Rule] (45.000,37.000) -- (215.000,37.000);
+\node[Slate,anchor=east] at (42,37) {0};
+\draw[Rule] (45.000,84.500) -- (215.000,84.500);
+\node[Slate,anchor=east] at (42,84.5) {170};
+\draw[Rule] (45.000,132.000) -- (215.000,132.000);
+\node[Slate,anchor=east] at (42,132) {340};
+\node[Slate,anchor=center] at (45.0,25) {0};
+\node[Slate,anchor=center] at (87.5,25) {2};
+\node[Slate,anchor=center] at (130.0,25) {4};
+\node[Slate,anchor=center] at (172.5,25) {6};
+\node[Slate,anchor=center] at (215.0,25) {8};
+\draw[Slate] (45.000,132.000) -- (45.000,37.000) -- (215.000,37.000);
+\draw[Sea,very thick] (45.000,37.000) -- (50.312,37.000) -- (55.625,37.001) -- (60.938,37.007) -- (66.250,37.022) -- (71.562,37.054) -- (76.875,37.113) -- (82.188,37.209) -- (87.500,37.356) -- (92.812,37.570) -- (98.125,37.869) -- (103.438,38.272) -- (108.750,38.801) -- (114.062,39.481) -- (119.375,40.337) -- (124.688,41.397) -- (130.000,42.692) -- (135.312,44.254) -- (140.625,46.118) -- (145.938,48.319) -- (151.250,50.897) -- (156.562,53.892) -- (161.875,57.346) -- (167.188,61.306) -- (172.500,65.816) -- (177.812,70.928) -- (183.125,76.691) -- (188.438,83.158) -- (193.750,90.386) -- (199.062,98.431) -- (204.375,107.353) -- (209.688,117.212) -- (215.000,128.074);
+\draw[Rule] (270.000,37.000) -- (440.000,37.000);
+\node[Slate,anchor=east] at (267,37) {0};
+\draw[Rule] (270.000,84.500) -- (440.000,84.500);
+\node[Slate,anchor=east] at (267,84.5) {0.5};
+\draw[Rule] (270.000,132.000) -- (440.000,132.000);
+\node[Slate,anchor=east] at (267,132) {1};
+\node[Slate,anchor=center] at (270.0,25) {0};
+\node[Slate,anchor=center] at (312.5,25) {2};
+\node[Slate,anchor=center] at (355.0,25) {4};
+\node[Slate,anchor=center] at (397.5,25) {6};
+\node[Slate,anchor=center] at (440.0,25) {8};
+\draw[Slate] (270.000,132.000) -- (270.000,37.000) -- (440.000,37.000);
+\draw[Rust,very thick] (270.000,37.000) -- (275.312,37.004) -- (280.625,37.205) -- (285.938,38.859) -- (291.250,44.629) -- (296.562,56.665) -- (301.875,74.113) -- (307.188,93.113) -- (312.500,109.380) -- (317.812,120.649) -- (323.125,127.089) -- (328.438,130.166) -- (333.750,131.408) -- (339.062,131.834) -- (344.375,131.960) -- (349.688,131.992) -- (355.000,131.998) -- (360.312,132.000) -- (365.625,132.000) -- (370.938,132.000) -- (376.250,132.000) -- (381.562,132.000) -- (386.875,132.000) -- (392.188,132.000) -- (397.500,132.000) -- (402.812,132.000) -- (408.125,132.000) -- (413.438,132.000) -- (418.750,132.000) -- (424.062,132.000) -- (429.375,132.000) -- (434.688,132.000) -- (440.000,132.000);
+\node[Sea,anchor=center] at (113,111) {Quartic growth};
+\node[Rust,anchor=center] at (381,96) {Converges to 1};
+\node[Slate,anchor=center] at (236,10) {Frequency cutoff in common units};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. Example 22. Set \(C=1/\pi\), \(\sigma=z=1\). Both plots show the exponent of visibility loss with separate vertical scales. At cutoff 8, sudden switching gives 325.9493 and the smooth limit is essentially 1.}
+
+\subhead{A second obstruction beyond detector size}
+
+The gravitational effective action in four dimensions has the schematic form \citecode{G1}{https://arxiv.org/abs/gr-qc/9405057}
+
+\[
+S=\int d^4x\sqrt{-g}\left[
+\frac{2R}{\kappa^2}+c_1R^2+c_2 R_{ab}R^{ab}
++c_3\kappa^2 R_{ab}{}^{cd} R_{cd}{}^{ef} R_{ef}{}^{ab}+\cdots\right]+S_m,
+\qquad \kappa^2=32\pi G .
+\]
+
+A pure Einstein graph with \(L\) loops, \(I\) internal graviton lines and \(V\) two-derivative vertices has superficial degree \(4L-2I+2V=2+2L\). Symmetries and on-shell identities can cancel allowed terms. The two-loop curvature-cubed counterterm is an actual issue, with subtleties concerning evanescent operators \citecode{G2}{https://arxiv.org/abs/1507.06118}. Detector subtractions in section 12 do not address graviton loops.
+
+The cubic curvature term starts at cubic order in perturbations about Minkowski space. Changing its finite coefficient leaves the free TT propagator unchanged while changing higher interactions. Consequently the free-mode and leading tidal data here cannot determine that coefficient. This provides a specific underdetermination argument even with perfect numerical accuracy.
+
+{\bfseries\color{Ink}Consequence.} The regulated Hamiltonian gives quantum gravitational dynamics in its stated weak-field sector. It does not select a unique short-distance theory, solve the nonlinear gravitational constraints nonperturbatively or fix every Wilson coefficient. Power counting cannot exclude a deeper completion. It does identify what an extrapolation of this calculation would still have to supply.
+
+\clearpage\sectionhead{14}{Can all the field modes return?}
+
+Let \(F=Z_A+Z_B\) and suppose both systems couple to the same spatial profile with common real control \(f(t)\). Work in the interaction picture of the field. The interaction at two times has a commutator proportional to \(F^2\), which commutes with the entire interaction. The ordered exponential therefore terminates at second order in its Magnus exponent.
+
+\subhead{Exact channel for a pulse}
+
+Each branch of charge \(q\) acquires a displacement proportional to \(-iq\widetilde f(\omega)\) times the coupling and a phase \(q^2\Phi\). In the vacuum, tracing out the field gives
+
+\[
+\begin{aligned}
+\rho'_{qq'}&=e^{i(q^2-q'^2)\Phi-(q-q')^2 d}\rho_{qq'},\\
+d&=\tfrac12\int_0^\infty J(\omega)|\widetilde f(\omega)|^2\,d\omega,\\
+\Phi&=\int_0^\infty ds\int_{\mathbb R}dt\, f(t)f(t-s)
+\int_0^\infty J(\omega)\sin(\omega s)\,d\omega .
+\end{aligned}
+\]
+
+The coherent factor is the unitary \(e^{i\Phi F^2}\). The remaining channel averages \(e^{-i\xi F}\) for a real Gaussian of variance \(2d\). It is trace preserving and completely positive. This explains a source of correlated phase loss without assuming the exponential clock law. The symbols \(q,q'\) now denote eigenvalues of the full \(F\).
+
+\subhead{Impossibility of exact return on a band}
+
+Assume \(J\) is positive almost everywhere on a nonempty open interval and \(f\) is integrable and compactly supported. Vacuum return with no distinguishable branch displacements for at least two different charges requires \(d=0\). Positivity makes \(\widetilde f\) vanish almost everywhere on that band and continuity extends this to every point there. The Fourier transform of a compactly supported integrable function is entire by differentiation under the integral. The identity theorem then forces \(\widetilde f=0\) everywhere and \(f=0\) almost everywhere.
+
+\note{Exact return after one period in section 05 relies on isolated frequencies. This obstruction concerns a common linear force, distinct charges and exact displacement closure. It leaves approximate instruments and other measurement mechanisms available.}
+
+\clearpage\sectionhead{15}{A calibrated continuum readout}
+
+Use dimensionless time in inverse form-factor units. Take the smooth spectrum \(J(\omega)=C\omega^5 e^{-\omega^2}\) with \(C>0\) and pulse \(f_T(t)=A_T e^{-t^2/(2T^2)}\) from the infinite past to the infinite future. Both detector profiles coincide in this idealization. We assume the finite direct \(Z_AZ_B\) term has been set to zero by matching. This calibration is model dependent.
+
+The pulse autocorrelation is \(A_T^2\sqrt{\pi}T e^{-s^2/(4T^2)}\). Five differentiations of the half-line Gaussian cosine transform give
+
+\[
+\int_0^\infty \omega^5 e^{-\omega^2}\sin(\omega s)d\omega
+=\tfrac{\sqrt\pi}{2} e^{-s^2/4}
+\left(\tfrac{s^5}{32}-\tfrac{5s^3}{8}+\tfrac{15s}{8}\right).
+\]
+
+With \(p=T^2/(1+T^2)\) and \(P(p)=2p^3-5p^2+15p/4\), integration yields
+
+\[
+\Phi=\frac{\pi C A_T^2 T}{2} P(p),\qquad
+d=\frac{\pi C A_T^2 T^2}{(1+T^2)^3},\qquad
+A_T^2=\frac{1}{4CTP(p)} .
+\]
+
+The last equation chooses \(\Phi=\pi/8\) since \(P>0\) for \(0<p\leq1\). As \(F^2=2I+2Z_AZ_B\), the desired angle is \(\theta=2\Phi=\pi/4\).
+
+\subhead{The complete selective operation}
+
+For each noise angle define the diagonal entries of \(K_s(\xi)\) for source \(Z_A=z=\pm1\) by projection on the same pointer as in section 06,
+
+\[
+K_s(\xi;z)=\tfrac12 e^{-i\xi z}
+\left(e^{i(\theta z-\xi)}+is\,e^{-i(\theta z-\xi)}\right).
+\]
+
+Integrate \(K_s(\xi)\rho K_s^\dagger(\xi)\) against the Gaussian of variance \(2d\). Its trace gives the outcome probability. Divide by that trace for the conditional state. The sum over both labels preserves trace at each angle. For an eigenstate the probability of the wrong label is \((1-e^{-4d})/2\). The prefactor \(e^{-i\xi z}\) matters for disturbance even though it cancels in the probabilities.
+
+\clearpage\sectionhead{16}{Accuracy, disturbance and work}
+
+Put \(\epsilon=(1-e^{-4d})/2\) and \(c=(1-e^{-16d})/4\). At the calibrated angle, the integrated instrument has the exact entries
+
+\[
+(\mathcal I_s\rho)_{zz}=\frac{1+sz(1-2\epsilon)}2\,\rho_{zz},\qquad
+(\mathcal I_s\rho)_{+-}=is c\,\rho_{+-}.
+\]
+
+For example, the plus off-diagonal multiplier before averaging is \(-e^{-2i\xi}\sin(2\xi)/2\). Summing outcomes removes all off-diagonals. The selective maps approach the ideal projectors even on states entangled with a reference. Indeed for a positive block density the trace norm of its off-diagonal block is at most \(\sqrt{p_+p_-}\leq1/2\) for source populations \(p_\pm\). For each label the diagonal error has trace norm \(\epsilon\) and the off-diagonal error at most \(c\). The trace distance between the full labeled outputs is bounded by \(\epsilon+c\).
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (167,154) {\textbf{A slower measurement}};
+\draw[Rule] (46.000,37.000) -- (299.000,37.000);
+\node[Slate,anchor=east] at (43,37.0) {$10^{-5}$};
+\draw[Rule] (46.000,69.667) -- (299.000,69.667);
+\node[Slate,anchor=east] at (43,69.66666666666666) {$10^{-3}$};
+\draw[Rule] (46.000,102.333) -- (299.000,102.333);
+\node[Slate,anchor=east] at (43,102.33333333333333) {$10^{-1}$};
+\draw[Rule] (46.000,135.000) -- (299.000,135.000);
+\node[Slate,anchor=east] at (43,135.0) {$10^{1}$};
+\node[Slate,anchor=center] at (46.0,25) {0};
+\node[Slate,anchor=center] at (109.25,25) {2};
+\node[Slate,anchor=center] at (172.5,25) {4};
+\node[Slate,anchor=center] at (235.75,25) {6};
+\node[Slate,anchor=center] at (299.0,25) {8};
+\draw[Slate] (46.000,135.000) -- (46.000,37.000) -- (299.000,37.000);
+\draw[Rust,very thick,dashed] (61.812,123.970) -- (69.719,118.893) -- (77.625,114.127) -- (85.531,109.509) -- (93.438,105.045) -- (101.344,100.773) -- (109.250,96.721) -- (117.156,92.899) -- (125.062,89.304) -- (132.969,85.926) -- (140.875,82.751) -- (148.781,79.761) -- (156.688,76.942) -- (164.594,74.279) -- (172.500,71.757) -- (180.406,69.364) -- (188.312,67.089) -- (196.219,64.922) -- (204.125,62.854) -- (212.031,60.876) -- (219.938,58.982) -- (227.844,57.166) -- (235.750,55.421) -- (243.656,53.742) -- (251.562,52.124) -- (259.469,50.564) -- (267.375,49.058) -- (275.281,47.602) -- (283.188,46.192) -- (291.094,44.827) -- (299.000,43.504);
+\fill[Rust] (61.812,123.970) circle (1.8pt);
+\fill[Rust] (101.344,100.773) circle (1.8pt);
+\fill[Rust] (140.875,82.751) circle (1.8pt);
+\fill[Rust] (180.406,69.364) circle (1.8pt);
+\fill[Rust] (219.938,58.982) circle (1.8pt);
+\fill[Rust] (259.469,50.564) circle (1.8pt);
+\fill[Rust] (299.000,43.504) circle (1.8pt);
+\draw[Sea,very thick,solid] (61.812,111.789) -- (69.719,109.380) -- (77.625,106.534) -- (85.531,103.408) -- (93.438,100.150) -- (101.344,96.884) -- (109.250,93.695) -- (117.156,90.633) -- (125.062,87.720) -- (132.969,84.962) -- (140.875,82.356) -- (148.781,79.894) -- (156.688,77.566) -- (164.594,75.363) -- (172.500,73.274) -- (180.406,71.291) -- (188.312,69.403) -- (196.219,67.604) -- (204.125,65.886) -- (212.031,64.243) -- (219.938,62.669) -- (227.844,61.158) -- (235.750,59.707) -- (243.656,58.310) -- (251.562,56.964) -- (259.469,55.666) -- (267.375,54.413) -- (275.281,53.201) -- (283.188,52.028) -- (291.094,50.891) -- (299.000,49.789);
+\fill[Sea] (61.812,111.789) circle (1.8pt);
+\fill[Sea] (101.344,96.884) circle (1.8pt);
+\fill[Sea] (140.875,82.356) circle (1.8pt);
+\fill[Sea] (180.406,71.291) circle (1.8pt);
+\fill[Sea] (219.938,62.669) circle (1.8pt);
+\fill[Sea] (259.469,55.666) circle (1.8pt);
+\fill[Sea] (299.000,49.789) circle (1.8pt);
+\node[Slate,anchor=center] at (170,10) {Pulse width};
+\node[Sea,anchor=center] at (383,127) {\textbf{Readout error}};
+\node[Ink,anchor=center] at (383,107) {Solid line};
+\node[Rust,anchor=center] at (383,76) {\textbf{Radiated energy}};
+\node[Ink,anchor=center] at (383,56) {Dashed line};
+\node[Slate,anchor=center] at (383,25) {Logarithmic axis};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 7. Example 23. At \(C=1\) the vertical scale is logarithmic. The two dimensionless numerical scales represent a probability and an energy in form-factor units. At \(T=8\) the label error is about 0.00006068.}
+
+For an initial \(X_B=+1\) pointer uncorrelated with the source, \(\langle F^2\rangle=2\). The final field energy is \(2\int\omega J|\widetilde f_T|^2d\omega=15\sqrt{\pi}d/(4\sqrt{1+T^2})\). The free qubits are degenerate and the coupling vanishes asymptotically. Thus the mean work \(\int\langle\partial_tH\rangle dt\) equals this radiation energy.
+
+Since \(P(1)=3/4\), \(A_T^2\sim1/(3CT)\) and \(d\sim\pi/(3T^5)\). This gives the error and energy laws of section 01. They omit the costs of preparing, storing and resetting a record. A small physical \(C\) can demand a prohibitively long pulse for a bounded control.
+
+\clearpage\sectionhead{17}{How robust is the proposed measurement?}
+
+\subhead{Three failure modes}
+
+{\bfseries\color{Ink}A mistuned phase.} Leaving \(\theta\) arbitrary gives eigenstate error \((1-e^{-4d}\sin 2\theta)/2\) for the chosen labels. If an unmodeled direct coupling adds \(\delta\) to \(\pi/4\), the limiting error can be \(\sin^2\delta\) even as radiation disappears. The near-perfect answer requires phase calibration.
+
+{\bfseries\color{Ink}Unequal spatial profiles.} Source and pointer can then drive different combinations of modes. Section 11 gives one explicit test of the covariance. A nonzero separation prevents using one shared scalar kernel without further justification. The coherent cross phase must also be recomputed from the response. No instantaneous remote gate is implied.
+
+{\bfseries\color{Ink}Finite time and imperfect control.} A Gaussian has infinite tails. For fixed \(T\) and the stated integrable \(J\), truncation to \([-mT,mT]\) converges as \(m\to\infty\). The Fourier error is bounded by the omitted \(L^1\) norm of the envelope. In the phase integral \(|\sin|\leq1\) bounds the change by \(\|J\|_1\) times the omitted norm times the sum of full and truncated envelope norms. Uniform control for increasing \(T\) requires increasing the truncation window accordingly.
+
+\subhead{Why a phase alone is ambiguous}
+
+A direct \(Z_AZ_B\) Hamiltonian could reproduce the coherent gate. Classical correlated phases could reproduce the dephasing. To attribute the combined readout to gravitons would require independently constraining alternative interactions, response profiles, environmental noise and the energy transferred. The numerical examples are consistency tests, with no claimed detection of a graviton.
+
+\subhead{What is still a postulate?}
+
+The global state at a perfect readout can be \(a|+,+,r_+\rangle+b|-,-,r_-\rangle\) in the source, pointer and record basis. Unitary dynamics preserves both amplitudes. Conditioning on a result and assigning its Born probability are operational rules. A claim that one particular outcome becomes uniquely real requires an additional interpretation or dynamics. We do not insert a branch-dependent classical metric jump into the quantum equations.
+
+\clearpage\sectionhead{18}{A larger class of stable interactions}
+
+A linear field coupling is restrictive. Here is an extension that allows arbitrarily high polynomial degree and noncommuting matter observables. The price is a stabilizing interaction. The pointer solution in sections 05 and 15 uses the linear limit.
+
+\subhead{A construction by quadratic forms}
+
+Let \(H_0\) be the Hamiltonian of section 03 with lower bound \(b\). One can also start with a given lower-bounded self-adjoint matter Hamiltonian on a separable space and bounded \(F_j\). The same estimates hold with \(H_g\) dominated by the shifted free sum. They give the same form domain as that sum. This permits an interacting matter theory whenever such an input exists.
+
+Take any symmetric energy polynomial \(W\) in finitely many smeared creation and annihilation operators with bounded matter coefficients. Define it on finite particle vectors with arbitrary matter vectors. Include both orders related by adjunction. This dense domain makes \(W\) closable by symmetry. Write \(L=\overline W\). For a chosen inverse energy \(\eta>0\) set
+
+\[
+\begin{aligned}
+q_\eta[\psi]&=q_0[\psi]+\operatorname{Re}\langle\psi,L\psi\rangle+\eta\|L\psi\|^2,\\
+D(q_\eta)&=D((H_0-b)^{1/2})\cap D(L),\\
+q_\eta[\psi]&=q_0[\psi]+\eta\|(L+1/(2\eta))\psi\|^2-\|\psi\|^2/(4\eta).
+\end{aligned}
+\]
+
+Here \(q_0\) denotes the form of \(H_0\). The intersection contains a dense span of finite particle vectors with bounded momentum support and matter in the free matter form domain. The shifted form norm is equivalent to the sum of the two graph norms. A Cauchy sequence has the same Hilbert space limit in both closed graphs. Thus the form is closed and bounded below by \(b-1/(4\eta)\). The representation theorem \citecode{Q5}{https://arxiv.org/abs/2505.09588} gives a unique associated self-adjoint Hamiltonian.
+
+\subhead{What this permits}
+
+A cubic mode interaction can now exchange quanta between frequencies, stabilized by a term of degree six. More generally, each of a finite list of symmetric polynomials can be stabilized separately. Parity is conserved if all matter coefficients and the free dynamics preserve fermion parity. Gravitational self-interactions require additional symmetry tests.
+
+\note{The stabilizer changes the physics. Its coefficient is a new input and the bound deteriorates as it tends to zero. This establishes stable dynamics for a broad specified class. It does not show that the polynomial is the Einstein vertex, that gravitational constraints close or that a local continuum limit exists.}
+
+\clearpage\sectionhead{19}{A definite record as an extra dynamical law}
+
+The following alternative to pure unitary storage makes the cost of a single outcome precise. It shares the idea of stochastic reduction with \citecode{Q6}{https://doi.org/10.1103/PhysRevD.34.470} but acts on a specified memory in laboratory proper time. Neither the rate nor the preferred record observable follows from Einstein gravity.
+
+\subhead{One explicit hypothesis}
+
+After the copy, isolate the memory for a holding time \(\tau\). In the interaction picture let its orthogonal record projections \(P_s\) sum to identity. At a Poisson event of constant rate \(\lambda\), select a label with weight \(\operatorname{tr}(P_s\rho)\) and replace the full state by \(P_s\rho P_s/\operatorname{tr}(P_s\rho)\). The first event produces one actual record by postulate. Further events repeat it. There need be no event during a finite hold.
+
+Writing \(\mathcal D\rho=\sum_s P_s\rho P_s\) gives \(\mathcal D^2=\mathcal D\). The ensemble law follows by separating zero events from one or more,
+
+\[
+\rho(\tau)=r\rho(0)+(1-r)\mathcal D\rho(0),\qquad r=e^{-\lambda\tau}.
+\]
+
+This channel is completely positive and trace preserving. A discarded event cannot change a separate spectator's reduced state because the projections act on the memory. When they commute with every spectral projection of the holding Hamiltonian, the ensemble energy distribution is unchanged. Individual conditional energies can differ. In the ideal degenerate vacuum protocol both alternatives have identical bare energy.
+
+\subhead{A test using the same apparatus as example 18}
+
+Let \(U\) include the ideal interaction and copy. Before anyone reads the memory, undo all known dynamics including \(U\). For pure input \(\psi\) the amplitude to recover it through projection \(s\) is \(\langle\psi|U^\dagger P_s U|\psi\rangle=p_s\). The return probability is therefore
+
+\[
+P_{\rm return}=r+(1-r)(p_+^2+p_-^2)
+=1-2(1-r)p_+(1-p_+).
+\]
+
+For the sharp setting in example 18, \(p_+=0.8\). Perfect reversal returns the input with certainty under the unitary hypothesis and with probability 0.68 after a certain event. Ordinary leakage into an uncontrolled memory can give the same deficit. The test requires control of every copy.
+
+{\bfseries\color{Ink}Scope.} A stochastic law supplies definite records at events by assumption. It does not derive the Born weights, specify a universal activation mechanism or give a covariant collapse theory. It is a competing hypothesis for this apparatus.
+
+\clearpage\sectionhead{20}{Reproduction and numerical error}
+
+The seven independent folders \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/TIDAL.md} each contain Python, C, Rust, Wolfram Language, Maple and MATLAB implementations. They emit two integer keys and five real values per row. The graphs use their own recorded Python samples. No program fits data to another language. Cases are indexed from zero.
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
+\leavevmode\bfseries\color{Sea} Example & \leavevmode\bfseries\color{Sea} Grid & \leavevmode\bfseries\color{Sea} Independent test\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} 17. Mode & \(t=k\pi/16\), 33 & Integrate the rotating force and the ordered commutator.\\[3pt]
+\leavevmode\bfseries\color{Sea} 18. Instrument & \(g_B=k/128\), 33 & Project complex pointer amplitudes and check completeness.\\[3pt]
+\leavevmode\bfseries\color{Sea} 19. Memory & \(x=k/10\), 41 & Differentiate the exponent and integrate selected spectra.\\[3pt]
+\leavevmode\bfseries\color{Sea} 20. Exchange & \(t=k/4\), 25 & Diagonalize 32 and 40 levels and exponentiate the two-level comparison.\\[3pt]
+\leavevmode\bfseries\color{Sea} 21. Separation & \(x=k\pi/8\), 33 & Contract the TT projector and integrate over direction.\\[3pt]
+\leavevmode\bfseries\color{Sea} 22. Cutoff & \(\Lambda=k/4\), 33 & Integrate the unsubtracted response and both exponents.\\[3pt]
+\leavevmode\bfseries\color{Sea} 23. Pulse & \(T=1/2+k/4\), 31 & Integrate phase, noise and work. Check both selective maps at three widths.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+{\bfseries\color{Ink}Verification.} The 42 programs produced 1,374 rows with 6,870 checked numerical values. The largest absolute discrepancy was about \(4.94\times10^{-13}\) at the cutoff calculation, below the absolute tolerance \(10^{-10}\). The 60-digit reference is a separate calculation. We do not claim 60-digit accuracy for double-precision outputs. The two Maple interfaces agreed byte for byte. Differences near zero, including a covariance eigenvalue near \(-2\times10^{-16}\), are roundoff.
+
+For the noncommuting system, Python, C, Rust and Maple use short Taylor steps. Wolfram Language and MATLAB use matrix exponentials. The two high-precision chains agree within \(10^{-23}\) at all sampled times. This observed difference and the rigorous norm bound of section 10 have distinct meanings.
+
+{\bfseries\color{Ink}What a rerun can check.} The archive includes manuscripts, standalone LaTeX, vector graphics, raster previews, executable sources, numerical tables, comparison tools and a hash manifest. The comparison cannot test a real detector, the ultraviolet behavior of nonlinear gravity or the meaning of an individual outcome.
+
+\clearpage\sectionhead{21}{Sources for gravity and the detector}
+
+{\bfseries\color{Ink}Research record, 31 December 2026.} OpenAI Codex prepared the proposed combination, calculations, software and two expositions for this repository. The calculations have no independent peer review. No claim of priority or empirical verification is made. The analytic pulse protocol is a constructed example of the Hamiltonian in section 03.
+
+\source{P1}{https://github.com/once-ere/gemini-nogo/tree/7022a93b203b4a69050ae248308a7f6f10a18298}{Previous study of a physical scalar clock.} Fixed repository revision. The earlier calculation preserved the local mean stress by a symmetry of an equal-mass doublet. The present choice changes the degrees of freedom, time standard and state dynamics. The earlier cosmological numbers are not predictions of this detector.
+
+\source{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/TIDAL.md}{Computational examples and source record.} Links on the main branch to individual program folders, derivations, verification and the provenance record for this edition. The downloadable archive fixes the inputs and results.
+
+\subhead{Einstein gravity and effective theories}
+
+\source{G1}{https://arxiv.org/abs/gr-qc/9405057}{J. F. Donoghue.} \emph{General relativity as an effective field theory: The leading quantum corrections} (1994). Framework for low-energy quantum predictions in gravity. No numerical potential coefficient from that work is used here.
+
+\source{G2}{https://arxiv.org/abs/1507.06118}{Z. Bern and collaborators.} \emph{Evanescent Effects Can Alter Ultraviolet Divergences in Quantum Gravity without Physical Consequences} (2015). Two-loop four-graviton calculation and curvature-cubed counterterm. The distinction between a regulator-dependent divergence and an observable is important.
+
+\source{G3}{https://arxiv.org/abs/1607.01025}{W. Donnelly and S. B. Giddings.} \emph{Observables, gravitational dressing, and obstructions to locality and subsystems} (2016). Relational interpretation and limitations of matter subsystems in gravity.
+
+\subhead{Linearized tidal measurements}
+
+\source{G4}{https://arxiv.org/abs/2210.14921}{T. R. Perche, B. Ragula and E. Martín-Martínez.} \emph{Harvesting entanglement from the gravitational vacuum} (2022 preprint), especially the polarization sum in equation 46, the TT curvature and the quadrupole interaction. Our protocol uses a different readout.
+
+\source{G5}{https://arxiv.org/abs/2010.08208}{M. Parikh, F. Wilczek and G. Zahariade.} \emph{Signatures of the Quantization of Gravity at Gravitational Wave Detectors} (2020 preprint). A detector-based treatment of fluctuations of the quantized weak gravitational field.
+
+\clearpage\sectionhead{22}{Sources for dynamics and measurement}
+
+\source{Q1}{https://arxiv.org/abs/1405.6570}{M. Falconi.} \emph{Self-Adjointness criterion for operators in Fock spaces} (2014 preprint). Context for self-adjointness of particle and field Hamiltonians. Section 03 uses a direct relative bound for the simpler finite-matter, linear-coupling case.
+
+\source{Q2}{https://arxiv.org/abs/quant-ph/0212079}{D. J. Wineland and collaborators.} \emph{Quantum information processing with trapped ions} (2002 preprint, revised 2003). Spin-dependent forces and geometric phase operations. The common oscillator mechanism predates the present gravitational interpretation.
+
+\source{Q3}{https://arxiv.org/abs/1505.01083}{M. Ozawa.} \emph{Realization of Measurement and the Standard Quantum Limit} (2015 preprint). Indirect measurement models and the importance of the post-measurement state. We derive the specific two-outcome instrument by projection.
+
+\source{Q4}{https://arxiv.org/abs/2303.18213}{P. Nacke, F. Otterpohl, M. Thorwart and P. Nalbach.} \emph{Dephasing and pseudo-coherent quantum dynamics in super-Ohmic environments} (2023). Related behavior for super-Ohmic dephasing. The tidal spectrum and all displayed numerical rates are evaluated here.
+
+\source{Q5}{https://arxiv.org/abs/2505.09588}{Z. Sebestyén and Z. Tarcsay.} \emph{Basic representation theorems of forms} (2025 preprint). Closed nonnegative forms and their positive self-adjoint representatives. Section 18 first adds a scalar shift.
+
+\source{Q6}{https://doi.org/10.1103/PhysRevD.34.470}{G. C. Ghirardi, A. Rimini and T. Weber.} \emph{Unified dynamics for microscopic and macroscopic systems} (1986). Precedent for stochastic reduction. Our record projections differ from their spatial localization law.
+
+\subhead{What would change the conclusions?}
+
+\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
+\leavevmode\bfseries\color{Sea} Proposed extension & \leavevmode\bfseries\color{Sea} Evidence still needed\\[3pt]
+\hline\noalign{\vskip4pt}
+\leavevmode\bfseries\color{Sea} Nonlinear quantum gravity & A regulator-independent definition or matched ultraviolet theory, control of gravitational constraints and a demonstrated Einstein limit.\\[3pt]
+\leavevmode\bfseries\color{Sea} Interacting continuum matter & Renormalized composite couplings, physical state space and a stability and causality analysis beyond bounded matter operators.\\[3pt]
+\leavevmode\bfseries\color{Sea} An autonomous detector & Include switching, memory reset, support forces and their gravitational effects in the dynamics. Establish the control assumptions with measured parameters.\\[3pt]
+\leavevmode\bfseries\color{Sea} A unique physical outcome & Explain when and why the event law of section 19 applies, and distinguish its effects from ordinary uncontrolled decoherence.\\[3pt]
+\end{tabular}\par\endgroup\vspace{3pt}
+
+The detector signal and disturbance follow from one coupling. The event law and high-energy stabilizers are additional hypotheses with independent physical consequences.
+
+\end{document}
