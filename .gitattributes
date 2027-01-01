@@ -1,0 +1,3 @@
+# ReportLab can encode a PDF as printable ASCII. Treat it as binary on every
+# platform so checkout never rewrites line endings or invalidates byte offsets.
+*.pdf binary

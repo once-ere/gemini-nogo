@@ -1,5 +1,12 @@
 //! E21. How separation spoils a shared phase.
+//! Does separation reverse which pair is protected?
+//! Use parallel quadrupoles separated along the third axis. Sample separation in phase
+//! units x=k pi/8 for one narrow band.
+//! Average the direction-dependent cosine with the projected polarization weight. Normalize
+//! the result to one at zero distance before computing the two visibilities.
 fn sample(k: usize) -> [f64; 5] {
+    // The even angular polynomial integrates to 16/5 on [0,1]. Its reciprocal normalizes
+    // the cosine average to one at zero separation.
     let x = k as f64 * std::f64::consts::PI / 8.;
     let f = |u: f64| (1. + 6. * u * u + u.powi(4)) * (x * u).cos();
     // Local three-point Gauss rule integrated across 256 subintervals.
@@ -21,6 +28,8 @@ fn sample(k: usize) -> [f64; 5] {
         1. - b.abs(),
     ]
 }
+// CSV order after example and k: Separation, Correlation, Matching, Opposite, Small
+// eigenvalue.
 fn main() {
     for k in 0..33 {
         print!("21,{k}");
@@ -30,6 +39,8 @@ fn main() {
         println!();
     }
 }
+// Run cargo test before exporting the release table. This checks the calculation
+// separately from decimal formatting.
 #[test]
 fn invariant() {
     for i in 0..33 {

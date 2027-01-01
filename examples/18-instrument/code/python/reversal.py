@@ -5,11 +5,13 @@ from mpmath import mp
 
 
 def product(a, b):
+    """Tensor product with the rightmost subsystem varying fastest."""
     return mp.matrix([[a[i, j]*b[k, l] for j in range(a.cols) for l in range(b.cols)]
                       for i in range(a.rows) for k in range(b.rows)])
 
 
 def verify(g, p):
+    """Undo each recording and compare the overlap to the probability formula."""
     identity = mp.eye(2)
     x = mp.matrix([[0, 1], [1, 0]])
     y = mp.matrix([[0, -mp.j], [mp.j, 0]])
@@ -29,6 +31,7 @@ def verify(g, p):
     pinched = mp.matrix([[rho[i, j] if (i-j)%2 == 0 else 0
                           for j in range(8)] for i in range(8)])
     result = []
+    # r is the probability of no event. Only that fraction retains memory coherence.
     for r in (0, mp.mpf(1)/2, 1):
         undone = u.H*(r*rho+(1-r)*pinched)*u
         recovered = (psi.H*undone*psi)[0, 0]

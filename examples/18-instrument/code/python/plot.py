@@ -3,11 +3,14 @@ import csv
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[2]
+# Drop the two integer keys before plotting. The remaining zero-based indices are
+# 0 = Coupling, 1 = Strength, 2 = Plus chance, 3 = Selected Z, 4 = Average X.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []
 
 
+# Start a new drawing in printer points, with a fixed canvas shared by all examples.
 def start():
     canvas.clear()
     canvas.append(r"""\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -27,6 +30,7 @@ def dot(x,y,c="Sea",r=2.7):
     canvas.append(fr"\fill[{c}] ({x:.3f},{y:.3f}) circle ({r}pt);")
 
 
+# Keep drawing coordinates in the example so both books can embed the same vector art.
 def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
@@ -51,6 +55,7 @@ def save(name):
 """.replace("NAME",name),encoding="utf8")
 
 
+# Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
 def axis(x,y,w,h,xticks,yticks):
     for ratio,txt in yticks:
         Y=y+ratio*h
@@ -62,6 +67,9 @@ def axis(x,y,w,h,xticks,yticks):
     line([(x,y+h),(x,y),(x+w,y)],"Slate")
 
 
+# At k=16 a plus reading has probability 0.71213 and leaves mean Z about 0.91774. At
+# k=32 the readout is sharp. The unconditional X component vanishes. Divide X by 0.8
+# for the retained contrast fraction.
 def instrument():
     start()
     label(167,153,r"\textbf{Information and disturbance}")

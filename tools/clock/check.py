@@ -18,6 +18,7 @@ def require(condition, msg):
         raise ValueError(msg)
 
 
+# Construct the physical reference independently of all six result tables. Each key is (example, zero-based sample).
 def reference():
     """Reference route uses matrices, an integral over the entire spectrum and a different clock variable."""
     half = mp.mpf(1)/2
@@ -120,6 +121,7 @@ def reference():
         yield (16,k),(z,ts[1],*(mp.exp(-2*t) for t in ts))
 
 
+# In collection mode compare both Maple interfaces before accepting a new set of files. Otherwise work entirely from the archived tables.
 def gather(fresh):
     data={}
     for number,task in enumerate(TASKS,1):
@@ -139,6 +141,7 @@ def gather(fresh):
     return data
 
 
+# Compare by integer keys before checking values. Absolute error also works for quantities whose theoretical value is zero.
 def verify(source):
     expected = dict(reference())
     report = ["Scalar clock | six examples | 60 decimal digits in the reference",
@@ -170,6 +173,7 @@ if __name__ == "__main__":
     print(report,end="")
     if not args.collect:
         require(report == (DATA/"clock-comparison.txt").read_text(encoding="ascii"), "stale verification report")
+    # Only publish tables after every language and every numerical value has passed verification.
     if args.collect:
         for task,group in data.items():
             folder=DATA/task/"results"

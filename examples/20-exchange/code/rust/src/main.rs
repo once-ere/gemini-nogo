@@ -1,12 +1,19 @@
 //! E20. A noncommuting matter interaction.
+//! Where does the energy released by the source go?
 const N: usize = 32;
 // Complex vector stored as pairs. Evaluate the Taylor polynomial by Horner's rule.
+// Start with excited matter and vacuum. Set the gap to 1.2, the coupling to 0.2 and time
+// to k/4. Keep field occupations 0 through 31.
 fn step(state: &mut [[f64; 2]; N]) {
+    // The factor 0.2 sqrt(n+1) connects adjacent levels. Include both directions of each
+    // link in the expectation of the interaction.
     let init = *state;
     for j in (1..=26).rev() {
         let old = *state;
         for i in 0..N {
             for part in 0..2 {
+                // Multiplication by -i maps (real, imaginary) to (imaginary, -real). Read
+                // the old vector until the whole update is complete.
                 let other = 1 - part;
                 let mut v = (i as f64 + if i % 2 == 0 { 1.2 } else { 0. }) * old[i][other];
                 if i > 0 {
@@ -21,6 +28,8 @@ fn step(state: &mut [[f64; 2]; N]) {
         }
     }
 }
+// A transition flips the matter state and changes occupation by one. Odd occupations carry
+// ground-state probability. Adjacent amplitudes determine interaction energy.
 fn sample(k: usize) -> [f64; 5] {
     let t = k as f64 / 4.;
     let mut state = [[0.; 2]; N];
@@ -51,6 +60,8 @@ fn sample(k: usize) -> [f64; 5] {
         interaction,
     ]
 }
+// CSV order after example and k: Time, Ground chance, Two-state result, Field energy,
+// Interaction.
 fn main() {
     for k in 0..25 {
         print!("20,{k}");
@@ -60,6 +71,8 @@ fn main() {
         println!();
     }
 }
+// Run cargo test before exporting the release table. This checks the calculation
+// separately from decimal formatting.
 #[test]
 fn invariant() {
     for i in 0..25 {

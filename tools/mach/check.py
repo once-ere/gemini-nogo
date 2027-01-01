@@ -18,6 +18,7 @@ def require(condition, msg):
         raise ValueError(msg)
 
 
+# Construct the physical reference independently of all six result tables. Each key is (example, zero-based sample).
 def reference():
     """Use quadrature, derivatives, identities and explicit matrices for the reference."""
     P = mp.pi
@@ -119,6 +120,7 @@ def gravity_residuals():
     return "PASS: spherical Einstein equations and radial scale at 12 points, residuals < 1e-48."
 
 
+# In collection mode compare both Maple interfaces before accepting a new set of files. Otherwise work entirely from the archived tables.
 def gather(fresh):
     data={}
     for number,task in enumerate(TASKS,1):
@@ -138,6 +140,7 @@ def gather(fresh):
     return data
 
 
+# Compare by integer keys before checking values. Absolute error also works for quantities whose theoretical value is zero.
 def verify(source):
     expected = dict(reference())
     report = ["Tagged dust | five examples | 60 decimal digits in the reference",
@@ -169,6 +172,7 @@ if __name__ == "__main__":
     print(report,end="")
     if not args.collect:
         require(report == (DATA/"mach-comparison.txt").read_text(encoding="ascii"), "stale verification report")
+    # Only publish tables after every language and every numerical value has passed verification.
     if args.collect:
         for task,group in data.items():
             folder=DATA/task/"results"

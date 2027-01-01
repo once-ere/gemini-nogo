@@ -1,5 +1,7 @@
 # 11. One fermion and a phase scan
 
+[Build and run](instructions.md) · [All six languages in one PDF](instructions.pdf)
+
 Predict a detector fringe as the scalar clock advances.
 
 ![One fermion and a phase scan](../../docs/clock/figures/particle.png)
@@ -14,36 +16,18 @@ At index 10 the dial is half a turn from its initial setting. The probability is
 
 ## Run this example alone
 
-Start in this example's directory. Each implementation calculates only E11 and needs no other example. Python, C and Rust print CSV to standard output. The three mathematics environments write their own CSV in the working directory. Use a separate working directory for scratch runs if you want to keep the example folder clean.
+Choose one language. Open its steps for commands, expected rows and an explanation of the columns. The first command starts at the repository root. Each program computes the table independently.
 
-| Language | Entry point | Recorded run |
-|---|---|---|
-| Python | [main.py](code/python/main.py) | [CSV](results/python.csv) |
-| C17 | [main.c](code/c/main.c) · [CMake project](code/c/CMakeLists.txt) | [CSV](results/c.csv) |
-| Rust | [main.rs](code/rust/src/main.rs) · [Cargo package](code/rust/Cargo.toml) | [CSV](results/rust.csv) |
-| Wolfram Language | [main.wls](code/wolfram/main.wls) | [CSV](results/wolfram.csv) |
-| Maple | [main.mpl](code/maple/main.mpl) | [CSV](results/maple.csv) |
-| MATLAB | [clock_particle.m](code/matlab/clock_particle.m) | [CSV](results/matlab.csv) |
+| Language | Entry point | Build and run | Recorded run |
+|---|---|---|---|
+| Python | [main.py](code/python/main.py) | [Steps](code/python/instructions.md) / [PDF](code/python/instructions.pdf) | [CSV](results/python.csv) |
+| C17 | [main.c](code/c/main.c) · [CMake project](code/c/CMakeLists.txt) | [Steps](code/c/instructions.md) / [PDF](code/c/instructions.pdf) | [CSV](results/c.csv) |
+| Rust | [main.rs](code/rust/src/main.rs) · [Cargo package](code/rust/Cargo.toml) | [Steps](code/rust/instructions.md) / [PDF](code/rust/instructions.pdf) | [CSV](results/rust.csv) |
+| Wolfram Language | [main.wls](code/wolfram/main.wls) | [Steps](code/wolfram/instructions.md) / [PDF](code/wolfram/instructions.pdf) | [CSV](results/wolfram.csv) |
+| Maple | [main.mpl](code/maple/main.mpl) | [Steps](code/maple/instructions.md) / [PDF](code/maple/instructions.pdf) | [CSV](results/maple.csv) |
+| MATLAB | [clock_particle.m](code/matlab/clock_particle.m) | [Steps](code/matlab/instructions.md) / [PDF](code/matlab/instructions.pdf) | [CSV](results/matlab.csv) |
 
-Run the following commands individually in a shell with the corresponding tools on the search path.
-
-```sh
-python code/python/main.py
-cargo test --locked --offline --manifest-path code/rust/Cargo.toml
-cargo run --release --locked --offline --manifest-path code/rust/Cargo.toml
-wolframscript -file code/wolfram/main.wls
-cmaple -q code/maple/main.mpl
-matlab -batch "addpath('code/matlab'); clock_particle"
-```
-
-In a new Maple worksheet use `read "code/maple/main.mpl":` after setting the current directory to this example. For Ubuntu on WSL2 use the following commands with Clang on the search path.
-
-```sh
-cmake -S code/c -B /tmp/clock-particle -DCMAKE_C_COMPILER=clang
-cmake --build /tmp/clock-particle
-ctest --test-dir /tmp/clock-particle --output-on-failure
-/tmp/clock-particle/particle
-```
+The practice run writes under the project build directory. The [comparison tool](../../tools/compare.py) checks the new table against the selected reference without changing it.
 
 ## Recreate the figure
 

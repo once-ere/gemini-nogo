@@ -1,5 +1,13 @@
 # Dirac fields on a twisted universe
 
+## Build and run the examples
+
+**[Choose an example and language](https://github.com/once-ere/gemini-nogo/blob/main/instructions.md)** · [Download the indexed PDF](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/instructions.pdf) · [Local build and verification results](https://github.com/once-ere/gemini-nogo/blob/main/docs/build-verification.md)
+
+Each of the 23 examples has six commented programs. Open `instructions.md` or `instructions.pdf` beside the program you want to run. The first page gives the commands and a test against the saved output. The second explains the columns, two sample rows and the graph. Fresh runs go under `build/practice/`.
+
+For a first run, try [example 20 in Python](https://github.com/once-ere/gemini-nogo/blob/main/examples/20-exchange/code/python/instructions.md). It tracks how energy moves between matter and a field. The same example is available for [Rust, C, WolframScript, Maple and MATLAB](https://github.com/once-ere/gemini-nogo/blob/main/examples/20-exchange/instructions.md).
+
 ## Reading a quantum tide
 
 [Graduate PDF, 22 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/tidal-technical.pdf) · [High school PDF, 14 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/tidal-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/tidal) · [Download the complete study](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/tidal-measurement.zip)

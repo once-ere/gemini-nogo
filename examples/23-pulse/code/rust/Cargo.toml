@@ -4,6 +4,8 @@ version = "1.0.0"
 edition = "2021"
 publish = false
 
+# This binary uses only the standard library, so locked builds work offline.
 [dependencies]
 
+# Give this example a separate target directory and lockfile even inside a larger repository.
 [workspace]

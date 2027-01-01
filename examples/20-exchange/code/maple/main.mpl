@@ -1,11 +1,18 @@
 # E20. A noncommuting matter interaction. Maple 2025.
+# Where does the energy released by the source go?
+# The batch worksheet sets destination before reading this file. A standalone run writes
+# maple.csv.
 if not assigned('destination') then destination := "maple.csv" end if:
 Digits := 35:
 fd := fopen(destination,WRITE,TEXT):
+# CSV order after example and k: Time, Ground chance, Two-state result, Field energy,
+# Interaction.
 emit := proc(k,values)
   global fd;
   fprintf(fd,"20,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n",k,op(evalf(values)));
 end proc:
+# A transition flips the matter state and changes occupation by one. Odd occupations carry
+# ground-state probability. Adjacent amplitudes determine interaction energy.
 state:=Array(0..31,fill=0.0): state[0]:=1.0:
 v:=Array(-1..32,fill=0.0): nxt:=Array(0..31):
 diagE:=Array(0..31): link:=Array(0..32):
@@ -13,7 +20,11 @@ for j from 0 to 31 do
     link[j]:=evalf(sqrt(j)/5):
     diagE[j]:=j+1.2*(1-irem(j,2)):
 end do:
+# Zero links at both ends and the padded vector prevent transitions beyond the retained 32
+# states.
 link[32]:=0:
+# Start with excited matter and vacuum. Set the gap to 1.2, the coupling to 0.2 and time
+# to k/4. Keep field occupations 0 through 31.
 for k from 0 to 24 do
     t:=k/4:
     ng:=0: pg:=0: corr:=0:
@@ -23,6 +34,8 @@ for k from 0 to 24 do
         if irem(j,2)=1 then pg:=pg+pr end if:
         if j>0 then corr:=corr+2*link[j]*Re(conjugate(state[j-1])*state[j]) end if:
     end do:
+    # The factor 0.2 sqrt(n+1) connects adjacent levels. Include both directions of each
+    # link in the expectation of the interaction.
     emit(k,[t,pg,4*sin(t/sqrt(20))^2/5,ng,corr]):
     # Four Horner steps exp(-iH/16), degree 36, per quarter unit.
     for substep from 1 to 4 do

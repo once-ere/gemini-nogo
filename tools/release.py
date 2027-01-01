@@ -34,6 +34,7 @@ PAYLOAD = sorted([
 ])
 
 
+# Normalize Windows line endings before comparing source files. Never normalize binary figures or books.
 def canonical(name):
     data = (ROOT / name).read_bytes()
     return data if name.endswith((".pdf", ".png")) else data.replace(b"\r\n", b"\n")
@@ -48,6 +49,7 @@ def require(condition, message):
         raise SystemExit(message)
 
 
+# Keep the original source PDFs out of the distribution. A rebuild first checks their identity and page count.
 def inputs(required=False):
     for tag, (pattern, pages, digest) in SOURCES.items():
         paths = list(ROOT.glob(pattern))
@@ -68,6 +70,7 @@ def check_pages(data, pages):
     require(match and int(match[1]) == pages, f"Expected {pages} pages.")
 
 
+# Check both the inventory and the bytes so a stale archive cannot pass on names alone.
 def verify():
     record = json.loads(canonical(MANIFEST))
     require(sorted(record["files"]) == PAYLOAD, "Unexpected manifest inventory.")
@@ -82,6 +85,7 @@ def verify():
         print("ZIP entries agree with the workspace.")
 
 
+# Every citation key in a manuscript must have a definition and a matching destination in the PDF.
 def check_links():
     all_refs = {}
     for name, pages in EDITIONS.items():
@@ -100,6 +104,7 @@ def check_links():
     return dict(sorted(all_refs.items()))
 
 
+# Recompute the mathematical checks before refreshing the manifest and deterministic ZIP.
 def build():
     subprocess.run([sys.executable, "tools/edition.py", "--check"], cwd=ROOT, check=True)
     refs = check_links()

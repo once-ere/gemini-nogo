@@ -36,6 +36,7 @@ print("02, 06  Lattice action, coframe volume and Lie brackets passed")
 # Koszul matrices: column k is the derivative of E_k in direction E_i.
 D = [sp.Matrix(3, 3, lambda d, k: (B[i,k,d]-B[k,d,i]+B[d,i,k])/2) for i in ix]
 assert all((M + M.T).is_zero_matrix for M in D)
+# The three sectional curvatures determine the scalar curvature in this orthonormal spatial frame.
 planes = []
 for i, k in it.combinations(ix, 2):
     R = D[i]*D[k] - D[k]*D[i] - sum((B[i,k,d]*D[d] for d in ix), sp.zeros(3))
@@ -65,6 +66,7 @@ assert sp.expand(delta) == 2*sp.pi*chi
 assert (q/4-rad).subs({a:L,b:L,q:8*sp.pi/L,r:1,s:0}) == 0
 print("05, 06, 14  Clifford contraction, zero mode and frequency split passed")
 
+# Take the covariant divergence in the moving frame. Connection terms act on both tensor indices.
 def div(tensor):
     # For constant frame components, nabla_k S = -Gamma_k^T S - S Gamma_k.
     return sum(((-M.T*tensor - tensor*M)[:,k] for k, M in enumerate(D)), sp.zeros(3,1))
@@ -87,12 +89,14 @@ assert sp.simplify(same_density.subs(H**2,q**2/4+d**2/3)-q**2) == 0
 assert sp.trace((tilted-H*sp.eye(3))**2) == 2*d**2
 print("07, 08  Vacuum, positive density, longitudinal and transverse data passed")
 
+# At each lattice corner the slope of each sine is a sign. Their product determines the orientation.
 signs = [math.prod((-1)**i for i in corner) for corner in it.product([0,1], repeat=4)]
 assert signs.count(1) == signs.count(-1) == 8
 print("11      Central-difference lattice signs: 8 positive, 8 negative")
 
 lam = sp.symbols("lambda", real=True)
 m, n = sp.symbols("m n", positive=True)
+# Select the positive energy eigenspace for the chosen mass. Comparing these projectors tests mode mixing.
 def projector(mass):
     return (sp.eye(2)+(lam*sig[0]+mass*sig[2])/sp.sqrt(lam**2+mass**2))/2
 

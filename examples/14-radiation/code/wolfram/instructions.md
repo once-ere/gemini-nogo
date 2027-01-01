@@ -1,0 +1,90 @@
+# 14 / WolframScript / Which part of the distribution sources expansion?
+
+[Printable instructions](instructions.pdf) · [Source](main.wls) · [Full expected CSV](../../results/wolfram.csv) · [Example notes](../../README.md)
+
+## Start here
+
+Windows PowerShell and a licensed Wolfram installation. Tested with kernel 15.0.1. Use a separate WolframScript process because the script clears Global symbols.
+
+Open PowerShell at the repository root or at the root of an extracted study. If you are already beside this file, skip the first command.
+
+```powershell
+Set-Location -LiteralPath ./examples/14-radiation/code/wolfram
+```
+
+The entry point is `main.wls`. The grid is built in. Run the following steps in order. New runs replace the practice file `../../../../build/practice/14/wolfram/wolfram.csv`. The reference stays unchanged.
+
+## 1. Evaluate the script
+
+WolframScript evaluates the source directly. Run in the output folder because the script writes a fixed filename.
+
+```powershell
+$out = "../../../../build/practice/14/wolfram"
+New-Item -ItemType Directory -Force $out | Out-Null
+$ws = "C:\Program Files\Wolfram Research\WolframScript\wolframscript.exe"
+$src = (Resolve-Path ./main.wls).Path
+Push-Location $out
+try {
+  & $ws -file $src
+  if ($LASTEXITCODE -ne 0) { throw "WolframScript failed" }
+} finally { Pop-Location }
+```
+
+## 2. Compare every row
+
+In the same shell, use Python 3 to check the new file against the recorded CSV. Stop if the previous command failed.
+
+```powershell
+python ../../../../tools/compare.py ../../results/wolfram.csv "$out/wolfram.csv"
+```
+
+The console ends with 49 cases. The file wolfram.csv uses decimal numbers and e notation for powers of ten.
+
+A successful comparison starts with
+
+```text
+PASS E14 | 49 rows | 245 values
+```
+
+Keys and row count must match. The absolute tolerance is 1e-10 for each numerical field.
+
+**If the run fails**
+
+If the kernel does not start, check the executable path and license. Keep the absolute source path when changing into the output folder.
+
+## Expected output
+
+Sample dimensionless momentum x=k/4. Compare two fermion populations whose temperatures differ by a factor of two.
+
+The energy density uses the sum of occupations weighted by momentum cubed. Coherence uses their difference, so the two observables need separate columns.
+
+Display the two cases explained below in Powershell.
+
+```powershell
+Get-Content "$out/wolfram.csv" | Select-Object -Index 0,4
+```
+
+The table has 49 rows without a header. Column 1 is 14, the example ID. Column 2 is k, the zero-based sample number from 0 to 48. These two complete lines come from the recorded run.
+
+```csv
+14,0,0.,0.5,0.5,0.,0.
+14,4,1.,0.2689414213699951,0.11920292202211756,0.04114603696251429,0.03743462483696939
+```
+
+| Column | Quantity | k = 0 | k = 4 | Meaning |
+|---|---|---:|---:|---|
+| 3 | Momentum | 0 | 1 | Momentum divided by the warmer temperature scale. |
+| 4 | Warmer | 0.5 | 0.268941421 | Occupation of the warmer fermion mode. |
+| 5 | Cooler | 0.5 | 0.119202922 | Occupation at half the warmer temperature. |
+| 6 | Radiation | 0 | 0.041146037 | Contribution per unit x before integration. |
+| 7 | Coherence | 0 | 0.0374346248 | Remaining off-diagonal element, one quarter of the difference. |
+
+Values in the reading key are rounded to nine significant digits. The letter e denotes a power of ten. Compare the full CSVs for pass or fail.
+
+### How to read these rows
+
+At k=0 both occupations equal one half but the radiation weight vanishes. At k=4 the momentum is one and the coherence is 0.037435. The sampled range ends at 12. The full radiation integral also includes its tail.
+
+![Verified figure for example 14](../../../../docs/clock/figures/radiation.png)
+
+The diagram uses the verified Python data for the same model. The sample rows above come from this language's own output.

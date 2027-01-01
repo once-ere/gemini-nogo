@@ -68,11 +68,13 @@ PRE = r"""
 \color{Ink}\maintext
 """
 
+# Escape ordinary prose once. Mathematical fragments are already LaTeX and bypass this step.
 def plain(s):
     chars = {"&":r"\&", "%":r"\%", "#":r"\#", "_":r"\_", "’":"'", "“":"\x60\x60", "”":"''",
              "→":r"\(\to\)", "×":r"\(\times\)", "–":"--", "—":"---", "−":r"\(-\)"}
     return "".join(chars.get(c,c) for c in s)
 
+# Split out links, emphasis and math before escaping the surrounding words.
 def inline(s, refs):
     out = []
     for part in re.split(r"(\$[^$]+\$|\*\*[^*]+\*\*|\*[^*]+\*|\[[A-Z]\d+\])",s):
@@ -91,6 +93,7 @@ def inline(s, refs):
             out.append(plain(part))
     return "".join(out)
 
+# Use the same column widths in both editions. The first row is a heading and the second is the Markdown separator.
 def table(block,refs):
     rows=[line.strip("|").split("|") for line in block.splitlines()]
     n=len(rows[0])
@@ -104,6 +107,7 @@ def table(block,refs):
         if not i:tex.append(r"\hline\noalign{\vskip4pt}")
     return "\n".join(tex+[r"\end{tabular}\par\endgroup\vspace{3pt}"])
 
+# Run twice to resolve page references. Fail on missing characters or overflow instead of shipping a damaged page.
 def compile_tex(path,passes=2):
     for _ in range(passes):
         r=subprocess.run(["pdflatex","-no-shell-escape","-interaction=nonstopmode","-halt-on-error",
@@ -118,6 +122,7 @@ def compile_tex(path,passes=2):
         raise RuntimeError("Inspect the TeX log for text or glyph overflow.")
     return TMP/(path.stem+".pdf")
 
+# Each numbered heading starts a physical page. Compare that count with the finished PDF below.
 def build(name,args):
     ed,level,size,lead=ED[name]
     data=(DOC/(name+".md")).read_text(encoding="utf-8").strip()

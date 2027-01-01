@@ -3,11 +3,14 @@ import csv
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[2]
+# Drop the two integer keys before plotting. The remaining zero-based indices are
+# 0 = Count h, 1 = Orientation, 2 = Kinetic norm, 3 = Wilson mass, 4 = Squared norm.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []
 
 
+# Start a new drawing in printer points, with a fixed canvas shared by all examples.
 def start():
     canvas.clear()
     canvas.append(r"""\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -27,12 +30,14 @@ def dot(x,y,c="Sea",r=2.7):
     canvas.append(fr"\fill[{c}] ({x:.3f},{y:.3f}) circle ({r}pt);")
 
 
+# Keep drawing coordinates in the example so both books can embed the same vector art.
 def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
 
 
+# Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
 def axis(x,y,w,h,xticks,yticks):
     for ratio,txt in yticks:
         Y=y+ratio*h
@@ -44,6 +49,9 @@ def axis(x,y,w,h,xticks,yticks):
     line([(x,y+h),(x,y),(x+w,y)],"Slate")
 
 
+# At k=0 the last column vanishes. At k=15 the kinetic norm still rounds to zero but
+# the Wilson mass is 8, so the final value is 64. Check all 16 rows to find exactly
+# one surviving zero.
 def lattice():
     start()
     label(150,155,r"\textbf{How many corners have this weight?}")

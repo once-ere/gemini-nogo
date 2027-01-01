@@ -18,6 +18,7 @@ def require(condition, msg):
         raise ValueError(msg)
 
 
+# Construct the physical reference independently of all six result tables. Each key is (example, zero-based sample).
 def reference():
     p = mp.pi
     # Solve for the end using a root, and integrate the scale to get proper time.
@@ -70,6 +71,7 @@ def reference():
         yield (5,k), (sum(bits),mp.det(jac),0,w,w*w)
 
 
+# In collection mode compare both Maple interfaces before accepting a new set of files. Otherwise work entirely from the archived tables.
 def gather(fresh):
     data={}
     for number,task in enumerate(TASKS,1):
@@ -89,6 +91,7 @@ def gather(fresh):
     return data
 
 
+# Compare by integer keys before checking values. Absolute error also works for quantities whose theoretical value is zero.
 def verify(source):
     expected = dict(reference())
     report = ["Projective echo | five examples | 60 decimal digits in the reference",
@@ -117,6 +120,7 @@ if __name__ == "__main__":
     data=gather(args.collect)
     report=verify({lang:"".join(group[lang] for group in data.values()) for lang in NAMES})
     print(report,end="")
+    # Only publish tables after every language and every numerical value has passed verification.
     if args.collect:
         for task,group in data.items():
             folder=DATA/task/"results"

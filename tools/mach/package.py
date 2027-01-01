@@ -18,8 +18,9 @@ FIGURES=tuple(TASKS.values())
 LANGUAGES=("python","c","rust","wolfram","maple","matlab")
 
 
+# List the release inputs explicitly. Keep generated compiler files and local application state out of the archive.
 def paths():
-    items=["LICENSE","tools/edition.py","examples/MACH.md","examples/mach-comparison.txt",
+    items=["LICENSE","tools/edition.py","tools/compare.py","examples/MACH.md","examples/mach-comparison.txt",
            "examples/.gitattributes","docs/mach/PROVENANCE.md"]
     items.extend("tools/mach/"+x for x in (
         "check.py","run.py","package.py","publish.py","build-c.sh","requirements.txt",".gitattributes"))
@@ -29,15 +30,18 @@ def paths():
         items.append(f"docs/mach/figures/{fig}.png")
     for task,program in TASKS.items():
         folder=f"examples/{task}/"
-        items.extend(folder+x for x in ("README.md","figures/draw.tex",
+        items.extend(folder+x for x in ("README.md","instructions.md","instructions.pdf","figures/draw.tex",
             f"figures/{program}.tikz",
             "code/python/main.py","code/python/plot.py","code/c/main.c","code/c/CMakeLists.txt",
             "code/rust/src/main.rs","code/rust/Cargo.toml","code/rust/Cargo.lock",
             "code/wolfram/main.wls","code/maple/main.mpl",f"code/matlab/mach_{program}.m"))
+        # Bundle both reading formats beside each language, including in a standalone ZIP.
+        items.extend(folder+f"code/{lang}/instructions.{ext}" for lang in LANGUAGES for ext in ("md","pdf"))
         items.extend(folder+f"results/{lang}.csv" for lang in LANGUAGES)
     return sorted(items)
 
 
+# Normalize text for Windows and Linux checkouts. Preserve PDF and image bytes exactly.
 def data(name):
     value=(ROOT/name).read_bytes()
     if name.endswith((".png",".pdf")):
@@ -50,6 +54,7 @@ def require(test,msg):
         raise SystemExit(msg)
 
 
+# Recompute the numerical checks and manuscript sources before checking PDF metadata and links.
 def validate():
     for script in (["check.py"],["publish.py","--check"]):
         subprocess.run([sys.executable,ROOT/"tools/mach"/script[0],*script[1:]],check=True)
@@ -78,6 +83,7 @@ def validate():
     return urls
 
 
+# Hash the payload only. The manifest cannot contain its own hash.
 def record(urls):
     entries={}
     for name in paths():
@@ -103,6 +109,7 @@ def main():
                 info.create_system=3
                 info.external_attr=0o100644 << 16
                 z.writestr(info,data(name),compress_type=ZIP_DEFLATED,compresslevel=9)
+    # Compare the archived bytes with the working files even in verification-only mode.
     if ZIP.exists():
         with ZipFile(ZIP) as z:
             require(sorted(z.namelist())==sorted(names),"Archive inventory")

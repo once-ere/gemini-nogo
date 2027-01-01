@@ -13,12 +13,14 @@ WL=r"C:\Program Files\Wolfram Research\WolframScript\wolframscript.exe"
 MATLAB=r"D:\Program Files\MATLAB\R2025b\bin\matlab.exe"
 
 
+# Raise on a failing exit code before a partial table can be mistaken for a complete build.
 def run(*cmd, cwd=ROOT, output=None):
     result=subprocess.run(cmd, cwd=cwd, check=True, stdout=subprocess.PIPE if output else None)
     if output:
         output.write_bytes(result.stdout)
 
 
+# Build a Maple desktop worksheet with absolute paths for this checkout. The desktop and CLI tables have separate names so they can be compared.
 def worksheet():
     commands=[]
     for task in TASKS:
@@ -47,6 +49,7 @@ def main():
     languages=ap.parse_args().languages or ["python","rust","c","wolfram","maple","matlab","worksheet"]
     if not set(languages) <= set("python rust c wolfram maple matlab worksheet".split()):
         ap.error("unknown language")
+    # Queue all MATLAB calls for one session. Each function has its own input grid and output path.
     batch=[]
     for task,program in TASKS.items():
         base=ROOT/"examples"/task/"code"
@@ -55,6 +58,7 @@ def main():
         print(task,flush=True)
         if "python" in languages:
             run(sys.executable,base/"python/main.py",output=out/"python.csv")
+        # Check formatting and invariants before using the optimized executable to export numbers.
         if "rust" in languages:
             run("cargo","fmt","--check",cwd=base/"rust")
             run("cargo","test","--locked","--offline",cwd=base/"rust")
@@ -71,6 +75,7 @@ def main():
             batch.append(f"addpath('examples/{task}/code/matlab');tidal_{program}('build/tidal/{task}/matlab.csv')")
     if batch:
         run(MATLAB,"-batch",";".join(batch))
+    # C runs inside Ubuntu on WSL2. The Windows and Linux drivers see the same build folder.
     if "c" in languages:
         run("wsl.exe","-d","Ubuntu-24.04","--","sh","tools/tidal/build-c.sh")
     if "worksheet" in languages:

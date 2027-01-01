@@ -1,5 +1,12 @@
 //! E22. Short-distance sensitivity.
+//! What changes when we include faster waves?
+//! Set cutoff y=k/4, spectral strength 1/pi, Gaussian width one and response frequency one.
+//! Take the long-duration limit for sudden switching.
+//! The raw response includes powers five, three and one of the cutoff. Removing those terms
+//! isolates a finite remainder. Loss of visibility is a separate calculation.
 fn sample(k: usize) -> [f64; 5] {
+    // The Gaussian exponent is the normalized lower incomplete gamma function at shape 3
+    // and argument cutoff squared. It saturates at one.
     let y = k as f64 / 4.;
     let a = y * y;
     let sub = -y.atan();
@@ -12,6 +19,8 @@ fn sample(k: usize) -> [f64; 5] {
         smooth,
     ]
 }
+// CSV order after example and k: Cutoff, Raw response, Remainder, Sudden loss, Smooth
+// loss.
 fn main() {
     for k in 0..33 {
         print!("22,{k}");
@@ -21,6 +30,8 @@ fn main() {
         println!();
     }
 }
+// Run cargo test before exporting the release table. This checks the calculation
+// separately from decimal formatting.
 #[test]
 fn invariant() {
     for i in 0..33 {

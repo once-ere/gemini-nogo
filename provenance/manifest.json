@@ -51,8 +51,8 @@
       "sha256": "61cb07232455b838c235ee09ae65f33f82f0299f2cb5c8975724deba0912bd84"
     },
     "README.md": {
-      "bytes": 12330,
-      "sha256": "f629995aa62339d0c2742e0a1cbc7b18953fef420c9b31aed42e55f92ce31a56"
+      "bytes": 13369,
+      "sha256": "7348f31cde26a86fa80ecceb739419a6a61f7d59daf688cff90e028d2760c387"
     },
     "docs/figures/bounce.png": {
       "bytes": 34423,
@@ -111,8 +111,8 @@
       "sha256": "cb463db6cf30ea2392bac1a56fe4e617f5a1996d6f774bd6b9fddde327f87a22"
     },
     "tools/check_model.py": {
-      "bytes": 9966,
-      "sha256": "8e0f09f842d7135f5770c0c8b01d15e73e8baf5166dcbdaffc6be3bc2ac5255d"
+      "bytes": 10371,
+      "sha256": "351146a4ad7c7886a3d0ad1a76b2b321994dd4d283e3a90260472f9e62701105"
     },
     "tools/clocks.tikz": {
       "bytes": 1018,
@@ -123,16 +123,16 @@
       "sha256": "7285add394bb7dbba29079517dbe142ea86288b42322bdff86135695c10c098e"
     },
     "tools/edition.py": {
-      "bytes": 9459,
-      "sha256": "83d24a9b49822bf99147874c132ae84ca8152e5fbd4f191271e915f188bca95f"
+      "bytes": 9955,
+      "sha256": "980b08f0f9446a743b6dd8ffe7f737df50886dc8a1fe43cb26e592643bb8de37"
     },
     "tools/modes.tikz": {
       "bytes": 474,
       "sha256": "3396026da0c5b677eea9ca2c2f9ac74fd38aad28fc63167313f87b72f0f97c77"
     },
     "tools/release.py": {
-      "bytes": 5388,
-      "sha256": "18b0cc6c09dadab5cf8f9c31c685931fa11db418d5e5c5ed32c036c49a9c0a97"
+      "bytes": 5881,
+      "sha256": "7b854a5934c6e844f0564b4aef86c112264d130960912f96fd0a2eb811413533"
     },
     "tools/signs.tikz": {
       "bytes": 882,

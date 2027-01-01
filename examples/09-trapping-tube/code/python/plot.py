@@ -4,11 +4,14 @@ from pathlib import Path
 from math import pi, sin
 
 HERE = Path(__file__).resolve().parents[2]
+# Drop the two integer keys before plotting. The remaining zero-based indices are
+# 0 = Angle x, 1 = Time, 2 = Slope, 3 = Radial scale, 4 = Difference.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []
 
 
+# Start a new drawing in printer points, with a fixed canvas shared by all examples.
 def start():
     canvas.clear()
     canvas.append(r"""\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -28,12 +31,14 @@ def dot(x,y,c="Sea",r=2.7):
     canvas.append(fr"\fill[{c}] ({x:.3f},{y:.3f}) circle ({r}pt);")
 
 
+# Keep drawing coordinates in the example so both books can embed the same vector art.
 def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
 
 
+# Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
 def axis(x,y,w,h,xticks,yticks):
     for ratio,txt in yticks:
         Y=y+ratio*h
@@ -45,6 +50,9 @@ def axis(x,y,w,h,xticks,yticks):
     line([(x,y+h),(x,y),(x+w,y)],"Slate")
 
 
+# At k=26 the time exceeds pi, excluding the point. At k=28 the time is about 2.267
+# and the last column is positive. The physical boundary is spacelike there. Only k=27
+# through 31 are inside the window.
 def tube():
     start()
     label(166,153,r"\textbf{Time of first marginal sphere per shell}")

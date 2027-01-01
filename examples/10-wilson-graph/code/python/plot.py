@@ -4,11 +4,14 @@ from pathlib import Path
 from math import pi, sin
 
 HERE = Path(__file__).resolve().parents[2]
+# Drop the two integer keys before plotting. The remaining zero-based indices are
+# 0 = Angle x, 1 = Coefficient r, 2 = Distance d, 3 = Link norm, 4 = Chiral defect.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []
 
 
+# Start a new drawing in printer points, with a fixed canvas shared by all examples.
 def start():
     canvas.clear()
     canvas.append(r"""\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -28,12 +31,14 @@ def dot(x,y,c="Sea",r=2.7):
     canvas.append(fr"\fill[{c}] ({x:.3f},{y:.3f}) circle ({r}pt);")
 
 
+# Keep drawing coordinates in the example so both books can embed the same vector art.
 def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
 
 
+# Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
 def axis(x,y,w,h,xticks,yticks):
     for ratio,txt in yticks:
         Y=y+ratio*h
@@ -45,6 +50,9 @@ def axis(x,y,w,h,xticks,yticks):
     line([(x,y+h),(x,y),(x+w,y)],"Slate")
 
 
+# At k=0 and k=1 the length is unchanged. The last column goes from zero to about
+# 20.2742 when the Wilson coefficient becomes one. This tests one edge at a time and
+# makes no claim about the entire spectrum.
 def wilson():
     start()
     label(160,154,r"\textbf{Chiral symmetry defect per edge}")
