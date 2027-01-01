@@ -27,10 +27,10 @@ SOURCES = {
 PAYLOAD = sorted([
     "README.md", "LICENSE", "PROVENANCE.md", CHECKS,
     "tools/check_model.py", "tools/edition.py", "tools/release.py",
-    *(f"docs/{name}.{ext}" for name in EDITIONS for ext in ("md", "tex")),
+    *(f"docs/{name}.{ext}" for name in EDITIONS for ext in ("md", "tex", "pdf")),
     *(f"output/pdf/{name}.pdf" for name in EDITIONS),
     *(f"docs/figures/{name}.png" for name in ART),
-    *(f"tools/{name}.tikz" for name in ART),
+    *(f"tools/{name}.{ext}" for name in ART for ext in ("tikz", "pdf")),
 ])
 
 
@@ -96,6 +96,7 @@ def check_links():
         for key, url in refs.items():
             require(all_refs.setdefault(key, url) == url, f"Differing URLs for {key}.")
         pdf = canonical(f"output/pdf/{name}.pdf")
+        require(canonical(f"docs/{name}.pdf") == pdf, f"PDF copies differ for {name}.")
         check_pages(pdf, pages)
         urls = subprocess.check_output(["pdfinfo", "-url", "-"], input=pdf).decode("utf-8")
         actual = set(re.findall(r"https?://\S+", urls))

@@ -40,6 +40,8 @@ def paths():
         items.extend(folder+f"results/{lang}.csv" for lang in LANGUAGES)
         if program=="echo":
             items.append(folder+"figures/identification.tikz")
+    # Include a readable PDF next to every TeX source in the download.
+    items += [Path(name).with_suffix(".pdf").as_posix() for name in items if name.endswith((".tex", ".tikz"))]
     return sorted(items)
 
 
@@ -63,6 +65,7 @@ def validate():
     urls={}
     for name,number in PAGES.items():
         pdf=ROOT/"output/pdf"/(name+".pdf")
+        require((DOC/pdf.name).read_bytes()==pdf.read_bytes(), name+" PDF copies differ")
         meta=subprocess.check_output(["pdfinfo",pdf]).decode("utf8","replace")
         require(int(re.search(r"^Pages:\s+(\d+)",meta,re.M)[1])==number, name+" page count")
         md=(DOC/(name+".md")).read_text(encoding="utf8")

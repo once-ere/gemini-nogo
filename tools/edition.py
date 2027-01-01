@@ -2,6 +2,7 @@
 Only the block/inline syntax used by these manuscripts is supported. Python 3.10+.
 """
 import argparse
+import sys
 import re
 import subprocess
 from pathlib import Path
@@ -11,6 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 TMP = ROOT / "build" / "pdfs"
 OUT = ROOT / "output" / "pdf"
 DOC = ROOT / "docs"
+# Resolve each plot to its actual source so the vector PDF can be saved alongside it.
+FIGURE_SOURCES = {p.stem: p for p in (ROOT / "tools").glob("*.tikz")}
 ED = {"technical": ("GRADUATE EDITION", "Physics and applied mathematics", 11, 14.15),
       "guide": ("STUDENT EDITION", "High school physics", 12, 16.1)}
 
@@ -108,10 +111,10 @@ def table(block,refs):
     return "\n".join(tex+[r"\end{tabular}\par\endgroup\vspace{3pt}"])
 
 # Run twice to resolve page references. Fail on missing characters or overflow instead of shipping a damaged page.
-def compile_tex(path,passes=2):
+def compile_tex(path,passes=2,cwd=None):
     for _ in range(passes):
         r=subprocess.run(["pdflatex","-no-shell-escape","-interaction=nonstopmode","-halt-on-error",
-                          "-output-directory="+str(TMP),str(path)],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+                          "-output-directory="+str(TMP),str(path)],cwd=cwd or ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
         log=r.stdout.decode("utf-8","replace")
         if r.returncode:
             raise RuntimeError(log[-2200:])
@@ -121,6 +124,23 @@ def compile_tex(path,passes=2):
     if "Overfull" in log or "Missing character" in log:
         raise RuntimeError("Inspect the TeX log for text or glyph overflow.")
     return TMP/(path.stem+".pdf")
+
+def example_art(first, last, render):
+    """Locate this study's drawings and optionally rebuild each example sheet once."""
+    sources = {}
+    for case in sorted((ROOT / "examples").glob("[0-9][0-9]-*")):
+        if not first <= int(case.name[:2]) <= last:
+            continue
+        folder = case / "figures"
+        if render:
+            subprocess.run([sys.executable, case / "code/python/plot.py"], check=True)
+            # Relative inputs in draw.tex require the example's own figures directory.
+            sheet = folder / "draw.tex"
+            shutil.copyfile(compile_tex(sheet, 1, cwd=folder), sheet.with_suffix(".pdf"))
+        for drawing in folder.glob("*.tikz"):
+            sources[drawing.stem] = drawing
+    return sources
+
 
 # Each numbered heading starts a physical page. Compare that count with the finished PDF below.
 def build(name,args):
@@ -155,7 +175,7 @@ def build(name,args):
             out.append(table(b,refs))
         elif b.startswith("!["):
             stem=re.search(r"figures/([\w-]+)\.png",b)[1]
-            art=(ROOT/"tools"/(stem+".tikz")).read_text(encoding="utf-8")
+            art=FIGURE_SOURCES[stem].read_text(encoding="utf-8")
             out.append(r"\par\noindent\makebox[\linewidth][c]{%"+"\n"+art+"%"+"\n}")
             if args.figures:
                 (DOC/"figures").mkdir(exist_ok=True)
@@ -167,6 +187,7 @@ def build(name,args):
 \hoffset=-1in\voffset=-1in\shipout\box\artwork
 \end{document}""",encoding="utf-8")
                 pdf=compile_tex(fig,1)
+                shutil.copyfile(pdf, FIGURE_SOURCES[stem].with_suffix(".pdf"))
                 subprocess.run(["pdftoppm","-singlefile","-png","-r","195",str(pdf),str(DOC/"figures"/stem)],check=True)
         elif b.startswith("*Figure"):
             out.append(r"\captionline{"+inline(b[1:-1],refs)+"}")
@@ -191,6 +212,7 @@ def build(name,args):
         if int(re.search(r"^Pages:\s+(\d+)",summary,re.M)[1]) != total:
             raise RuntimeError("Unexpected page count. Check the chapter breaks.")
         shutil.copyfile(pdf,OUT/pdf.name)
+        shutil.copyfile(pdf,tex.with_suffix(".pdf"))
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
