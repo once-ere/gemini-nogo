@@ -1,14 +1,16 @@
 # Definitions and notation for example 5
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Grid and momenta. A lattice is a regular grid. Here four Euclidean directions
 # have positive squared lengths. Momentum angles u_grid run around a circle in
 # each direction. A binary digit of k selects 0 or pi. The count h_corner is the
@@ -20,12 +22,13 @@
 # Zeros and doubling. A zero mode is a nonzero wave on which the massless
 # operator gives zero. Extra low-energy patterns near distinct zeros are called
 # doublers. The orientation (-1)^h_corner is the sign of the product of the four
-# slopes of sine. It counts reversed directions.
-# Wilson term. W is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a
-# corner W = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid
-# equals the kinetic column plus W^2, with the sum multiplying the identity
-# matrix. Dagger means transpose and complex conjugation. Only the origin keeps
-# zero mass.
+# slopes of sine. Its sign tells whether the number of reversed directions is
+# odd or even.
+# Wilson term. W_Wilson is a momentum-dependent mass, the sum of 1 -
+# cos(u_grid). At a corner W_Wilson = 2 h_corner. For Dirac matrix D_grid,
+# D_grid dagger times D_grid equals the kinetic column plus W_Wilson^2, with the
+# sum multiplying the identity matrix. Dagger means transpose and complex
+# conjugation. Only the origin keeps zero mass.
 # CSV means comma-separated values. A table row starts with the example number
 # and the row index. The drawing maps the calculated columns to positions
 # measured in printer points. TikZ is the drawing language used by the TeX
@@ -36,7 +39,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[2]
 # Drop the two integer keys before plotting. The remaining zero-based indices are
-# 0 = Count h, 1 = Orientation, 2 = Kinetic norm, 3 = Wilson mass, 4 = Squared norm.
+# 0 = Count h_corner, 1 = Orientation, 2 = Kinetic norm, 3 = Wilson mass, 4 = Squared norm.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []

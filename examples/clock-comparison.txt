@@ -24,15 +24,17 @@ The one-particle restriction uses only states with one particle.
 
 E11
 Notation and units. k counts rows from zero. An underscore attaches a
-descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-root.
+subscript. The entire name identifies the quantity. Neighboring factors
+multiply, / divides, ^ raises to a power and sqrt takes the nonnegative
+square root. An equal sign states equality. A minus sign reverses a sign or
+subtracts. A unit is the reference used to measure a quantity.
 Angles and rates. pi is the ratio of circumference to diameter. A radian is
 an angle subtending one radius of arc. cos and sin give horizontal and
 vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
 local rate of change and an integral adds contributions over an interval.
-exp uses base e, about 2.71828. ln reverses exp.
+exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The
+inverse tangent atan and inverse sine asin give the principal angles. A
+subscript plus or minus selects the named alternative.
 Two alternatives. A flavor is an internal label of a particle. Call the two
 possibilities A and B. A wave packet is a localized combination of waves.
 The basis moves with the packet to remove its common free evolution.
@@ -40,11 +42,11 @@ Scalar clock. A scalar assigns one real value to each spacetime event. Its
 change u_clock acts as elapsed time. gamma_loss is the loss rate per unit
 clock reading. Dephasing means loss of a stable relative wave angle, without
 changing the two flavor probabilities here.
-Analyzer. The analyzer compares two waves at relative angle delta = 2 pi
-u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock) is
-the fringe visibility, the difference between maximum and minimum click
+Analyzer. The analyzer compares two waves at relative angle delta_scan = 2
+pi u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock)
+is the fringe visibility, the difference between maximum and minimum click
 probabilities divided by their sum. A click has probability (1 + V
-cos(delta))/2.
+cos(delta_scan))/2.
 State and purity. A density matrix stores probabilities on its diagonal and
 interference amplitudes elsewhere. Its eigenvalues are the probabilities in
 axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is
@@ -74,8 +76,9 @@ or filled choices for four single-particle states.
 E13
 Operators. I leaves the two components unchanged. Pauli matrix X swaps them
 and Z reverses the sign of the second. q_flavor = Z/2 assigns the two phase
-charges. An eigenstate returns a factor times itself under a matrix. The
-initial positive X eigenstate is an equal sum of both components.
+charges. Applying a matrix to its eigenstate multiplies that state by a
+number. The initial positive X eigenstate is an equal sum of both
+components.
 Energy. The Hamiltonian H_energy generates time evolution and represents
 energy. H_energy = 2 I is the control. Adding X/4 mixes the two flavors. The
 mean energy is the average predicted over repeated preparations.
@@ -96,11 +99,11 @@ Momentum scale. x_mom is momentum divided by the warmer temperature
 expressed in energy units. k is the row number. n_plus = 1/(exp(x_mom) + 1)
 and n_minus = 1/(exp(2 x_mom) + 1) are thermal occupations of the sum and
 difference of the flavors at temperatures in the ratio two to one.
-Radiation source. The radiation column is x_mom^3 (n_plus + n_minus).
-Integrating over all nonnegative momenta gives the weight used for the
-dimensionless radiation coefficient r_rad. The tail is the contribution
-beyond the last tabulated momentum. At zero momentum the cubic factor
-vanishes.
+Radiation source. The radiation column is 0.64 times 120 x_mom^3 (n_plus +
+n_minus) divided by [7 pi^4 (1 + 1/16)]. Its integral over all nonnegative
+momenta is the dimensionless radiation coefficient r_rad = 0.64. The cooler
+contribution has weight (1/2)^4 = 1/16. The integral includes the tail
+beyond the last row.
 Coherence. An off-diagonal entry of a density matrix gives an interference
 amplitude between different states. Visibility V measures the remaining
 contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy
@@ -113,7 +116,7 @@ also a time when light speed is one. h_rate = L_clock H is dimensionless.
 The derivative column uses time t/L_clock.
 Classical sources. The scalar clock is a field whose changing value measures
 time. Its strength s_clock and the radiation weight r_rad give D_source =
-s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 =
+s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_classical =
 sqrt(D_source), the positive square root.
 Trace anomaly. A classical massless field has zero stress tensor trace, a
 signed sum of energy density and pressures. The quantum average can have a
@@ -122,7 +125,7 @@ h_rate^2 = D_source + alpha_trace h_rate^4.
 Physical solution. Choose the root continuous at zero correction. Fixed-
 point iteration repeatedly substitutes the previous estimate. The spatial
 Einstein equation relates acceleration to pressure. The last column is 10^6
-(h_rate/h_0 - 1) in parts per million, abbreviated ppm.
+(h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 
 E16
 Scale and time. a is size relative to the start. z_inv = 1/a is the inverse

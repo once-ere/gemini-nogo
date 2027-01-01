@@ -6,19 +6,19 @@
 
 **Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
 
-**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+**Names and indices.** A subscript is part of the name. A letter with a descriptive subscript identifies one quantity. In plain text a separating underscore introduces that description. A numbered subscript on a vector selects a component. In data tables $k$ counts rows from zero. E followed by digits labels an example. In square brackets a letter and number identify a source. A sum or integral binds its counting or integration variable only within that expression.
 
-**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+**Arithmetic.** Let $x$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
 
-**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine $\cos$ and sine $\sin$ give horizontal and vertical positions on the unit circle. Tangent $\tan$ is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
 
-**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
 
 ### Gravity, geometry and clocks
 
 **Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
 
-**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets each inextendible causal path exactly once. Such a path follows light or slower motion and cannot be continued past either end. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
 
 **Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
 
@@ -44,7 +44,7 @@
 
 **Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-**Topology.** $S^n$ is a sphere of dimension $n$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+**Topology.** $S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 **Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -56,7 +56,7 @@
 
 **Coleman and Mandula.** The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
 
-**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. Central charges $Z^{IJ}$ commute with the generators.
+**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. In this bracket $\sigma^\mu$ lists the identity and three Pauli matrices. $\epsilon_{\alpha\beta}$ is the antisymmetric spinor form. $I,J$ as indices number generators. Central charges $Z^{IJ}$ commute with the generators.
 
 **Weinberg and Witten.** Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
 
@@ -68,7 +68,7 @@
 
 **Tagged dust.** The particles carry two conserved labels. Their relative abundance marks spherical layers without a ruler. $u_{\rm dust}=\sin^2\chi$ is the fraction of one label at material angle $\chi$. The center has angle zero and the equator has angle $\pi/2$. A cap is this center-to-equator region. Its other half is supplied by reflection or a specified identification.
 
-**Counting matter.** $N$ measures cumulative rest mass. The amount per angular step times Newton's constant is $w_{\rm dust}=G\,dN/d\chi$. Enclosed gravitational mass in length units $m_{\rm enc}$ integrates this weight times $\cos\chi$. Rest mass and gravitational mass thus have different weights. $S=m_{\rm enc}/\sin^3\chi$ is continued to the center by a limit.
+**Counting matter.** ${N_{\rm rest}}$ measures cumulative rest mass. The amount per angular step times Newton's constant is $w_{\rm dust}=G\,dN_{\rm rest}/d\chi$. Enclosed gravitational mass in length units $m_{\rm enc}$ integrates this weight times $\cos\chi$. Rest mass and gravitational mass thus have different weights. $S=m_{\rm enc}/\sin^3\chi$ is continued to the center by a limit.
 
 **Scale and profile.** The central value $L_{\rm dust}$ of $S$ fixes length. $s_{\rm dust}$ measures how rapidly the example profile $S=L_{\rm dust}(1+s_{\rm dust}u_{\rm dust})$ changes with composition. $S_u$ denotes the derivative with respect to composition. $N_{\rm cap}$ is rest mass in one cap. The dimensionless ratio $a_{\rm rescale}$ multiplies all lengths in a scaling test.
 

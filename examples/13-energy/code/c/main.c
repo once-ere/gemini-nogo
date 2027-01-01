@@ -1,18 +1,20 @@
 // Definitions and notation for example 13
 // Notation and units. k counts rows from zero. An underscore attaches a
-// descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-// mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-// multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-// root.
+// subscript. The entire name identifies the quantity. Neighboring factors
+// multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+// root. An equal sign states equality. A minus sign reverses a sign or
+// subtracts. A unit is the reference used to measure a quantity.
 // Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 // angle subtending one radius of arc. cos and sin give horizontal and vertical
 // coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 // change and an integral adds contributions over an interval. exp uses base e,
-// about 2.71828. ln reverses exp.
+// about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+// and inverse sine asin give the principal angles. A subscript plus or minus
+// selects the named alternative.
 // Operators. I leaves the two components unchanged. Pauli matrix X swaps them
 // and Z reverses the sign of the second. q_flavor = Z/2 assigns the two phase
-// charges. An eigenstate returns a factor times itself under a matrix. The
-// initial positive X eigenstate is an equal sum of both components.
+// charges. Applying a matrix to its eigenstate multiplies that state by a
+// number. The initial positive X eigenstate is an equal sum of both components.
 // Energy. The Hamiltonian H_energy generates time evolution and represents
 // energy. H_energy = 2 I is the control. Adding X/4 mixes the two flavors. The
 // mean energy is the average predicted over repeated preparations.

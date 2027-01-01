@@ -199,15 +199,17 @@ normal distribution of the random phase.
 
 E17
 Notation and units. k counts rows from zero. An underscore attaches a
-descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-root.
+subscript. The entire name identifies the quantity. Neighboring factors
+multiply, / divides, ^ raises to a power and sqrt takes the nonnegative
+square root. An equal sign states equality. A minus sign reverses a sign or
+subtracts. A unit is the reference used to measure a quantity.
 Angles and rates. pi is the ratio of circumference to diameter. A radian is
 an angle subtending one radius of arc. cos and sin give horizontal and
 vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
 local rate of change and an integral adds contributions over an interval.
-exp uses base e, about 2.71828. ln reverses exp.
+exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The
+inverse tangent atan and inverse sine asin give the principal angles. A
+subscript plus or minus selects the named alternative.
 Mode and vacuum. A mode is one independent wave pattern, modeled as an
 oscillator. Its vacuum is the lowest energy state with zero excitations.
 Occupation is the mean excitation count. One energy unit equals the energy
@@ -222,11 +224,11 @@ Displacement. A branch means one source and pointer sign combination. One
 branch drives the field while the other stays in vacuum. The complex
 displacement is a coordinate of the driven wave in the plane of two
 oscillator components. Its squared magnitude gives that branch's occupation.
-Reading. The overlap is the absolute inner product of the two possible field
-states. It equals one when they coincide. The signal is the mean negative Y
-reading of the pointer. A relative phase, or difference of wave angles, can
-survive a return to vacuum. Interaction energy is stored in the coupling
-between systems.
+Reading. The overlap is the magnitude of the inner product of the two
+possible field states. It equals one when they coincide. The signal is the
+mean negative Y reading of the pointer. A relative phase, or difference of
+wave angles, can survive a return to vacuum. Interaction energy is stored in
+the coupling between systems.
 
 E18
 Source and pointer. A source is a two-state system to be measured. A pointer
@@ -243,10 +245,11 @@ that reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that
 a reading has occurred. It does not explain why one particular result
 occurred.
 Disturbance and reversal. Average X includes both results. Divide by its
-initial value 0.8 to obtain retained contrast. A sharp reading distinguishes
-the signs perfectly. In the reversal test p_plus is the initial plus weight
-for a sharp reading and r_keep is the probability of no random projection of
-the memory. A projection keeps only the recorded alternative.
+initial value 0.8 to obtain the retained contrast v_keep. A sharp reading
+distinguishes the signs perfectly. In the reversal test a sharp measurement
+has p_plus equal to the initial plus weight and r_keep is the probability of
+no random projection of the memory. A projection keeps only the recorded
+alternative.
 
 E19
 Continuum and spectrum. A continuum has a continuous range of angular
@@ -314,10 +317,10 @@ column uses this normalization. Subtract Lambda_cut^5/5 - Lambda_cut^3/3 +
 Lambda_cut. These local terms correspond to responses involving only the
 current value and derivatives of the applied force. The remaining value is
 -atan(Lambda_cut), the negative inverse tangent.
-Switching. An abrupt rectangular force has sharp ends. A Gaussian has a
-smooth bell shape exp(-t^2/2) in these units. For abrupt switching take the
-long-time limit before increasing the cutoff. The abrupt loss exponent is
-Lambda_cut^4/(4 pi).
+Switching. An abrupt rectangular force has sharp ends. A Gaussian at elapsed
+time t has the smooth bell shape exp(-t^2/2) in these units. For abrupt
+switching take the long-time limit before increasing the cutoff. The abrupt
+loss exponent is Lambda_cut^4/(4 pi).
 Visibility. A loss exponent chi_loss leaves a fraction exp(-chi_loss) of the
 original interference. The smooth exponent tends to one, while the abrupt
 one grows as the fourth power of cutoff. Removing terms from the response
@@ -325,14 +328,15 @@ does not remove this physical loss of contrast.
 
 E23
 Pulse and spectrum. T_pulse is the Gaussian width in inverse frequency
-units. The controlled force is A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is
-its peak amplitude. J_spec(omega) = omega^5 exp(-omega^2) weights coupling
-per angular frequency. The exponential accounts for finite spatial extent of
-the devices.
+units. Here t is elapsed time in the same units. The controlled force is
+A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is its peak amplitude.
+J_spec(omega) = omega^5 exp(-omega^2) weights coupling per angular
+frequency. The exponential models the finite spatial extent of the devices.
 Calibration. The source and pointer share a response profile. A two-body
 phase is a wave angle multiplying the product of their two signs. Set it to
 pi/4 by adjusting the peak, assuming no extra direct interaction.
-Calibration means choosing that peak separately for each width.
+Calibration means choosing that peak separately for each width. The ratio
+p_width = T_pulse^2/(1 + T_pulse^2) runs from zero toward one.
 Displacement and error. d_noise = pi A_pulse^2 T_pulse^2/(1 + T_pulse^2)^3
 measures how much information remains in the final field. A source
 eigenstate has a definite input sign. Its error probability is (1 - exp(-4

@@ -20,6 +20,8 @@ A **source** is the system being measured. A **pointer** is a second system whos
 
 ### Reading the review
 
+A **register** lists a written name and its meaning. A **residual** is the difference between two sides of an equation. Its absolute value measures the discrepancy without regard to sign. A **mode** is one independent wave pattern. **Occupation** is the average particle count in a mode. **Normalization** fixes the overall multiplier so a sum or integral has its prescribed value. A **measurement effect** is a positive operator bounded by the identity whose average gives a measurement probability.
+
 A **no-go theorem** excludes a proposed result when all its assumptions hold. A **counterexample** would satisfy those assumptions and contradict the conclusion. A **metric** gives distances and elapsed times. An **isometry** is a map preserving the metric. An **inertial frame** consists of freely falling, nonrotating axes. **Nonlinear** means a sum of two solutions need not solve the same equations.
 
 **Markdown** is text with formatting instructions. **LaTeX** is the typesetting language used for the books. **PDF** means a fixed-layout document. A **ZIP archive** collects copies of files. A **checksum** is a derived value used to detect changes in data. A **program identifier** is a name local to source code. A **concordance** lists where expressions appear. The table below quotes earlier wording in the left column so it can be recognized during review.
@@ -50,10 +52,28 @@ A **no-go theorem** excludes a proposed result when all its assumptions hold. A 
 
 The complete written expression matters. For instance, the curvature contraction $C_{abcd}C^{abcd}$ sums four component indices. Here $C$ is the Weyl tensor, the part of curvature remaining after all traces are removed. The indices each run over one time and three spatial directions. Substituting the name of a tidal acceleration for the index $b$ would change the equation. A filename, a command flag and a local loop counter likewise have their own syntax.
 
+## Corrections checked across studies
+
+The second review started from revision 1e1d767. The [register of names](symbols.csv) includes plain-text spellings of mathematical names. A typeface prefix such as mathbf indicates bold mathematical type. A component index selects an entry of the object defined in the book. A local index in a sum does not name another physical quantity.
+
+* In the twisted universe, a transpose exchanges rows and columns. The period is the time elapsed in a full circuit. The two operations had been confused in the transformation of a pair of one-forms, which are linear functions of a tangent vector.
+* In the returning-light calculation the unit tangent follows the fluid. A separate operator advances a spinor. In the dust calculation the tangent to a light ray and the change in its cross-sectional area have distinct names.
+* In the clock calculation the measurement effect is distinct from a mode energy. The analyzer rotates, so the probability of a positive reading depends on the analyzer angle even at fixed interference contrast.
+* In example 14 the two populations have temperatures in the ratio two to one. The cooler population contributes one sixteenth as much integrated energy. The written radiation column previously omitted its normalization. The corrected integral over all momenta is 0.64. The six programs already included this factor.
+* In the tidal calculation the source sign before measurement and the sign reported by the pointer have separate probabilities. Only an ideal sign measurement guarantees they agree for every preparation.
+
 ## Evidence and limits
 
 The review uses the project's equations, numerical examples, source records and build instructions. The baseline is repository revision 73c1c5e. The two original input documents are retained as received. Rewriting an input would obscure what the earlier authors actually said.
 
 The check in tools/manuals/audit_terms.py reads each tracked or newly added file that Git includes. It lists line and page counts, locates descriptive mathematical subscripts in the books, checks the placement of definitions, and compares the contents of each archive with the working files. It reads the text available in PDFs. It checks the file signature of each raster image, which is a rectangular array of pixels. Images of equations require separate visual review.
 
-An automatic check can catch a missing written definition. It cannot prove that every reader understands a term or that symbols occurring in different mathematical contexts have the right scientific interpretation. The worked examples above explain why the meaning also needs review.
+From the repository root, run the following commands with Python 3. The first checks introductory notation and selected equations, the second compares columns in all six implementations of each example, and the last inspects the entire publication with the pdftotext utility.
+
+~~~text
+python tools/manuals/symbol_audit.py
+python tools/manuals/identities.py
+python tools/manuals/audit_terms.py
+~~~
+
+The 4,374 rows passed the comparisons. The largest absolute residual was approximately 0.000000000000142, below the limit of 0.0000000001. These tests can detect a missing symbol, a changed equation or a numerical discrepancy within their coverage. They cannot prove that every use in prose, diagrams and code has the intended scientific interpretation.

@@ -6,19 +6,19 @@
 
 **Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
 
-**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+**Names and indices.** A subscript is part of the name. A letter with a descriptive subscript identifies one quantity. In plain text a separating underscore introduces that description. A numbered subscript on a vector selects a component. In data tables $k$ counts rows from zero. E followed by digits labels an example. In square brackets a letter and number identify a source. A sum or integral binds its counting or integration variable only within that expression.
 
-**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+**Arithmetic.** Let $x$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
 
-**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine $\cos$ and sine $\sin$ give horizontal and vertical positions on the unit circle. Tangent $\tan$ is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
 
-**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
 
 ### Gravity, geometry and clocks
 
 **Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
 
-**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets each inextendible causal path exactly once. Such a path follows light or slower motion and cannot be continued past either end. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
 
 **Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
 
@@ -42,33 +42,33 @@
 
 **Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ denotes structural equivalence or a stated approximation. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes a time derivative. A prime on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. $O(x^n)$ limits magnitude by a constant times $|x|^n$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. Two dots as in $\ddot a$ take two time derivatives, one dot takes one. A prime $^\prime$ on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x^{n_{\rm order}})$ limits magnitude by a constant times $|x|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
-**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For matrices $[A,B]=AB-BA$ is a commutator and $\{A,B\}=AB+BA$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
+**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
-**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume.
+**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
 
 **Curvature.** The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
 
 ### Quantum operators and domains
 
-**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. $\langle f|g\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
+**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f'$, $\langle f|f'\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
 
-**Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a specified range of values. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
+**Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
 **Function spaces.** $L^2$ means square integrable for the stated measure. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. $n_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
-**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $a(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For independent modes it vanishes. Chirality is the sign of the handedness matrix $\gamma_5$ in four dimensions.
+**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
 
 **Symmetry and locality.** A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
 
@@ -80,7 +80,7 @@
 
 **Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-**Topology.** $S^n$ is a sphere of dimension $n$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+**Topology.** $S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 **Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -92,7 +92,7 @@
 
 **Coleman and Mandula.** The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
 
-**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. Central charges $Z^{IJ}$ commute with the generators.
+**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. In this bracket $\sigma^\mu$ lists the identity and three Pauli matrices. $\epsilon_{\alpha\beta}$ is the antisymmetric spinor form. $I,J$ as indices number generators. Central charges $Z^{IJ}$ commute with the generators.
 
 **Weinberg and Witten.** Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
 
@@ -116,41 +116,41 @@
 
 **Spatial group.** $H_{\rm group}$ is the Heisenberg group. $v=(x,y)$ gives horizontal coordinates, $z$ the central one. $\Omega(v,v')=xy'-yx'$ is signed area. The lattice $\Gamma$ supplies discrete translations identifying points. $\Gamma\backslash H_{\rm group}$ denotes left cosets. A nilmanifold comes from a group in which repeated nested commutators eventually vanish.
 
-**Forms and maps.** $\alpha,\beta,\eta_{\rm form}$ are horizontal and vertical one-forms. $\wedge$ antisymmetrizes their product. The horizontal column $\xi$ changes to $\xi_t$ using the matrix power of $A_{\rm map}$. $F$ is its spatial action. $M_{\rm cyc}$ is the quotient after the time translation and twist. $p_0$ is the fixed point. A hat on $F$ denotes a compatible lift to spinors. $U(T_{\rm lap},0)$ propagates them over one period.
+**Forms and maps.** $\alpha,\beta,\eta_{\rm form}$ are horizontal and vertical one-forms. $\wedge$ antisymmetrizes their product. The horizontal column $\xi$ changes to $\xi_t$ using the matrix power of $A_{\rm map}$. $F_{\rm map}$ is its spatial action. $M_{\rm cyc}$ is the quotient after the time translation and twist. $p_{\rm fixed}$ is the fixed point and $p_{\rm point}$ is any spatial point. A hat on $F_{\rm map}$ denotes a compatible lift to spinors. $U_{\rm evol}(T_{\rm lap},0)$ propagates them over one period. $\varphi_{\rm turn}$ is the angle in the auxiliary circle example. The closed timelike path uses the time parameter $t$. The operation $\bmod 1$ retains the fractional part.
 
 **Topology.** A mapping torus glues ends of a cylinder by a map. A bundle attaches a space called its fiber to each base point. A Chern number counts integrated twisting with a chosen orientation. $w_1,w_2$ are the first two Stiefel-Whitney classes, testing orientation and, after orientation, the spin obstruction. The vanishing of those obstructions permits spinors but supplies no preferred sign.
 
 **Axes.** $l_x,l_y,l_z$ are three positive length scales. $\theta^i$ are the scaled forms, $E_i$ their dual vector fields. The Lie bracket measures noncommutation of differentiations. $q_{\rm twist}=l_z/(l_xl_y)$ fixes bracket strength. $C_{\rm bound}$ is a positive comparison constant between metrics. $R_h$ is spatial scalar curvature. $\Gamma_{ijk}$ are connection coefficients in these axes.
 
-**Torsion.** $K_{\rm torsion}$ is the change from Levi-Civita to the torsionful connection. $T^\lambda{}_{\mu\nu}$ is torsion. The axial current $J_5$ includes the chirality matrix. $\kappa_{\rm Cartan}=8\pi G$ in the Einstein-Cartan action. The torsion amplitude $u_{\rm torsion}$ changes the spatial spin operator. Einstein-Cartan theory varies the connection as well as the metric.
+**Torsion.** $K_{\rm torsion}$ is the change from Levi-Civita to the torsionful connection. $T^\lambda{}_{\mu\nu}$ is torsion. The axial current $J_5$ includes the chirality matrix. $\kappa_{\rm Cartan}=8\pi G$ in the Einstein-Cartan action. The torsion amplitude $u_{\rm torsion}$ changes the spatial spin operator. Einstein-Cartan theory varies the connection as well as the metric. The tilde on $\widetilde\nabla$ and $\widetilde R$ includes torsion in the derivative and curvature scalar.
 
 ### Initial data and quantum representations
 
-**Initial data.** $K$ records bending of a time slice, $\tau$ its spatial trace, $\rho$ the local energy density and $J$ the matter momentum density. The Hamiltonian and momentum constraints restrict these data before time evolution. $H_{\rm slice}=\tau/3$ fixes the trace part. $D$ is spatial covariant differentiation in the constraint equations.
+**Initial data.** $K$ records bending of a time slice, $\tau$ its spatial trace, $\rho$ the local energy density and ${J_{\rm matter}}$ the matter momentum density. The Hamiltonian and momentum constraints restrict these data before time evolution. $H_{\rm slice}=\tau/3$ fixes the trace part. $D$ is spatial covariant differentiation in the constraint equations.
 
-**What matter determines.** $\sigma$ is a symmetric tensor with zero trace and divergence. $LW$ is the trace-free symmetric gradient of vector $W$. Its divergence contributes to momentum. A conformal Killing field lies in the null space of $L$. $j_{\rm flow}$ is the amplitude of the applied momentum, $w_{\rm flow}$ the corresponding vector coefficient, $s_{\rm shear}$ the induced off-diagonal curvature and $d_{\rm free}$ the independently adjustable shear.
+**What matter determines.** ${\sigma_{\rm free}}$ is a symmetric tensor with zero trace and divergence. $LW$ is the trace-free symmetric gradient of vector $W$. Its divergence contributes to momentum. A conformal Killing field lies in the null space of $L$. $j_{\rm flow}$ is the amplitude of the applied momentum, $w_{\rm flow}$ the corresponding vector coefficient, $s_{\rm shear}$ the induced off-diagonal curvature and $d_{\rm free}$ the independently adjustable shear.
 
 **Energy levels.** $D_\Sigma$ is the spatial Dirac operator. $C_i=i\sigma_i$ supplies its derivative matrices. Integer wave numbers $r_{\rm wave},s_{\rm wave}$ count horizontal oscillations. $\lambda_\pm$ are its two spatial eigenvalues in the displayed sector. $m_{\rm fermion}$ is rest mass. $P_m$ selects positive frequencies for that mass. $L_{\rm shape}$ sets the two equal horizontal lengths and $\chi_{\rm shape}$ is the ratio of vertical to horizontal lengths.
 
 **Comparison of vacua.** $m_{\rm fermion}'$ is a second mass. $E_m$ is positive energy at a given spatial eigenvalue. $d_\lambda^2$ measures the squared difference of projectors on one mode. The Hilbert-Schmidt norm squared, marked HS, sums squared matrix magnitudes over an orthonormal basis. $N_{\rm shell}$ labels square shells of wave numbers. Divergence rules out a Hilbert-Schmidt difference.
 
-**Scattering and lattice.** $\lambda_{\rm spin}$ is helicity. $Q_X$ is the conserved charge paired with Killing vector $X$. ${\ell_{\rm grid}}$ is grid spacing and $p$ momentum in the lattice test. $D_{\rm grid}$ is the lattice Dirac operator. The Ginsparg-Wilson equation changes exact anticommutation by a term proportional to grid spacing.
+**Scattering and lattice.** $\lambda_{\rm spin}$ is helicity. $Q_{\rm symmetry}$ is the conserved charge paired with Killing vector ${X_{\rm field}}$. ${\ell_{\rm grid}}$ is grid spacing and $p$ momentum in the lattice test. $D_{\rm grid}$ is the lattice Dirac operator. The Ginsparg-Wilson equation changes exact anticommutation by a term proportional to grid spacing.
 
 ### The proposed matter kernel
 
 **Paths.** $\tau_{\rm label}$ labels clock slices. $\sigma_{\rm path}$ is the squared infimum of the proposed weighted path length. An infimum is the greatest lower bound. A primed index acts at the second point. $P_{\rm path}$ is the proposed mixed derivative tensor and $\alpha_{\rm path}$ its gradient-product coefficient. $\mathcal N$ is the intended normalization. A zero determinant means the candidate directions cannot span the required space.
 
-**Product.** $\theta^{ij}$ is an antisymmetric array defining a bracket of coordinates. The Jacobi identity requires the cyclic sum of nested brackets to vanish. Associativity means regrouping three factors does not change their product. A star between functions denotes the proposed deformed multiplication. $w_{\rm measure}$ is the integration weight being tested for cyclicity, or invariance under cyclic reordering.
+**Product.** ${\theta_{\rm bracket}}^{ij}$ is an antisymmetric array defining a bracket of coordinates. The Jacobi identity requires the cyclic sum of nested brackets to vanish. Associativity means regrouping three factors does not change their product. A star between functions denotes the proposed deformed multiplication. $w_{\rm measure}$ is the integration weight being tested for cyclicity, or invariance under cyclic reordering.
 
-**Frame variation.** $e_{\rm frame}$ is the tetrad determinant. In the displayed connection gauge $T_a$ traces torsion. $W^{-1}(x,y)$ denotes an inverse kernel in the proposal. $F_{\rm int}(x)$ integrates it over its second argument. A functional derivative measures first-order action change under a field variation. A transpose of a kernel exchanges its arguments.
+**Frame variation.** $e_{\rm frame}$ is the tetrad determinant. In the displayed connection gauge $T_a$ traces torsion. $W_{\rm kernel}^{-1}(x,y)$ denotes an inverse kernel in the proposal. $F_{\rm int}(x)$ integrates it over its second argument. A functional derivative measures first-order action change under a field variation. A transpose of a kernel exchanges its arguments.
 
 **Fermions.** $B_{\rm scalar}=\bar\psi\psi$ is a scalar made from two spinors. $K_{\rm pair}$ couples two points. ${\lambda_{\rm pair}}$ in the interaction multiplies this term. A zero subscript marks the chosen background. $\xi_{\rm width}$ is the Gaussian range. A Fourier transform resolves waves by momentum. $M_{\rm eff}$ is the effective mass and $\mu_{\rm axial}$ the spin-dependent energy coefficient.
 
-**Dispersion.** A dispersion relation gives frequency or energy versus momentum. $\boldsymbol\alpha,{\beta_{\rm Dirac}}$ in the energy matrix are the usual Dirac velocity and mass matrices. $\Sigma_3$ measures spin sign along the third axis. $p_z,p_\perp$ give longitudinal momentum and transverse magnitude. $\Omega_\pm$ are proposed tensor frequencies for wave number $p_{\rm wave}$. $c_g$ controls propagation and $\mu_{\rm eff}$ the handed splitting. Negative squared frequency gives exponential growth.
+**Dispersion.** A dispersion relation gives frequency or energy versus momentum. $\boldsymbol\alpha,{\beta_{\rm Dirac}}$ in the energy matrix are the usual Dirac velocity and mass matrices. $\Sigma_3$ measures spin sign along the third axis. For momentum vector $\mathbf p$, $p_z,p_\perp$ give longitudinal momentum and transverse magnitude. $\omega$ denotes angular frequency. $\Omega_\pm$ are proposed tensor frequencies for wave number $p_{\rm wave}$. $c_g$ controls propagation and $\mu_{\rm eff}$ the handed splitting. Negative squared frequency gives exponential growth.
 
 ### Cosmology and spherical gravity
 
-**Expansion equations.** $B_{\rm max}=H_{\max}^2$ bounds squared expansion. $D_{\rm density}$ denotes the source proportional to total density $\rho_{\rm tot}$ with coupling $G_{\rm eff}$. $\rho_{\rm crit}$ and $a_{\rm crit}$ are the proposed critical density and scale. The discriminant is the expression under a quadratic root. $\delta$ measures fractional departure from the lower size $a_{\min}$. $\Lambda_{\rm UV}$ is a maximum high-frequency scale in the short-distance calculation.
+**Expansion equations.** $B_{\rm max}=H_{\max}^2$ bounds squared expansion. $D_{\rm density}$ denotes the source proportional to total density $\rho_{\rm tot}$ with coupling $G_{\rm eff}$. $\rho_{\rm crit}$ and $a_{\rm crit}$ are the proposed critical density and scale. The discriminant is the expression under a quadratic root. ${\delta_{\rm size}}$ measures fractional departure from the lower size $a_{\min}$. $\Lambda_{\rm UV}$ is a maximum high-frequency scale in the short-distance calculation.
 
 **Radiation test.** $a_b,\rho_b,t_b$ denote the size, density and time at the comparison bounce. $D_b=8\pi G\rho_b/3$. $u_{\rm bounce}$ and $v_{\rm bounce}$ are dimensionless time offsets scaled by $2\sqrt{D_b}$ and the comparison frequency $\omega_{\rm bounce}$ respectively. A Taylor coefficient multiplies a power of the small departure from that time.
 
@@ -158,17 +158,39 @@
 
 **Thermodynamics.** A root of the static coefficient is a candidate horizon. A repeated root gives the extremal case. $T_H$ denotes horizon temperature and $S_{\rm entropy}$ entropy in the stated first-law test. A prime here differentiates with radius. $R_{\rm fall,0}$ in the collapse calculation is the initial shell radius and $R_{\rm fall}$ its later radius.
 
-**Replacement frame.** $X^A$ are four independent scalar labels. $L_{\rm frame}$ converts their differentials into one-forms $e^a$. $\eta_{ab}$ is the constant flat metric in those axes. $\vartheta$ scales an antisymmetric product of commuting derivative fields. The proposed repair adds these independent inputs as assumptions.
+**Replacement frame.** $X_{\rm label}^A$ are four independent scalar labels. $L_{\rm frame}$ converts their differentials into one-forms $e^a$. $\eta_{ab}$ is the constant flat metric in those axes. $\vartheta$ scales an antisymmetric product of commuting derivative fields. The proposed repair adds these independent inputs as assumptions.
 
 ### Further notation for the derivations
 
 **Spaces and maps.** $g_{\rm cyc}$ is the metric on the space with identified time. $\Sigma$ is the spatial slice. $S_{\rm spin}$ is the bundle of spatial spinors, a two-dimensional complex vector space over each spatial point. $\psi'$ is a second solution when pairing two spinors. $v_0$ is a two-component constant spinor. The kernel integral $F_{\rm int}$ weights the local gravitational action. $S_{\rm mat}$ is the matter action.
 
-**Generators.** $\beta_{\rm Dirac}=\gamma^0$ is the matrix multiplying the mass in the Hamiltonian convention used here. $J^\mu$ denotes a conserved spacetime current. The charge $Q_X$ integrates the current made from the stress tensor and a symmetry vector $X$. $\ell_{\rm grid}$ measures the spacing of neighboring lattice sites. $m$ on $P_m$ and $E_m$ labels the chosen fermion mass.
+**Generators.** $\beta_{\rm Dirac}=\gamma^0$ is the matrix multiplying the mass in the Hamiltonian convention used here. $J^\mu$ denotes a conserved spacetime current. The charge $Q_{\rm symmetry}$ integrates the current made from the stress tensor and a symmetry vector ${X_{\rm field}}$. $\ell_{\rm grid}$ measures the spacing of neighboring lattice sites. $m$ on $P_m$ and $E_m$ labels the chosen fermion mass.
 
 **Tests.** $\ker$ collects vectors mapped to zero. A minimum is attained, while $\inf$ gives the greatest lower bound whether attained or not. Modular equality tests whether the difference is an integer multiple of the modulus. $\gg$ means much greater than, and $\propto$ means equal up to an overall factor. A star between functions denotes the proposed deformed product.
 
 **Scales.** $c$ is light speed. $H=\dot a/a$ gives the expansion rate. Ingoing time $v_{\rm in}$ is constant on ingoing radial light fronts. $S_{\rm entropy}$ is the entropy inferred from the proposed first law with the core parameter held fixed. A zero mode is a nonzero vector with eigenvalue zero.
+
+### Operators, maps and sums
+
+**Geometric operations.** $V_1,V_2,V_3$ are vector fields. $\mathcal R(V_1,V_2)$ is the curvature endomorphism, the extra change in a vector when two covariant derivatives are interchanged after removing the bracket term. Tracing its output against the first input gives the Ricci tensor $\mathrm{Ric}$. A tilde on the connection or curvature indicates the connection with torsion. $R_{h_t}$ is the scalar curvature of the spatial metric at time $t$. The superscript $S$ on a connection means its action on spinors. $\gamma^{ab}$ denotes half the commutator of two Dirac matrices.
+
+**Maps and fields.** $R_{\rm rot}$ denotes an ordinary spatial rotation with angle indicated by the subscript. $U_{\rm evol}$ propagates spinor data. The lift $\widehat{F_{\rm map}}_{p_{\rm point}}$ acts on a spinor at point $p_{\rm point}$. $V_{\rm lift}$ acts on spinors over a spatial isometry. $U_{\rm phase}$ multiplies spinors by a constant unit complex number with argument $\vartheta_{\rm phase}$. $X_{\rm field}$ is a test vector field. For the charge $Q_{\rm symmetry}$ it must generate an isometry.
+
+**Spectrum.** $D_m$ is the spacetime Dirac operator with mass term subtracted. $\mathcal K$ is the completed space of Cauchy data. $\lambda$ is a signed spatial eigenvalue and $\lambda_\pm$ its two branches. $E_{{\rm shape},\pm}$ are the positive energies for the two branches as the aspect ratio changes. $E_{{\rm axial},\pm}$ instead refer to the two branches split by a coupling to spin along a chosen axis. The sign after a comma selects a branch.
+
+**Counting.** $h_{\rm corner}$ counts momentum components at the half-period zero of the sine. HS means Hilbert–Schmidt. The squared norm sums squared matrix entries over an orthonormal basis. Each term on the selected branch is bounded below by $C_{\rm sum}/N_{\rm shell}^2$ beyond a fixed starting shell. $C_{\rm sum}$ is positive and independent of the shell. The lower limit of the sum is the first shell retained.
+
+### Fields in the source calculation
+
+**Weighted paths.** $\gamma_{\rm path}$ is a curve joining two fixed events. The integration parameter runs from zero to one. The differential of the time label evaluated on the curve tangent gives the rate of change of that label. $\rho_{\rm cond}$ is the scalar condensate used as the path weight and its subscript zero marks a constant value. Its absolute value enters the length. The ordinary matter energy density $\rho$ in the gravitational constraints is a separate input.
+
+**Torsion and the cutoff.** $T_{\rm torsion}$ denotes the torsion scalar in the proposed action. It differs from the torsion tensor with three indices and from the stress tensor with two. $s_{\rm heat}$ is the auxiliary variable multiplying a second-order operator in an exponential used to regulate its spectrum. It has units of length squared. $\Lambda_{\rm UV}$ has units of inverse length. $W_{\rm kernel}^{-1}$ denotes the proposed inverse integral operator. The integral over its second argument gives $F_{\rm int}$. $T_0$ contracts the torsion tensor on its first two indices with time as its last index. $\psi_0$ denotes a background spinor. $\ell$ is proper radial distance.
+
+**Metric parameters.** $\theta_{\rm area}$ denotes the area scale in the source and $\beta_{\rm core}$ its proposed dimensionless multiplier. The product of that multiplier with the squared area has the wrong dimensions for $b_{\rm core}$. The latter is an independently specified squared length. The tensor $\theta_{\rm bracket}$ specifies an antisymmetric bracket on functions. It acts on derivatives in two directions. The operator $\star$ denotes the proposed deformed product.
+
+**Lifts and lattice points.** $j_1,j_2,j_3$ are the integer coordinates of a lattice element before halving the central coordinate. The sign character $\epsilon_{\rm lift}$ assigns each such element a sign and sends products to products. Its values specify the alternative boundary condition on spinors. The coordinate $z$ is the central direction. A mode independent of it has no central frequency.
+
+**Spin and symmetry.** $\varepsilon_{\alpha\beta}$ is the alternating two-component spinor form. $\varepsilon_{abcd}$ is the oriented four-dimensional volume tensor. The identity $I_2$ acts on two blocks. A bold one with an interval subscript is a spectral projection selecting that interval.
 
 <!-- End definitions -->
 
@@ -216,17 +238,17 @@ The projection to $(x,y)\bmod 1$ makes $\Sigma$ a circle bundle over a two-torus
 ### The twist has a neutral direction
 
 $$
-{A_{\mathrm{map}}}=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad F(v,z)=({A_{\mathrm{map}}}v,z),\qquad
-M_{\rm cyc}=(\mathbb R\times\Sigma)/\langle (t,p)\mapsto(t+{T_{\mathrm{lap}}},Fp)\rangle .
+{A_{\mathrm{map}}}=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad F_{\rm map}(v,z)=({A_{\mathrm{map}}}v,z),\qquad
+M_{\rm cyc}=(\mathbb R\times\Sigma)/\langle (t,p_{\rm point})\mapsto(t+{T_{\mathrm{lap}}},F_{\rm map}p_{\rm point})\rangle .
 $$
 
-Here ${T_{\mathrm{lap}}}>0$. Since $\det {A_{\mathrm{map}}}=1$, $F$ preserves $\Omega$ and the lattice. The induced diffeomorphism fixes the identity coset $p_0$. The eigenvalues on the base are $(3\pm\sqrt5)/2$, but the central eigenvalue is $1$. Gemini's suggested hyperbolicity holds on the base only. The real powers of this positive symmetric ${A_{\mathrm{map}}}$ define an action on ${H_{\mathrm{group}}}$. The semidirect product with $\mathbb R$, quotiented on the left by the corresponding lattice, realizes this mapping torus as a solvmanifold.
+Here ${T_{\mathrm{lap}}}>0$. Since $\det {A_{\mathrm{map}}}=1$, $F_{\rm map}$ preserves $\Omega$ and the lattice. The induced diffeomorphism fixes the identity coset $p_{\rm fixed}$. The eigenvalues on the base are $(3\pm\sqrt5)/2$, but the central eigenvalue is $1$. Gemini's suggested hyperbolicity holds on the base only. The real powers of this positive symmetric ${A_{\mathrm{map}}}$ define an action on ${H_{\mathrm{group}}}$. The semidirect product with $\mathbb R$, quotiented on the left by the corresponding lattice, realizes this mapping torus as a solvmanifold.
 
 ### Why spin works here
 
-Put $\xi=(\alpha,\beta)^{\mathsf {T_{\mathrm{lap}}}}$ and $\xi_t={A_{\mathrm{map}}}^{-t/{T_{\mathrm{lap}}}}\xi$. Pullback under the deck map sends $\xi_{t+T}$ to $\xi_t$ and preserves ${\eta_{\mathrm{form}}}$ and $dt$. These four forms trivialize the cotangent bundle. Thus $w_1=w_2=0$, and the time-oriented metric below has a spin lift. In general one must check that a fiber spin structure is preserved up to isomorphism and choose a lift for the gluing. Orientation alone checks only $w_1$.
+Put $\xi=(\alpha,\beta)^{\mathsf T}$ and $\xi_t={A_{\mathrm{map}}}^{-t/{T_{\mathrm{lap}}}}\xi$. Pullback under the deck map sends $\xi_{t+T_{\rm lap}}$ to $\xi_t$ and preserves ${\eta_{\mathrm{form}}}$ and $dt$. These four forms trivialize the cotangent bundle. Thus $w_1=w_2=0$, and the time-oriented metric below has a spin lift. In general one must check that a fiber spin structure is preserved up to isomorphism and choose a lift for the gluing. Orientation alone checks only $w_1$.
 
-**Why the distinction matters.** On $S^1\times S^2$, send $(s,p)$ to $(s,R_s p)$, where $s$ is an angle and $R_s$ rotates about the polar axis by $s$. This orientation-preserving diffeomorphism fixes the north-pole circle pointwise. Along it the derivative rotates its normal plane once. Its lift changes sign after one circuit, exchanging the two spin structures. Neither extends over that mapping torus. Our explicit frame avoids precisely this obstruction.
+**Why the distinction matters.** On $S^1\times S^2$, send $(\varphi_{\rm turn},p_{\rm point})$ to $(\varphi_{\rm turn},{R_{\rm rot}}_{\varphi_{\rm turn}} p_{\rm point})$, where $\varphi_{\rm turn}$ is an angle and ${R_{\rm rot}}_{\varphi_{\rm turn}}$ rotates about the polar axis by $\varphi_{\rm turn}$. This orientation-preserving diffeomorphism fixes the north-pole circle pointwise. Along it the derivative rotates its normal plane once. Its lift changes sign after one circuit, exchanging the two spin structures. Neither extends over that mapping torus. Our explicit frame avoids precisely this obstruction.
 
 ## 03  The causal obstruction and its repair
 
@@ -237,7 +259,7 @@ h_t={l_{\mathrm{x}}}^2(\xi_t^1)^2+{l_{\mathrm{y}}}^2(\xi_t^2)^2+{l_{\mathrm{z}}}
 g_{\rm cyc}=dt^2-h_t .
 $$
 
-The coframe calculation ensures descent. Although $dt$ descends, $t$ has no single-valued real lift on the quotient. The path $s\mapsto [s,p_0]$ closes after ${T_{\mathrm{lap}}}$ and has tangent norm squared $+1$. Its elapsed proper time is ${T_{\mathrm{lap}}}$. An arbitrary twist need not fix a point, but changing the twist cannot make a compact boundaryless spacetime globally hyperbolic. Global hyperbolicity gives a splitting by a real Cauchy time, $M\simeq\mathbb R\times\Sigma$ [G1]. A compact $M$ cannot have such a splitting.
+The coframe calculation ensures descent. Although $dt$ descends, $t$ has no single-valued real lift on the quotient. The path $t\mapsto [t,p_{\rm fixed}]$ closes after ${T_{\mathrm{lap}}}$ and has tangent norm squared $+1$. Its elapsed proper time is ${T_{\mathrm{lap}}}$. An arbitrary twist need not fix a point, but changing the twist cannot make a compact boundaryless spacetime globally hyperbolic. Global hyperbolicity gives a splitting by a real Cauchy time, $M\simeq\mathbb R\times\Sigma$ [G1]. A compact $M$ cannot have such a splitting.
 
 ![A time circle returns to one event. A line retains distinct events at all elapsed periods.](figures/clocks.png)
 
@@ -247,11 +269,11 @@ The coframe calculation ensures descent. Although $dt$ descends, $t$ has no sing
 
 **Faithful lift.** Drop the identification and keep $g=dt^2-h_t$ on $M=\mathbb R\times\Sigma$. The deck map remains a discrete isometry. The temporal loop and the spacetime monodromy as a topological identification disappear. Alternatively replace $t/{T_{\mathrm{lap}}}$ in the exponent by a smooth switch from 0 to 1, constant outside a finite interval. This gives static ends for comparing states [G4].
 
-**Solvable reference model.** Set $h_t=h_0=h$. This ultrastatic product keeps the nontrivial spatial circle bundle and sacrifices the evolving twist. Its spectrum and ground state are accessible. Use this version below unless otherwise stated.
+**Solvable reference model.** Set $h_t=h(0)=h$. This ultrastatic product keeps the nontrivial spatial circle bundle and sacrifices the evolving twist. Its spectrum and ground state are accessible. Use this version below unless otherwise stated.
 
 **Proof for both.** On every finite time slab, smoothness and compactness give $h_t\geq {C_{\mathrm{bound}}} h$ for some ${C_{\mathrm{bound}}}>0$. A future causal curve parametrized by $t$ has $h$-speed at most ${C_{\mathrm{bound}}}^{-1/2}$. A finite time endpoint would give a spatial limit and a causal extension. Thus each inextendible causal curve meets every slice exactly once. This proves the Cauchy property without assuming geodesic completeness.
 
-**If one keeps the circle.** Let $U({T_{\mathrm{lap}}},0)$ evolve spinors on the faithful lift and let $\widehat F_p$ be the chosen spin gluing map. Descending data $f$ must satisfy $(U({T_{\mathrm{lap}}},0)f)(Fp)=\widehat F_p f(p)$. This is a global consistency condition on initial data. No argument has been given that arbitrary data satisfy it. Special consistent solutions would still leave the Cauchy obstruction intact.
+**If one keeps the circle.** Let $U_{\rm evol}({T_{\mathrm{lap}}},0)$ evolve spinors on the faithful lift and let $\widehat{F_{\rm map}}_{p_{\rm point}}$ be the chosen spin gluing map. Descending data $f$ must satisfy $(U_{\rm evol}({T_{\mathrm{lap}}},0)f)(F_{\rm map}p_{\rm point})=\widehat{F_{\rm map}}_{p_{\rm point}} f(p_{\rm point})$. This is a global consistency condition on initial data. No argument has been given that arbitrary data satisfy it. Special consistent solutions would still leave the Cauchy obstruction intact.
 
 ## 04  From the Dirac equation to a quantum field
 
@@ -265,18 +287,18 @@ $$
 **Cauchy dynamics.** The principal symbol squares to the metric quadratic form up to the Fourier sign convention. Composing with the opposite mass gives a wave operator up to sign and lower-order terms. Global hyperbolicity supplies the advanced and retarded Green operators and unique smooth evolution [G3]. For solutions the current $\bar\psi\gamma^\mu\psi'$ has zero divergence. Stokes' theorem gives a positive, slice-independent inner product
 
 $$
-(\psi,\psi')_t=\int_{\Sigma_t}\bar\psi\gamma^\mu n_\mu\psi'\,dV_h,\qquad
+(\psi,\psi')_t=\int_{\Sigma_t}\bar\psi\gamma^\mu {n_{\rm normal}}_\mu\psi'\,dV_h,\qquad
 \bar\psi=\psi^\dagger\gamma^0 ,
 $$
 
-where $n$ is the future unit normal. In an adapted frame the integrand is $\psi^\dagger\psi'$. The completed Cauchy space is $\mathcal K=L^2(\Sigma,S_{\rm spin}\oplus S_{\rm spin})$ for the rank-two spatial spin bundle $S_{\rm spin}$.
+where $n_{\rm normal}$ is the future unit normal. In an adapted frame the integrand is $\psi^\dagger\psi'$. The completed Cauchy space is $\mathcal K=L^2(\Sigma,S_{\rm spin}\oplus S_{\rm spin})$ for the rank-two spatial spin bundle $S_{\rm spin}$.
 
 ### The algebra and one physical state
 
-Use the complex canonical anticommutation relations (CAR), with $a(f)$ antilinear and the inner product linear in its second entry,
+Use the complex canonical anticommutation relations (CAR), with $c_{\rm fermion}(f)$ antilinear and the inner product linear in its second entry,
 
 $$
-\{a(f),a(g)^*\}=(f,g)I,\qquad \{a(f),a(g)\}=0 .
+\{c_{\rm fermion}(f),c_{\rm fermion}(f')^*\}=(f,f')I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f')\}=0 .
 $$
 
 The causal propagator associates spacetime smearings to solutions. Causal support gives anticommutation at spacelike separation and commutation of even observables there. For the spatial self-adjoint Dirac operator $D_\Sigma$, a choice of constant spin basis gives
@@ -287,11 +309,17 @@ $$
 P_m=\mathbf 1_{(0,\infty)}({H_{\mathrm{energy}}}_m).
 $$
 
-The Sobolev domain is $H^1$ for ${H_{\mathrm{energy}}}_m$. Spectral splitting gives the ground state with $\langle a(f)a(g)^*\rangle=(f,P_mg)$, complementary filled projection $1-P_m$ and higher moments fixed by fermionic Wick expansion. This pure quasifree state is Hadamard, with the physical short-distance singularity [G4]. A general time-dependent lift needs its own choice of state. This construction establishes a free theory on a prescribed metric.
+The Hamiltonian has Sobolev domain $H^1$. The ground state has two-point function
+
+$$
+\langle c_{\rm fermion}(f)c_{\rm fermion}(f')^*\rangle=(f,P_m f').
+$$
+
+The filled projection is $1-P_m$. Fermionic Wick expansion fixes the higher moments. This pure quasifree state is Hadamard, with the physical short-distance singularity [G4]. A general time-dependent lift needs its own choice of state. This construction establishes a free theory on a prescribed metric.
 
 ## 05  What the torsion term can do
 
-There are three different structures in play. The map $F$ glues a manifold. Curvature measures the failure of parallel transport to return a vector unchanged around small loops. Torsion is the antisymmetric part of an affine connection in a coordinate basis. Fixing one of these structures does not fix the other two.
+There are three different structures in play. The map $F_{\rm map}$ glues a manifold. Curvature measures the failure of parallel transport to return a vector unchanged around small loops. Torsion is the antisymmetric part of an affine connection in a coordinate basis. Fixing one of these structures does not fix the other two.
 
 ### Normalize the connection before varying it
 
@@ -307,12 +335,12 @@ The same spin representation acts on both connection pieces. With these definiti
 
 ### When matter sources torsion
 
-Take minimal Einstein–Cartan gravity, independent tetrad and metric-compatible connection, no torsion kinetic term and the real, symmetrized Dirac Lagrangian. Use $R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}$, $\mathrm{Ric}(Y,Z)=\mathrm{tr}(X\mapsto R(X,Y)Z)$ and $T_{\mu\nu}=2\,\delta S_{\rm mat}/(\sqrt{|g|}\,\delta g^{\mu\nu})$ in the metric formulation. With ${\kappa_{\mathrm{Cartan}}}=8\pi G$, the density divided by $\sqrt{|g|}$ reads
+Take minimal Einstein–Cartan gravity, independent tetrad and metric-compatible connection, no torsion kinetic term and the real, symmetrized Dirac Lagrangian. Use $\mathcal R(V_1,V_2)=[\nabla_{V_1},\nabla_{V_2}]-\nabla_{[V_1,V_2]}$, $\mathrm{Ric}(V_2,V_3)=\mathrm{tr}(V_1\mapsto \mathcal R(V_1,V_2)V_3)$ and $T_{\mu\nu}=2\,\delta S_{\rm mat}/(\sqrt{|g|}\,\delta g^{\mu\nu})$ in the metric formulation. With ${\kappa_{\mathrm{Cartan}}}=8\pi G$, the density divided by $\sqrt{|g|}$ reads
 
 $$
 -\frac{\widetilde R}{2{\kappa_{\mathrm{Cartan}}}}+
 \frac i2\left(\bar\psi\gamma^\mu\widetilde\nabla^S_\mu\psi-
-(\widetilde\nabla^S_\mu\bar\psi)\gamma^\mu\psi\right)-m\bar\psi\psi .
+(\widetilde\nabla^S_\mu\bar\psi)\gamma^\mu\psi\right)-m_{\rm fermion}\bar\psi\psi .
 $$
 
 After a divergence is removed the gravity term is quadratic in contorsion, while the spin coupling is linear. The Cartan equation is algebraic. For minimal Dirac matter its solution has $T_{abc}\propto{\kappa_{\mathrm{Cartan}}}\epsilon_{abcd}J_5^d$ with $J_5^d=\bar\psi\gamma^d\gamma^5\psi$ and $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$. Eliminating torsion produces a contact term proportional to ${\kappa_{\mathrm{Cartan}}} J_5^aJ_{5a}$ [G5] [G6]. Only the tensor structure is used here.
@@ -332,7 +360,7 @@ $$
 \end{aligned}
 $$
 
-Use $R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}$. For example $R(E_1,E_2)E_2=-({q_{\mathrm{twist}}}^2/4+{q_{\mathrm{twist}}}^2/2)E_1$. The sectional curvatures in planes $12,13,23$ are $-3{q_{\mathrm{twist}}}^2/4,{q_{\mathrm{twist}}}^2/4,{q_{\mathrm{twist}}}^2/4$, hence $R_h=-{q_{\mathrm{twist}}}^2/2$. This anisotropy concerns spatial isometries. Local orthonormal frames still have Lorentz gauge freedom.
+Use $\mathcal R(V_1,V_2)=[\nabla_{V_1},\nabla_{V_2}]-\nabla_{[V_1,V_2]}$. For example $\mathcal R(E_1,E_2)E_2=-({q_{\mathrm{twist}}}^2/4+{q_{\mathrm{twist}}}^2/2)E_1$. The sectional curvatures in planes $12,13,23$ are $-3{q_{\mathrm{twist}}}^2/4,{q_{\mathrm{twist}}}^2/4,{q_{\mathrm{twist}}}^2/4$, hence $R_h=-{q_{\mathrm{twist}}}^2/2$. This anisotropy concerns spatial isometries. Local orthonormal frames still have Lorentz gauge freedom.
 
 ### An exact subsector
 
@@ -367,51 +395,51 @@ For the prescribed metric in section 04, $\psi=0$ is a classical solution on exa
 
 ### The constraint equations
 
-Set $\Lambda=0$. Use positive $h$ and define the sign of the momentum density $J$ by the second equation. For second fundamental form $K$ (distinct from the contorsion in section 05), $\tau=\mathrm{tr}_h K$, energy density $\rho$ and spatial derivative $D$, the constraints are
+Set $\Lambda=0$. Use positive $h$ and define the sign of the momentum density ${J_{\rm matter}}$ by the second equation. For second fundamental form $K$ (distinct from the contorsion in section 05), $\tau=\mathrm{tr}_h K$, energy density $\rho$ and spatial derivative $D$, the constraints are
 
 $$
 R_h+\tau^2-|K|_h^2=16\pi G\rho,\qquad
-D^j(K_{ij}-\tau h_{ij})=8\pi G J_i .
+D^j(K_{ij}-\tau h_{ij})=8\pi G {J_{\rm matter}}_i .
 $$
 
-Choose the nilmanifold metric of section 06 and $K={H_{\mathrm{slice}}}h$ with constant ${H_{\mathrm{slice}}}$. Then $J=0$, $\tau=3{H_{\mathrm{slice}}}$ and $|K|^2=3{H_{\mathrm{slice}}}^2$, giving
+Choose the nilmanifold metric of section 06 and $K={H_{\mathrm{slice}}}h$ with constant ${H_{\mathrm{slice}}}$. Then ${J_{\rm matter}}=0$, $\tau=3{H_{\mathrm{slice}}}$ and $|K|^2=3{H_{\mathrm{slice}}}^2$, giving
 
 $$
 16\pi G\rho=-{q_{\mathrm{twist}}}^2/2+6{H_{\mathrm{slice}}}^2 .
 $$
 
-**Empty data.** Take ${H_{\mathrm{slice}}}=\pm {q_{\mathrm{twist}}}/\sqrt{12}$. Both constraints hold with $\rho=J=0$. Choose vacuum, with no matter fields at all. The smooth vacuum development theorem gives a globally hyperbolic spacetime containing these data [M3] [M4]. Its spatial metric is nondegenerate. No claim of eternal regularity, ultrastatic evolution or descent to the time circle is needed.
+**Empty data.** Take ${H_{\mathrm{slice}}}=\pm {q_{\mathrm{twist}}}/\sqrt{12}$. Both constraints hold with $\rho={J_{\rm matter}}=0$. Choose vacuum, with no matter fields at all. The smooth vacuum development theorem gives a globally hyperbolic spacetime containing these data [M3] [M4]. Its spatial metric is nondegenerate. No claim of eternal regularity, ultrastatic evolution or descent to the time circle is needed.
 
 **Positive matter data.** Take ${H_{\mathrm{slice}}}={q_{\mathrm{twist}}}/2$. Now $\rho={q_{\mathrm{twist}}}^2/(16\pi G)>0$, consistent for instance with initially comoving dust. Integrating gives $\int_\Sigma\rho\,dV_h=\rho\,{l_{\mathrm{x}}}{l_{\mathrm{y}}}{l_{\mathrm{z}}}/2>0$. The gravitational terms balance this energy. Compactness supplies no law requiring the matter contribution alone to integrate to zero.
 
 ### A separate test of the proposed metric
 
-In the lifted metric of section 03, $\det A=1$ fixes the spatial volume form in time. Thus $\tau=\pm\partial_t\log\sqrt{\det h_t}=0$. The new horizontal coframe preserves the area form, so $R_{h_t}=-{q_{\mathrm{twist}}}^2/2$ as before. The torsion-free Einstein constraint would require $16\pi G\rho=-{q_{\mathrm{twist}}}^2/2-|K|^2<0$. The ultrastatic case has $K=0$. Both are useful prescribed backgrounds. Neither is a self-consistent nonnegative-density solution under these assumptions. The vacuum data above use a different evolution.
+In the lifted metric of section 03, $\det A_{\rm map}=1$ fixes the spatial volume form in time. Thus $\tau=\pm\partial_t\log\sqrt{\det h_t}=0$. The new horizontal coframe preserves the area form, so $R_{h_t}=-{q_{\mathrm{twist}}}^2/2$ as before. The torsion-free Einstein constraint would require $16\pi G\rho=-{q_{\mathrm{twist}}}^2/2-|K|^2<0$. The ultrastatic case has $K=0$. Both are useful prescribed backgrounds. Neither is a self-consistent nonnegative-density solution under these assumptions. The vacuum data above use a different evolution.
 
 ## 08  How much can a matter current determine?
 
-The momentum constraint offers a precise replacement for a vague global inertia claim. On a closed slice with constant $\tau$, write the trace-free part of $K$ as a divergence-free tensor $\sigma$ plus a longitudinal part $LW$ [M3],
+The momentum constraint offers a precise replacement for a vague global inertia claim. On a closed slice with constant $\tau$, write the trace-free part of $K$ as a divergence-free tensor ${\sigma_{\rm free}}$ plus a longitudinal part $LW$ [M3],
 
 $$
-K=\tfrac{\tau}{3}h+\sigma+LW,\quad
+K=\tfrac{\tau}{3}h+{\sigma_{\rm free}}+LW,\quad
 (LW)_{ij}=D_iW_j+D_jW_i-\tfrac23 h_{ij}D_kW^k,\quad
-D^j(LW)_{ij}=8\pi G J_i .
+D^j(LW)_{ij}=8\pi G {J_{\rm matter}}_i .
 $$
 
-Here $\sigma$ is also trace-free. Integrating by parts for any smooth $X$ gives
+Here $\sigma_{\rm free}$ is also trace-free. Integrating by parts for any smooth ${X_{\rm field}}$ gives
 
 $$
-8\pi G\int_\Sigma X^iJ_i\,dV_h
-=-\tfrac12\int_\Sigma (LX)^{ij}(LW)_{ij}\,dV_h .
+8\pi G\int_\Sigma {X_{\rm field}}^i{J_{\rm matter}}_i\,dV_h
+=-\tfrac12\int_\Sigma (L X_{\rm field})^{ij}(LW)_{ij}\,dV_h .
 $$
 
 The source must be orthogonal to conformal Killing fields. This condition replaces an ill-defined sum of vectors from different tangent spaces. For general nonconstant $\tau$, testing the original momentum constraint against Killing fields still gives zero. There is no general componentwise zero-momentum law.
 
-The elliptic self-adjoint operator $\mathrm{div}\,L$ has kernel $\ker L$ by this identity. On a closed manifold the Fredholm alternative gives $W$ modulo this kernel for compatible smooth $J$. Thus $LW$ is unique given $h$ and the source. Solving the other constraint remains necessary.
+The elliptic self-adjoint operator $\mathrm{div}\,L$ has kernel $\ker L$ by this identity. On a closed manifold the Fredholm alternative gives $W$ modulo this kernel for compatible smooth ${J_{\rm matter}}$. Thus $LW$ is unique given $h$ and the source. Solving the other constraint remains necessary.
 
 ### An explicit current on the nilmanifold
 
-Let $J={j_{\mathrm{flow}}}\theta^1$ with constant ${j_{\mathrm{flow}}}$, take $W={w_{\mathrm{flow}}}E_1$, $\sigma=0$ and $\tau=3{H_{\mathrm{slice}}}$. The connection in section 06 gives $(LW)_{23}=(LW)_{32}=-{q_{\mathrm{twist}}}{w_{\mathrm{flow}}}$, with all other entries zero. The divergence is $-{q_{\mathrm{twist}}}^2{w_{\mathrm{flow}}}\theta^1$. Consequently
+Let ${J_{\rm matter}}={j_{\mathrm{flow}}}\theta^1$ with constant ${j_{\mathrm{flow}}}$, take $W={w_{\mathrm{flow}}}E_1$, ${\sigma_{\rm free}}=0$ and $\tau=3{H_{\mathrm{slice}}}$. The connection in section 06 gives $(LW)_{23}=(LW)_{32}=-{q_{\mathrm{twist}}}{w_{\mathrm{flow}}}$, with all other entries zero. The divergence is $-{q_{\mathrm{twist}}}^2{w_{\mathrm{flow}}}\theta^1$. Consequently
 
 $$
 {w_{\mathrm{flow}}}=-\frac{8\pi G {j_{\mathrm{flow}}}}{{q_{\mathrm{twist}}}^2},\qquad
@@ -423,7 +451,7 @@ For fixed ${j_{\mathrm{flow}}}$ and ${q_{\mathrm{twist}}}$ take $|{H_{\mathrm{sl
 
 ### Same initial matter, different shear
 
-Set ${j_{\mathrm{flow}}}=0$ and start with the positive dust data ${H_{\mathrm{slice}}}_0={q_{\mathrm{twist}}}/2$ of section 07. Now add $\sigma=\mathrm{diag}({d_{\mathrm{free}}},-{d_{\mathrm{free}}},0)$ in the orthonormal frame and choose ${H_{\mathrm{slice}}}_d^2={H_{\mathrm{slice}}}_0^2+{d_{\mathrm{free}}}^2/3$. The connection gives $\mathrm{div}\,\sigma=0$. Its squared norm $2{d_{\mathrm{free}}}^2$ cancels the increase in $6{H_{\mathrm{slice}}}^2$. The same $h$, density and initial dust velocity admit different shear norms, an invariant distinction on the marked slice.
+Set ${j_{\mathrm{flow}}}=0$ and start with the positive dust data ${H_{\mathrm{slice}}}_0={q_{\mathrm{twist}}}/2$ of section 07. Now add ${\sigma_{\rm free}}=\mathrm{diag}({d_{\mathrm{free}}},-{d_{\mathrm{free}}},0)$ in the orthonormal frame and choose ${H_{\mathrm{slice}}}_d^2={H_{\mathrm{slice}}}_0^2+{d_{\mathrm{free}}}^2/3$. The connection gives $\mathrm{div}\,{\sigma_{\rm free}}=0$. Its squared norm $2{d_{\mathrm{free}}}^2$ cancels the increase in $6{H_{\mathrm{slice}}}^2$. The same $h$, density and initial dust velocity admit different shear norms, an invariant distinction on the marked slice.
 
 > **Limit.** The current fixes one part of the shear. Complete matter histories were never held fixed. A prediction for gyroscope precession would require evolution and a physical reference frame.
 
@@ -435,7 +463,7 @@ Set ${j_{\mathrm{flow}}}=0$ and start with the positive dust data ${H_{\mathrm{s
 
 **Test.** The cyclic version has neither a Cauchy evolution nor the usual temporal asymptotic regions. The lifted models have Cauchy evolution. The ultrastatic model has time translations, but the spatial curvature from section 06 excludes the full group of Minkowski motions as spacetime isometries. Spatial momenta do not provide ordinary continuous mass shells. Also, the free theory lacks the required nontrivial scattering. An arbitrary abstract symmetry of a Hilbert space cannot fill these roles.
 
-For an explicit surviving symmetry, let $U_\vartheta\psi=e^{i\vartheta}\psi$. Every spin lift $V_f$ of a spin-preserving spatial isometry commutes with this constant phase. Thus even with the missing hypotheses there is an elementary commuting example. A nontrivial mixture would require new conserved generators, their algebra and an action on physical observables.
+For an explicit surviving symmetry, let $U_{\rm phase}\psi=e^{i\vartheta_{\rm phase}}\psi$. Every spin lift $V_{\rm lift}$ of a spin-preserving spatial isometry commutes with this constant phase. Thus even with the missing hypotheses there is an elementary commuting example. A nontrivial mixture would require new conserved generators, their algebra and an action on physical observables.
 
 ### 2. Haag–Łopuszański–Sohnius
 
@@ -472,11 +500,11 @@ For distinct, noncollinear future null momenta, boost to the center-of-momentum 
 
 Local changes of orthonormal frame still act by Lorentz transformations. What is missing is the global family of flat-space momentum and helicity states and their transformation law that the argument uses. The massive field constructed here provides no massless high-spin candidate in the first place.
 
-A local covariantly conserved matter tensor is perfectly possible. For a symmetric on-shell tensor $T$ with $\nabla_\mu T^{\mu\nu}=0$ and a Killing vector $X$ in the torsion-free model,
+A local covariantly conserved matter tensor is perfectly possible. For a symmetric on-shell tensor $T_{\mu\nu}$ with $\nabla_\mu T^{\mu\nu}=0$ and a Killing vector ${X_{\rm field}}$ in the torsion-free model,
 
 $$
-\nabla_\mu(T^{\mu\nu}X_\nu)=T^{\mu\nu}\nabla_{(\mu}X_{\nu)}=0,\qquad
-Q_X=\int_{\Sigma_t}n_\mu T^{\mu\nu}X_\nu\,dV_h .
+\nabla_\mu(T^{\mu\nu}{X_{\rm field}}_\nu)=T^{\mu\nu}\nabla_{(\mu}{X_{\rm field}}_{\nu)}=0,\qquad
+Q_{\rm symmetry}=\int_{\Sigma_t}{n_{\rm normal}}_\mu T^{\mu\nu}{X_{\rm field}}_\nu\,dV_h .
 $$
 
 **Example.** The ultrastatic Killing field $\partial_t$ defines a conserved matter energy. This single charge falls short of a Poincaré four-vector of translation generators. Gemini's suggestion that only pseudotensors or zero-energy constraints remain conflates matter stress with the separate localization problem for gravitational energy. Any emergent flat-space limit must be checked again.
@@ -497,7 +525,7 @@ The original result [T4] constrains the net chirality of Weyl species in a class
 
 ### A diagnostic you can calculate
 
-For the central difference, ${D_{\mathrm{grid}}}(p)=i\sum_\mu\gamma_\mu\sin({\ell_{\rm grid}} p_\mu)/{\ell_{\rm grid}}$. Each component has two inequivalent zeros, so four dimensions give $2^4=16$ corners modulo periodicity. The derivative signs at a corner multiply to $(-1)^k$ if $k$ components equal $\pi/{\ell_{\rm grid}}$. There are eight of each orientation. This is a demonstration for that operator, independent of any proposed discretization of $\Sigma$.
+For the central difference, ${D_{\mathrm{grid}}}(p)=i\sum_\mu\gamma_\mu\sin({\ell_{\rm grid}} p_\mu)/{\ell_{\rm grid}}$. Each component has two inequivalent zeros, so four dimensions give $2^4=16$ corners modulo periodicity. The derivative signs at a corner multiply to $(-1)^{h_{\rm corner}}$ if $h_{\rm corner}$ components equal $\pi/{\ell_{\rm grid}}$. There are eight of each orientation. This is a demonstration for that operator, independent of any proposed discretization of $\Sigma$.
 
 ![Periodic sine symbol with one rising and one falling zero per period](figures/doubling.png)
 
@@ -548,11 +576,11 @@ This follows from $\mathrm{tr}(\sigma_i\sigma_j)=2\delta_{ij}$. A useful exact c
 
 ### The center-independent modes already diverge
 
-Take only the plus branch from section 06 and the integer pairs with $\max(|{r_{\mathrm{wave}}}|,|{s_{\mathrm{wave}}}|)={N_{\mathrm{shell}}}\ge1$. The shell contains $(2{N_{\mathrm{shell}}}+1)^2-(2{N_{\mathrm{shell}}}-1)^2=8{N_{\mathrm{shell}}}$ orthogonal spatial modes. For fixed ${l_{\mathrm{x}}},{l_{\mathrm{y}}},{l_{\mathrm{z}}}$, their positive eigenvalues grow between two positive multiples of ${N_{\mathrm{shell}}}$. Therefore, for some constant $C>0$ and sufficiently large ${N_{\mathrm{shell}}}_0$,
+Take only the plus branch from section 06 and the integer pairs with $\max(|{r_{\mathrm{wave}}}|,|{s_{\mathrm{wave}}}|)={N_{\mathrm{shell}}}\ge1$. The shell contains $(2{N_{\mathrm{shell}}}+1)^2-(2{N_{\mathrm{shell}}}-1)^2=8{N_{\mathrm{shell}}}$ orthogonal spatial modes. For fixed ${l_{\mathrm{x}}},{l_{\mathrm{y}}},{l_{\mathrm{z}}}$, their positive eigenvalues grow between two positive multiples of ${N_{\mathrm{shell}}}$. Therefore, for some constant $C_{\rm sum}>0$ and sufficiently large ${N_{\mathrm{shell}}}_0$,
 
 $$
 \|P_m-P_{m'}\|_{\rm HS}^2
-\ \ge\ \sum_{N=N_0}^{\infty}8{N_{\mathrm{shell}}}\,\frac{C}{{N_{\mathrm{shell}}}^2}
+\ \ge\ \sum_{N_{\rm shell}={N_{\rm shell}}_0}^{\infty}8{N_{\mathrm{shell}}}\,\frac{C_{\rm sum}}{{N_{\mathrm{shell}}}^2}
 \ =\ \infty .
 $$
 
@@ -578,8 +606,8 @@ Each vacuum is a state for its own mass and evolution. D'Antoni and Hollands [G8
 For ${l_{\mathrm{x}}}={l_{\mathrm{y}}}={L_{\mathrm{shape}}}$ and ${l_{\mathrm{z}}}={\chi_{\mathrm{shape}}} {L_{\mathrm{shape}}}$, compare the two center-independent modes at $(1,0)$ on the ultrastatic product. Their energy magnitudes obey
 
 $$
-{L_{\mathrm{shape}}}^2 E_\pm^2=({m_{\mathrm{fermion}}}{L_{\mathrm{shape}}})^2+({\chi_{\mathrm{shape}}}/4\pm2\pi)^2,\qquad
-{L_{\mathrm{shape}}}^2(E_+^2-E_-^2)=2\pi{\chi_{\mathrm{shape}}} .
+{L_{\mathrm{shape}}}^2 E_{{\rm shape},\pm}^2=({m_{\mathrm{fermion}}}{L_{\mathrm{shape}}})^2+({\chi_{\mathrm{shape}}}/4\pm2\pi)^2,\qquad
+{L_{\mathrm{shape}}}^2(E_{{\rm shape},+}^2-E_{{\rm shape},-}^2)=2\pi{\chi_{\mathrm{shape}}} .
 $$
 
 The common mass term cancels. The difference of squared frequencies is a direct diagnostic of the supplied geometry in this model. At ${\chi_{\mathrm{shape}}}=8\pi$ the lower energy equals ${m_{\mathrm{fermion}}}$. Holding ${m_{\mathrm{fermion}}}$ fixed and changing ${\chi_{\mathrm{shape}}}$ moves the levels without creating a new mass term. This prediction is internal to the model. No observation of cosmological topology is claimed.
@@ -601,20 +629,20 @@ The common mass term cancels. The difference of squared frequencies is a direct 
 A compact globally hyperbolic spacetime without boundary is already excluded by section 03. Give the new construction the benefit of real time ${\tau_{\mathrm{label}}}$ and connected compact spatial leaves. In adapted coordinates, the prescription on printout pages 16–18 uses
 
 $$
-{\sigma_{\mathrm{path}}}(x,y)=\inf_\gamma\left(\int_0^1
-|\rho(\gamma(s))\,d{\tau_{\mathrm{label}}}(\dot\gamma(s))|\,ds\right)^2,\qquad
+{\sigma_{\mathrm{path}}}(x,y)=\inf_{\gamma_{\rm path}}\left(\int_0^1
+|{\rho_{\rm cond}}({\gamma_{\rm path}}(s))\,d{\tau_{\mathrm{label}}}(\tfrac{d\gamma_{\rm path}}{ds})|\,ds\right)^2,\qquad
 {P_{\mathrm{path}}}_{\mu\nu'}=-\partial_\mu\partial_{\nu'}{\sigma_{\mathrm{path}}}+
 {\alpha_{\mathrm{path}}}\,\partial_\mu{\sigma_{\mathrm{path}}}\,\partial_{\nu'}{\sigma_{\mathrm{path}}} ,
 $$
 
-where primed indices refer to $y$ and $\rho$ denotes a scalar condensate. For any two points on one leaf take a path in that leaf. The integrand vanishes. By nonnegativity ${\sigma_{\mathrm{path}}}=0$ on the whole equal-time product of that leaf with itself. Its tangential derivatives there, including the mixed spatial derivatives, vanish wherever defined. Consequently
+where primed indices refer to $y$ and ${\rho_{\rm cond}}$ denotes a scalar condensate. For any two points on one leaf take a path in that leaf. The integrand vanishes. By nonnegativity ${\sigma_{\mathrm{path}}}=0$ on the whole equal-time product of that leaf with itself. Its tangential derivatives there, including the mixed spatial derivatives, vanish wherever defined. Consequently
 
 $$
 {P_{\mathrm{path}}}_{ij'}=0,\qquad
-\mathcal N(x)=\int_{\Sigma_{\tau(x)}}d^3z\,\sqrt{|\det {P_{\mathrm{path}}}_{ij'}(x,z)|}\,\rho(z)=0.
+\mathcal N(x)=\int_{\Sigma_{\tau_{\rm label}(x)}}d^3z\,\sqrt{|\det {P_{\mathrm{path}}}_{ij'}(x,z)|}\,{\rho_{\rm cond}}(z)=0.
 $$
 
-The proposed kernel divides by $\mathcal N$. With constant $\rho_0$ any path monotone in time attains the lower bound $\rho_0^2({\tau_{\mathrm{label}}}_x-{\tau_{\mathrm{label}}}_y)^2$. Even away from equal time, ${P_{\mathrm{path}}}$ then has rank at most one. Replacing the normalization alone cannot yield a rank-four coframe from a purely temporal projector.
+The proposed kernel divides by $\mathcal N$. With constant ${\rho_{\rm cond}}_0$ any path monotone in time attains the lower bound $|{\rho_{\rm cond}}_0|^2({\tau_{\mathrm{label}}}_x-{\tau_{\mathrm{label}}}_y)^2$. Even away from equal time, ${P_{\mathrm{path}}}$ then has rank at most one. Replacing the normalization alone cannot yield a rank-four coframe from a purely temporal projector.
 
 ### What the vacuum limit actually says
 
@@ -624,15 +652,15 @@ At zero matter this prescription is undefined. Even an independently imposed $e^
 
 ### A spatial bivector still needs the Jacobi identity
 
-On printout pages 15–16 the coordinate commutator is proportional to a spin-dependent $\theta^{\mu\nu}$. Antisymmetry and $\theta^{\mu\nu}\partial_\nu{\tau_{\mathrm{label}}}=0$ make it spatial. An associative deformation with first-order bracket $\theta$ requires the ordinary Poisson identity [S1],
+On printout pages 15–16 the coordinate commutator is proportional to a spin-dependent ${\theta_{\rm bracket}}^{\mu\nu}$. Antisymmetry and ${\theta_{\rm bracket}}^{\mu\nu}\partial_\nu{\tau_{\mathrm{label}}}=0$ make it spatial. An associative deformation with first-order bracket ${\theta_{\rm bracket}}$ requires the ordinary Poisson identity [S1],
 
 $$
-\theta^{i\ell}\partial_\ell\theta^{jk}
-+\theta^{j\ell}\partial_\ell\theta^{ki}
-+\theta^{k\ell}\partial_\ell\theta^{ij}=0 .
+{\theta_{\rm bracket}}^{i\ell}\partial_\ell{\theta_{\rm bracket}}^{jk}
++{\theta_{\rm bracket}}^{j\ell}\partial_\ell{\theta_{\rm bracket}}^{ki}
++{\theta_{\rm bracket}}^{k\ell}\partial_\ell{\theta_{\rm bracket}}^{ij}=0 .
 $$
 
-This follows by expanding the Jacobi identity of the associative commutator. A general nonzero right side contradicts it. For example on a spatial chart take $\{x,y\}=1$, $\{y,z\}=-y$, $\{z,x\}=x$. The cyclic sum on $x,y,z$ is $-2$. This tests the proposed inference from spatiality. For the specific spin functional, Jacobi must be proved or imposed. A formal star product by itself supplies neither a normed $C^*$ completion nor a positive quantum state. A trace density ${w_{\mathrm{measure}}}$ with cyclic integration requires $\partial_i({w_{\mathrm{measure}}}\theta^{ij})=0$ already at first order, by integration by parts.
+This follows by expanding the Jacobi identity of the associative commutator. A general nonzero right side contradicts it. For example on a spatial chart take $\{x,y\}=1$, $\{y,z\}=-y$, $\{z,x\}=x$. The cyclic sum on $x,y,z$ is $-2$. This tests the proposed inference from spatiality. For the specific spin functional, Jacobi must be proved or imposed. A formal star product by itself supplies neither a normed $C^*$ completion nor a positive quantum state. A trace density ${w_{\mathrm{measure}}}$ with cyclic integration requires $\partial_i({w_{\mathrm{measure}}}{\theta_{\rm bracket}}^{ij})=0$ already at first order, by integration by parts.
 
 ### The displayed actions do not give the displayed equations
 
@@ -644,9 +672,9 @@ $$
 
 On printout page 7, $i\gamma^a$ contracts the trace. With the torsion on page 6 and the trace order in [P3] on page 4, variation of the symmetrized commutative kinetic term gives $-i\gamma^a T_a/2$ in the operator. The opposite trace convention would reverse that sign.
 
-**Kernel variation.** In the commutative limit with fixed $W^{-1}$, the gravity term on page 6 is proportional to $\int d^4x\,{e_{\mathrm{frame}}}(x)T(x)F_{\rm int}(x)$, where $F_{\rm int}(x)=\int d^4y\,W^{-1}(x,y)$. Its variation gives a weighted local Euler equation including derivatives of $F_{\rm int}$. It cannot in general give the convolution of Euler equations on page 8. A field-dependent kernel requires its own variation.
+**Kernel variation.** In the commutative limit with fixed $W_{\rm kernel}^{-1}$, the gravity term on page 6 is proportional to $\int d^4x\,{e_{\mathrm{frame}}}(x)T_{\rm torsion}(x)F_{\rm int}(x)$, where $F_{\rm int}(x)=\int d^4y\,W_{\rm kernel}^{-1}(x,y)$. Its variation gives a weighted local Euler equation including derivatives of $F_{\rm int}$. It cannot in general give the convolution of Euler equations on page 8. A field-dependent kernel requires its own variation.
 
-**Retardation.** Varying $\frac12\int B(x)K(x,y)B(y)\,dx\,dy$ gives $(K+K^{\mathsf T})B/2$ for fixed measure and kernel. Retarding only one factor does not yield a purely retarded equation. A time step function alone also includes spacelike points. Choose an initial-value prescription and specify spatial versus spacetime integration.
+**Retardation.** Varying $\frac12\int B_{\rm scalar}(x)K_{\rm pair}(x,y)B_{\rm scalar}(y)\,dx\,dy$ gives $(K_{\rm pair}+K_{\rm pair}^{\mathsf T})B_{\rm scalar}/2$ for fixed measure and kernel. Retarding only one factor does not yield a purely retarded equation. A time step function alone also includes spacelike points. Choose an initial-value prescription and specify spatial versus spacetime integration.
 
 ## 17  Recalculate the claimed fermion dispersion
 
@@ -671,7 +699,7 @@ Suppressing $\delta {B_{\mathrm{scalar}}}$ leaves a constant mass for a normaliz
 
 ### Grant the convolution as a new ansatz
 
-For constant real spatial $\theta$ and Schwartz kernel ${K_{\mathrm{pair}}}$ on flat space, the Moyal plane-wave multiplier for momenta $k,p$ is $\exp(-ik_i\theta^{ij}p_j/2)$. Spatial integration pairs $k=-p$ with $p$, so the phase is unity. Equivalently, the shift in the Gaussian lies perpendicular to $p$. With the normalized Gaussian of width ${\xi_{\mathrm{width}}}$ on page 21,
+For constant real spatial ${\theta_{\rm bracket}}$ and Schwartz kernel ${K_{\mathrm{pair}}}$ on flat space, the Moyal plane-wave multiplier for momenta $p^{\prime},p$ is $\exp(-ip'_i{\theta_{\rm bracket}}^{ij}p_j/2)$. Spatial integration pairs $p'=-p$ with $p$, so the phase is unity. Equivalently, the shift in the Gaussian lies perpendicular to $p$. With the normalized Gaussian of width ${\xi_{\mathrm{width}}}$ on page 21,
 
 $$
 \int d^3y\, {K_{\mathrm{pair}}}(x-y)\star_y e^{ip\cdot y}
@@ -685,7 +713,7 @@ There is no extra transverse damping factor in this integral. Constant spinors a
 Treat the stated momentum-space ${M_{\mathrm{eff}}},{\mu_{\mathrm{axial}}}$ as real scalar functions. Multiplication of the printed equation by $\gamma^0$ gives ${H_{\mathrm{energy}}}=\boldsymbol\alpha\cdot p+{\beta_{\rm Dirac}} {M_{\mathrm{eff}}}+{\mu_{\mathrm{axial}}}\Sigma_3$, with $\Sigma_3=\gamma^0\gamma^3\gamma^5$. Its square has cross term $2{\mu_{\mathrm{axial}}}(p_z\gamma^5+{M_{\mathrm{eff}}}{\beta_{\rm Dirac}}\Sigma_3)$. The two matrices inside anticommute and square to $I$. Hence
 
 $$
-E_\pm^2=p_\perp^2+\left(\sqrt{p_z^2+{M_{\mathrm{eff}}}^2}\pm{\mu_{\mathrm{axial}}}\right)^2 .
+E_{{\rm axial},\pm}^2=p_\perp^2+\left(\sqrt{p_z^2+{M_{\mathrm{eff}}}^2}\pm{\mu_{\mathrm{axial}}}\right)^2 .
 $$
 
 The angle-dependent mass factor on page 22 is erroneous. At rest the two squared energies are $(|{M_{\mathrm{eff}}}|\pm{\mu_{\mathrm{axial}}})^2$. These branches describe a stipulated one-body operator. They do not establish a condensate calculation, chiral lattice spectrum or ultraviolet finiteness.
@@ -717,9 +745,9 @@ A positive coefficient of $\omega^2$ checks the sign of this kinetic term only. 
 
 ### Audit the route to the cosmological equation
 
-The usual local heat coefficients require an appropriate elliptic operator after Euclidean continuation [S3]. A field-dependent integral kernel and higher-derivative symbol require independent justification of that expansion. Even taking the printed coefficient of $sT$ to be $1/3$, the proper-time prefactor on pages 29–30 gives $\frac12(4\pi)^{-2}(1/3)\Lambda_{\rm UV}^2=\Lambda_{\rm UV}^2/(96\pi^2)$ for the leading term. The reported coefficient is twice this, absent another multiplicity. Additional bare and logarithmic terms prevent inferring a universal power of density.
+The usual local heat coefficients require an appropriate elliptic operator after Euclidean continuation [S3]. A field-dependent integral kernel and higher-derivative symbol require independent justification of that expansion. Even taking the printed coefficient of $s_{\rm heat}T_{\rm torsion}$ to be $1/3$, the proper-time prefactor on pages 29–30 gives $\frac12(4\pi)^{-2}(1/3)\Lambda_{\rm UV}^2=\Lambda_{\rm UV}^2/(96\pi^2)$ for the leading term. The reported coefficient is twice this, absent another multiplicity. Additional bare and logarithmic terms prevent inferring a universal power of density.
 
-For the diagonal flat FLRW coframe in zero gauge, torsion has only time-space legs. With spatial $\theta$, $\theta^{\mu\nu}\theta^{\rho\sigma}T^a{}_{\mu\rho}T_{a\nu\sigma}$ vanishes. This term cannot produce the quartic expansion-rate term claimed on printed page 34. A preferred spatial bivector also requires a check of isotropy or an averaging rule.
+For the diagonal flat FLRW coframe in zero gauge, torsion has only time-space legs. With spatial ${\theta_{\rm bracket}}$, ${\theta_{\rm bracket}}^{\mu\nu}{\theta_{\rm bracket}}^{\rho\sigma}T^a{}_{\mu\rho}T_{a\nu\sigma}$ vanishes. This term cannot produce the quartic expansion-rate term claimed on printed page 34. A preferred spatial bivector also requires a check of isotropy or an averaging rule.
 
 ### Test the constraint on its own terms
 
@@ -731,7 +759,7 @@ Let ${B_{\mathrm{max}}}=H_{\max}^2(a)>0$ be finite, ${D_{\mathrm{density}}}=8\pi
 
 A smooth positive minimum needs $H=0$, hence ${D_{\mathrm{density}}}=0$. At the discriminant endpoint $H^2={B_{\mathrm{max}}}/2$, so changing branches cannot continuously reverse the sign of $H$. Page 46 gives discriminant $1-(a_{\rm crit}/a)^{11}$. At $a_{\min}=2^{-2/11}a_{\rm crit}$ ([P3] page 29) it equals $-3$. Thus the claimed minimum is outside the real domain.
 
-**Independent check.** Put $\delta=(a-a_{\min})/a_{\min}$. On page 47 the acceleration is proportional to $1-(1+\delta)^{-11}=11\delta+O(\delta^2)$. The extra constant in the printed expansion is spurious. Taken as an exact smooth second-order equation, this force with zero initial velocity at the minimum gives the constant solution by local uniqueness. Section 26 shows how the proposed curve can arise under a different law.
+**Independent check.** Put ${\delta_{\rm size}}=(a-a_{\min})/a_{\min}$. On page 47 the acceleration is proportional to $1-(1+{\delta_{\rm size}})^{-11}=11{\delta_{\rm size}}+O({\delta_{\rm size}}^2)$. The extra constant in the printed expansion is spurious. Taken as an exact smooth second-order equation, this force with zero initial velocity at the minimum gives the constant solution by local uniqueness. Section 26 shows how the proposed curve can arise under a different law.
 
 ## 20  What survives of the black hole calculation?
 
@@ -741,7 +769,7 @@ $$
 {f_{\mathrm{metric}}}(r)=1-\frac{2G{M_{\mathrm{hole}}} r^2}{r^3+2G{M_{\mathrm{hole}}} {b_{\mathrm{core}}}}.
 $$
 
-This ${b_{\mathrm{core}}}$ replaces $\beta_\theta\theta_0^2$ in the printout. If $\theta_0$ has units of area and $\beta_\theta$ is dimensionless as stated, that product has units of length to the fourth power. The replacement repairs the units of this metric only.
+This ${b_{\mathrm{core}}}$ replaces $\beta_{\rm core}\theta_{\rm area}^2$ in the printout. If $\theta_{\rm area}$ has units of area and $\beta_{\rm core}$ is dimensionless as stated, that product has units of length to the fourth power. The replacement repairs the units of this metric only.
 
 ### Geometry that does follow
 
@@ -766,9 +794,9 @@ The minimum horizon mass is $3\sqrt{3{b_{\mathrm{core}}}}/(4G)$ at $r=\sqrt{3{b_
 
 ### Use three spatial labels as well as a clock
 
-A single matter clock leaves a rank deficiency. One kinematic alternative on a patch uses four independent scalar readings $X^A$ whose Jacobian is nonsingular. Define $e^a={L_{\mathrm{frame}}}^a{}_A(X)dX^A$ with $\det {L_{\mathrm{frame}}}\ne0$ and $g=\eta_{ab}e^a\otimes e^b$. The clock gradient must be timelike. On compact spatial sections global real coordinate labels cannot all be nonsingular. Use compatible charts, or a map into a material manifold with a global coframe.
+A single matter clock leaves a rank deficiency. One kinematic alternative on a patch uses four independent scalar readings $X_{\rm label}^A$ whose Jacobian is nonsingular. Define $e^a={L_{\mathrm{frame}}}^a{}_A(X_{\rm label})dX_{\rm label}^A$ with $\det {L_{\mathrm{frame}}}\ne0$ and $g=\eta_{ab}e^a\otimes e^b$. The clock gradient must be timelike. On compact spatial sections global real coordinate labels cannot all be nonsingular. Use compatible charts, or a map into a material manifold with a global coframe.
 
-For example, pull back the coframe of section 02 along a local diffeomorphism into $\mathbb R\times\Sigma$. With $e^0=dX^0$ and the static spatial coframe, the choice of zero spin connection gives zero curvature for that connection and $T^3=-{q_{\mathrm{twist}}}\,e^1\wedge e^2$. The same tetrad induces the curved Levi-Civita geometry of section 06. The Dirac coupling must specify which connection it uses. For the theory of section 04 use the Levi-Civita connection, equivalently the flat connection minus its contorsion.
+For example, pull back the coframe of section 02 along a local diffeomorphism into $\mathbb R\times\Sigma$. With $e^0=dX_{\rm label}^0$ and the static spatial coframe, the choice of zero spin connection gives zero curvature for that connection and $T^3=-{q_{\mathrm{twist}}}\,e^1\wedge e^2$. The same tetrad induces the curved Levi-Civita geometry of section 06. The Dirac coupling must specify which connection it uses. For the theory of section 04 use the Levi-Civita connection, equivalently the flat connection minus its contorsion.
 
 For a formal spatial deformation on this product, the commuting vector fields $E_1,E_3$ give the Poisson bivector $\vartheta E_1\wedge E_3$ for constant $\vartheta$. The two commuting derivations define an associative formal product by exponentiating $\frac{i\vartheta}{2}(E_1\otimes E_3-E_3\otimes E_1)$ before multiplication. Keep this optional algebra separate from the proven free CAR construction. The target coframe and deformation scale are extra data. This repair provides no strong Machian uniqueness.
 
@@ -871,7 +899,7 @@ The research links lead to cited papers. Section 24 distinguishes the two Google
 Does the zero mode of section 06 survive a change of spin structure? Work on the ultrastatic product, with zero torsion and ${l_{\mathrm{x}}}={l_{\mathrm{y}}}={L_{\mathrm{shape}}}$, ${l_{\mathrm{z}}}=8\pi {L_{\mathrm{shape}}}$. Keep the same left-invariant frame. Twist the periodic spin lift by a sign character of the lattice,
 
 $$
-{\epsilon_{\mathrm{spin}}}((m,n),k/2)=(-1)^m .
+\epsilon_{\rm lift}((j_1,j_2),j_3/2)=(-1)^{j_1} .
 $$
 
 This is a homomorphism since the first coordinate adds. The center acts trivially, so spinors independent of $z$ still exist. Their $x$ dependence must acquire a minus sign after one period. Hence ${r_{\mathrm{wave}}}$ in section 06 becomes ${r_{\mathrm{wave}}}+1/2$ for ${r_{\mathrm{wave}}}\in\mathbb Z$ [G2].

@@ -1,14 +1,16 @@
 # Definitions and notation for example 14
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Fermions. A fermion mode is a single available wave state, occupied zero or
 # one times. Its mean occupation is the probability of finding it filled. Flavor
 # labels A and B distinguish two internal states of equal mass.
@@ -16,10 +18,11 @@
 # in energy units. k is the row number. n_plus = 1/(exp(x_mom) + 1) and n_minus
 # = 1/(exp(2 x_mom) + 1) are thermal occupations of the sum and difference of
 # the flavors at temperatures in the ratio two to one.
-# Radiation source. The radiation column is x_mom^3 (n_plus + n_minus).
-# Integrating over all nonnegative momenta gives the weight used for the
-# dimensionless radiation coefficient r_rad. The tail is the contribution beyond
-# the last tabulated momentum. At zero momentum the cubic factor vanishes.
+# Radiation source. The radiation column is 0.64 times 120 x_mom^3 (n_plus +
+# n_minus) divided by [7 pi^4 (1 + 1/16)]. Its integral over all nonnegative
+# momenta is the dimensionless radiation coefficient r_rad = 0.64. The cooler
+# contribution has weight (1/2)^4 = 1/16. The integral includes the tail beyond
+# the last row.
 # Coherence. An off-diagonal entry of a density matrix gives an interference
 # amplitude between different states. Visibility V measures the remaining
 # contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy

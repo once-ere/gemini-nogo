@@ -47,6 +47,6 @@
 \fill[Rust] (422.250,37.149) circle (2.2pt);
 \fill[Rust] (444.000,37.097) circle (2.2pt);
 \node[Sea,anchor=center] at (130,114) {${h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H$};
-\node[Rust,anchor=center] at (382,111) {$10^6({h_{\mathrm{rate}}}/{h_{\mathrm{rate}}}_0-1)$};
+\node[Rust,anchor=center] at (382,111) {$10^6({h_{\mathrm{rate}}}/{h_{\mathrm{classical}}}-1)$};
 \node[Slate,anchor=center] at (235,10) {Scale factor $a$};
 \end{tikzpicture}

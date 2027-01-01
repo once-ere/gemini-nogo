@@ -1,15 +1,17 @@
 function tidal_mode(filename)
 % Definitions and notation for example 17
 % Notation and units. k counts rows from zero. An underscore attaches a
-% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-% root.
+% subscript. The entire name identifies the quantity. Neighboring factors
+% multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+% root. An equal sign states equality. A minus sign reverses a sign or
+% subtracts. A unit is the reference used to measure a quantity.
 % Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 % angle subtending one radius of arc. cos and sin give horizontal and vertical
 % coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 % change and an integral adds contributions over an interval. exp uses base e,
-% about 2.71828. ln reverses exp.
+% about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+% and inverse sine asin give the principal angles. A subscript plus or minus
+% selects the named alternative.
 % Mode and vacuum. A mode is one independent wave pattern, modeled as an
 % oscillator. Its vacuum is the lowest energy state with zero excitations.
 % Occupation is the mean excitation count. One energy unit equals the energy of
@@ -23,11 +25,11 @@ function tidal_mode(filename)
 % branch drives the field while the other stays in vacuum. The complex
 % displacement is a coordinate of the driven wave in the plane of two oscillator
 % components. Its squared magnitude gives that branch's occupation.
-% Reading. The overlap is the absolute inner product of the two possible field
-% states. It equals one when they coincide. The signal is the mean negative Y
-% reading of the pointer. A relative phase, or difference of wave angles, can
-% survive a return to vacuum. Interaction energy is stored in the coupling
-% between systems.
+% Reading. The overlap is the magnitude of the inner product of the two possible
+% field states. It equals one when they coincide. The signal is the mean
+% negative Y reading of the pointer. A relative phase, or difference of wave
+% angles, can survive a return to vacuum. Interaction energy is stored in the
+% coupling between systems.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

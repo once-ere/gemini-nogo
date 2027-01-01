@@ -12,6 +12,8 @@ import subprocess
 import unicodedata
 from zipfile import ZipFile
 
+import symbol_audit
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORT = ROOT / "build" / "terminology"
 # Multi-letter upright subscripts identify physical quantities. Capture the
@@ -122,7 +124,11 @@ def scan(name):
 def main():
     REPORT.mkdir(parents=True, exist_ok=True)
     counts = Counter()
-    errors = []
+    # Test the register and the meaning-sensitive examples first. The
+    # subsequent inventory also checks copies outside the five study trees.
+    errors = symbol_audit.check()
+    definitions = symbol_audit.register()
+    seen = set()
     with (REPORT / "files.csv").open("w", encoding="utf8", newline="") as files, \
             (REPORT / "symbols.csv").open("w", encoding="utf8", newline="") as entries:
         rows, names = csv.writer(files), csv.writer(entries)
@@ -132,16 +138,22 @@ def main():
             for row, symbols, problems in workers.map(scan, inventory()):
                 rows.writerow(row)
                 names.writerows(symbols)
+                for name, number, word, _ in symbols:
+                    key = word.lstrip("\\")
+                    seen.add(key)
+                    if key not in definitions:
+                        errors.append(f"{name}:{number} unregistered symbol {key}")
                 counts[row[1]] += 1
                 counts["lines"] += row[2]
                 counts["pages"] += row[3]
                 counts["members"] += row[4]
                 errors.extend(row[0] + " " + issue for issue in problems)
     print(dict(counts))
+    print(f"{len(definitions)} registered names. {len(seen)} descriptive subscripts.")
     print("Detailed inventories saved in", REPORT)
     if errors:
         raise SystemExit("\n".join(errors))
-    print("PASS. Opening sections, descriptive subscripts and archive copies checked.")
+    print("PASS. Opening sections, symbol checks, example definitions and archive copies.")
 
 
 if __name__ == "__main__":

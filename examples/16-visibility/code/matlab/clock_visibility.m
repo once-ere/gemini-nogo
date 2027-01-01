@@ -1,15 +1,17 @@
 function clock_visibility(filename)
 % Definitions and notation for example 16
 % Notation and units. k counts rows from zero. An underscore attaches a
-% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-% root.
+% subscript. The entire name identifies the quantity. Neighboring factors
+% multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+% root. An equal sign states equality. A minus sign reverses a sign or
+% subtracts. A unit is the reference used to measure a quantity.
 % Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 % angle subtending one radius of arc. cos and sin give horizontal and vertical
 % coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 % change and an integral adds contributions over an interval. exp uses base e,
-% about 2.71828. ln reverses exp.
+% about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+% and inverse sine asin give the principal angles. A subscript plus or minus
+% selects the named alternative.
 % Scale and time. a is size relative to the start. z_inv = 1/a is the inverse
 % scale. The plotted horizontal coordinate is 1 - z_inv. A scalar clock is a
 % physical field whose value labels time. Its reading changes more slowly per

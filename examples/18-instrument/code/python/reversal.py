@@ -1,14 +1,16 @@
 # Definitions and notation for example 18
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Source and pointer. A source is a two-state system to be measured. A pointer
 # is a second system whose final sign supplies a reading. Pauli matrix Z assigns
 # +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus
@@ -22,10 +24,11 @@
 # reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that a
 # reading has occurred. It does not explain why one particular result occurred.
 # Disturbance and reversal. Average X includes both results. Divide by its
-# initial value 0.8 to obtain retained contrast. A sharp reading distinguishes
-# the signs perfectly. In the reversal test p_plus is the initial plus weight
-# for a sharp reading and r_keep is the probability of no random projection of
-# the memory. A projection keeps only the recorded alternative.
+# initial value 0.8 to obtain the retained contrast v_keep. A sharp reading
+# distinguishes the signs perfectly. In the reversal test a sharp measurement
+# has p_plus equal to the initial plus weight and r_keep is the probability of
+# no random projection of the memory. A projection keeps only the recorded
+# alternative.
 # A memory is a third two-state system that copies the pointer. The three binary
 # labels give eight basis states. The tensor product combines their amplitudes.
 # The adjoint reverses a unitary operation. mpmath supplies arithmetic at a

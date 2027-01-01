@@ -4,13 +4,13 @@
 
 ### Reading the calculation
 
-**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
 
-**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
 
-**Pulse and spectrum.** T_pulse is the Gaussian width in inverse frequency units. The controlled force is A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is its peak amplitude. J_spec(omega) = omega^5 exp(-omega^2) weights coupling per angular frequency. The exponential accounts for finite spatial extent of the devices.
+**Pulse and spectrum.** T_pulse is the Gaussian width in inverse frequency units. Here t is elapsed time in the same units. The controlled force is A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is its peak amplitude. J_spec(omega) = omega^5 exp(-omega^2) weights coupling per angular frequency. The exponential models the finite spatial extent of the devices.
 
-**Calibration.** The source and pointer share a response profile. A two-body phase is a wave angle multiplying the product of their two signs. Set it to pi/4 by adjusting the peak, assuming no extra direct interaction. Calibration means choosing that peak separately for each width.
+**Calibration.** The source and pointer share a response profile. A two-body phase is a wave angle multiplying the product of their two signs. Set it to pi/4 by adjusting the peak, assuming no extra direct interaction. Calibration means choosing that peak separately for each width. The ratio p_width = T_pulse^2/(1 + T_pulse^2) runs from zero toward one.
 
 **Displacement and error.** d_noise = pi A_pulse^2 T_pulse^2/(1 + T_pulse^2)^3 measures how much information remains in the final field. A source eigenstate has a definite input sign. Its error probability is (1 - exp(-4 d_noise))/2, the chance of reading the other sign.
 

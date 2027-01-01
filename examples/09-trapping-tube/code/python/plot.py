@@ -1,14 +1,16 @@
 # Definitions and notation for example 9
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Labels and clock. chi measures material angle from the center. A shell has
 # composition u_dust = sin(chi)^2. L_dust fixes the central length and s_dust
 # sets the mass profile. Dust time t is zero when all shells are at rest. The
@@ -35,7 +37,7 @@ from math import pi, sin
 
 HERE = Path(__file__).resolve().parents[2]
 # Drop the two integer keys before plotting. The remaining zero-based indices are
-# 0 = Angle x, 1 = Time, 2 = Slope, 3 = Radial scale, 4 = Difference.
+# 0 = Angle chi, 1 = Time, 2 = Slope, 3 = Radial scale, 4 = Difference.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []

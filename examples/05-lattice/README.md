@@ -4,17 +4,17 @@
 
 ### Reading the calculation
 
-**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
 
-**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
 
 **Grid and momenta.** A lattice is a regular grid. Here four Euclidean directions have positive squared lengths. Momentum angles u_grid run around a circle in each direction. A binary digit of k selects 0 or pi. The count h_corner is the number of pi choices.
 
 **Kinetic term.** A centered difference estimates a derivative from its two neighbors. On a wave it supplies a factor proportional to sin(u_grid). The table calls the sum of the four squared sines the kinetic norm. It is a squared length. It vanishes at all 16 corners.
 
-**Zeros and doubling.** A zero mode is a nonzero wave on which the massless operator gives zero. Extra low-energy patterns near distinct zeros are called doublers. The orientation (-1)^h_corner is the sign of the product of the four slopes of sine. It counts reversed directions.
+**Zeros and doubling.** A zero mode is a nonzero wave on which the massless operator gives zero. Extra low-energy patterns near distinct zeros are called doublers. The orientation (-1)^h_corner is the sign of the product of the four slopes of sine. Its sign tells whether the number of reversed directions is odd or even.
 
-**Wilson term.** W is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a corner W = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid equals the kinetic column plus W^2, with the sum multiplying the identity matrix. Dagger means transpose and complex conjugation. Only the origin keeps zero mass.
+**Wilson term.** W_Wilson is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a corner W_Wilson = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid equals the kinetic column plus W_Wilson^2, with the sum multiplying the identity matrix. Dagger means transpose and complex conjugation. Only the origin keeps zero mass.
 
 ### Files and commands
 
@@ -74,11 +74,11 @@ Test why a centered finite difference can produce extra fermion species and see 
 
 ## Inputs and results
 
-This is a separate flat Euclidean regulator experiment. Take spacing one and Wilson coefficient one. Read each case index as four binary digits. A set bit puts that component of momentum at π, otherwise at zero.
+This is a separate flat Euclidean regulator experiment. Take spacing one and Wilson coefficient one. Read each case index as four binary digits. A set bit puts that component of momentum at pi, otherwise at zero.
 
-Each headerless [results table](results/) contains 16 rows. The first two columns are the example number 5 and the zero-based case index. The remaining columns, in order, are number h_corner of π components, orientation, squared naive kinetic norm, Wilson mass W, eigenvalue of D_grid†D_grid with Wilson term.
+Each headerless [results table](results/) contains 16 rows. The first two columns are the example number 5 and the zero-based case index. The remaining columns, in order, are number h_corner of pi components, orientation, squared naive kinetic norm, Wilson mass W_Wilson, eigenvalue of D_grid†D_grid with Wilson term.
 
-All 16 kinetic norms vanish up to rounding. Eight orientations have each sign. W = 2 h_corner, so only one corner has zero Wilson norm. This exercise does not supply a regulator on the curved manifold.
+All 16 kinetic norms vanish up to rounding. Eight orientations have each sign. W_Wilson = 2 h_corner, so only one corner has zero Wilson norm. This exercise does not supply a regulator on the curved manifold.
 
 ## Run this example alone
 

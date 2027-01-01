@@ -1,15 +1,17 @@
 function mach_wilson(filename)
 % Definitions and notation for example 10
 % Notation and units. k counts rows from zero. An underscore attaches a
-% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-% root.
+% subscript. The entire name identifies the quantity. Neighboring factors
+% multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+% root. An equal sign states equality. A minus sign reverses a sign or
+% subtracts. A unit is the reference used to measure a quantity.
 % Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 % angle subtending one radius of arc. cos and sin give horizontal and vertical
 % coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 % change and an integral adds contributions over an interval. exp uses base e,
-% about 2.71828. ln reverses exp.
+% about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+% and inverse sine asin give the principal angles. A subscript plus or minus
+% selects the named alternative.
 % Geodesic edge. An edge joins two points along a locally straight spatial path.
 % chi is its endpoint angle. With central length L_dust = 1 and density
 % parameter s_dust = 2, integrating radial distance per angle gives d_edge = 8
@@ -17,9 +19,9 @@ function mach_wilson(filename)
 % down.
 % Dirac matrix. A spinor is a column of amplitudes transformed by rotations. In
 % axes carried parallel along the edge, gamma_n is the four-component derivative
-% matrix in its direction. I is the identity. The link D_edge = (gamma_n - r_W
-% I)/(2 d_edge) couples the two endpoints. The Wilson coefficient r_W adds a
-% scalar term.
+% matrix in its direction. I is the identity. The link between distinct sites
+% D_edge = (gamma_n - r_W I)/(2 d_edge) couples the two endpoints. The Wilson
+% coefficient r_W adds a scalar term.
 % Chirality. gamma_5 distinguishes the two handed parts of a spinor. Ordinary
 % chiral symmetry requires gamma_5 D_edge + D_edge gamma_5 = 0. The left side is
 % the anticommutator. It measures failure of this condition when nonzero.

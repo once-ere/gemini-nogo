@@ -86,7 +86,7 @@ Momentum:Momentum divided by the warmer temperature scale.|Warmer:Occupation of 
 Take scale a=1+k/8. The clock contributes 0.36/a^6 and radiation contributes 0.64/a^4. Set alpha_trace=11/(48000 pi^2).
 Choose the solution that approaches the classical rate when alpha_trace tends to zero. The small relative correction is easier to read in parts per million.
 At k=0 the upward correction is about 11.6102 ppm. At k=8 the size doubles and the correction falls to 0.5297 ppm. The negative time derivative indicates that the expansion rate is falling.
-Scale factor:Size relative to the initial scale.|Rate:Corrected dimensionless expansion rate.|Derivative:Change of H per unit dimensionless proper time.|Classical rate:Expansion rate with the trace anomaly omitted.|Increase:Relative rate increase in parts per million.
+Scale factor:Size relative to the initial scale.|Rate:Corrected dimensionless expansion rate.|Derivative:Change of h_rate per unit dimensionless proper time.|Classical rate:Expansion rate with the trace anomaly omitted.|Increase:Relative rate increase in parts per million.
 
 16|0 32|How much interference survives unlimited expansion?
 Step through inverse scale z_inv=1-k/32 with clock parameter 0.6. Repeat the integral for radiation strengths 0.16, 0.64 and 2.56.

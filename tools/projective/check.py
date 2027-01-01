@@ -115,15 +115,17 @@ Unitarity means preserving inner products, hence total probability.
 
 E1
 Notation and units. k counts rows from zero. An underscore attaches a
-descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-root.
+subscript. The entire name identifies the quantity. Neighboring factors
+multiply, / divides, ^ raises to a power and sqrt takes the nonnegative
+square root. An equal sign states equality. A minus sign reverses a sign or
+subtracts. A unit is the reference used to measure a quantity.
 Angles and rates. pi is the ratio of circumference to diameter. A radian is
 an angle subtending one radius of arc. cos and sin give horizontal and
 vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
 local rate of change and an integral adds contributions over an interval.
-exp uses base e, about 2.71828. ln reverses exp.
+exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The
+inverse tangent atan and inverse sine asin give the principal angles. A
+subscript plus or minus selects the named alternative.
 Dust and radiation. Dust means freely falling matter with negligible
 pressure. Radiation has pressure equal to one third of its energy density.
 A_dust and B_rad are positive lengths fixed by the conserved amount of dust
@@ -162,8 +164,9 @@ redshift.
 E3
 Spinor and identification. A spinor is a wave with components that transform
 together under rotations. A full rotation reverses its sign. Represent each
-place by two opposite points of a unit three-sphere. The sign epsilon_spin
-tells how to identify the spinor values there in the chosen frame.
+place by two opposite points of a unit three-sphere. The gluing sign
+epsilon_spin tells how to identify the spinor values there in the chosen
+frame.
 Frame and sign convention. Transport a basis by left multiplication on the
 sphere viewed as the group of unit quaternions. In this frame the spatial
 Dirac operator, the first derivative operator for spinors, acts on constant
@@ -180,22 +183,23 @@ factor gives the corresponding local energy. Squaring discards the sign.
 
 E4
 Components and modes. A spinor is a wave with components mixed by spin
-rotations. The two entries here are coefficients in a chosen pair of basis
-states. n labels a wave pattern. epsilon_spin is the sign relating spinors
-at opposite representatives of one place. The signed spatial frequency is
-lambda_n = epsilon_spin (-1)^n (n + 3/2).
+rotations. The two entries here are amplitudes in a chosen pair of basis
+states. n labels a wave pattern. epsilon_spin is the gluing sign relating
+spinors at opposite representatives of one place. The signed spatial
+frequency is lambda_n = epsilon_spin (-1)^n (n + 3/2).
 Evolution. mu_mass is mass times the scale factor. The Hamiltonian is the
 matrix that generates time evolution. Its diagonal is (mu_mass, -mu_mass)
 and both other entries equal lambda_n. Its positive energy E_n is the square
 root of lambda_n^2 + mu_mass^2.
 Return. One circuit lasts pi in conformal time, the time light measures on
-the unit map. U is the matrix that propagates the two coefficients. U11 and
-U21 give the first and second final coefficients for input (1,0). With i^2 =
--1 they equal cos(pi E_n) - i mu_mass sin(pi E_n)/E_n and -i lambda_n sin(pi
-E_n)/E_n.
-Transfer weight. For a complex amplitude x + i y, squared magnitude is x^2 +
-y^2. The two weights sum to one. The second weight depends on the choice of
-basis. It does not count newly created particles.
+the unit map. U_n propagates the coefficients of mode n. Its column labels
+U11 and U21 give the first and second final coefficients for input (1,0).
+With i^2 = -1 they equal cos(pi E_n) - i mu_mass sin(pi E_n)/E_n and -i
+lambda_n sin(pi E_n)/E_n.
+Transfer weight. For real components x_real and x_imag of a complex
+amplitude x_real + i x_imag, squared magnitude is x_real^2 + x_imag^2. The
+two weights sum to one. The second weight depends on the choice of basis. It
+does not count newly created particles.
 
 E5
 Grid and momenta. A lattice is a regular grid. Here four Euclidean
@@ -209,12 +213,13 @@ squared length. It vanishes at all 16 corners.
 Zeros and doubling. A zero mode is a nonzero wave on which the massless
 operator gives zero. Extra low-energy patterns near distinct zeros are
 called doublers. The orientation (-1)^h_corner is the sign of the product of
-the four slopes of sine. It counts reversed directions.
-Wilson term. W is a momentum-dependent mass, the sum of 1 - cos(u_grid). At
-a corner W = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid
-equals the kinetic column plus W^2, with the sum multiplying the identity
-matrix. Dagger means transpose and complex conjugation. Only the origin
-keeps zero mass.
+the four slopes of sine. Its sign tells whether the number of reversed
+directions is odd or even.
+Wilson term. W_Wilson is a momentum-dependent mass, the sum of 1 -
+cos(u_grid). At a corner W_Wilson = 2 h_corner. For Dirac matrix D_grid,
+D_grid dagger times D_grid equals the kinetic column plus W_Wilson^2, with
+the sum multiplying the identity matrix. Dagger means transpose and complex
+conjugation. Only the origin keeps zero mass.
 
 Measured errors
 ---------------

@@ -13,7 +13,7 @@ from run import TASKS, ROOT
 DOC=ROOT/"docs/clock"
 MANIFEST=DOC/"manifest.json"
 ZIP=ROOT/"output/quantum-clock.zip"
-PAGES={"clock-guide":18,"clock-technical":30}
+PAGES={"clock-guide":18,"clock-technical":31}
 FIGURES=tuple(TASKS.values())
 LANGUAGES=("python","c","rust","wolfram","maple","matlab")
 

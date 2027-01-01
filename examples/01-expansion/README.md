@@ -4,9 +4,9 @@
 
 ### Reading the calculation
 
-**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
 
-**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
 
 **Dust and radiation.** Dust means freely falling matter with negligible pressure. Radiation has pressure equal to one third of its energy density. A_dust and B_rad are positive lengths fixed by the conserved amount of dust and radiation. B_rad squared is proportional to radiation density times the fourth power of size.
 
@@ -76,7 +76,7 @@ Use the two conserved matter parameters to predict the expansion, maximum size a
 
 Take A_dust = 3 and B_rad = 4 in common length units. Divide the conformal interval into 64 equal steps and include the two limiting endpoints. These endpoints are excluded from the physical spacetime.
 
-Each headerless [results table](results/) contains 65 rows. The first two columns are the example number 1 and the zero-based case index. The remaining columns, in order, are conformal time η, size a, derivative da/dη, proper age t, Friedmann residual.
+Each headerless [results table](results/) contains 65 rows. The first two columns are the example number 1 and the zero-based case index. The remaining columns, in order, are conformal time eta, size a, derivative da/d(eta), proper age t, Friedmann residual.
 
 At index 32, a = 8 and the derivative is zero. At index 64 the limiting age is approximately 21.2857846. A small residual tests the constraint, while the acceleration equation distinguishes a maximum from a minimum.
 

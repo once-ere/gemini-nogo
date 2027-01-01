@@ -4,9 +4,9 @@
 
 ### Reading the calculation
 
-**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
 
-**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
 
 **Spatial identification.** On the unit three-sphere, opposite points q and -q represent the same physical place. They are two lifts, or representatives, of that place. Light travels half a great circle, angle pi, between them. Each ray returns at a later time.
 
@@ -74,11 +74,11 @@ Determine when a light ray can return to its emitter and how a pulse train measu
 
 ## Inputs and results
 
-Use A_dust = 3, B_rad = 4 and phi_echo = arctan(3/4). Emit at (k + 1)phi_echo/16 for k from 0 through 30. Receive π units of conformal time later. The emission offset d_echo is the emission time minus phi_echo.
+Use A_dust = 3, B_rad = 4 and phi_echo = arctan(3/4). Emit at (k + 1)phi_echo/16 for k from 0 through 30. Receive pi units of conformal time later. The emission offset d_echo is the emission time minus phi_echo.
 
 Each headerless [results table](results/) contains 31 rows. The first two columns are the example number 2 and the zero-based case index. The remaining columns, in order, are offset d_echo, sending size, return size, redshift z_red, elapsed proper time.
 
-At index 15, both sizes are 3 and the delay reaches 3π + 10. Indices 7 and 23 give the same delay but different colors. The independent verifier numerically differentiates z_red and solves the inverse problem. It recovers A_dust = 3 and B_rad = 4.
+At index 15, both sizes are 3 and the delay reaches 3 pi + 10. Indices 7 and 23 give the same delay but different colors. The independent verifier numerically differentiates z_red and solves the inverse problem. It recovers A_dust = 3 and B_rad = 4.
 
 ## Run this example alone
 

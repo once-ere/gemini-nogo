@@ -4,17 +4,17 @@
 
 ### Reading the calculation
 
-**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
 
-**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
 
 **Scale and rate.** a is the ratio of present to initial size. H is its fractional change per unit proper time t. L_clock is the reference length, also a time when light speed is one. h_rate = L_clock H is dimensionless. The derivative column uses time t/L_clock.
 
-**Classical sources.** The scalar clock is a field whose changing value measures time. Its strength s_clock and the radiation weight r_rad give D_source = s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 = sqrt(D_source), the positive square root.
+**Classical sources.** The scalar clock is a field whose changing value measures time. Its strength s_clock and the radiation weight r_rad give D_source = s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_classical = sqrt(D_source), the positive square root.
 
 **Trace anomaly.** A classical massless field has zero stress tensor trace, a signed sum of energy density and pressures. The quantum average can have a curvature contribution. In this model its coefficient alpha_trace gives h_rate^2 = D_source + alpha_trace h_rate^4.
 
-**Physical solution.** Choose the root continuous at zero correction. Fixed-point iteration repeatedly substitutes the previous estimate. The spatial Einstein equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_0 - 1) in parts per million, abbreviated ppm.
+**Physical solution.** Choose the root continuous at zero correction. Fixed-point iteration repeatedly substitutes the previous estimate. The spatial Einstein equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 
 ### Reading the commands
 
@@ -113,7 +113,7 @@ The table has 33 rows without a header. Column 1 is 15, the example ID. Column 2
 |---|---|---:|---:|---|
 | 3 | Scale factor | 1 | 2 | Size relative to the initial scale. |
 | 4 | Rate | 1.00001161 | 0.213600207 | Corrected dimensionless expansion rate. |
-| 5 | Derivative | -2.3601096 | -0.0968752053 | Change of H per unit dimensionless proper time. |
+| 5 | Derivative | -2.3601096 | -0.0968752053 | Change of h_rate per unit dimensionless proper time. |
 | 6 | Classical rate | 1 | 0.213600094 | Expansion rate with the trace anomaly omitted. |
 | 7 | Increase | 11.6101907 | 0.52969441 | Relative rate increase in parts per million. |
 

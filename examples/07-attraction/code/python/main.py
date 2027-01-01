@@ -1,14 +1,16 @@
 # Definitions and notation for example 7
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Shell and scales. A spherical layer of pressureless matter is labeled by blue
 # fraction u_dust = sin(chi)^2, where chi is its angle from the center. S =
 # L_dust (1 + s_dust u_dust) is a length. L_dust sets the central length. s_dust

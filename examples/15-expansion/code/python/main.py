@@ -1,21 +1,23 @@
 # Definitions and notation for example 15
 # Notation and units. k counts rows from zero. An underscore attaches a
-# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
-# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
-# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
-# root.
+# subscript. The entire name identifies the quantity. Neighboring factors
+# multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square
+# root. An equal sign states equality. A minus sign reverses a sign or
+# subtracts. A unit is the reference used to measure a quantity.
 # Angles and rates. pi is the ratio of circumference to diameter. A radian is an
 # angle subtending one radius of arc. cos and sin give horizontal and vertical
 # coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
 # change and an integral adds contributions over an interval. exp uses base e,
-# about 2.71828. ln reverses exp.
+# about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan
+# and inverse sine asin give the principal angles. A subscript plus or minus
+# selects the named alternative.
 # Scale and rate. a is the ratio of present to initial size. H is its fractional
 # change per unit proper time t. L_clock is the reference length, also a time
 # when light speed is one. h_rate = L_clock H is dimensionless. The derivative
 # column uses time t/L_clock.
 # Classical sources. The scalar clock is a field whose changing value measures
 # time. Its strength s_clock and the radiation weight r_rad give D_source =
-# s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 =
+# s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_classical =
 # sqrt(D_source), the positive square root.
 # Trace anomaly. A classical massless field has zero stress tensor trace, a
 # signed sum of energy density and pressures. The quantum average can have a
@@ -23,8 +25,8 @@
 # h_rate^2 = D_source + alpha_trace h_rate^4.
 # Physical solution. Choose the root continuous at zero correction. Fixed-point
 # iteration repeatedly substitutes the previous estimate. The spatial Einstein
-# equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_0
-# - 1) in parts per million, abbreviated ppm.
+# equation relates acceleration to pressure. The last column is 10^6
+# (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for
@@ -54,7 +56,7 @@ def sample(k):
     return a, h, slope, sqrt(d), ppm
 
 
-# CSV order after example and k: Scale a, Rate H, Derivative, Classical rate, Increase.
+# CSV order after example and k: Scale a, Rate h_rate, Derivative, Classical rate, Increase.
 if __name__ == "__main__":
     for k in range(33):
         print(15, k, *(format(v, ".16g") for v in sample(k)), sep=",")
