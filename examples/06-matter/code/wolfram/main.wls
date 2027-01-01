@@ -57,6 +57,7 @@ If[Dimensions[rows]=!={17,5} || !MatrixQ[rows,NumericQ],Exit[1]];
 (* numbers. *)
 format[x_] := StringReplace[ToString[InputForm[N[Chop[N[x,{35,35}],10^-24],MachinePrecision]]],"*^"->"e"];
 out=OpenWrite["wolfram.csv"];
-Do[WriteString[out,"6,",ToString[k-1],",",StringRiffle[format /@ rows[[k]],","],"\n"],{k,1,Length[rows]}];
+(* List positions start at one. The published sample number k starts at zero. *)
+Do[WriteString[out,"6,",ToString[k],",",StringRiffle[format /@ rows[[k+1]],","],"\n"],{k,0,Length[rows]-1}];
 Close[out];
 Print[$Version," | E6 | ",Length[rows]," cases"];

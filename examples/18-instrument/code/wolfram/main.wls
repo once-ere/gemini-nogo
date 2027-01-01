@@ -15,8 +15,8 @@
 (* is a second system whose final sign supplies a reading. Pauli matrix Z assigns *)
 (* +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus *)
 (* probability minus the minus probability. Mean X probes interference. *)
-(* Strength. g_A and g_B set source and pointer coupling to a wave mode. For g_A *)
-(* = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference in *)
+(* Strength. g_source and g_pointer set source and pointer coupling to a wave mode. For g_source *)
+(* = 1/4 the measurement strength m_read = sin(2 pi g_pointer) is the difference in *)
 (* plus-reading probabilities for definite source signs. The likelihoods are (1 + *)
 (* m_read)/2 and (1 - m_read)/2. *)
 (* Conditioning. With initial mean Z equal to 0.6, the chance of a plus reading *)
@@ -29,12 +29,11 @@
 (* has p_plus equal to the initial plus weight and r_keep is the probability of *)
 (* no random projection of the memory. A projection keeps only the recorded *)
 (* alternative. *)
-(* Reading the program. The input g is g_B, and m is m_read. In C and Python p *)
-(* gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two *)
-(* joint probabilities that must be added for p_plus. The last output is the *)
-(* initial contrast 0.8 multiplied by v_keep. *)
-(* During export only, the table position starts at one. Subtracting one *)
-(* recovers the zero-based row number k. *)
+(* Reading the program. The program uses pointerCoupling in Maple, MATLAB and *)
+(* Wolfram, and g_pointer elsewhere. The strength m_read is a difference *)
+(* between two conditional probabilities. In MATLAB the two terms pos and neg *)
+(* are joint probabilities. Their sum is p_plus. Maple computes that sum *)
+(* directly. The last output is 0.8 times v_keep. *)
 (* CSV means comma-separated values. Read each row as example number, index k and *)
 (* five measured or calculated values. The names in the equations above identify *)
 (* physical quantities. The source below uses local variable names for *)
@@ -49,11 +48,11 @@ ClearAll["Global`*"];
 (* Weight the two likelihoods by the initial probabilities. Normalize the selected state by *)
 (* the chance of that reading. Ignoring the result instead averages both branches. *)
 rows=Table[
-    g=k/128; angle=Pi g; m=Sin[2 angle];
+    pointerCoupling=k/128; angle=Pi pointerCoupling; m=Sin[2 angle];
     ka=(Cos[angle]+Sin[angle])/Sqrt[2];
     kb=(Cos[angle]-Sin[angle])/Sqrt[2];
     p=(4 ka^2+kb^2)/5;
-    {g,m,p,(4 ka^2-kb^2)/(5p),8 ka kb/5},{k,0,32}];
+    {pointerCoupling,m,p,(4 ka^2-kb^2)/(5p),8 ka kb/5},{k,0,32}];
 (* The initial mean Z is 0.8-0.2 = 0.6. For strength m_read the plus chance is (1+0.6 m_read)/2 and *)
 (* the selected Z is (0.6+m_read)/(1+0.6 m_read). *)
 If[Dimensions[rows]=!={33,5} || !MatrixQ[rows,NumericQ],Exit[1]];
@@ -62,6 +61,7 @@ If[Dimensions[rows]=!={33,5} || !MatrixQ[rows,NumericQ],Exit[1]];
 (* numbers. *)
 format[x_] := StringReplace[ToString[InputForm[N[Chop[N[x,{30,30}],10^-24],MachinePrecision]]],"*^"->"e"];
 out=OpenWrite["wolfram.csv"];
-Do[WriteString[out,"18,",ToString[k-1],",",StringRiffle[format /@ rows[[k]],","],"\n"],{k,1,Length[rows]}];
+(* List positions start at one. The published sample number k starts at zero. *)
+Do[WriteString[out,"18,",ToString[k],",",StringRiffle[format /@ rows[[k+1]],","],"\n"],{k,0,Length[rows]-1}];
 Close[out];
 Print[$Version," | E18 | ",Length[rows]," cases"];

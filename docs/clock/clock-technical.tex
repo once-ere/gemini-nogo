@@ -91,7 +91,7 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Waves, particles and measurements}{terms3}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 03\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Waves, particles and measurements\par}
 
-{\bfseries\color{Ink}State and amplitude.} A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. \(i^2=-1\). A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+{\bfseries\color{Ink}State and amplitude.} A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. The imaginary unit satisfies \(\mathrm{i}^2=-1\). A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
 
 {\bfseries\color{Ink}Interference.} A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility \(V\) is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
 
@@ -109,9 +109,9 @@
 
 {\bfseries\color{Ink}Calculus.} \(d\) takes a differential, \(\partial\) a derivative holding the other coordinates fixed and \(\nabla\) includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor \(a\), \(\ddot a\) is its second derivative in proper time. A prime \(^\prime\) denotes differentiation with respect to the stated variable. \(\Delta\) is a finite difference. \(\delta\) in a variation means first-order change. \(\sum\) adds indexed terms. \(\int\) takes a continuous sum. For a fixed power \(n_{\rm order}\), \(O(x_{\rm scalar}^{n_{\rm order}})\) limits magnitude by a constant times \(|x_{\rm scalar}|^{n_{\rm order}}\) near the specified limit. \(\sim\) between estimates means ratio tending to one.
 
-{\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger \(^\dagger\) takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For two matrices \(M_1,M_2\), \([M_1,M_2]=M_1M_2-M_2M_1\) is a commutator and \(\{M_1,M_2\}=M_1M_2+M_2M_1\) an anticommutator. \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
+{\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger \(^\dagger\) takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For square matrices of equal size the commutator subtracts the reversed product and the anticommutator adds it. The Pauli matrices \(X,Y\) exchange two amplitudes. \(Y\) also multiplies the new first and second entries by \(-\mathrm{i}\) and \(\mathrm{i}\). Their commutator and anticommutator are \([X,Y]=XY-YX\) and \(\{X,Y\}=XY+YX\). \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
 
-{\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume. Component letters \(a,b,c,d\) and \(\mu,\nu\) run over spacetime. The indices \(i,j,k\) run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit \(i\) outside index position satisfies \(i^2=-1\).
+{\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume. Component letters \(a,b,c,d\) and \(\mu,\nu\) run over spacetime. The indices \(i,j,k\) run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The upright imaginary unit \(\mathrm{i}\) satisfies \(\mathrm{i}^2=-1\).
 
 {\bfseries\color{Ink}Curvature.} The Riemann tensor \(R_{abcd}\) records how covariant derivatives fail to commute. Contracting it gives Ricci curvature \(R_{ab}\). Tracing again gives scalar curvature \(R_{\rm scalar}\). \(G_{ab}\) is Ricci minus half that scalar times the metric. \(T_{ab}\) is stress and energy. An isometry preserves metric distances.
 
@@ -125,7 +125,7 @@
 
 {\bfseries\color{Ink}Function spaces.} \(L^1\) requires finite integral of absolute value. \(L^2\) requires finite integral of squared magnitude. \(H^1\) requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on \(L\) or the derivative order on \(H\). A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-{\bfseries\color{Ink}Spin algebra.} For a two-component spinor with entries \(\psi_1,\psi_2\), the Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((\psi_1,\psi_2)\) respectively to \((\psi_2,\psi_1)\), \((-i\psi_2,i\psi_1)\) and \((\psi_1,-\psi_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+{\bfseries\color{Ink}Spin algebra.} For a two-component spinor with entries \(\psi_1,\psi_2\), the Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((\psi_1,\psi_2)\) respectively to \((\psi_2,\psi_1)\), \((-\mathrm{i}\psi_2,\mathrm{i}\psi_1)\) and \((\psi_1,-\psi_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 {\bfseries\color{Ink}Fields.} Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
@@ -177,7 +177,7 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Radiation and expansion}{terms9}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 09\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Radiation and expansion\par}
 
-{\bfseries\color{Ink}Occupations.} \(k_{\rm mom}\) is the magnitude of momentum in coordinates carried by expansion. \(T_{\rm warm}\) is the warmer temperature scale in energy units. \(x_{\rm mom}=k_{\rm mom}/T_{\rm warm}\). The mean occupations \(n_+,n_-\) count probabilities of filling the warmer and cooler fermion modes. Their sum contributes energy and their difference contributes interference in the flavor basis.
+{\bfseries\color{Ink}Occupations.} \(k_{\rm mom}\) is the magnitude of momentum in coordinates carried by expansion. \(T_{\rm warm}\) is the warmer temperature scale in energy units. \(x_{\rm mom}=k_{\rm mom}/T_{\rm warm}\). The mean occupations \(n_+,n_-\) give probabilities of filling the warmer and cooler fermion modes. Their sum contributes energy and their difference contributes interference in the flavor basis.
 
 {\bfseries\color{Ink}Expansion.} The scale factor \(a\) is size relative to the initial size. \(H=\dot a/a\) is fractional expansion per unit proper time. \(L_{\rm clock}\) sets time and length units. \(y_{\rm time}=t/L_{\rm clock}\) and \(h_{\rm rate}=L_{\rm clock} H\) are numerical time and expansion rate. \(z_{\rm inv}=1/a\) runs toward zero in the infinite future.
 
@@ -294,7 +294,7 @@ The proposed extra parameter is a dimensionless rate \({\gamma_{\mathrm{loss}}}\
 
 \clearpage\sectionhead{3}{First quantization with phase loss}
 
-Use gamma matrices with \(\{\gamma^a,\gamma^b\}=-2g^{ab}I\) and Dirac equation \((i\gamma^a\nabla_a-{m_{\mathrm{fermion}}})\Psi=0\). In a frame adapted to \(n_{\rm normal}\), \(\bar\Psi=\Psi^\dagger\gamma^{\hat 0}\). The flux norm is
+Use gamma matrices with \(\{\gamma^a,\gamma^b\}=-2g^{ab}I\) and Dirac equation \((\mathrm{i}\gamma^a\nabla_a-{m_{\mathrm{fermion}}})\Psi=0\). In a frame adapted to \(n_{\rm normal}\), \(\bar\Psi=\Psi^\dagger\gamma^{\hat 0}\). The flux norm is
 
 \[\fitdisplay{
 \|\Psi\|^2_\Sigma=-\int_\Sigma {n_{\rm normal}}_a\bar\Psi\gamma^a\Psi\,dV_\Sigma .
@@ -304,12 +304,12 @@ The integrand is \(\Psi^\dagger\Psi\) in that frame. Conservation of the polariz
 
 \subhead{Modified quantum postulate}
 
-A normalized density operator \({\rho_{\rm state}}\) evolves by ordinary propagation followed by a common random rotation. The Gaussian measure \(\mu_{u_{\rm clock}}\) has mean zero and variance \(2{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}\). At zero variance it is the point mass at zero. Define
+A normalized density operator \({\rho_{\rm state}}\) evolves by ordinary propagation followed by a common random rotation. In the charge basis, \({q_{\rm flavor}}_i\) is the eigenvalue on state \(i\). The Gaussian measure \(\mu_{u_{\rm clock}}\) has mean zero and variance \(2{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}\). At zero variance it is the point mass at zero. Define
 
 \[\fitdisplay{
 \begin{aligned}
 {\rho_{\rm state}}_2&=\mathcal D_{u_{\rm clock}}(U_{\rm free}{\rho_{\rm state}}_1U_{\rm free}^\dagger),\\
-\mathcal D_{u_{\rm clock}}({\rho_{\rm state}})&=\int_{\mathbb R}e^{-i{\xi_{\rm phase}} {q_{\mathrm{flavor}}}}{\rho_{\rm state}}\,e^{i{\xi_{\rm phase}} {q_{\mathrm{flavor}}}}\,d\mu_{u_{\rm clock}}({\xi_{\rm phase}}),\\
+\mathcal D_{u_{\rm clock}}({\rho_{\rm state}})&=\int_{\mathbb R}e^{-\mathrm{i}{\xi_{\rm phase}} {q_{\mathrm{flavor}}}}{\rho_{\rm state}}\,e^{\mathrm{i}{\xi_{\rm phase}} {q_{\mathrm{flavor}}}}\,d\mu_{u_{\rm clock}}({\xi_{\rm phase}}),\\
 (\mathcal D_{u_{\rm clock}}{\rho_{\rm state}})_{ij}&=e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}({q_{\mathrm{flavor}}}_i-{q_{\mathrm{flavor}}}_j)^2}{\rho_{\rm state}}_{ij}.
 \end{aligned}
 }\]
@@ -327,7 +327,7 @@ This is a bounded Lindblad generator \citecode{Q1}{https://link.springer.com/art
 
 \clearpage\sectionhead{4}{A one-particle interference experiment}
 
-Prepare the same normalized packet in both flavors with internal state \((A+B)/\sqrt2\). Remove common propagation by transporting the analyzer. For its phase \({\delta_{\rm scan}}\), project onto \((A+e^{i{\delta_{\rm scan}}}B)/\sqrt2\). With \(V=e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}}\) the state and signal are
+Prepare the same normalized packet in both flavors with internal state \((A+B)/\sqrt2\). Remove common propagation by transporting the analyzer. For its phase \({\delta_{\rm scan}}\), project onto \((A+e^{\mathrm{i}{\delta_{\rm scan}}}B)/\sqrt2\). With \(V=e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}}\) the state and signal are
 
 \[\fitdisplay{
 \rho_{\rm flavor}=\tfrac12\begin{pmatrix}1&V\\V&1\end{pmatrix},\qquad
@@ -403,7 +403,7 @@ In a particle and antiparticle basis with an invariant vacuum a formal charge on
 Q=\tfrac12(N_A-N_B-\bar N_A+\bar N_B).
 }\]
 
-There \(\alpha_{\rm rot}(\xi_{\rm phase})(B_{\rm obs})=e^{i{\xi_{\rm phase}} Q}B_{\rm obs} e^{-i{\xi_{\rm phase}} Q}\). The density operator equivalent uses the opposite sign in the left exponential. An operator of charge difference \({d_{\mathrm{charge}}}\) acquires the factor \(e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}} {d_{\mathrm{charge}}}^2}\). We use the bounded averaged map even when \(Q\) itself is unbounded or unavailable.
+There \(\alpha_{\rm rot}(\xi_{\rm phase})(B_{\rm obs})=e^{\mathrm{i}{\xi_{\rm phase}} Q}B_{\rm obs} e^{-\mathrm{i}{\xi_{\rm phase}} Q}\). The density operator equivalent uses the opposite sign in the left exponential. An operator of charge difference \({d_{\mathrm{charge}}}\) acquires the factor \(e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}} {d_{\mathrm{charge}}}^2}\). We use the bounded averaged map even when \(Q\) itself is unbounded or unavailable.
 
 \subhead{Check the one-particle sector}
 
@@ -475,7 +475,7 @@ G_{ab}+\Lambda g_{ab}+b_1 I_{ab}+b_2 J_{ab}
 =8\pi G\left(T^{\phi_{\rm clock}}_{ab}+\langle T^\Psi_{ab}\rangle_{\rm ren}\right).
 }\]
 
-Here \(I_{ab},J_{ab}\) are the metric variations, divided by \(\sqrt{-g}\), of the integrals of \(R_{\rm scalar}^2\) and \(C_{abcd}C^{abcd}\) with volume measure. Variation is with respect to \(g^{ab}\). The coefficients have units of length squared. These conserved local terms represent finite renormalization freedom. Count each coefficient only once across the two sides.
+Here \(I_{ab},J_{ab}\) are the metric variations, divided by \(\sqrt{-\det g}\), of the integrals of \(R_{\rm scalar}^2\) and \(C_{abcd}C^{abcd}\) with volume measure. Variation is with respect to \(g^{ab}\). The coefficients have units of length squared. These conserved local terms represent finite renormalization freedom. Count each coefficient only once across the two sides.
 
 \subhead{Why the conservation law survives}
 
@@ -488,7 +488,7 @@ The flavor trace of the point-split two-point function is unchanged identically,
 =\langle T^\Psi_{ab}(x_{\rm event})\rangle_{\omega_{\rm free},\,\rm ren}.
 }\]
 
-The state on the right is the ordinary free continuation from the same initial data on the same metric. Equality as functions of \(x_{\rm event}\) removes even the derivative of the clock-dependent weight. Consequently \(\nabla^a\langle T^\Psi_{ab}\rangle=0\). Also \(\nabla^aT^{\phi_{\rm clock}}_{ab}=(\Box_g{\phi_{\rm clock}})\nabla_b{\phi_{\rm clock}}=0\). The contracted Bianchi identity is satisfied.
+The state on the right is the ordinary free continuation from the same initial data on the same metric. Equality as functions of \(x_{\rm event}\) removes even the derivative of the clock-dependent weight. Consequently \(\nabla^a\langle T^\Psi_{ab}\rangle=0\). Also \(\nabla^a T^{\phi_{\rm clock}}_{ab}=(\Box_g{\phi_{\rm clock}})\nabla_b{\phi_{\rm clock}}=0\). The contracted Bianchi identity is satisfied.
 
 \note{This prescription defines the source using instantaneous states. Differentiating noisy phase paths at two different times would define another observable and could introduce singular terms. We assume no such stochastic derivative in the stress tensor.}
 
@@ -498,7 +498,7 @@ The symmetry hypothesis has observable consequences. Consider a two-level contro
 
 \[\fitdisplay{
 \begin{aligned}
-\frac{d\rho_{\rm state}}{du_{\rm clock}}&=-i[H_{\rm mix},{\rho_{\rm state}}]-{\gamma_{\mathrm{loss}}}[{q_{\mathrm{flavor}}},[{q_{\mathrm{flavor}}},{\rho_{\rm state}}]],\\
+\frac{d\rho_{\rm state}}{du_{\rm clock}}&=-\mathrm{i}[H_{\rm mix},{\rho_{\rm state}}]-{\gamma_{\mathrm{loss}}}[{q_{\mathrm{flavor}}},[{q_{\mathrm{flavor}}},{\rho_{\rm state}}]],\\
 \langle H_{\rm mix}\rangle&=2+{\epsilon_{\mathrm{mix}}} e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}},\qquad
 \frac{d\langle H_{\rm mix}\rangle}{d{u_{\mathrm{clock}}}}=-{\gamma_{\mathrm{loss}}}{\epsilon_{\mathrm{mix}}} e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}}.
 \end{aligned}

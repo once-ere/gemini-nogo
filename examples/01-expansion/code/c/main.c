@@ -26,10 +26,11 @@
 // Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
 // gravity equation sets it to zero. A small computed value measures rounding
 // error. The two a = 0 rows are limiting values, outside the spacetime.
-// Reading the program. A or aa is A_dust and B or bb is B_rad. The angle phi
-// is atan(A_dust/B_rad). The argument of size or radius is conformal time eta
-// even when called t. The age function gives proper time. The slope p is the
-// derivative of a with respect to eta.
+// Reading the program. The constants dustLength and radiationLength (DUST
+// and RADIATION in Rust) are A_dust and B_rad. The angle phi equals
+// atan(A_dust/B_rad). A size or age function takes conformal time eta. The
+// age is proper time t. The slope is the derivative of a with respect to
+// eta.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for
@@ -40,7 +41,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-static const double A=3.0, B=4.0;
+static const double dustLength=3.0, radiationLength=4.0;
 static double pi, phi;
 
 // CSV order after example and k: Conformal time, Size, Slope, Age, Residual.
@@ -49,22 +50,22 @@ static void row(int e,int k,double x,double y,double z,double w,double v) {
 }
 // The scale factor converts conformal intervals to proper time. Its integral gives the age
 // and its derivative changes sign at maximum size.
-static double size(double t) { return A*(1-cos(t))+B*sin(t); }
-static double age(double t) { return A*(t-sin(t))+B*(1-cos(t)); }
+static double size(double eta) { return dustLength*(1-cos(eta))+radiationLength*sin(eta); }
+static double age(double eta) { return dustLength*(eta-sin(eta))+radiationLength*(1-cos(eta)); }
 static void history(void) {
     // A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4)
     // into 64 steps, including both limiting endpoints.
     for(int k=0;k<=64;k++) {
-        double t=(pi+2*phi)*k/64, a=size(t), p=A*sin(t)+B*cos(t);
-        double r=p*p+a*a-2*A*a-B*B;
+        double eta=(pi+2*phi)*k/64, a=size(eta), slope=dustLength*sin(eta)+radiationLength*cos(eta);
+        double r=slope*slope+a*a-2*dustLength*a-radiationLength*radiationLength;
         if(fabs(r)>1e-11 || (k==32 && fabs(a-8)>1e-12)) exit(1);
         // Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the
         // derivative must be zero.
-        row(1,k,t,a,p,age(t),r);
+        row(1,k,eta,a,slope,age(eta),r);
     }
 }
 int main(void) {
-    pi=acos(-1); phi=atan2(A,B);
+    pi=acos(-1); phi=atan2(dustLength,radiationLength);
     history();
     return 0;
 }

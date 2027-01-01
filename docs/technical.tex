@@ -91,7 +91,7 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Waves, particles and measurements}{terms3}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 03\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Waves, particles and measurements\par}
 
-{\bfseries\color{Ink}State and amplitude.} A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. \(i^2=-1\). A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+{\bfseries\color{Ink}State and amplitude.} A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. The imaginary unit satisfies \(\mathrm{i}^2=-1\). A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
 
 {\bfseries\color{Ink}Interference.} A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility \(V\) is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
 
@@ -109,9 +109,9 @@
 
 {\bfseries\color{Ink}Calculus.} \(d\) takes a differential, \(\partial\) a derivative holding the other coordinates fixed and \(\nabla\) includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor \(a\), \(\ddot a\) is its second derivative in proper time. A prime \(^\prime\) denotes differentiation with respect to the stated variable. \(\Delta\) is a finite difference. \(\delta\) in a variation means first-order change. \(\sum\) adds indexed terms. \(\int\) takes a continuous sum. For a fixed power \(n_{\rm order}\), \(O(x_{\rm scalar}^{n_{\rm order}})\) limits magnitude by a constant times \(|x_{\rm scalar}|^{n_{\rm order}}\) near the specified limit. \(\sim\) between estimates means ratio tending to one.
 
-{\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger \(^\dagger\) takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For two matrices \(M_1,M_2\), \([M_1,M_2]=M_1M_2-M_2M_1\) is a commutator and \(\{M_1,M_2\}=M_1M_2+M_2M_1\) an anticommutator. \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
+{\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger \(^\dagger\) takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For square matrices of equal size the commutator subtracts the reversed product and the anticommutator adds it. The Pauli matrices \(X,Y\) exchange two amplitudes. \(Y\) also multiplies the new first and second entries by \(-\mathrm{i}\) and \(\mathrm{i}\). Their commutator and anticommutator are \([X,Y]=XY-YX\) and \(\{X,Y\}=XY+YX\). \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
 
-{\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume. Component letters \(a,b,c,d\) and \(\mu,\nu\) run over spacetime. The indices \(i,j,k\) run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit \(i\) outside index position satisfies \(i^2=-1\).
+{\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume. Component letters \(a,b,c,d\) and \(\mu,\nu\) run over spacetime. The indices \(i,j,k\) run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The upright imaginary unit \(\mathrm{i}\) satisfies \(\mathrm{i}^2=-1\).
 
 {\bfseries\color{Ink}Curvature.} The Riemann tensor \(R_{abcd}\) records how covariant derivatives fail to commute. Contracting it gives Ricci curvature \(R_{ab}\). Tracing again gives scalar curvature \(R_{\rm scalar}\). \(G_{ab}\) is Ricci minus half that scalar times the metric. \(T_{ab}\) is stress and energy. An isometry preserves metric distances.
 
@@ -125,7 +125,7 @@
 
 {\bfseries\color{Ink}Function spaces.} \(L^1\) requires finite integral of absolute value. \(L^2\) requires finite integral of squared magnitude. \(H^1\) requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on \(L\) or the derivative order on \(H\). A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-{\bfseries\color{Ink}Spin algebra.} For a two-component spinor with entries \(\psi_1,\psi_2\), the Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((\psi_1,\psi_2)\) respectively to \((\psi_2,\psi_1)\), \((-i\psi_2,i\psi_1)\) and \((\psi_1,-\psi_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+{\bfseries\color{Ink}Spin algebra.} For a two-component spinor with entries \(\psi_1,\psi_2\), the Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((\psi_1,\psi_2)\) respectively to \((\psi_2,\psi_1)\), \((-\mathrm{i}\psi_2,\mathrm{i}\psi_1)\) and \((\psi_1,-\psi_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 {\bfseries\color{Ink}Fields.} Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
@@ -181,7 +181,7 @@
 
 {\bfseries\color{Ink}Twist and closure.} Monodromy is the transformation made on going once around the time circle. The return time \(T_{\rm lap}\) identifies a later event with a transformed earlier event. A fixed point of the spatial transformation stays put. A circle repeats points, whereas the unwrapped line distinguishes all elapsed periods.
 
-{\bfseries\color{Ink}Second proposal.} Teleparallel means using a flat connection that can have torsion. Torsion is the antisymmetric part of the connection in coordinate directions. A noncommutative product is one whose result may depend on order. A proposed clock by itself measures only time. A spatial ruler must also distinguish different points on one time slice.
+{\bfseries\color{Ink}Second proposal.} Teleparallel means using a flat connection that can have torsion. In coordinates, torsion is the difference of the connection coefficients with the two input directions exchanged. A noncommutative product is one whose result may depend on order. A proposed clock by itself measures only time. A spatial ruler must also distinguish different points on one time slice.
 
 {\bfseries\color{Ink}Waves and signs.} A periodic wave has the same value after a circuit. An antiperiodic one reverses sign. For a positive integer \(n_{\rm waves}\) of complete waves on a loop of unit length, the wavelength is \(1/n_{\rm waves}\). A lattice takes samples at separate points. The angle \(u_{\rm grid}\) is wave momentum times lattice spacing in units with reduced Planck constant one. The grid plot shows the sine of that angle. A central difference estimates slope from two neighbors. Different waves can agree on all those samples.
 
@@ -191,13 +191,13 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Twisted space and spin geometry}{terms10}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 10\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Twisted space and spin geometry\par}
 
-{\bfseries\color{Ink}Spatial group.} \(H_{\rm group}\) is the Heisenberg group. \(v=(x,y)\) is the column of horizontal coordinates, \(z\) the central one. \(v_{\rm ref}=(x_{\rm ref},y_{\rm ref})\) and \(z_{\rm ref}\) specify a second point. \(\Omega(v,v_{\rm ref})=x y_{\rm ref}-y x_{\rm ref}\) is signed area. The lattice \(\Gamma\) supplies discrete translations identifying points. \(\Gamma\backslash H_{\rm group}\) denotes left cosets. A nilmanifold comes from a group in which repeated nested commutators eventually vanish.
+{\bfseries\color{Ink}Spatial group.} \(H_{\rm group}\) is the Heisenberg group. \(v=(x,y)\) is the column of horizontal coordinates, \(z\) the central one. \(v_{\rm ref}=(x_{\rm ref},y_{\rm ref})\) and \(z_{\rm ref}\) specify a second point. \(\Omega(v,v_{\rm ref})=x y_{\rm ref}-y x_{\rm ref}\) is signed area. The lattice \(\Gamma\) supplies discrete translations identifying points. \(\Gamma\backslash H_{\rm group}\) identifies points by left multiplication by lattice elements. Its points are right cosets of the lattice. A nilmanifold comes from a group in which repeated nested commutators eventually vanish.
 
 {\bfseries\color{Ink}Forms and maps.} \(\alpha,\beta,\eta_{\rm form}\) are horizontal and vertical one-forms. \(\wedge\) antisymmetrizes their product. The horizontal column \(\xi\) changes to \(\xi_t\) using the matrix power of \(A_{\rm map}\). \(F_{\rm map}\) is its spatial action. \(M_{\rm cyc}\) is the quotient after the time translation and twist. \(p_{\rm fixed}\) is the fixed point and \(p_{\rm point}\) is any spatial point. A hat on \(F_{\rm map}\) denotes a compatible lift to spinors. \(U_{\rm evol}(T_{\rm lap},0)\) propagates them over one period. \(\varphi_{\rm turn}\) is the angle in the auxiliary circle example. The closed timelike path uses the time parameter \(t\). The operation \(\bmod 1\) retains the fractional part.
 
 {\bfseries\color{Ink}Topology.} A mapping torus glues ends of a cylinder by a map. A bundle attaches a space called its fiber to each base point. A Chern number counts integrated twisting with a chosen orientation. \(w_1,w_2\) are the first two Stiefel-Whitney classes, testing orientation and, after orientation, the obstruction to a spin structure. The vanishing of those obstructions permits spinors but supplies no preferred sign.
 
-{\bfseries\color{Ink}Axes.} \(l_x,l_y,l_z\) are three positive length scales. \(\theta_{\rm frame}^i\) are the scaled forms, \({E_{\rm frame}}_i\) their dual vector fields. The Lie bracket measures noncommutation of differentiations. \(q_{\rm twist}=l_z/(l_xl_y)\) fixes bracket strength. \(C_{\rm bound}\) is a positive comparison constant between metrics. \(R_h\) is spatial scalar curvature. \({\Gamma_{\rm conn}}_{ijk}\) are connection coefficients in these axes.
+{\bfseries\color{Ink}Axes.} \(l_x,l_y,l_z\) are three positive length scales. \(\theta_{\rm frame}^i\) are the scaled forms, \({E_{\rm frame}}_i\) their dual vector fields. The Lie bracket measures noncommutation of differentiations. \(q_{\rm twist}=l_z/(l_x l_y)\) fixes bracket strength. \(C_{\rm bound}\) is a positive comparison constant between metrics. \(R_h\) is spatial scalar curvature. \({\Gamma_{\rm conn}}_{ijk}\) are connection coefficients in these axes.
 
 {\bfseries\color{Ink}Torsion.} \(K_{\rm torsion}\) is the change from Levi-Civita to the torsionful connection. \(T^\lambda{}_{\mu\nu}\) is torsion. Lowering the first index gives \(T_{abc}\) in a frame. The two-index tensor \(T_{ab}\) denotes stress and energy. \(T^a\) is the torsion two-form in direction \(a\). The axial current \(J_5\) includes the chirality matrix. \(\kappa_{\rm Cartan}=8\pi G\) in the Einstein-Cartan action. The torsion amplitude \(u_{\rm torsion}\) changes the spatial spin operator. Einstein-Cartan theory varies the connection as well as the metric. The tilde on \(\widetilde\nabla\) and \(\widetilde R_{\rm scalar}\) includes torsion in the derivative and curvature scalar.
 
@@ -209,11 +209,11 @@
 
 {\bfseries\color{Ink}What matter determines.} \({\sigma_{\rm free}}\) is a symmetric tensor with zero trace and divergence. \(LW\) is the trace-free symmetric gradient of vector \(W\). Its divergence contributes to momentum. A conformal Killing field lies in the null space of \(L\). \(j_{\rm flow}\) is the amplitude of the applied momentum, \(w_{\rm flow}\) the corresponding vector coefficient, \(s_{\rm shear}\) the induced off-diagonal curvature and \(d_{\rm free}\) the independently adjustable shear.
 
-{\bfseries\color{Ink}Energy levels.} \(D_\Sigma\) is the spatial Dirac operator. \(C_i=i\sigma_i\) supplies its derivative matrices. Integer wave numbers \(r_{\rm wave},s_{\rm wave}\) count horizontal oscillations. \(\lambda_\pm\) are its two spatial eigenvalues in the displayed sector. \(m_{\rm fermion}\) is rest mass. \(P_m\) selects positive frequencies for that mass. \(L_{\rm shape}\) sets the two equal horizontal lengths and \(\chi_{\rm shape}\) is the ratio of vertical to horizontal lengths. \(H_{\rm Dirac}(m_{\rm fermion})\) generates time evolution of the free spinor of that mass.
+{\bfseries\color{Ink}Energy levels.} \(D_\Sigma\) is the spatial Dirac operator. \(C_i=\mathrm{i}\sigma_i\) supplies its derivative matrices. Integer wave numbers \(r_{\rm wave},s_{\rm wave}\) count horizontal oscillations. \(\lambda_\pm\) are its two spatial eigenvalues in the displayed sector. \(m_{\rm fermion}\) is rest mass. \(P_m\) selects positive frequencies for that mass. \(L_{\rm shape}\) sets the two equal horizontal lengths and \(\chi_{\rm shape}\) is the ratio of vertical to horizontal lengths. \(H_{\rm Dirac}(m_{\rm fermion})\) generates time evolution of the free spinor of that mass.
 
 {\bfseries\color{Ink}Comparison of vacua.} \(m_{\rm ref}\) is a second fermion mass. Replacing the mass index \(m\) by \(m_{\rm ref}\) selects that mass in energies and projections. \(E_m\) is positive energy at a given spatial eigenvalue. \(d_\lambda^2\) measures the squared difference of projectors on one mode. The Hilbert-Schmidt norm squared, marked HS, sums squared matrix magnitudes over an orthonormal basis. \(N_{\rm shell}\) labels square shells of wave numbers. Divergence rules out a Hilbert-Schmidt difference.
 
-{\bfseries\color{Ink}Scattering and lattice.} \(\lambda_{\rm spin}\) is helicity. \(Q_{\rm symmetry}\) is the conserved charge paired with Killing vector \({X_{\rm field}}\). \({\ell_{\rm grid}}\) is grid spacing and \(p\) momentum in the lattice test. \(D_{\rm grid}\) is the lattice Dirac operator. The Ginsparg-Wilson equation changes exact anticommutation by a term proportional to grid spacing.
+{\bfseries\color{Ink}Scattering and lattice.} \(\lambda_{\rm spin}\) is helicity. \(Q_{\rm symmetry}\) is the conserved charge paired with Killing vector \({X_{\rm field}}\). \({\ell_{\rm grid}}\) is grid spacing and \(p\) momentum in the lattice test. The four self-adjoint matrices \({\gamma_{\rm grid}}_\mu\) square to \(I\) and anticommute in distinct Euclidean directions. \(D_{\rm grid}\) is the lattice Dirac operator. The Ginsparg-Wilson equation changes exact anticommutation by a term proportional to grid spacing.
 
 \clearpage
 
@@ -399,7 +399,7 @@ The coframe calculation ensures descent. Although \(dt\) descends, \(t\) has no 
 On the ultrastatic product choose the spin structure periodic in the global spatial frame. Write \(e_a{}^\mu\) for an orthonormal tetrad, \(\gamma^{ab}=[\gamma^a,\gamma^b]/2\) and \(\{\gamma^a,\gamma^b\}=2\,\mathrm{diag}(1,-1,-1,-1)^{ab}I\). Define \(\omega_{\mu ab}=g(e_a,\nabla_\mu e_b)\) with \(\nabla\) Levi-Civita. Our free equation with \({m_{\mathrm{fermion}}}>0\) is
 
 \[\fitdisplay{
-D_m\psi=\left[i\gamma^a e_a{}^\mu
+D_m\psi=\left[\mathrm{i}\gamma^a e_a{}^\mu
 \left(\partial_\mu+\tfrac14\omega_{\mu bc}\gamma^{bc}\right)-{m_{\mathrm{fermion}}}\right]\psi=0 .
 }\]
 
@@ -454,15 +454,15 @@ The same spin representation acts on both connection pieces. With these definiti
 
 \subhead{When matter sources torsion}
 
-Take minimal Einstein--Cartan gravity, independent tetrad and metric-compatible connection, no torsion kinetic term and the real, symmetrized Dirac Lagrangian. Use \(\mathcal R({V_{\rm vector}}_1,{V_{\rm vector}}_2)=[\nabla_{{V_{\rm vector}}_1},\nabla_{{V_{\rm vector}}_2}]-\nabla_{[{V_{\rm vector}}_1,{V_{\rm vector}}_2]}\), \(\mathrm{Ric}({V_{\rm vector}}_2,{V_{\rm vector}}_3)=\mathrm{tr}({V_{\rm vector}}_1\mapsto \mathcal R({V_{\rm vector}}_1,{V_{\rm vector}}_2){V_{\rm vector}}_3)\) and \(T_{\mu\nu}=2\,\delta S_{\rm mat}/(\sqrt{|g|}\,\delta g^{\mu\nu})\) in the metric formulation. With \({\kappa_{\mathrm{Cartan}}}=8\pi G\), the density divided by \(\sqrt{|g|}\) reads
+Take minimal Einstein--Cartan gravity, independent tetrad and metric-compatible connection, no torsion kinetic term and the real, symmetrized Dirac Lagrangian. Use \(\mathcal R({V_{\rm vector}}_1,{V_{\rm vector}}_2)=[\nabla_{{V_{\rm vector}}_1},\nabla_{{V_{\rm vector}}_2}]-\nabla_{[{V_{\rm vector}}_1,{V_{\rm vector}}_2]}\), \(\mathrm{Ric}({V_{\rm vector}}_2,{V_{\rm vector}}_3)=\mathrm{tr}({V_{\rm vector}}_1\mapsto \mathcal R({V_{\rm vector}}_1,{V_{\rm vector}}_2){V_{\rm vector}}_3)\) and \(T_{\mu\nu}=2\,\delta S_{\rm mat}/(\sqrt{|\det g|}\,\delta g^{\mu\nu})\) in the metric formulation. With \({\kappa_{\mathrm{Cartan}}}=8\pi G\), the density divided by \(\sqrt{|\det g|}\) reads
 
 \[\fitdisplay{
 -\frac{\widetilde R_{\rm scalar}}{2{\kappa_{\mathrm{Cartan}}}}+
-\frac i2\left(\bar\psi\gamma^\mu\widetilde\nabla^{\rm spin}_\mu\psi-
+\frac{\mathrm{i}}{2}\left(\bar\psi\gamma^\mu\widetilde\nabla^{\rm spin}_\mu\psi-
 (\widetilde\nabla^{\rm spin}_\mu\bar\psi)\gamma^\mu\psi\right)-m_{\rm fermion}\bar\psi\psi .
 }\]
 
-After a divergence is removed the gravity term is quadratic in contorsion, while the spin coupling is linear. The Cartan equation is algebraic. For minimal Dirac matter its solution has \(T_{abc}\propto{\kappa_{\mathrm{Cartan}}}\varepsilon_{abcd}J_5^d\) with \(J_5^d=\bar\psi\gamma^d\gamma^5\psi\) and \(\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3\). Eliminating torsion produces a contact term proportional to \({\kappa_{\mathrm{Cartan}}} J_5^aJ_{5a}\) \citecode{G5}{https://doi.org/10.1063/1.1665738} \citecode{G6}{https://arxiv.org/abs/hep-th/0507253}. Only the tensor structure is used here.
+After a divergence is removed the gravity term is quadratic in contorsion, while the spin coupling is linear. The Cartan equation is algebraic. For minimal Dirac matter its solution has \(T_{abc}\propto{\kappa_{\mathrm{Cartan}}}\varepsilon_{abcd}J_5^d\) with \(J_5^d=\bar\psi\gamma^d\gamma^5\psi\) and \(\gamma^5=\mathrm{i}\gamma^0\gamma^1\gamma^2\gamma^3\). Eliminating torsion produces a contact term proportional to \({\kappa_{\mathrm{Cartan}}} J_5^a {J_5}_a\) \citecode{G5}{https://doi.org/10.1063/1.1665738} \citecode{G6}{https://arxiv.org/abs/hep-th/0507253}. Only the tensor structure is used here.
 
 \note{{\bfseries\color{Ink}Vacuum test.} Removing the spin source sets this torsion to zero. It leaves the gluing map intact and allows nondegenerate vacuum geometry. With a spin source the resulting cubic spinor equation is nonlinear. Quantizing that interaction and establishing mass generation are separate problems.}
 
@@ -483,7 +483,7 @@ With the curvature convention above, \(\mathcal R({E_{\rm frame}}_1,{E_{\rm fram
 
 \subhead{An exact subsector}
 
-Choose spatial Clifford multiplication \(C_j=i\sigma_j\) with Pauli matrices \(\sigma_j\), so \(C_1C_2C_3=I\). Write \({\Gamma_{\rm conn}}_{ijk}=h(\nabla_i {E_{\rm frame}}_j,{E_{\rm frame}}_k)\). In the periodic frame the Riemannian Dirac operator is
+Choose spatial Clifford multiplication \(C_j=\mathrm{i}\sigma_j\) with Pauli matrices \(\sigma_j\), so \(C_1C_2C_3=I\). Write \({\Gamma_{\rm conn}}_{ijk}=h(\nabla_i {E_{\rm frame}}_j,{E_{\rm frame}}_k)\). In the periodic frame the Riemannian Dirac operator is
 
 \[\fitdisplay{
 D_\Sigma=\sum_i C_i {E_{\rm frame}}_i+
@@ -493,7 +493,7 @@ D_\Sigma=\sum_i C_i {E_{\rm frame}}_i+
 
 Indeed the three derivative directions contribute \({q_{\mathrm{twist}}},{q_{\mathrm{twist}}},-{q_{\mathrm{twist}}}\) to the triple sum before multiplication by \(1/4\). Reversing the Clifford convention reverses the overall sign of \(D_\Sigma\). Compare the full spectrum with \citecode{G2}{https://arxiv.org/abs/math/9801091}, allowing for conventions.
 
-A spinor independent of \(z\) is periodic in \(x,y\). On \(e^{2\pi i({r_{\mathrm{wave}}}x+{s_{\mathrm{wave}}}y)}v_0\) with \(({r_{\mathrm{wave}}},{s_{\mathrm{wave}}})\in\mathbb Z^2\) and constant two-spinor \(v_0\), the spatial matrix and eigenvalues are
+A spinor independent of \(z\) is periodic in \(x,y\). On \(e^{2\pi \mathrm{i}({r_{\mathrm{wave}}}x+{s_{\mathrm{wave}}}y)}v_0\) with \(({r_{\mathrm{wave}}},{s_{\mathrm{wave}}})\in\mathbb Z^2\) and constant two-spinor \(v_0\), the spatial matrix and eigenvalues are
 
 \[\fitdisplay{
 \tfrac {q_{\mathrm{twist}}}4 I-2\pi\left(\tfrac {r_{\mathrm{wave}}}{l_{\mathrm{x}}}\sigma_1+\tfrac {s_{\mathrm{wave}}}{l_{\mathrm{y}}}\sigma_2\right),
@@ -541,7 +541,7 @@ The momentum constraint offers a precise replacement for a vague global inertia 
 
 \[\fitdisplay{
 K=\tfrac{\tau}{3}h+{\sigma_{\rm free}}+LW,\quad
-(LW)_{ij}=D_iW_j+D_jW_i-\tfrac23 h_{ij}D_kW^k,\quad
+(LW)_{ij}=D_i W_j+D_j W_i-\tfrac23 h_{ij}D_k W^k,\quad
 D^j(LW)_{ij}=8\pi G {J_{\rm matter}}_i .
 }\]
 
@@ -582,7 +582,7 @@ Set \({j_{\mathrm{flow}}}=0\) and start with the positive dust data \({H_{\mathr
 
 {\bfseries\color{Ink}Test.} The cyclic version has neither a Cauchy evolution nor the usual temporal asymptotic regions. The lifted models have Cauchy evolution. The ultrastatic model has time translations, but the spatial curvature from section 06 excludes the full group of Minkowski motions as spacetime isometries. Spatial momenta do not provide ordinary continuous mass shells. Also, the free theory lacks the required nontrivial scattering. An arbitrary abstract symmetry of a Hilbert space cannot fill these roles.
 
-For an explicit surviving symmetry, let \(U_{\rm phase}\psi=e^{i\vartheta_{\rm phase}}\psi\). Every spin lift \(V_{\rm lift}\) of a spin-preserving spatial isometry commutes with this constant phase. Thus even with the missing hypotheses there is an elementary commuting example. A nontrivial mixture would require new conserved generators, their algebra and an action on physical observables.
+For an explicit surviving symmetry, let \(U_{\rm phase}\psi=e^{\mathrm{i}\vartheta_{\rm phase}}\psi\). Every spin lift \(V_{\rm lift}\) of a spin-preserving spatial isometry commutes with this constant phase. Thus even with the missing hypotheses there is an elementary commuting example. A nontrivial mixture would require new conserved generators, their algebra and an action on physical observables.
 
 \subhead{2. Haag--Łopuszański--Sohnius}
 
@@ -638,7 +638,7 @@ The original result \citecode{T4}{https://doi.org/10.1016/0550-3213(81)90361-8} 
 
 {\bfseries\color{Ink}Locality and periodicity.} The momentum symbol \({D_{\mathrm{grid}}}(p)\) is analytic and periodic in every component with period \(2\pi/{\ell_{\rm grid}}\).
 
-{\bfseries\color{Ink}Continuum behavior.} Near zero, \({D_{\mathrm{grid}}}(p)=i\sum_\mu\gamma_\mu p_\mu+O({\ell_{\rm grid}} |p|^2)\) with Euclidean Clifford matrices.
+{\bfseries\color{Ink}Continuum behavior.} Near zero, \({D_{\mathrm{grid}}}(p)=\mathrm{i}\sum_\mu{\gamma_{\rm grid}}_\mu p_\mu+O({\ell_{\rm grid}} |p|^2)\) with Euclidean Clifford matrices.
 
 {\bfseries\color{Ink}Single zero.} The symbol is invertible away from zero modulo the periods.
 
@@ -646,7 +646,7 @@ The original result \citecode{T4}{https://doi.org/10.1016/0550-3213(81)90361-8} 
 
 \subhead{A diagnostic you can calculate}
 
-For the central difference, \({D_{\mathrm{grid}}}(p)=i\sum_\mu\gamma_\mu\sin({\ell_{\rm grid}} p_\mu)/{\ell_{\rm grid}}\). Each component has two inequivalent zeros, so four dimensions give \(2^4=16\) corners modulo periodicity. The derivative signs at a corner multiply to \((-1)^{h_{\rm corner}}\) if \(h_{\rm corner}\) components equal \(\pi/{\ell_{\rm grid}}\). There are eight of each orientation. This is a demonstration for that operator, independent of any proposed discretization of \(\Sigma\).
+For the central difference, \({D_{\mathrm{grid}}}(p)=\mathrm{i}\sum_\mu{\gamma_{\rm grid}}_\mu\sin({\ell_{\rm grid}} p_\mu)/{\ell_{\rm grid}}\). Each component has two inequivalent zeros, so four dimensions give \(2^4=16\) corners modulo periodicity. The derivative signs at a corner multiply to \((-1)^{h_{\rm corner}}\) if \(h_{\rm corner}\) components equal \(\pi/{\ell_{\rm grid}}\). There are eight of each orientation. This is a demonstration for that operator, independent of any proposed discretization of \(\Sigma\).
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -813,7 +813,7 @@ This follows by expanding the Jacobi identity of the associative commutator. A g
 \frac{\partial_\mu({e_{\mathrm{frame}}} e_a{}^\mu)}{{e_{\mathrm{frame}}}}=e_a{}^\nu e_b{}^\mu(\partial_\nu e^b{}_\mu-\partial_\mu e^b{}_\nu)=-e_a{}^\nu T^\lambda{}_{\lambda\nu}=-T_a .
 }\]
 
-On printout page 7, \(i\gamma^a\) contracts the trace. With the torsion on page 6 and the trace order in \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} on page 4, variation of the symmetrized commutative kinetic term gives \(-i\gamma^a T_a/2\) in the operator. The opposite trace convention would reverse that sign.
+On printout page 7, \(\mathrm{i}\gamma^a\) contracts the trace. With the torsion on page 6 and the trace order in \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} on page 4, variation of the symmetrized commutative kinetic term gives \(-\mathrm{i}\gamma^a T_a/2\) in the operator. The opposite trace convention would reverse that sign.
 
 {\bfseries\color{Ink}Kernel variation.} In the commutative limit with fixed \(W_{\rm kernel}^{-1}\), the gravity term on page 6 is proportional to the following weighted integral.
 
@@ -849,11 +849,11 @@ Suppressing \(\delta {B_{\mathrm{scalar}}}\) leaves a constant mass for a normal
 
 \subhead{Grant the convolution as a new ansatz}
 
-For constant real spatial \({\theta_{\rm bracket}}\) and smooth, rapidly decreasing kernel \(K_{\rm spatial}\) on flat space, the Moyal plane-wave multiplier for momenta \(\mathbf p_{\rm ref},\mathbf p\) is \(\exp(-i{p_{\rm ref}}_i{\theta_{\rm bracket}}^{ij}p_j/2)\). Spatial integration pairs \(\mathbf p_{\rm ref}=-\mathbf p\) with \(\mathbf p\), so the phase is unity. Equivalently, the shift in the Gaussian lies perpendicular to \(\mathbf p\). With the normalized Gaussian of width \({\xi_{\mathrm{width}}}\) on page 21,
+For constant real spatial \({\theta_{\rm bracket}}\) and smooth, rapidly decreasing kernel \(K_{\rm spatial}\) on flat space, the Moyal plane-wave multiplier for momenta \(\mathbf p_{\rm ref},\mathbf p\) is \(\exp(-\mathrm{i}{p_{\rm ref}}_i{\theta_{\rm bracket}}^{ij}p_j/2)\). Spatial integration pairs \(\mathbf p_{\rm ref}=-\mathbf p\) with \(\mathbf p\), so the phase is unity. Equivalently, the shift in the Gaussian lies perpendicular to \(\mathbf p\). With the normalized Gaussian of width \({\xi_{\mathrm{width}}}\) on page 21,
 
 \[\fitdisplay{
-\int d^3\mathbf y_{\rm space}\, K_{\rm spatial}(\mathbf x_{\rm space}-\mathbf y_{\rm space})\star_{\mathbf y_{\rm space}} e^{i\mathbf p\cdot\mathbf y_{\rm space}}
-=e^{i\mathbf p\cdot\mathbf x_{\rm space}}e^{-{\xi_{\mathrm{width}}}^2|\mathbf p|^2/4}.
+\int d^3\mathbf y_{\rm space}\, K_{\rm spatial}(\mathbf x_{\rm space}-\mathbf y_{\rm space})\star_{\mathbf y_{\rm space}} e^{\mathrm{i}\mathbf p\cdot\mathbf y_{\rm space}}
+=e^{\mathrm{i}\mathbf p\cdot\mathbf x_{\rm space}}e^{-{\xi_{\mathrm{width}}}^2|\mathbf p|^2/4}.
 }\]
 
 There is no extra transverse damping factor in this integral. Constant spinors also commute with scalar plane waves. A polarized exchange self-energy would need an actual propagator and an exchange calculation.
@@ -974,7 +974,7 @@ A single matter clock leaves a rank deficiency. One kinematic alternative on a p
 
 For example, pull back the coframe of section 02 along a local diffeomorphism into \(\mathbb R\times\Sigma\). With \(e^0=dX_{\rm label}^0\) and the static spatial coframe, the choice of zero spin connection gives zero curvature for that connection and \(T^3=-{q_{\mathrm{twist}}}\,e^1\wedge e^2\). The same tetrad induces the curved Levi-Civita geometry of section 06. The Dirac coupling must specify which connection it uses. For the theory of section 04 use the Levi-Civita connection, equivalently the flat connection minus its contorsion.
 
-For a formal spatial deformation on this product, the commuting vector fields \({E_{\rm frame}}_1,{E_{\rm frame}}_3\) give the Poisson bivector \(\vartheta {E_{\rm frame}}_1\wedge {E_{\rm frame}}_3\) for constant \(\vartheta\). The two commuting derivations define an associative formal product by exponentiating \(\frac{i\vartheta}{2}({E_{\rm frame}}_1\otimes {E_{\rm frame}}_3-{E_{\rm frame}}_3\otimes {E_{\rm frame}}_1)\) before multiplication. Keep this optional algebra separate from the proven free CAR construction. The target coframe and deformation scale are extra data. This repair provides no strong Machian uniqueness.
+For a formal spatial deformation on this product, the commuting vector fields \({E_{\rm frame}}_1,{E_{\rm frame}}_3\) give the Poisson bivector \(\vartheta {E_{\rm frame}}_1\wedge {E_{\rm frame}}_3\) for constant \(\vartheta\). The two commuting derivations define an associative formal product by exponentiating \(\frac{\mathrm{i}\vartheta}{2}({E_{\rm frame}}_1\otimes {E_{\rm frame}}_3-{E_{\rm frame}}_3\otimes {E_{\rm frame}}_1)\) before multiplication. Keep this optional algebra separate from the proven free CAR construction. The target coframe and deformation scale are extra data. This repair provides no strong Machian uniqueness.
 
 \subhead{Sources for the additional tests}
 
@@ -1175,7 +1175,7 @@ Differentiate \(\log a\) to recover \(H\). Substitution gives \(D_b {u_{\mathrm{
 
 {\bfseries\color{Ink}The square root in section 15.} The earlier audit \citecode{P1}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/docs/technical.md} omitted the square root of the absolute spatial determinant in the integration weight. Compare \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 18 and \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 11. The corrected factor still vanishes because every entry of the spatial block vanishes. Taking the square root changes neither its rank nor the division by zero.
 
-{\bfseries\color{Ink}The contracted trace in section 16.} The earlier audit incorrectly called the torsion trace uncontracted. The rendered equation on \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 7 places it inside the parentheses multiplied by \(i\gamma^a\). The torsion definition on page 6 and the trace order on \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 4 fix the sign. Check it on \(e^a{}_\mu=\mathrm{diag}(1,a,a,a)\) in zero gauge. With \(H=\dot a/a\),
+{\bfseries\color{Ink}The contracted trace in section 16.} The earlier audit incorrectly called the torsion trace uncontracted. The rendered equation on \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/create\%20a\%20new\%20spacetime\%20manifold\%20that\%20supports\%20a\%20dirac-like\%20quantum\%20field\%20theory\%2C\%20Mach\%27s\%20principle\%2C\%20but\%20violates\%20the\%20hypotheses\%20that\%20support\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%3B\%20i.e.\%2C\%20proofs\%20of\%20No-Go\%20Theorems\%20in\%20High-Energy\%20Physics\%20cannot\%20b.pdf} page 7 places it inside the parentheses multiplied by \(\mathrm{i}\gamma^a\). The torsion definition on page 6 and the trace order on \citecode{P3}{https://github.com/once-ere/gemini-nogo/blob/3af4c38e2883e6d71155daffa98bf030c38e251f/Gmail\%20-\%20gng.pdf} page 4 fix the sign. Check it on \(e^a{}_\mu=\mathrm{diag}(1,a,a,a)\) in zero gauge. With \(H=\dot a/a\),
 
 \[\fitdisplay{
 T^i{}_{0j}=H\delta^i_j,\qquad T_0=T^\lambda{}_{\lambda0}=-3H,\qquad

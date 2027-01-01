@@ -28,7 +28,7 @@
 
 ### Waves, particles and measurements
 
-**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. The imaginary unit satisfies $\mathrm{i}^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
 
 **Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
 
@@ -80,7 +80,7 @@
 
 **Local tides.** $b_{\rm tide}=m_{\rm enc}/R^3$ measures curvature. $K_\perp$ and $K_r$ are accelerations per unit separation tangent to a sphere and along a radius. Negative squeezes and positive stretches. Adding the three directions gives $-4\pi G\rho$ for mass density $\rho$. The Weyl tensor $C_{abcd}$ measures the part of curvature distinct from Ricci curvature. Here its squared contraction measures unequal tides.
 
-**Expansion of matter.** $U$ is the dust velocity. $h_r,h_\perp$ are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion $\Theta$. $V_{\rm volume}$ denotes the small material volume. A dot differentiates at fixed shell with respect to proper time and a prime differentiates at fixed time with respect to $\chi$.
+**Expansion of matter.** $U$ is the dust velocity. $h_r,h_\perp$ are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion $\Theta$. $V_{\rm volume}$ denotes the small material volume. A dot differentiates at fixed shell with respect to proper time. A prime on a field differentiates at fixed time with respect to $\chi$.
 
 **Light fronts.** The future null directions $k_+,k_-$ follow light away from and toward the center. $\theta_\pm$ are their fractional area rates in the stated normalization. A future trapped sphere has both negative. A marginal one here has zero outward rate and negative inward rate. $R=2m_{\rm enc}$ is the equality to test on contraction. Locating a global event horizon would need additional information about the future.
 

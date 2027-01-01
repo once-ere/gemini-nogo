@@ -28,10 +28,11 @@ function echo_echo(filename)
 % at reception. z_red = a_return/a_launch - 1 is the fractional change in
 % wavelength. Positive means stretching. The delay is the integral of a over the
 % light trip in conformal time. Its value alone need not fix the redshift.
-% Reading the program. A and B, also written aa and bb, are the two lengths
-% A_dust and B_rad. The argument of the size function is conformal time.
-% Python x and y are emission and reception times in that coordinate. Rust x
-% and y are instead the two sizes, a_launch and a_return.
+% Reading the program. The constants dustLength and radiationLength (DUST
+% and RADIATION in Rust) are A_dust and B_rad. The size function takes
+% conformal time. Python uses eta_e and eta_r for the two times. Rust uses
+% a_launch and a_return for the sizes. Only the size ratio gives one plus
+% the redshift.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for
@@ -43,8 +44,8 @@ function echo_echo(filename)
 arguments
     filename (1,:) char = 'matlab.csv'
 end
-A=3; B=4; phi=atan2(A,B);
-rows=returns(A,B,phi);
+dustLength=3; radiationLength=4; phi=atan2(dustLength,radiationLength);
+rows=returns(dustLength,radiationLength,phi);
 % CSV order after example and k: Offset, Launch size, Return size, Redshift, Delay.
 assert(isequal(size(rows),[31 7]) && all(isfinite(rows),'all'))
 file=fopen(filename,'wt');
@@ -56,17 +57,17 @@ fprintf(file,'%d,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n',rows.');
 fprintf('MATLAB %s | %d cases passed\n',version,size(rows,1))
 end
 
-function r=returns(A,B,phi)
+function r=returns(dustLength,radiationLength,phi)
 % Use A_dust=3, B_rad=4 and phi_echo=atan(3/4). Launch at (k+1) phi_echo/16 and receive pi conformal time
 % units later.
 % A ray returns to the same spatial point at a later event. The size ratio sets its
 % redshift while the difference of integrated ages gives the delay.
 k=(0:30)';
-e=(k+1)*phi/16;
-a=@(t) A*(1-cos(t))+B*sin(t);
+etaLaunch=(k+1)*phi/16;
+a=@(eta) dustLength*(1-cos(eta))+radiationLength*sin(eta);
 % Numerically integrate along each ray. This checks the primitive used in other languages.
-delay=arrayfun(@(t) integral(a,t,t+pi,'AbsTol',1e-13,'RelTol',1e-13),e);
+delay=arrayfun(@(eta) integral(a,eta,eta+pi,'AbsTol',1e-13,'RelTol',1e-13),etaLaunch);
 % The phase shift pi reverses the sine about the mean radius 3. The two sizes must add to
 % 6.
-r=[2+0*k k e-phi a(e) a(e+pi) a(e+pi)./a(e)-1 delay];
+r=[2+0*k k etaLaunch-phi a(etaLaunch) a(etaLaunch+pi) a(etaLaunch+pi)./a(etaLaunch)-1 delay];
 end

@@ -147,6 +147,31 @@ def compile_tex(path,passes=2,cwd=None):
         raise RuntimeError("Inspect the TeX log for text or glyph overflow.")
     return TMP/(path.stem+".pdf")
 
+def refresh_drawing_key(sheet, number):
+    """Keep the printed definitions beside a graph in step with its example."""
+    from manuals.definitions import science
+
+    # Only the definitions belong to the common template. Keep each figure's
+    # own colors, drawing inputs and layout. Some sheets have multiple plots.
+    source = sheet.read_text(encoding="utf8")
+    opening, marker, rest = source.partition(r"\textbf{Notation and units.}")
+    _, closing, tail = rest.partition(r"\endgroup\clearpage")
+    if not marker or not closing:
+        raise ValueError(f"Cannot identify definition section in {sheet}")
+    escapes = str.maketrans({"_": r"\_", "^": r"\textasciicircum{}",
+                             "<": r"\textless{}", ">": r"\textgreater{}",
+                             "%": r"\%", "&": r"\&", "#": r"\#"})
+    rows = []
+    for label, meaning in science(number):
+        if label == "Reading the program":
+            continue  # Implementation names do not appear on the axes.
+        text = meaning.translate(escapes).replace(" - ", r" \ensuremath{-} ")
+        rows.append(r"\textbf{" + label.translate(escapes) + ".} " + text + r"\par")
+    updated = opening + "\n".join(rows) + "\n" + closing + tail
+    if updated != source:
+        sheet.write_text(updated, encoding="utf8")
+
+
 def example_art(first, last, render):
     """Locate this study's drawings and optionally rebuild each example sheet once."""
     sources = {}
@@ -158,6 +183,7 @@ def example_art(first, last, render):
             subprocess.run([sys.executable, case / "code/python/plot.py"], check=True)
             # Relative inputs in draw.tex require the example's own figures directory.
             sheet = folder / "draw.tex"
+            refresh_drawing_key(sheet, int(case.name[:2]))
             publish_pdf(compile_tex(sheet, 1, cwd=folder), sheet.with_suffix(".pdf"))
         for drawing in folder.glob("*.tikz"):
             sources[drawing.stem] = drawing

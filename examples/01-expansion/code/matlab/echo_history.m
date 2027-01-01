@@ -27,10 +27,11 @@ function echo_history(filename)
 % Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
 % gravity equation sets it to zero. A small computed value measures rounding
 % error. The two a = 0 rows are limiting values, outside the spacetime.
-% Reading the program. A or aa is A_dust and B or bb is B_rad. The angle phi
-% is atan(A_dust/B_rad). The argument of size or radius is conformal time eta
-% even when called t. The age function gives proper time. The slope p is the
-% derivative of a with respect to eta.
+% Reading the program. The constants dustLength and radiationLength (DUST
+% and RADIATION in Rust) are A_dust and B_rad. The angle phi equals
+% atan(A_dust/B_rad). A size or age function takes conformal time eta. The
+% age is proper time t. The slope is the derivative of a with respect to
+% eta.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for
@@ -42,8 +43,8 @@ function echo_history(filename)
 arguments
     filename (1,:) char = 'matlab.csv'
 end
-A=3; B=4; phi=atan2(A,B);
-rows=history(A,B,phi);
+dustLength=3; radiationLength=4; phi=atan2(dustLength,radiationLength);
+rows=history(dustLength,radiationLength,phi);
 % CSV order after example and k: Conformal time, Size, Slope, Age, Residual.
 assert(isequal(size(rows),[65 7]) && all(isfinite(rows),'all'))
 file=fopen(filename,'wt');
@@ -55,19 +56,19 @@ fprintf(file,'%d,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n',rows.');
 fprintf('MATLAB %s | %d cases passed\n',version,size(rows,1))
 end
 
-function r=history(A,B,phi)
+function r=history(dustLength,radiationLength,phi)
 % A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
 % 64 steps, including both limiting endpoints.
 % The scale factor converts conformal intervals to proper time. Its integral gives the age
 % and its derivative changes sign at maximum size.
 k=(0:64)';
 eta=(pi+2*phi)*k/64;
-a=A+hypot(A,B)*sin(eta-phi);
-p=hypot(A,B)*cos(eta-phi);
-age=A*eta+B-hypot(A,B)*cos(eta-phi);
-res=p.^2+a.^2-2*A*a-B^2;
+a=dustLength+hypot(dustLength,radiationLength)*sin(eta-phi);
+slope=hypot(dustLength,radiationLength)*cos(eta-phi);
+age=dustLength*eta+radiationLength-hypot(dustLength,radiationLength)*cos(eta-phi);
+res=slope.^2+a.^2-2*dustLength*a-radiationLength^2;
 assert(norm(res,inf)<1e-11)
 % Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the derivative
 % must be zero.
-r=[ones(65,1) k eta a p age res];
+r=[ones(65,1) k eta a slope age res];
 end

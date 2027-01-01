@@ -28,7 +28,7 @@
 
 ### Waves, particles and measurements
 
-**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. The imaginary unit satisfies $\mathrm{i}^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
 
 **Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
 
@@ -44,9 +44,9 @@
 
 **Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor $a$, $\ddot a$ is its second derivative in proper time. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
-**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
+**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For square matrices of equal size the commutator subtracts the reversed product and the anticommutator adds it. The Pauli matrices $X,Y$ exchange two amplitudes. $Y$ also multiplies the new first and second entries by $-\mathrm{i}$ and $\mathrm{i}$. Their commutator and anticommutator are $[X,Y]=XY-YX$ and $\{X,Y\}=XY+YX$. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
-**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
+**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The upright imaginary unit $\mathrm{i}$ satisfies $\mathrm{i}^2=-1$.
 
 **Curvature.** The Riemann tensor $R_{abcd}$ records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
 
@@ -58,7 +58,7 @@
 
 **Function spaces.** $L^1$ requires finite integral of absolute value. $L^2$ requires finite integral of squared magnitude. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on $L$ or the derivative order on $H$. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-i\psi_2,i\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-\mathrm{i}\psi_2,\mathrm{i}\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
@@ -116,7 +116,7 @@
 
 **Local tides.** $b_{\rm tide}=m_{\rm enc}/R^3$ measures curvature. $K_\perp$ and $K_r$ are accelerations per unit separation tangent to a sphere and along a radius. Negative squeezes and positive stretches. Adding the three directions gives $-4\pi G\rho$ for mass density $\rho$. The Weyl tensor $C_{abcd}$ measures the part of curvature distinct from Ricci curvature. Here its squared contraction measures unequal tides.
 
-**Expansion of matter.** $U$ is the dust velocity. $h_r,h_\perp$ are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion $\Theta$. $V_{\rm volume}$ denotes the small material volume. A dot differentiates at fixed shell with respect to proper time and a prime differentiates at fixed time with respect to $\chi$.
+**Expansion of matter.** $U$ is the dust velocity. $h_r,h_\perp$ are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion $\Theta$. $V_{\rm volume}$ denotes the small material volume. A dot differentiates at fixed shell with respect to proper time. A prime on a field differentiates at fixed time with respect to $\chi$.
 
 **Light fronts.** The future null directions $k_+,k_-$ follow light away from and toward the center. $\theta_\pm$ are their fractional area rates in the stated normalization. A future trapped sphere has both negative. A marginal one here has zero outward rate and negative inward rate. $R=2m_{\rm enc}$ is the equality to test on contraction. Locating a global event horizon would need additional information about the future.
 
@@ -134,7 +134,7 @@
 
 **Spinor.** $\mu_{\rm probe}$ is the mass of a test Dirac field with no assumed effect on this dust solution. The antipodal map acts on the covering sphere. Equivariance requires transformed spinor values to agree with the chosen lift. $dV_t$ is the volume measure on the time slice.
 
-**Discrete operator.** $i,j$ index vertices, $n_{ij}$ is a unit edge tangent and $U_{{\rm edge},ij}$ transports spinor components between frames. $D_{\rm edge}$ is a block of the proposed graph operator. $j_{\rm edge}$ numbers the sampled lengths. The ordinary chiral defect is the size of the anticommutator with $\gamma_5$. A nonzero value establishes the failure of that premise. It supplies no continuum limit. $\chi_{\rm run}$ is the material angle integrated from the center to the selected layer.
+**Discrete operator.** $i,j$ index vertices, $n_{ij}$ is a unit edge tangent and $U_{{\rm edge},ij}$ transports spinor components between frames. $D_{\rm edge}$ denotes a matrix block of the graph operator. Ordered subscripts select its row and column vertices. Equal labels give a diagonal block. In a calculation on a single link the endpoints are understood. $j_{\rm edge}$ numbers the sampled lengths. The ordinary chiral defect is the size of the anticommutator with $\gamma_5$. A nonzero value establishes the failure of that premise. It supplies no continuum limit. $\chi_{\rm run}$ is the material angle integrated from the center to the selected layer.
 
 ### Further notation for the derivations
 
@@ -154,7 +154,7 @@
 
 **Geometry.** The two angles $\theta_{\rm polar}$ and $\phi_{\rm azimuth}$ give direction on a sphere. The bold unit vector gives the same direction in three Cartesian components. $K_i$ is relative acceleration divided by separation along direction $i$. $R_{ab}$ is the Ricci tensor, while $R$ without indices is the area radius. $X_A$ and $\eta_A$ denote the radial scale and phase evaluated on the marginal sphere. The zero subscript indicates evaluation at maximum size. $\operatorname{adj}(i)$ lists vertices joined to vertex $i$ by an edge.
 
-**Discrete spinors.** $\gamma(n_{ij})$ contracts Euclidean gamma matrices with the unit tangent. $U_{{\rm edge},ij}$ carries a spinor from vertex $j$ to vertex $i$. Its inverse transports in the opposite direction. $\gamma_4$ is the extra Euclidean time matrix. Each matrix squares to the identity and distinct orthogonal directions anticommute. The angle brackets in field expectations denote the mean in the specified quantum state.
+**Discrete spinors.** $\gamma(n_{ij})$ contracts Euclidean gamma matrices with the unit tangent. $U_{{\rm edge},ij}$ carries a spinor from vertex $j$ to vertex $i$. Its inverse transports in the opposite direction. ${\gamma_{\rm grid}}_4$ is the extra Euclidean time matrix. Each matrix squares to the identity and distinct orthogonal directions anticommute. The angle brackets in field expectations denote the mean in the specified quantum state.
 
 ### What the two additional tests measure
 
@@ -220,7 +220,7 @@ ds^2&=dt^2-{X_{\mathrm{rad}}}^2 d\chi^2-R^2d\Omega_{\rm sphere}^2,\qquad {X_{\ma
 \end{aligned}
 $$
 
-The mixed equation gives $\partial_t(R'/{X_{\mathrm{rad}}})=0$. The last equality for ${w_{\mathrm{dust}}}$ follows by integrating density over a proper shell. Conservation gives $\partial_t(\rho {X_{\mathrm{rad}}} R^2)=0$ and $U({u_{\mathrm{dust}}})=0$, so each species is conserved. The invariant mass in length units satisfies $2{m_{\mathrm{enc}}}/R=1+g^{ab}\partial_aR\partial_bR$. A regular center imposes ${m_{\mathrm{enc}}}(0)=0$ in the radial variable.
+The mixed equation gives $\partial_t(R'/{X_{\mathrm{rad}}})=0$. The last equality for ${w_{\mathrm{dust}}}$ follows by integrating density over a proper shell. Conservation gives $\partial_t(\rho {X_{\mathrm{rad}}} R^2)=0$ and $U({u_{\mathrm{dust}}})=0$, so each species is conserved. The invariant mass in length units satisfies $2{m_{\mathrm{enc}}}/R=1+g^{ab}\partial_a R\,\partial_b R$. A regular center imposes ${m_{\mathrm{enc}}}(0)=0$ in the radial variable.
 
 $$
 {m_{\mathrm{enc}}}(\chi)=\int_0^\chi {w_{\mathrm{dust}}}(\chi_{\rm run})\cos\chi_{\rm run}\,d\chi_{\rm run},\qquad S({u_{\mathrm{dust}}})=\frac{{m_{\mathrm{enc}}}(\chi)}{\sin^3\chi},\qquad R_0=2S\sin\chi .
@@ -391,7 +391,7 @@ The spatial double can be written as unit quaternions $q=(\cos\chi,\sin\chi\,\ma
 For a real constant mass ${\mu_{\mathrm{probe}}}\geq0$ use the spin connection of the recovered metric and gamma matrices satisfying $\{\gamma^a,\gamma^b\}=2g^{ab}I$. Write $\bar\psi=\psi^\dagger\gamma^{\hat 0}$ in the adapted frame. The equation and conserved inner product are
 
 $$
-(i\gamma^a\nabla_a-{\mu_{\mathrm{probe}}})\psi=0,\qquad
+(\mathrm{i}\gamma^a\nabla_a-{\mu_{\mathrm{probe}}})\psi=0,\qquad
 (\psi,\psi_{\rm ref})_t=\int_{\Sigma_t}\bar\psi\gamma^a U_a\psi_{\rm ref}\,dV_t .
 $$
 
@@ -461,13 +461,13 @@ $$
 {D_{\mathrm{edge}}}_{ii}=\sum_{j\in\operatorname{adj}(i)}\frac{{r_{\mathrm{W}}}I}{2{d_{\mathrm{edge}}}_{ij}} .
 $$
 
-Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in counting measure. The Wilson part is a covariant graph Laplacian with positive edge weights for ${r_{\mathrm{W}}}>0$. A centered Euclidean time difference with $\gamma_4$ can be appended on an auxiliary time grid. It leaves the equal-time spatial blocks unchanged.
+Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in counting measure. The Wilson part is a covariant graph Laplacian with positive edge weights for ${r_{\mathrm{W}}}>0$. A centered Euclidean time difference with ${\gamma_{\rm grid}}_4$ can be appended on an auxiliary time grid. It leaves the equal-time spatial blocks unchanged.
 
 ![The anticommutator norm is zero without the Wilson term and increases on short edges when it is present](figures/wilson.png)
 
 *Figure 5. Example 10. A radial edge from the center has ${d_{\mathrm{edge}}}=\int_0^\chi {X_{\mathrm{rad}}}_0(\chi_{\rm run})\,d\chi_{\rm run}=8\chi-3\sin 2\chi$. Sixteen edge tests compare ${r_{\mathrm{W}}}=1$ with ${r_{\mathrm{W}}}=0$.*
 
-On any edge $\{\gamma_5,{D_{\mathrm{edge}}}\}_{ij}=-{r_{\mathrm{W}}}\gamma_5 U_{{\rm edge},ij}/{d_{\mathrm{edge}}}_{ij}$. Its Frobenius norm is $2|{r_{\mathrm{W}}}|/{d_{\mathrm{edge}}}_{ij}$ since the spin matrices are unitary. The first nonzero value is about $20.2742$. This explicitly breaks exact naive chirality. There is also no periodic four-momentum symbol on this irregular graph. We have proved neither convergence of this discretization nor absence of doublers.
+On any edge $\{\gamma_5,{D_{\mathrm{edge}}}_{ij}\}=-{r_{\mathrm{W}}}\gamma_5 U_{{\rm edge},ij}/{d_{\mathrm{edge}}}_{ij}$. Its Frobenius norm is $2|{r_{\mathrm{W}}}|/{d_{\mathrm{edge}}}_{ij}$ since the spin matrices are unitary. The first nonzero value is about $20.2742$. This explicitly breaks exact naive chirality. There is also no periodic four-momentum symbol on this irregular graph. We have proved neither convergence of this discretization nor absence of doublers.
 
 ## 14  What the five tests establish
 

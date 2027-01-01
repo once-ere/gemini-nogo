@@ -10,13 +10,13 @@
 
 **Source and pointer.** A source is a two-state system to be measured. A pointer is a second system whose final sign supplies a reading. Pauli matrix Z assigns +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus probability minus the minus probability. Mean X probes interference.
 
-**Strength.** g_A and g_B set source and pointer coupling to a wave mode. For g_A = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference in plus-reading probabilities for definite source signs. The likelihoods are (1 + m_read)/2 and (1 - m_read)/2.
+**Strength.** g_source and g_pointer set source and pointer coupling to a wave mode. For g_source = 1/4 the measurement strength m_read = sin(2 pi g_pointer) is the difference in plus-reading probabilities for definite source signs. The likelihoods are (1 + m_read)/2 and (1 - m_read)/2.
 
 **Conditioning.** With initial mean Z equal to 0.6, the chance of a plus reading is p_plus = (1 + 0.6 m_read)/2. Selected Z means the mean among runs with that reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that a reading has occurred. It does not explain why one particular result occurred.
 
 **Disturbance and reversal.** Average X includes both results. Divide by its initial value 0.8 to obtain the retained contrast v_keep. A sharp reading distinguishes the signs perfectly. In the reversal test a sharp measurement has p_plus equal to the initial plus weight and r_keep is the probability of no random projection of the memory. A projection keeps only the recorded alternative.
 
-**Reading the program.** The input g is g_B, and m is m_read. In C and Python p gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two joint probabilities that must be added for p_plus. The last output is the initial contrast 0.8 multiplied by v_keep.
+**Reading the program.** The program uses pointerCoupling in Maple, MATLAB and Wolfram, and g_pointer elsewhere. The strength m_read is a difference between two conditional probabilities. In MATLAB the two terms pos and neg are joint probabilities. Their sum is p_plus. Maple computes that sum directly. The last output is 0.8 times v_keep.
 
 ### Files and commands
 
@@ -76,7 +76,7 @@ Compare information gained, interference lost and the chance of undoing a record
 
 ## Inputs and interpretation
 
-Use a real superposition with probabilities 0.8 and 0.2, source coupling $g_A=1/4$, pointer coupling $g_B=k/128$ and one cycle. The readout strength is ${m_{\mathrm{read}}}=\sin(2\pi g_B)$.
+Use a real superposition with probabilities 0.8 and 0.2, source coupling $g_{\rm source}=1/4$, pointer coupling $g_{\rm pointer}=k/128$ and one cycle. The readout strength is ${m_{\mathrm{read}}}=\sin(2\pi g_{\rm pointer})$.
 
 Each [results table](results/) has 33 rows without a header. The first two fields are 18 and the zero-based index $k$. The next five fields in order are pointer coupling, strength, probability of a plus record, mean source Z conditioned on plus and mean source X after ignoring the answer.
 
@@ -101,7 +101,7 @@ The practice run writes under the project build directory. The [comparison tool]
 
 ## Recreate the figure
 
-All drawing instructions are in [code/python/plot.py](code/python/plot.py). It reads the [verified Python table](results/python.csv) and regenerates both [the vector drawing](figures/instrument.tikz) and [its LaTeX wrapper](figures/draw.tex).
+All drawing instructions are in [code/python/plot.py](code/python/plot.py). It reads the [verified Python table](results/python.csv) and regenerates [the vector drawing](figures/instrument.tikz). The existing [LaTeX file](figures/draw.tex) supplies the definitions and reads that drawing when you run the final command.
 
 ```sh
 python code/python/plot.py

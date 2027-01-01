@@ -27,3 +27,13 @@ if not opts.check:
 ed.FIGURE_SOURCES=ed.example_art(1, 5, opts.figures)
 for name in ([opts.book] if opts.book else ed.ED):
     ed.build(name,opts)
+    # The two projective books are also distributed at the repository root.
+    # A stale copy there would still expose earlier notation to readers.
+    for extension in (".tex", ".pdf"):
+        original = ed.DOC / (name + extension)
+        copy = base / original.name
+        if opts.check:
+            if copy.read_bytes() != original.read_bytes():
+                raise ValueError(f"Outdated root copy of {original.name}")
+        elif extension == ".tex" or opts.pdf:
+            ed.publish_pdf(original, copy)

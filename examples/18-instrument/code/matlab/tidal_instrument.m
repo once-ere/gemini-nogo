@@ -16,8 +16,8 @@ function tidal_instrument(filename)
 % is a second system whose final sign supplies a reading. Pauli matrix Z assigns
 % +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus
 % probability minus the minus probability. Mean X probes interference.
-% Strength. g_A and g_B set source and pointer coupling to a wave mode. For g_A
-% = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference in
+% Strength. g_source and g_pointer set source and pointer coupling to a wave mode. For g_source
+% = 1/4 the measurement strength m_read = sin(2 pi g_pointer) is the difference in
 % plus-reading probabilities for definite source signs. The likelihoods are (1 +
 % m_read)/2 and (1 - m_read)/2.
 % Conditioning. With initial mean Z equal to 0.6, the chance of a plus reading
@@ -30,10 +30,11 @@ function tidal_instrument(filename)
 % has p_plus equal to the initial plus weight and r_keep is the probability of
 % no random projection of the memory. A projection keeps only the recorded
 % alternative.
-% Reading the program. The input g is g_B, and m is m_read. In C and Python p
-% gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two
-% joint probabilities that must be added for p_plus. The last output is the
-% initial contrast 0.8 multiplied by v_keep.
+% Reading the program. The program uses pointerCoupling in Maple, MATLAB and
+% Wolfram, and g_pointer elsewhere. The strength m_read is a difference
+% between two conditional probabilities. In MATLAB the two terms pos and neg
+% are joint probabilities. Their sum is p_plus. Maple computes that sum
+% directly. The last output is 0.8 times v_keep.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for
@@ -50,14 +51,14 @@ end
 % Weight the two likelihoods by the initial probabilities. Normalize the selected state by
 % the chance of that reading. Ignoring the result instead averages both branches.
 k=(0:32)';
-g=k/128;
-theta=pi*g;
+pointerCoupling=k/128;
+theta=pi*pointerCoupling;
 m=sin(2*theta);
 pos=.4*(1+m);
 neg=.1*(1-m);
 % The initial mean Z is 0.8-0.2 = 0.6. For strength m_read the plus chance is (1+0.6 m_read)/2 and
 % the selected Z is (0.6+m_read)/(1+0.6 m_read).
-values=[g m pos+neg (pos-neg)./(pos+neg) .8*cos(2*theta)];
+values=[pointerCoupling m pos+neg (pos-neg)./(pos+neg) .8*cos(2*theta)];
 rows=[18+0*k k values];
 % CSV order after example and k: Coupling, Strength, Plus chance, Selected Z, Average X.
 assert(isequal(size(rows),[33 7]) && all(isfinite(rows),'all'))

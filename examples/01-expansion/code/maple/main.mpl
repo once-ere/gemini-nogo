@@ -26,10 +26,11 @@
 # Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
 # gravity equation sets it to zero. A small computed value measures rounding
 # error. The two a = 0 rows are limiting values, outside the spacetime.
-# Reading the program. A or aa is A_dust and B or bb is B_rad. The angle phi
-# is atan(A_dust/B_rad). The argument of size or radius is conformal time eta
-# even when called t. The age function gives proper time. The slope p is the
-# derivative of a with respect to eta.
+# Reading the program. The constants dustLength and radiationLength (DUST
+# and RADIATION in Rust) are A_dust and B_rad. The angle phi equals
+# atan(A_dust/B_rad). A size or age function takes conformal time eta. The
+# age is proper time t. The slope is the derivative of a with respect to
+# eta.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for
@@ -40,10 +41,10 @@
 # maple.csv.
 if not assigned('destination') then destination := "maple.csv" end if:
 Digits := 35:
-aa := 3: bb := 4: phi := arctan(aa/bb):
-radius := u -> aa*(1-cos(u))+bb*sin(u):
-age := u -> aa*(u-sin(u))+bb*(1-cos(u)):
-if simplify(D(radius)(u)^2+radius(u)^2-2*aa*radius(u)-bb^2,trig) <> 0 then
+dustLength := 3: radiationLength := 4: phi := arctan(dustLength/radiationLength):
+radius := u -> dustLength*(1-cos(u))+radiationLength*sin(u):
+age := u -> dustLength*(u-sin(u))+radiationLength*(1-cos(u)):
+if simplify(D(radius)(u)^2+radius(u)^2-2*dustLength*radius(u)-radiationLength^2,trig) <> 0 then
    error "Friedmann constraint failed"
 end if:
 fd := fopen(destination,WRITE,TEXT):
@@ -62,7 +63,7 @@ for k from 0 to 64 do
    rad := radius(t0): vel := D(radius)(t0):
    # Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the derivative
    # must be zero.
-   emit(1,k,[t0,rad,vel,age(t0),vel^2+rad^2-2*aa*rad-bb^2])
+   emit(1,k,[t0,rad,vel,age(t0),vel^2+rad^2-2*dustLength*rad-radiationLength^2])
 end do:
 fclose(fd):
 printf("%s | 65 cases\n",kernelopts(version)):

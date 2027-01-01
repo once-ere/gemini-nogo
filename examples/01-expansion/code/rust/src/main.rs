@@ -26,10 +26,11 @@
 // Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
 // gravity equation sets it to zero. A small computed value measures rounding
 // error. The two a = 0 rows are limiting values, outside the spacetime.
-// Reading the program. A or aa is A_dust and B or bb is B_rad. The angle phi
-// is atan(A_dust/B_rad). The argument of size or radius is conformal time eta
-// even when called t. The age function gives proper time. The slope p is the
-// derivative of a with respect to eta.
+// Reading the program. The constants dustLength and radiationLength (DUST
+// and RADIATION in Rust) are A_dust and B_rad. The angle phi equals
+// atan(A_dust/B_rad). A size or age function takes conformal time eta. The
+// age is proper time t. The slope is the derivative of a with respect to
+// eta.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for
@@ -37,8 +38,8 @@
 //! E1. Expansion and recollapse
 //! When does the universe stop growing?
 use std::f64::consts::PI;
-const A: f64 = 3.;
-const B: f64 = 4.;
+const DUST: f64 = 3.;
+const RADIATION: f64 = 4.;
 // CSV order after example and k: Conformal time, Size, Slope, Age, Residual.
 fn row(e: u32, k: u32, v: [f64; 5]) {
     print!("{e},{k}");
@@ -49,27 +50,33 @@ fn row(e: u32, k: u32, v: [f64; 5]) {
 }
 // A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
 // 64 steps, including both limiting endpoints.
-fn point(t: f64) -> (f64, f64, f64) {
-    let (s, c) = t.sin_cos();
+fn point(eta: f64) -> (f64, f64, f64) {
+    let (s, c) = eta.sin_cos();
     (
-        A * (1. - c) + B * s,
-        A * s + B * c,
-        A * (t - s) + B * (1. - c),
+        DUST * (1. - c) + RADIATION * s,
+        DUST * s + RADIATION * c,
+        DUST * (eta - s) + RADIATION * (1. - c),
     )
 }
 // The scale factor converts conformal intervals to proper time. Its integral gives the age
 // and its derivative changes sign at maximum size.
 fn history() {
-    let end = PI + 2. * A.atan2(B);
+    let end = PI + 2. * DUST.atan2(RADIATION);
     // Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the derivative
     // must be zero.
     for k in 0..=64 {
-        let t = end * (k as f64) / 64.;
-        let (a, p, time) = point(t);
+        let eta = end * (k as f64) / 64.;
+        let (a, slope, time) = point(eta);
         row(
             1,
             k,
-            [t, a, p, time, p * p + (a - A).powi(2) - A * A - B * B],
+            [
+                eta,
+                a,
+                slope,
+                time,
+                slope * slope + (a - DUST).powi(2) - DUST * DUST - RADIATION * RADIATION,
+            ],
         );
     }
 }
@@ -80,6 +87,6 @@ fn main() {
 // separately from decimal formatting.
 #[test]
 fn check_history() {
-    let (a, p, _) = point(PI / 2. + A.atan2(B));
-    assert!((a - 8.).abs() < 1e-12 && p.abs() < 1e-12);
+    let (a, slope, _) = point(PI / 2. + DUST.atan2(RADIATION));
+    assert!((a - 8.).abs() < 1e-12 && slope.abs() < 1e-12);
 }

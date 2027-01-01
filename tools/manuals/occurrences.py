@@ -45,7 +45,8 @@ mu_u_clock \mu_{u_clock}
 gamma_n \gamma(n_ij)
 gamma_ab \gamma^{ab} \gamma^{bc}
 gamma_5 \gamma^5
-gamma^a \gamma^{\hat~0} \gamma^a \gamma^b \gamma^0 \gamma^1 \gamma^2 \gamma^3 \gamma^\mu \gamma_\mu \gamma_\nu
+gamma^a \gamma^{\hat~0} \gamma^a \gamma^b \gamma^d \gamma^0 \gamma^1 \gamma^2 \gamma^3 \gamma^\mu
+gamma_grid \gamma_grid
 sigma^mu \sigma^\mu \sigma^a
 epsilon_alphabeta \epsilon_{\alpha\beta}
 omega_muab \omega_{\mu~ab} \omega_{\mu~bc}
@@ -63,7 +64,7 @@ Z^IJ Z^{IJ}
 J^mu J^\mu
 T_Psi_ab T^\Psi T^{\Psi}
 T_clock_ab T^{\phi_clock}
-T^lambda_munu T^\lambda T_abc T^3 T^a T^i
+T^lambda_munu T^\lambda T_abc T^3 T^a T^i T_{a\nu\sigma}
 T_ab T_{\mu\nu} T^{\mu\nu}
 R_0i0j R_0i0j
 R_ab R^a{}_b R^{ab}
@@ -183,6 +184,11 @@ def math_names(expr, context=""):
     s = s.replace(r"\operatorname{adj}(i)", " adj(i)")
     s = s.replace(r"\widehat{M}", " M").replace(r"\widehat M", " M")
     s = re.sub(r"\b([cg])_([12AB])(?=[A-Zg])", r"\1_\2 ", s)
+    # Keep the imaginary unit even at the start of an exponent. An italic i
+    # in the same position can instead be a contravariant component index.
+    imaginary = r"\mathrm{i}"
+    found.extend(["i"] * s.count(imaginary))
+    s = s.replace(imaginary, " ")
     s = re.sub(r"\\(?:mathrm|operatorname)\{(\w+)\}", r"\1", s)
     s = re.sub(r"\\rm ([A-Za-z]+)", r"\1", s)
     # A comma inside these subscripts specifies an initial value or a
@@ -195,6 +201,10 @@ def math_names(expr, context=""):
     if r"\rangle" in s:
         s = s.replace(r"|ij\rangle",r"|\rangle")
     s = re.sub(r"_(\d)(?=[A-Za-z])",r"_\1 ",s)
+    # The TeX subscript after an unbraced underscore consists of a single
+    # character. Separate adjacent operators in products such as C_iC_jC_k.
+    s = re.sub(r"([_^][abcdijk])(?=[A-Z])", r"\1 ", s)
+    s = s.replace(r"dV_{a^2h}", "dV {a^2h}")
     # A closing brace can be the only separator in a product, for instance
     # A_{dust}a. Never concatenate a subscript with the following factor.
     s = re.sub(r"_\{([A-Za-z0-9]+)\}(?=[A-Za-z0-9])", r"_\1 ", s)
@@ -215,6 +225,13 @@ def math_names(expr, context=""):
         found.append(m[1]+"_"+m[2])
         return " "
     s = STYLE.sub(styled, SPECIAL.sub(special, s))
+    # The letter after these operators or families is itself an argument.
+    # Do this after matching compound names such as R_{h_t}.
+    s = re.sub(r"(\\partial_[tr]|\\nabla_U|\\Box_g|\\Sigma_t|\\xi_t|(?<![\\\w])h_t)(?![A-Za-z])",
+               lambda match: match[0].replace("_", " "), s)
+    # In the clock quadrature the upper limit is a physical scale factor.
+    # In the memory channel the summation label is the recorded sign.
+    s = s.replace(r"\int_1^a", r"\int_1 {a}").replace(r"\sum_s", r"\sum s")
     # Remove leftover coordinate slots after recognizing the complete
     # tensor. The same letters can denote real inputs in other formulas.
     s = re.sub(r"_\{\\mu (?:ab|ba|bc)\}", " ", s)
@@ -370,6 +387,7 @@ def check_history():
     # The plain and calligraphic versions were the same memory channel.
     # All other baseline names still have distinct destinations.
     renames = {"D_record":"mathcal_D_record", "E_i":"E_frame",
+               "g_A":"g_source", "g_B":"g_pointer", "gamma_4":"gamma_grid",
                "bar_E_i":"bar_E_frame", "P_n":"P_transfer"}
     for old, new, earlier, meaning in before:
         if not earlier or new != renames.get(old,old) or NAMES.get(new) != meaning:

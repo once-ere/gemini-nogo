@@ -27,10 +27,11 @@
 (* at reception. z_red = a_return/a_launch - 1 is the fractional change in *)
 (* wavelength. Positive means stretching. The delay is the integral of a over the *)
 (* light trip in conformal time. Its value alone need not fix the redshift. *)
-(* Reading the program. A and B, also written aa and bb, are the two lengths *)
-(* A_dust and B_rad. The argument of the size function is conformal time. *)
-(* Python x and y are emission and reception times in that coordinate. Rust x *)
-(* and y are instead the two sizes, a_launch and a_return. *)
+(* Reading the program. The constants dustLength and radiationLength (DUST *)
+(* and RADIATION in Rust) are A_dust and B_rad. The size function takes *)
+(* conformal time. Python uses eta_e and eta_r for the two times. Rust uses *)
+(* a_launch and a_return for the sizes. Only the size ratio gives one plus *)
+(* the redshift. *)
 (* CSV means comma-separated values. Read each row as example number, index k and *)
 (* five measured or calculated values. The names in the equations above identify *)
 (* physical quantities. The source below uses local variable names for *)
@@ -40,9 +41,9 @@
 (* Run as a separate WolframScript process. The calculation starts with a clean Global *)
 (* context. *)
 ClearAll["Global`*"];
-aa=3; bb=4; phi=ArcTan[aa/bb]; end=Pi+2 phi;
-radius[t_] := aa (1-Cos[t])+bb Sin[t];
-age[t_] := aa (t-Sin[t])+bb (1-Cos[t]);
+dustLength=3; radiationLength=4; phi=ArcTan[dustLength/radiationLength]; end=Pi+2 phi;
+radius[eta_] := dustLength (1-Cos[eta])+radiationLength Sin[eta];
+age[eta_] := dustLength (eta-Sin[eta])+radiationLength (1-Cos[eta]);
 (* Use A_dust=3, B_rad=4 and phi_echo=atan(3/4). Launch at (k+1) phi_echo/16 and receive pi conformal time *)
 (* units later. *)
 (* A ray returns to the same spatial point at a later event. The size ratio sets its *)

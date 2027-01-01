@@ -28,7 +28,7 @@ D_Sigma,D_Sigma,spatial Dirac operator on the twisted space,spatial Dirac operat
 D_b,D_b,eight pi times Newton’s constant times the radiation bounce density divided by three,eight pi times Newton’s constant times the radiation bounce density divided by three
 D_density,D_density,density term in the proposed bounded expansion law,density term in the proposed bounded expansion law
 D_disp,D_disp,unitary displacement of a bosonic mode,unitary displacement of a bosonic mode
-D_edge,D_edge,matrix of the Dirac operator on the spatial graph,matrix of the Dirac operator on the spatial graph
+D_edge,D_edge,matrix of the Dirac operator on the spatial graph,matrix block of the graph Dirac operator for the indicated ordered pair of vertices
 D_epsilon,D_epsilon,spatial Dirac operator for the specified spin sign,spatial Dirac operator for the specified spin sign
 D_grid,D_grid,Dirac operator on the regular grid,Dirac operator on the regular grid
 D_local,D_local,hypothetical finite Hilbert space dimension,hypothetical finite Hilbert space dimension
@@ -183,7 +183,7 @@ S_spin,S_spin,spatial spin bundle,spatial spin bundle
 S_u,S_u,derivative of the dust length profile with respect to the material fraction,derivative of the dust length profile with respect to the material fraction
 Sigma,Sigma,spatial slice,spatial slice
 Sigma_3,Sigma_3,Dirac spin sign matrix along the third axis,Dirac spin sign matrix along the third axis
-T^lambda_munu,T^lambda_munu,torsion tensor with one upper and two lower indices,torsion tensor with one upper and two lower indices
+T^lambda_munu,T^lambda_munu,torsion tensor with one upper and two lower indices,torsion tensor written with the indicated index positions or as a vector-valued two-form
 T_0,T_0,time component of the torsion trace,time component of the torsion trace
 T_H,T_H,signed horizon temperature at the static normalization,signed horizon temperature at the static normalization
 T_Psi_ab,T_Psi_ab,stress-energy tensor of the Dirac field,stress-energy tensor of the Dirac field
@@ -227,7 +227,7 @@ X,X,first Pauli matrix,first Pauli matrix
 X_A,X_A,radial metric scale at the formal marginal crossing,radial metric scale at the formal marginal crossing
 X_field,X_field,spatial or spacetime vector field used to test an equation,spatial or spacetime vector field used to test an equation
 X_group,X_group,left-invariant differentiation on the covering group,left-invariant differentiation on the covering group
-X_lab,X_lab,laboratory displacement relative to a freely falling observer,laboratory displacement relative to a freely falling observer
+X_lab,X_lab,laboratory displacement relative to a freely falling observer,component of the displacement in the indicated freely falling laboratory direction
 X_label,X_label,independent scalar coordinate labels of the proposed frame,independent scalar coordinate labels of the proposed frame
 X_memory,X_memory,operation interchanging the memory states,operation interchanging the memory states
 X_pointer,X_pointer,Pauli x operator on the pointer,Pauli x operator on the pointer
@@ -345,13 +345,13 @@ f_metric,f_metric,static spherical metric coefficient,static spherical metric co
 f_pulse,f_pulse,Gaussian force as a function of time,Gaussian force as a function of time
 f_ref,f_ref,second test state in an inner product,second test state in an inner product
 g,g,spacetime metric,spacetime metric
-g_A,g_A,source coupling to the oscillator,source coupling to the oscillator
-g_B,g_B,pointer coupling to the oscillator,pointer coupling to the oscillator
+g_A,g_source,source coupling to the oscillator,source coupling to the oscillator
+g_B,g_pointer,pointer coupling to the oscillator,pointer coupling to the oscillator
 g_cyc,g_cyc,metric on the quotient with time identification,metric on the quotient with time identification
 g_link,g_link,exchange coupling between matter and oscillator,exchange coupling between matter and oscillator
 g_star,g_star,dimensionless gravitational coefficient for the scalar clock study,dimensionless gravitational coefficient for the scalar clock study
 gamma^a,gamma^a,Clifford matrix for spacetime direction a,Clifford matrix for spacetime direction a
-gamma_4,gamma_4,fourth Clifford matrix for a Euclidean time direction,fourth Clifford matrix for a Euclidean time direction
+gamma_4,gamma_grid,fourth Clifford matrix for a Euclidean time direction,Hermitian Euclidean Clifford matrix in the indicated grid direction (4 for auxiliary time)
 gamma_5,gamma_5,chirality matrix,chirality matrix
 gamma_ab,gamma_ab,half the commutator of the gamma matrices for the two indicated directions,half the commutator of the gamma matrices for the two indicated directions
 gamma_loss,gamma_loss,coefficient of the double-commutator dephasing law,coefficient of the double-commutator dephasing law

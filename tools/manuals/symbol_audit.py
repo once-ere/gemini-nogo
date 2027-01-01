@@ -73,7 +73,7 @@ FORMULAS = {
         r"(-1)^{h_{\rm corner}}", r"\widehat{F_{\rm map}}_{p_{\rm point}}",
         r"H_{\rm Dirac}(m_{\rm fermion})", r"\theta_{\rm frame}^1",
         r"\Gamma_{\rm conn}", r"\mathcal N(x_{\rm event})",
-        r"\star_{\mathbf y_{\rm space}}", r"i{p_{\rm ref}}_i",
+        r"\star_{\mathbf y_{\rm space}}", r"\mathrm{i}{p_{\rm ref}}_i",
         r"x y_{\rm ref}-y x_{\rm ref}", r"P_{m_{\rm ref}}",
     ),
     "echo-technical": (
@@ -91,7 +91,7 @@ FORMULAS = {
         r"E_{\rm Euler}", r"\omega_{\rm average}(u_{\rm clock})",
     ),
     "tidal-technical": (
-        r"g_A Z_{\rm source}+g_B Z_{\rm pointer}", r"p_{{\rm in},+}p_{{\rm in},-}",
+        r"g_{\rm source} Z_{\rm source}+g_{\rm pointer} Z_{\rm pointer}", r"p_{{\rm in},+}p_{{\rm in},-}",
         r"\Omega_{\rm copy} P_-^{\rm pointer}", r"\ddot{X}_{\rm lab}^i=-E^i{}_jX_{\rm lab}^j",
         r"\operatorname{Dom}(q_{\rm stable})", r"D_{\rm disp}\!",
         r"H_{\rm matter}\otimes I+I\otimes H_{\rm field}",

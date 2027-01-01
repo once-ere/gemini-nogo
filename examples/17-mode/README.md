@@ -99,7 +99,7 @@ The practice run writes under the project build directory. The [comparison tool]
 
 ## Recreate the figure
 
-All drawing instructions are in [code/python/plot.py](code/python/plot.py). It reads the [verified Python table](results/python.csv) and regenerates both [the vector drawing](figures/mode.tikz) and [its LaTeX wrapper](figures/draw.tex).
+All drawing instructions are in [code/python/plot.py](code/python/plot.py). It reads the [verified Python table](results/python.csv) and regenerates [the vector drawing](figures/mode.tikz). The existing [LaTeX file](figures/draw.tex) supplies the definitions and reads that drawing when you run the final command.
 
 ```sh
 python code/python/plot.py

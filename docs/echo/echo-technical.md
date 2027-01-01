@@ -28,7 +28,7 @@
 
 ### Waves, particles and measurements
 
-**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. The imaginary unit satisfies $\mathrm{i}^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
 
 **Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
 
@@ -44,9 +44,9 @@
 
 **Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor $a$, $\ddot a$ is its second derivative in proper time. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
-**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
+**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For square matrices of equal size the commutator subtracts the reversed product and the anticommutator adds it. The Pauli matrices $X,Y$ exchange two amplitudes. $Y$ also multiplies the new first and second entries by $-\mathrm{i}$ and $\mathrm{i}$. Their commutator and anticommutator are $[X,Y]=XY-YX$ and $\{X,Y\}=XY+YX$. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
-**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
+**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The upright imaginary unit $\mathrm{i}$ satisfies $\mathrm{i}^2=-1$.
 
 **Curvature.** The Riemann tensor $R_{abcd}$ records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
 
@@ -58,7 +58,7 @@
 
 **Function spaces.** $L^1$ requires finite integral of absolute value. $L^2$ requires finite integral of squared magnitude. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on $L$ or the derivative order on $H$. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-i\psi_2,i\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-\mathrm{i}\psi_2,\mathrm{i}\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
@@ -102,7 +102,7 @@
 
 ### The expanding space and its light signal
 
-**Size and clocks.** A point on the unit three-sphere is $q$. Its opposite $-q$ represents the same place. The unit spatial volume is $V_0=\pi^2$. Conformal time $\eta$ measures how far light travels on that unit map. Wristwatch time satisfies $dt=a\,d\eta$. A prime as in $a'$ takes the derivative of the scale factor $a$ with respect to $\eta$. A dot differentiates with respect to $t$. The symbol $U$ in the fluid equations is the velocity of a comoving observer.
+**Size and clocks.** A point on the unit three-sphere is $q$. Its opposite $-q$ represents the same place. The unit projective space has volume $V_0=\pi^2$. Conformal time $\eta$ measures how far light travels on that unit map. Wristwatch time satisfies $dt=a\,d\eta$. A prime as in $a'$ takes the derivative of the scale factor $a$ with respect to $\eta$. A dot differentiates with respect to $t$. The symbol $U$ in the fluid equations is the velocity of a comoving observer.
 
 **Matter.** $\rho_d,\rho_r$ are matter and radiation energy densities. Their pressures are zero and $\rho_r/3$. $M_{\rm dust}$ is total dust mass. $Q_{\rm rad}$ is radiation energy times size. These conserved quantities fix $A_{\rm dust}=4\pi G M_{\rm dust}/(3V_0)$ and $B_{\rm rad}^2=8\pi G Q_{\rm rad}/(3V_0)$. Both length parameters are positive. $C_{\rm size}$ is the square root of their squared sum.
 
@@ -114,11 +114,11 @@
 
 ### Spin, return and lattice zeros
 
-**Modes.** $n$ counts spatial levels from zero. The spatial Dirac eigenvalue $\lambda_n$ has magnitude $n+3/2$ with sign fixed by $\epsilon_{\rm spin}$ and whether $n$ is even or odd. $d_n=(n+1)(n+2)$ is the number of independent states with that eigenvalue. Energy $E_n$ is the positive square root of $\lambda_n^2+\mu_{\rm mass}^2$. The two signs can give identical energies.
+**Modes.** $n$ counts spatial levels from zero. The spatial Dirac eigenvalue $\lambda_n$ has magnitude $n+3/2$ with sign fixed by $\epsilon_{\rm spin}$ and whether $n$ is even or odd. $d_n=(n+1)(n+2)$ is the number of independent states with that eigenvalue. Energy $E_n$ is the positive square root of $\lambda_n^2+\mu_{\rm mass}^2$. Changing the gluing sign reverses the spatial eigenvalue and leaves the energy unchanged.
 
 **Return.** $U_n$ advances the pair of amplitudes by the specified interval $s_{\rm interval}$ of conformal time. A circuit takes $\pi$. A lower component of magnitude $0.6$ gives weight $0.36$. $P_{\rm transfer}(n)$ is this squared magnitude for initial vector $(1,0)$. It depends on the basis. It does not count creation of particles.
 
-**Grid.** The four angles $u_{\rm grid}$ label momenta in a flat grid comparison. Each can be zero or $\pi$ at a corner. $h_{\rm corner}$ counts the latter choices. Each gives an extra sign reversal to the slope. ${W_{\rm Wilson}}$ is the Wilson mass, twice that count at a corner. It lifts extra zeros of $D_{\rm grid}$ by adding a momentum-dependent scalar to the operator.
+**Grid.** The four angles $u_{\rm grid}$ label momenta in a flat grid comparison. At a corner each angle is zero or $\pi$. $h_{\rm corner}$ counts the latter choices. Each gives an extra sign reversal to the slope. ${W_{\rm Wilson}}$ is the Wilson mass, twice that count at a corner. It lifts extra zeros of $D_{\rm grid}$ by adding a momentum-dependent scalar to the operator. Each of the four directions has a self-adjoint matrix ${\gamma_{\rm grid}}_\nu$ squaring to the identity. Matrices for distinct directions anticommute.
 
 **Why the grid is finite.** With $N_{\rm modes}$ independent fermion modes each can be empty or occupied. This gives $2^{N_{\rm modes}}$ configurations. Restricting to a finite set of modes is a separate choice from restricting the spatial volume.
 
@@ -128,7 +128,7 @@
 
 **Conformal rescaling.** $\bar g$ removes the factor $a^2$ from the spacetime metric. $\chi_{\rm spinor}=a^{3/2}\psi$ removes the spatial volume weight from the wavefunction. The positive-energy projection selects the vacuum for the generator $H_\mu$ of conformal evolution. $\mathcal K$ contains the square-integrable pairs of spinors. $c_{\rm fermion}(f)$ is the fermion field smeared against $f$.
 
-**Angular momentum.** ${X_{\rm group}}_i$ are left-invariant differentiations. $C_i=i\sigma_i$ are spatial Clifford matrices. $l$ is a nonnegative integer and $j=l/2$ gives orbital angular momentum with generators $J_i$. $\mathbf S$ denotes spin one half. The combined momentum has label $j_{\rm total}=j\pm1/2$ when the indicated representation exists. The alternating symbol fixes orientation. The sign of the central group element restricts parity.
+**Angular momentum.** ${X_{\rm group}}_i$ are left-invariant differentiations. $C_i=\mathrm{i}\sigma_i$ are spatial Clifford matrices. $l$ is a nonnegative integer and $j=l/2$ gives orbital angular momentum with generators $J_i$. $\mathbf S$ denotes spin one half. The total angular momentum has label $j_{\rm total}=j\pm1/2$ when the indicated representation exists. The alternating symbol fixes orientation. The sign of the central group element restricts parity.
 
 **Mode matrices.** $\boldsymbol\sigma$ collects the three Pauli matrices. $\tau_i$ for $i=1,2,3$ are their copies acting on upper and lower components. $H_n$ is the generator restricted to one level. A zero mass gives complete transfer after one circuit. The same calculation for nonzero mass depends on level. Local field algebra distinguishes a region from its causal complement by the propagation of disturbances. $\not{\nabla}$ contracts the derivative with gamma matrices.
 
@@ -140,7 +140,7 @@
 
 **Energies and angles.** $U_{\rm evol}$ evolves all spinor modes over an interval. $U_n$ is the restriction to mode $n$. $E$ is a conformal energy and $E_n$ its positive value in one mode. $j_{\rm total}$ labels combined orbital and spin angular momentum. $\mathbf J$ collects its orbital generators $J_i$. $f(q)$ is the value of a spinor test function at a representative $q$.
 
-**Finite sets.** $D_{\rm local}$ is the proposed finite dimension of the space carrying all the fermion operators. Each independent mode admits two occupations, empty and filled. Commuting projections allow simultaneous classification by all these choices. $\nu$ on a lattice momentum labels one of four directions.
+**Finite sets.** $D_{\rm local}$ is the proposed finite dimension of the space carrying all the fermion operators. Each independent mode admits two occupations, empty and filled. Commuting projections allow simultaneous classification by all these choices. The subscript on a lattice momentum labels one of four grid directions.
 
 **Calculus.** $\arctan$ is the principal inverse tangent with values strictly between $-\pi/2$ and $\pi/2$. A double dot denotes two derivatives in proper time. A dagger is the adjoint, the conjugate transpose for matrices. An infinity sign denotes an unbounded limit.
 
@@ -307,20 +307,20 @@ This is a phenomenological choice motivated by the radiation energy scale. It ma
 Write $\bar g=d\eta^2-h$ and distinguish the Dirac operator of each metric by a subscript. Use gamma matrices satisfying $\{\gamma^a,\gamma^b\}=2\,\mathrm{diag}(1,-1,-1,-1)^{ab}I$. With spin frames identified by conformal rescaling, the four-dimensional transformation law [G4] gives
 
 $$
-(i\not{\nabla}_g-{m_{\mathrm{fermion}}})\psi
-=a^{-5/2}(i\not{\nabla}_{\bar g}-{\mu_{\mathrm{mass}}}){\chi_{\rm spinor}},\qquad
+(\mathrm{i}\not{\nabla}_g-{m_{\mathrm{fermion}}})\psi
+=a^{-5/2}(\mathrm{i}\not{\nabla}_{\bar g}-{\mu_{\mathrm{mass}}}){\chi_{\rm spinor}},\qquad
 {\chi_{\rm spinor}}=a^{3/2}\psi .
 $$
 
 The time derivative before rescaling contains $3a'/(2a)$. The factor $a^{3/2}$ removes it and preserves the positive Dirac norm since $dV_{a^2h}=a^3dV_h$. On the two copies of the rank-two spatial spin bundle $S_\epsilon$, in a constant choice of spin basis,
 
 $$
-i\partial_\eta{\chi_{\rm spinor}}=H_\mu{\chi_{\rm spinor}},\quad
+\mathrm{i}\partial_\eta{\chi_{\rm spinor}}=H_\mu{\chi_{\rm spinor}},\quad
 H_\mu=\begin{pmatrix}{\mu_{\mathrm{mass}}}&D_\epsilon\\D_\epsilon&-{\mu_{\mathrm{mass}}}\end{pmatrix},
 \quad H_\mu^2=(D_\epsilon^2+{\mu_{\mathrm{mass}}}^2)I_2.
 $$
 
-The spatial operator is self-adjoint on $H^1$ by ellipticity on a closed spin manifold. The evolution $U_{\rm evol}({s_{\mathrm{interval}}})=\exp(-i{s_{\mathrm{interval}}}H_\mu)$ is unitary on $\mathcal K=L^2(\Sigma,S_\epsilon\oplus S_\epsilon;dV_h)$. Its physical-time generator for rescaled data is $H_\mu/a$. The conformal energy $E$ labels a mode. Its proper-time phase rate is $E/a$.
+The spatial operator is self-adjoint on $H^1$ by ellipticity on a closed spin manifold. The evolution $U_{\rm evol}({s_{\mathrm{interval}}})=\exp(-\mathrm{i}{s_{\mathrm{interval}}}H_\mu)$ is unitary on $\mathcal K=L^2(\Sigma,S_\epsilon\oplus S_\epsilon;dV_h)$. Its physical-time generator for rescaled data is $H_\mu/a$. The conformal energy $E$ labels a mode. Its proper-time phase rate is $E/a$.
 
 ### Algebra, state and causality
 
@@ -337,18 +337,18 @@ Green hyperbolicity and causal propagation [G3] give graded locality for the spa
 
 ## 08  E3. Spectrum of the two spin structures
 
-Work in the descended left frame. Let ${X_{\rm group}}_i$ be left-invariant fields generated by $-i\sigma_i$ on $SU(2)$, where $\sigma_i$ are Pauli matrices. Then $[{X_{\rm group}}_i,{X_{\rm group}}_j]=2\varepsilon_{ijk}{X_{\rm group}}_k$ and $\nabla_{{X_{\rm group}}_i}{X_{\rm group}}_j=\varepsilon_{ijk}{X_{\rm group}}_k$ for the bi-invariant unit metric. With $C_i=i\sigma_i$, the oriented Clifford product $C_1C_2C_3=I$ gives
+Work in the descended left frame. Let ${X_{\rm group}}_i$ be left-invariant fields generated by $-\mathrm{i}\sigma_i$ on $SU(2)$, where $\sigma_i$ are Pauli matrices. Then $[{X_{\rm group}}_i,{X_{\rm group}}_j]=2\varepsilon_{ijk}{X_{\rm group}}_k$ and $\nabla_{{X_{\rm group}}_i}{X_{\rm group}}_j=\varepsilon_{ijk}{X_{\rm group}}_k$ for the bi-invariant unit metric. With $C_i=\mathrm{i}\sigma_i$, the oriented Clifford product $C_1C_2C_3=I$ gives
 
 $$
-D_\epsilon=\sum_i C_i {X_{\rm group}}_i+\tfrac14\sum_{ijk}\varepsilon_{ijk}C_iC_jC_k
-=\sum_i i\sigma_i {X_{\rm group}}_i+\tfrac32 I,\qquad f(-q)={\epsilon_{\mathrm{spin}}} f(q).
+D_\epsilon=\sum_i C_i {X_{\rm group}}_i+\tfrac14\sum_{ijk}\varepsilon_{ijk}C_i C_j C_k
+=\sum_i \mathrm{i}\sigma_i {X_{\rm group}}_i+\tfrac32 I,\qquad f(-q)={\epsilon_{\mathrm{spin}}} f(q).
 $$
 
 Here the three-index symbol is the alternating tensor. The scalar sign ${\epsilon_{\mathrm{spin}}}$ labels the gluing in this frame. Reversing Clifford conventions can reverse the spectral signs. Compare the general lens-space multiplicity problem in [C2].
 
 ### Count before taking the quotient
 
-By the Peter–Weyl decomposition, matrix coefficients of spin $j=l/2$ for integer $l\ge0$ have a spectator multiplicity $l+1$. Differentiating right multiplication acts on the other factor by $-2iJ_i$. The differential term becomes $4\mathbf S\cdot\mathbf J$ with $\mathbf S=\boldsymbol\sigma/2$. On total spin $j_{\rm total}=j\pm1/2$ it contributes $2[j_{\rm total}(j_{\rm total}+1)-j(j+1)-3/4]$.
+By the Peter–Weyl decomposition, matrix coefficients of spin $j=l/2$ for integer $l\ge0$ have a spectator multiplicity $l+1$. Differentiating right multiplication acts on the other factor by $-2\mathrm{i}J_i$. The differential term becomes $4\mathbf S\cdot\mathbf J$ with $\mathbf S=\boldsymbol\sigma/2$. On total spin $j_{\rm total}=j\pm1/2$ it contributes $2[j_{\rm total}(j_{\rm total}+1)-j(j+1)-3/4]$.
 
 | Branch | Eigenvalue and multiplicity on the cover |
 |---|---|
@@ -369,16 +369,16 @@ For each spatial eigenvector the four-component evolution has two energies $\pm 
 Consider a conformal interval of length $\pi$ entirely inside the history. Let $\tau_i$ denote the Pauli matrices acting on the two copies of $S_\epsilon$. In the mode of index $n$,
 
 $$
-U_n({s_{\mathrm{interval}}})=\cos(E_n{s_{\mathrm{interval}}})I-i\frac{\sin(E_n{s_{\mathrm{interval}}})}{E_n}
+U_n({s_{\mathrm{interval}}})=\cos(E_n{s_{\mathrm{interval}}})I-\mathrm{i}\frac{\sin(E_n{s_{\mathrm{interval}}})}{E_n}
 (\lambda_n\tau_1+{\mu_{\mathrm{mass}}}\tau_3).
 $$
 
 The exact formula follows from $H_n^2=E_n^2I$. For ${\mu_{\mathrm{mass}}}=0$, $\cos(\pi E_n)=0$ and $\sin(\pi E_n)=(-1)^{n+1}$. The signs in section 08 cancel the alternation. Completeness gives an identity on the entire rescaled Cauchy space,
 
 $$
-U_{\rm evol}(\pi)=i{\epsilon_{\mathrm{spin}}}\tau_1,\qquad
+U_{\rm evol}(\pi)=\mathrm{i}{\epsilon_{\mathrm{spin}}}\tau_1,\qquad
 \psi(\eta+\pi)=\left(\frac{a(\eta)}{a(\eta+\pi)}\right)^{3/2}
-i{\epsilon_{\mathrm{spin}}}\tau_1\psi(\eta) .
+\mathrm{i}{\epsilon_{\mathrm{spin}}}\tau_1\psi(\eta) .
 $$
 
 The equality uses comoving frame identification. The volume change cancels the real prefactor in the norm. There is no requirement that the data equal themselves after a spatial circuit. The two times are different.
@@ -427,7 +427,7 @@ The spatial quotient is continuous. It defines neither a mesh nor a lattice Dira
 
 *Figure 5. E5 is a separate flat Euclidean regulator test. Each dot is one corner, with counts 1, 4, 6, 4, 1. This graph uses four momentum coordinates and makes no causal claim about a discrete time.*
 
-Take dimensionless momentum ${u_{\mathrm{grid}}}_\nu$ modulo $2\pi$. The central-difference symbol $i\sum\gamma_\nu\sin {u_{\mathrm{grid}}}_\nu$ vanishes at all sixteen corners. With ${h_{\mathrm{corner}}}$ entries equal to $\pi$, orientation is $(-1)^{h_{\mathrm{corner}}}$. Adding a scalar Wilson term ${W_{\rm Wilson}}=\sum(1-\cos {u_{\mathrm{grid}}}_\nu)$ gives ${D_{\mathrm{grid}}}^\dagger {D_{\mathrm{grid}}}=(\sum\sin^2{u_{\mathrm{grid}}}_\nu+{W_{\rm Wilson}}^2)I$ and removes all zeros except the origin. It changes the chiral anticommutator to $2{W_{\rm Wilson}}\gamma_5$. No chiral lattice realization on the curved manifold has been established.
+Take dimensionless momentum ${u_{\mathrm{grid}}}_\nu$ modulo $2\pi$. The central-difference symbol $\mathrm{i}\sum_\nu{\gamma_{\rm grid}}_\nu\sin {u_{\mathrm{grid}}}_\nu$ vanishes at all sixteen corners. With ${h_{\mathrm{corner}}}$ entries equal to $\pi$, orientation is $(-1)^{h_{\mathrm{corner}}}$. Adding a scalar Wilson term ${W_{\rm Wilson}}=\sum_\nu(1-\cos {u_{\mathrm{grid}}}_\nu)$ gives ${D_{\mathrm{grid}}}^\dagger {D_{\mathrm{grid}}}=(\sum_\nu\sin^2{u_{\mathrm{grid}}}_\nu+{W_{\rm Wilson}}^2)I$ and removes all zeros except the origin. It changes the chiral anticommutator to $2{W_{\rm Wilson}}\gamma_5$. No chiral lattice realization on the curved manifold has been established.
 
 ## 12  Interacting fields and a surviving no-go proof
 
@@ -462,7 +462,7 @@ All samples use the units of section 01. E1–E2 take ${A_{\mathrm{dust}}}=3$, $
 | E1. History, 65 rows | The clock runs for $3(\pi+2{\phi_{\mathrm{echo}}})+8=21.2857846$ units. The conformal constraint residual vanishes analytically. |
 | E2. Echo, 31 rows | For ${d_{\mathrm{echo}}}=\pm{\phi_{\mathrm{echo}}}/2$, both delays are $18.911611$. The two redshifts are about $-0.690282$ and $2.228744$, respectively. |
 | E3. Levels, 16 rows | The first two multiplicities are 2 and 6. The corresponding massive energies are $5/2$ and $\sqrt{41}/2$. |
-| E4. Return, 32 rows | For $n=0$, ${\epsilon_{\mathrm{spin}}}=+1$, ${\mu_{\mathrm{mass}}}=2$ the first column is $(-4i/5,-3i/5)$ at one circuit. |
+| E4. Return, 32 rows | For $n=0$, ${\epsilon_{\mathrm{spin}}}=+1$, ${\mu_{\mathrm{mass}}}=2$ the first column is $(-4\mathrm{i}/5,-3\mathrm{i}/5)$ at one circuit. |
 | E5. Corners, 16 rows | The Wilson mass takes values $0,2,4,6,8$. Only one corner retains zero norm. |
 
 **Verification.** Python, Rust, C, Wolfram Language, Maple and MATLAB agreed with a 60-digit calculation to absolute error below $2.4\times10^{-14}$ across 4,800 fields. The reference uses quadrature, a weight count from angular momentum addition and a matrix exponential. It also checks the echo inversion. The tolerance was $10^{-10}$. The sources and repository record how to repeat the tests. Agreement cannot prove a global theorem or validate the model against nature.

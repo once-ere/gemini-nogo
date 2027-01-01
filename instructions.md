@@ -64,7 +64,7 @@
 
 **Friedmann constraint.** The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The gravity equation sets it to zero. A small computed value measures rounding error. The two a = 0 rows are limiting values, outside the spacetime.
 
-**Reading the program.** A or aa is A_dust and B or bb is B_rad. The angle phi is atan(A_dust/B_rad). The argument of size or radius is conformal time eta even when called t. The age function gives proper time. The slope p is the derivative of a with respect to eta.
+**Reading the program.** The constants dustLength and radiationLength (DUST and RADIATION in Rust) are A_dust and B_rad. The angle phi equals atan(A_dust/B_rad). A size or age function takes conformal time eta. The age is proper time t. The slope is the derivative of a with respect to eta.
 
 ### 02 / Light Echo
 
@@ -80,7 +80,7 @@
 
 **Redshift and delay.** a_launch is the size at emission and a_return is the size at reception. z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
 
-**Reading the program.** A and B, also written aa and bb, are the two lengths A_dust and B_rad. The argument of the size function is conformal time. Python x and y are emission and reception times in that coordinate. Rust x and y are instead the two sizes, a_launch and a_return.
+**Reading the program.** The constants dustLength and radiationLength (DUST and RADIATION in Rust) are A_dust and B_rad. The size function takes conformal time. Python uses eta_e and eta_r for the two times. Rust uses a_launch and a_return for the sizes. Only the size ratio gives one plus the redshift.
 
 ### 03 / Spin Spectrum
 
@@ -330,13 +330,13 @@
 
 **Source and pointer.** A source is a two-state system to be measured. A pointer is a second system whose final sign supplies a reading. Pauli matrix Z assigns +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus probability minus the minus probability. Mean X probes interference.
 
-**Strength.** g_A and g_B set source and pointer coupling to a wave mode. For g_A = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference in plus-reading probabilities for definite source signs. The likelihoods are (1 + m_read)/2 and (1 - m_read)/2.
+**Strength.** g_source and g_pointer set source and pointer coupling to a wave mode. For g_source = 1/4 the measurement strength m_read = sin(2 pi g_pointer) is the difference in plus-reading probabilities for definite source signs. The likelihoods are (1 + m_read)/2 and (1 - m_read)/2.
 
 **Conditioning.** With initial mean Z equal to 0.6, the chance of a plus reading is p_plus = (1 + 0.6 m_read)/2. Selected Z means the mean among runs with that reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that a reading has occurred. It does not explain why one particular result occurred.
 
 **Disturbance and reversal.** Average X includes both results. Divide by its initial value 0.8 to obtain the retained contrast v_keep. A sharp reading distinguishes the signs perfectly. In the reversal test a sharp measurement has p_plus equal to the initial plus weight and r_keep is the probability of no random projection of the memory. A projection keeps only the recorded alternative.
 
-**Reading the program.** The input g is g_B, and m is m_read. In C and Python p gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two joint probabilities that must be added for p_plus. The last output is the initial contrast 0.8 multiplied by v_keep.
+**Reading the program.** The program uses pointerCoupling in Maple, MATLAB and Wolfram, and g_pointer elsewhere. The strength m_read is a difference between two conditional probabilities. In MATLAB the two terms pos and neg are joint probabilities. Their sum is p_plus. Maple computes that sum directly. The last output is 0.8 times v_keep.
 
 ### 19 / Memory
 

@@ -27,10 +27,11 @@
 # at reception. z_red = a_return/a_launch - 1 is the fractional change in
 # wavelength. Positive means stretching. The delay is the integral of a over the
 # light trip in conformal time. Its value alone need not fix the redshift.
-# Reading the program. A and B, also written aa and bb, are the two lengths
-# A_dust and B_rad. The argument of the size function is conformal time.
-# Python x and y are emission and reception times in that coordinate. Rust x
-# and y are instead the two sizes, a_launch and a_return.
+# Reading the program. The constants dustLength and radiationLength (DUST
+# and RADIATION in Rust) are A_dust and B_rad. The size function takes
+# conformal time. Python uses eta_e and eta_r for the two times. Rust uses
+# a_launch and a_return for the sizes. Only the size ratio gives one plus
+# the redshift.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for
@@ -39,29 +40,29 @@
 # Can a returning light pulse change color?
 from math import atan2, cos, sin, pi
 
-A, B = 3., 4.
-phi = atan2(A, B)
+dustLength, radiationLength = 3., 4.
+phi = atan2(dustLength, radiationLength)
 
 
 # Use A_dust=3, B_rad=4 and phi_echo=atan(3/4). Launch at (k+1) phi_echo/16 and receive pi conformal time
 # units later.
-def scale(t):
-    return 2*A*sin(t/2)**2 + B*sin(t)
+def scale(eta):
+    return 2*dustLength*sin(eta/2)**2 + radiationLength*sin(eta)
 
 
-def proper(t):
-    return A*(t-sin(t)) + B*(1-cos(t))
+def proper(eta):
+    return dustLength*(eta-sin(eta)) + radiationLength*(1-cos(eta))
 
 
 def echo():
     # A ray returns to the same spatial point at a later event. The size ratio sets its
     # redshift while the difference of integrated ages gives the delay.
     for k in range(31):
-        x = (k+1)*phi/16
-        y = x+pi
+        eta_e = (k+1)*phi/16
+        eta_r = eta_e+pi
         # The phase shift pi reverses the sine about the mean radius 3. The two sizes must
         # add to 6.
-        yield 2, k, x-phi, scale(x), scale(y), scale(y)/scale(x)-1, proper(y)-proper(x)
+        yield 2, k, eta_e-phi, scale(eta_e), scale(eta_r), scale(eta_r)/scale(eta_e)-1, proper(eta_r)-proper(eta_e)
 
 
 # CSV order after example and k: Offset, Launch size, Return size, Redshift, Delay.

@@ -27,10 +27,11 @@
 # at reception. z_red = a_return/a_launch - 1 is the fractional change in
 # wavelength. Positive means stretching. The delay is the integral of a over the
 # light trip in conformal time. Its value alone need not fix the redshift.
-# Reading the program. A and B, also written aa and bb, are the two lengths
-# A_dust and B_rad. The argument of the size function is conformal time.
-# Python x and y are emission and reception times in that coordinate. Rust x
-# and y are instead the two sizes, a_launch and a_return.
+# Reading the program. The constants dustLength and radiationLength (DUST
+# and RADIATION in Rust) are A_dust and B_rad. The size function takes
+# conformal time. Python uses eta_e and eta_r for the two times. Rust uses
+# a_launch and a_return for the sizes. Only the size ratio gives one plus
+# the redshift.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for
@@ -41,9 +42,9 @@
 # maple.csv.
 if not assigned('destination') then destination := "maple.csv" end if:
 Digits := 35:
-aa := 3: bb := 4: phi := arctan(aa/bb):
-radius := u -> aa*(1-cos(u))+bb*sin(u):
-age := u -> aa*(u-sin(u))+bb*(1-cos(u)):
+dustLength := 3: radiationLength := 4: phi := arctan(dustLength/radiationLength):
+radius := u -> dustLength*(1-cos(u))+radiationLength*sin(u):
+age := u -> dustLength*(u-sin(u))+radiationLength*(1-cos(u)):
 fd := fopen(destination,WRITE,TEXT):
 # CSV order after example and k: Offset, Launch size, Return size, Redshift, Delay.
 emit := proc(ex,k,values)

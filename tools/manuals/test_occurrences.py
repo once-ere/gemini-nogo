@@ -4,7 +4,11 @@ Run with python tools/manuals/test_occurrences.py from the repository root.
 Each expected list is supplied explicitly, independently of the main register.
 """
 from collections import Counter
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+
+from formula_pairs import expressions, in_reading_order
 
 from occurrences import ROOT, math_names, scan
 
@@ -41,6 +45,52 @@ class NotationTests(unittest.TestCase):
         self.assert_names(r"\theta_\pm", "theta_plus", "theta_minus")
         self.assert_names(r"\delta^i{}_j", "delta_ij")
         self.assert_names(r"H^1,L^1,L^2,H,L", "H^1", "L^1", "L^2", "H", "L")
+
+    def test_products_and_differentiation(self):
+        self.assert_names(r"C_iC_jC_k", "C_i", "C_i", "C_i")
+        self.assert_names(r"D_kW^k", "D", "W")
+        self.assert_names(r"\partial_aR\,\partial_bR", "partial", "R", "partial", "R")
+        self.assert_names(r"\partial_t,\partial_r", "partial", "t", "partial", "r")
+        self.assert_names(r"\nabla_U U", "nabla", "U", "U")
+        self.assert_names(r"\Box_g", "Box", "g")
+        self.assert_names(r"\xi_t,\Sigma_t,h_t", "xi", "Sigma", "h", "t", "t", "t")
+        self.assert_names(r"dV_{a^2h}", "dV", "a", "h")
+        self.assert_names(r"\nabla^aT^{\phi_{\rm clock}}_{ab}", "nabla", "T_clock_ab", "phi_clock")
+
+    def test_limits_and_components(self):
+        self.assert_names(r"\int_1^a da_{\rm int}", "int", "a", "d", "a_int")
+        self.assert_names(r"\sum_s P_s", "sum", "s", "P_s")
+        self.assert_names(r"\nabla^a U_a", "nabla", "U")
+        self.assert_names(r"\sum_i C_i", "sum", "C_i")
+
+    def test_matrix_and_tensor_indices(self):
+        self.assert_names(r"\mathrm{i}C_i", "i", "C_i")
+        self.assert_names(r"\gamma^d,\gamma^5,{\gamma_{\rm grid}}_\nu",
+                          "gamma^a", "gamma_5", "gamma_grid")
+        self.assert_names(r"T^a{}_{\mu\rho}T_{a\nu\sigma}", "T^lambda_munu", "T^lambda_munu")
+        self.assert_names(r"J_5^a {J_5}_a", "J_5", "J_5")
+        self.assert_names(r"g_{\rm source}g_{\rm pointer}", "g_source", "g_pointer")
+        self.assert_names(r"\sqrt{-\det g}", "sqrt", "det", "g")
+
+    def test_reading_order(self):
+        # An exchanged pair of terms could survive a count-by-name check.
+        # A drawing between the terms also has to be inserted at its call site.
+        with TemporaryDirectory(dir=ROOT / "build" if (ROOT / "build").exists() else ROOT) as work:
+            folder = Path(work)
+            page = folder / "chapter.md"
+            art = folder / "test.tikz"
+            tex = folder / "chapter.tex"
+            page.write_text("$X$ $Y$\n![Sample](figures/test.png)\n$$\nXY-YX\n$$\n", encoding="utf8")
+            art.write_text("$Z$\n", encoding="utf8")
+            tex.write_text("\\begin{document}\n\\(X\\) \\(Y\\)\n$Z$\n"
+                           "\\[\\fitdisplay{\nYX-XY\n}\\]\n", encoding="utf8")
+            left = in_reading_order(page, {"test": art})
+            right = list(expressions(tex))
+            self.assertEqual([row[3] for row in left], ["X", "Y", "Z", "XY-YX"])
+            self.assertEqual(left[2][:3], (2, art, 1))
+            self.assertEqual(right[-1][:2], (5, "YX-XY"))
+            self.assertEqual(Counter(math_names(left[-1][3])), Counter(math_names(right[-1][1])))
+            self.assertNotEqual(left[-1][3], right[-1][1])
 
     def test_guide_shell_commands(self):
         # A command can quote two shell variables on one line. No commands

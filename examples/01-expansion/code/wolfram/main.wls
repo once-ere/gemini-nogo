@@ -26,10 +26,11 @@
 (* Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The *)
 (* gravity equation sets it to zero. A small computed value measures rounding *)
 (* error. The two a = 0 rows are limiting values, outside the spacetime. *)
-(* Reading the program. A or aa is A_dust and B or bb is B_rad. The angle phi *)
-(* is atan(A_dust/B_rad). The argument of size or radius is conformal time eta *)
-(* even when called t. The age function gives proper time. The slope p is the *)
-(* derivative of a with respect to eta. *)
+(* Reading the program. The constants dustLength and radiationLength (DUST *)
+(* and RADIATION in Rust) are A_dust and B_rad. The angle phi equals *)
+(* atan(A_dust/B_rad). A size or age function takes conformal time eta. The *)
+(* age is proper time t. The slope is the derivative of a with respect to *)
+(* eta. *)
 (* CSV means comma-separated values. Read each row as example number, index k and *)
 (* five measured or calculated values. The names in the equations above identify *)
 (* physical quantities. The source below uses local variable names for *)
@@ -39,10 +40,10 @@
 (* Run as a separate WolframScript process. The calculation starts with a clean Global *)
 (* context. *)
 ClearAll["Global`*"];
-aa=3; bb=4; phi=ArcTan[aa/bb]; end=Pi+2 phi;
-radius[t_] := aa (1-Cos[t])+bb Sin[t];
-age[t_] := aa (t-Sin[t])+bb (1-Cos[t]);
-constraint = FullSimplify[radius'[t]^2+radius[t]^2-2 aa radius[t]-bb^2];
+dustLength=3; radiationLength=4; phi=ArcTan[dustLength/radiationLength]; end=Pi+2 phi;
+radius[eta_] := dustLength (1-Cos[eta])+radiationLength Sin[eta];
+age[eta_] := dustLength (eta-Sin[eta])+radiationLength (1-Cos[eta]);
+constraint = FullSimplify[radius'[eta]^2+radius[eta]^2-2 dustLength radius[eta]-radiationLength^2];
 If[constraint =!= 0,Exit[1]];
 (* A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into *)
 (* 64 steps, including both limiting endpoints. *)

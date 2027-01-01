@@ -60,8 +60,8 @@ Source and pointer. A source is a two-state system to be measured. A pointer
 is a second system whose final sign supplies a reading. Pauli matrix Z
 assigns +1 and -1 to the source alternatives. X swaps them. Mean Z is the
 plus probability minus the minus probability. Mean X probes interference.
-Strength. g_A and g_B set source and pointer coupling to a wave mode. For
-g_A = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference
+Strength. g_source and g_pointer set source and pointer coupling to a wave mode. For
+g_source = 1/4 the measurement strength m_read = sin(2 pi g_pointer) is the difference
 in plus-reading probabilities for definite source signs. The likelihoods are
 (1 + m_read)/2 and (1 - m_read)/2.
 Conditioning. With initial mean Z equal to 0.6, the chance of a plus reading
