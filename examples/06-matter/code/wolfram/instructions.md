@@ -16,6 +16,8 @@
 
 **Geometry at rest.** A sphere of areal radius R has area 4 pi R^2. At maximum size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its continuous limit at the equator.
 
+**Reading the program.** The input u is u_dust. The expression 1 + 2 u is S, stored as scale, s, a or b. The variable mass or m is m_enc. The third numerical result is this enclosed mass. The fourth is R_0, twice S times the square root of u.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

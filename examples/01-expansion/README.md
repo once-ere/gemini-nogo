@@ -16,6 +16,8 @@
 
 **Friedmann constraint.** The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The gravity equation sets it to zero. A small computed value measures rounding error. The two a = 0 rows are limiting values, outside the spacetime.
 
+**Reading the program.** A or aa is A_dust and B or bb is B_rad. The angle phi is atan(A_dust/B_rad). The argument of size or radius is conformal time eta even when called t. The age function gives proper time. The slope p is the derivative of a with respect to eta.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

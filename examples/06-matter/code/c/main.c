@@ -26,6 +26,10 @@
 // size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial
 // distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its
 // continuous limit at the equator.
+// Reading the program. The input u is u_dust. The expression 1 + 2 u is S,
+// stored as scale, s, a or b. The variable mass or m is m_enc. The third
+// numerical result is this enclosed mass. The fourth is R_0, twice S times the
+// square root of u.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

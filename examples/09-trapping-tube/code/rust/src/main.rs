@@ -26,6 +26,11 @@
 // Physical interval. Keep the contracting part with 0 < t_A < pi in the chosen
 // units. The dashed continuation lies outside the model. Bisection locates a
 // boundary by repeatedly halving an interval that brackets the crossing.
+// Reading the program. The argument x is chi and u is u_dust. The slope
+// variable, also called dt or d, is the derivative of t_A with respect to chi.
+// The value radial, X in C and a in Rust, is X_A. The last column subtracts
+// the squared slope from X_A squared. The graph plots crossing time against
+// angle.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

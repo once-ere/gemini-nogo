@@ -16,6 +16,8 @@
 
 **Reading.** The overlap is the magnitude of the inner product of the two possible field states. It equals one when they coincide. The signal is the mean negative Y reading of the pointer. A relative phase, or difference of wave angles, can survive a return to vacuum. Interaction energy is stored in the coupling between systems.
 
+**Reading the program.** The local t is t_mode. A complex a or displacement is the oscillator shift in the positive pointer branch. The local n or number is the mean occupation over both branches, half the squared magnitude of this shift. The interaction energy is its negative in these units.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

@@ -42,13 +42,13 @@
 
 **Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor $a$, $\ddot a$ is its second derivative in proper time. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
 **Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
 
-**Curvature.** The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
+**Curvature.** The Riemann tensor $R_{abcd}$ records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
 
 ### Quantum operators and domains
 
@@ -56,19 +56,19 @@
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
-**Function spaces.** $L^2$ means square integrable for the stated measure. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+**Function spaces.** $L^1$ requires finite integral of absolute value. $L^2$ requires finite integral of squared magnitude. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on $L$ or the derivative order on $H$. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-i\psi_2,i\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms $e^a$ returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
-**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
+**Field algebra.** A $C^*$ algebra is a complete normed complex algebra with an adjoint satisfying $\|B_{\rm obs}^*B_{\rm obs}\|=\|B_{\rm obs}\|^2$ for every observable or algebra element $B_{\rm obs}$. A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
 
 **Symmetry and locality.** A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
 
@@ -80,7 +80,7 @@
 
 **Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-**Topology.** $S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+**Topology.** $\mathbb S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $\mathbb S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 **Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -138,7 +138,7 @@
 
 ### Further notation for the derivations
 
-**Geometry and spin.** $q$ is a point of the unit three-sphere written as a unit quaternion, a real number and three imaginary components of total squared length one. $q$ and $-q$ represent the same place. $\phi_{\rm azimuth}$ is the azimuthal angle. $\psi_{\rm ref}$ denotes a second spinor in the conserved inner product. $S^2$ is a unit two-sphere and $S$ without an exponent is the length profile of the matter shells.
+**Geometry and spin.** $q$ is a point of the unit three-sphere written as a unit quaternion, a real number and three imaginary components of total squared length one. $q$ and $-q$ represent the same place. $\phi_{\rm azimuth}$ is the azimuthal angle. $\psi_{\rm ref}$ denotes a second spinor in the conserved inner product. $\mathbb S^2$ is a unit two-sphere and $S$ is the shell length profile, so $S^2$ is a squared length.
 
 **Kinematics.** $p,p_{\rm ref}$ denote two momenta in the flat-space theorem. Null momentum has zero squared spacetime length. A boost relates frames moving uniformly relative to one another. Dotted and undotted Greek indices in the supercharge equation identify the two conjugate types of spinor component. A hat as in $\hat 0$ on a component labels a unit frame direction. $\circ$ composes maps, rightmost first. $\mathfrak{so}(3)$ is the algebra of infinitesimal spatial rotations, represented by real antisymmetric three by three matrices.
 
@@ -200,7 +200,7 @@ Two distinguishable types of equal rest mass move together. Their number current
 | One population | Each $0<{u_{\mathrm{dust}}}<1$ occurs once. The level ${u_{\mathrm{dust}}}=0$ is a single regular center. |
 | Two populations | A polarity tag distinguishes two copies with identical counts. They meet smoothly at ${u_{\mathrm{dust}}}=1$. Each has its own center. One can use signed $\cos\chi$ on the double. |
 
-**Global laws.** Require connected compact smooth orientable slices without boundary, ordinary interior orbits $S^2$ of a spherical action, no further sheets and a regular quadratic turn of ${u_{\mathrm{dust}}}$ at 1. With two caps the result is $S^3$. With one cap a regular seam pairs boundary points without fixed points. The only nonidentity map commuting with every rotation of the sphere is the antipodal map. Indeed, the stabilizer of a pole fixes just the two poles. Equivariance then fixes the map everywhere. The ball with this identification is $\mathbb{RP}^3$.
+**Global laws.** Require connected compact smooth orientable slices without boundary, ordinary interior orbits $\mathbb S^2$ of a spherical action, no further sheets and a regular quadratic turn of ${u_{\mathrm{dust}}}$ at 1. With two caps the result is $\mathbb S^3$. With one cap a regular seam pairs boundary points without fixed points. The only nonidentity map commuting with every rotation of the sphere is the antipodal map. Indeed, the stabilizer of a pole fixes just the two poles. Equivariance then fixes the map everywhere. The ball with this identification is $\mathbb{RP}^3$.
 
 > The matter census chooses between two topologies under explicit global laws. The list of allowed orbit types and the rule against extra copies are substantive assumptions. A stress tensor observed in a small laboratory cannot provide this census.
 
@@ -286,7 +286,7 @@ K_\perp=\frac{\ddot R}{R}=-{b_{\mathrm{tide}}},\qquad
 K_r=\frac{\ddot {X_{\mathrm{rad}}}}{{X_{\mathrm{rad}}}}=\frac{(-{m_{\mathrm{enc}}}/R^2)'}{R'}=2{b_{\mathrm{tide}}}-4\pi G\rho .
 $$
 
-The last ratio is evaluated by continuity at the turn. The trace is $-4\pi G\rho$, strictly negative. A radially stretching cloud can still focus. In terms of the mean density defined by gravitational mass, $\bar\rho=3{m_{\mathrm{enc}}}/(4\pi GR^3)$, radial stretching occurs exactly where $\rho<2\bar\rho/3$.
+The expression containing a radial derivative in its denominator is evaluated by continuity at the equator. The trace is $-4\pi G\rho$, strictly negative. A radially stretching cloud can still focus. In terms of the mean density defined by gravitational mass, $\bar\rho=3{m_{\mathrm{enc}}}/(4\pi GR^3)$, radial stretching occurs exactly where $\rho<2\bar\rho/3$.
 
 Let $h_r=\dot {X_{\mathrm{rad}}}/{X_{\mathrm{rad}}}$, $h_\perp=\dot R/R$ and $\Theta=h_r+2h_\perp$. Differentiating the logarithmic rates gives the irrotational Raychaudhuri identity directly,
 
@@ -378,11 +378,11 @@ $$
 
 Both are positive since the branch has ${u_{\mathrm{dust}}}>1/2$. Thus $t_A'^2-X_A^2<0$ and the tube is spacelike. On it $\partial_t\theta_+=-2{m_{\mathrm{enc}}}/R^3<0$, $\theta_-<0$ and $k_-\theta_+=(1+t_A'/X_A)\partial_t\theta_+<0$. This is future outer in the indicated convention.
 
-On $S^3$ the equator is itself a sphere, doubly marginal at rest. On $\mathbb{RP}^3$ it is a one-sided projective plane. The two normal directions interchange around a loop there. The center has zero area. Neither quotient endpoint counts as a two-sided sphere. This calculation does not locate an event horizon, classify all tilted surfaces or assume asymptotically flat infinity.
+On $\mathbb S^3$ the equator is itself a sphere, doubly marginal at rest. On $\mathbb{RP}^3$ it is a one-sided projective plane. The two normal directions interchange around a loop there. The center has zero area. Neither quotient endpoint counts as a two-sided sphere. This calculation does not locate an event horizon, classify all tilted surfaces or assume asymptotically flat infinity.
 
 ## 10  A quantum field on the recovered geometry
 
-The spatial double can be written as unit quaternions $q=(\cos\chi,\sin\chi\,\mathbf n)$, with $\mathbf n\in S^2$ and $0\leq\chi\leq\pi$. The quotient identifies $q$ with $-q$. Left multiplication of an oriented imaginary quaternion basis by $q$ gives three independent vectors equivariant under the antipodal differential. They descend to the quotient. Orthonormalize in the smooth spatial metric and adjoin $U$. This constructs a global tetrad even where spherical coordinates fail.
+The spatial double can be written as unit quaternions $q=(\cos\chi,\sin\chi\,\mathbf n)$, with $\mathbf n\in \mathbb S^2$ and $0\leq\chi\leq\pi$. The quotient identifies $q$ with $-q$. Left multiplication of an oriented imaginary quaternion basis by $q$ gives three independent vectors equivariant under the antipodal differential. They descend to the quotient. Orthonormalize in the smooth spatial metric and adjoin $U$. This constructs a global tetrad even where spherical coordinates fail.
 
 **Spin convention.** Use the trivial spin lift relative to this oriented framing as a fixed field law. On the quotient the other lift twists around the noncontractible loop. Our selection is a convention for the probe. The classical uniqueness statement is independent of it. A tetrad rotation changes component expressions without changing the metric or free fall.
 
@@ -454,7 +454,7 @@ For a Lorentz-covariant conserved current the charged massless bound concerns $|
 
 The net-chirality obstruction [T4] and a free Euclidean formulation [T5] use specific hypotheses on a lattice operator. The latter asks for a smooth periodic momentum symbol, suitable continuum behavior, absence of unwanted zeros and ordinary anticommutation with $\gamma_5$. A manifold alone cannot choose the operator.
 
-On the $t=0$ slice take a finite irregular graph of short geodesic edges. Use four-component Euclidean Clifford matrices, a unit tangent $n_{ij}$ at $i$ pointing to $j$, length ${d_{\mathrm{edge}}}_{ij}$ and spin parallel transport $U_{{\rm edge},ij}$ from $j$ to $i$. In parallel frames $\gamma_5$ is constant and anticommutes with $\gamma(n)$. Take the following spatial blocks with a Wilson term,
+On the $t=0$ slice take a finite irregular graph of short geodesic edges. Use four-component Euclidean Clifford matrices, a unit tangent $n_{ij}$ at $i$ pointing to $j$, length ${d_{\mathrm{edge}}}_{ij}$ and spin parallel transport $U_{{\rm edge},ij}$ from $j$ to $i$. In parallel frames $\gamma_5$ is constant and anticommutes with $\gamma(n_{ij})$. Take the following spatial blocks with a Wilson term,
 
 $$
 {D_{\mathrm{edge}}}_{ij}=\frac{(\gamma(n_{ij})-{r_{\mathrm{W}}}I)U_{{\rm edge},ij}}{2{d_{\mathrm{edge}}}_{ij}},\qquad

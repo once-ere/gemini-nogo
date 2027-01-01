@@ -44,7 +44,7 @@
 
 **Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-**Topology.** $S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+**Topology.** $\mathbb S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $\mathbb S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 **Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -72,7 +72,7 @@
 
 **Second proposal.** Teleparallel means using a flat connection that can have torsion. Torsion is the antisymmetric part of the connection in coordinate directions. A noncommutative product is one whose result may depend on order. A proposed clock by itself measures only time. A spatial ruler must also distinguish different points on one time slice.
 
-**Waves and signs.** A periodic wave has the same value after a circuit. An antiperiodic one reverses sign. For $n$ whole waves on a loop of length one, wavelength is $1/n$. A lattice takes samples at separate points. A central difference estimates slope from two neighbors. Different waves can agree on all those samples.
+**Waves and signs.** A periodic wave has the same value after a circuit. An antiperiodic one reverses sign. For a positive integer $n_{\rm waves}$ of complete waves on a loop of unit length, the wavelength is $1/n_{\rm waves}$. A lattice takes samples at separate points. The angle $u_{\rm grid}$ is wave momentum times lattice spacing in units with reduced Planck constant one. The grid plot shows the sine of that angle. A central difference estimates slope from two neighbors. Different waves can agree on all those samples.
 
 **Bounce test.** A bounce is a positive minimum of the scale factor with contraction followed by expansion. $x_{\rm rate}$ is a squared rate divided by its bound and $y_{\rm density}$ is the matter term divided by that bound. $f_{\rm density}$ is density divided by bounce density in the separate radiation example. A zero rate also needs the correct change of sign.
 
@@ -217,10 +217,10 @@ Gemini suggests that making space finite guarantees one common quantum descripti
 
 ### Count the waves
 
-Imagine a loop one meter long. One full wave fits if its wavelength is one meter. Two fit if each is half a meter long. For $n$ complete waves the wavelength is
+Imagine a loop one meter long. One full wave fits if its wavelength is one meter. Two fit if each is half a meter long. For $n_{\rm waves}$ complete waves the wavelength is
 
 $$
-\text{wavelength}=\frac{1\ \text{meter}}{n}.
+\text{wavelength}=\frac{1\ \text{meter}}{n_{\rm waves}}.
 $$
 
 Is there a biggest positive whole number? No. The loop limits the longest wave of this kind. It sets no shortest wavelength. Real strings are made of atoms, but the model in question is continuous.

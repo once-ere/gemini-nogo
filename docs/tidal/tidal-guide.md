@@ -62,7 +62,7 @@
 
 **Signs.** Source A and pointer B each have two possible signs. The matrices $X,Y,Z$ are three spin measurements with outcomes $+1,-1$. $Z$ distinguishes the two reference states. $X$ compares equal sums and differences. $Y$ tests a relative quarter-turn. A negative sign in front of $Y$ exchanges those two outcome labels. Subscripts A and B specify the system.
 
-**Coupling.** $g_A$ couples the source to the wave and $g_B$ couples the pointer to it. A full circuit generates a two-body phase with angle $\theta=4\pi g_Ag_B$. $m_{\rm read}=\sin(2\theta)$ measures the difference between plus-reading probabilities for two definite inputs. $v_{\rm keep}$ measures how much of the input interference remains after ignoring the reading. For the ideal one-mode apparatus their squared values sum to one.
+**Coupling.** $g_A$ couples the source to the wave and $g_B$ couples the pointer to it. A full circuit generates a two-body phase with angle $\theta=4\pi g_A\,g_B$. $m_{\rm read}=\sin(2\theta)$ measures the difference between plus-reading probabilities for two definite inputs. $v_{\rm keep}$ measures how much of the input interference remains after ignoring the reading. For the ideal one-mode apparatus their squared values sum to one.
 
 **Reversal.** $r_{\rm keep}$ is the probability that no random projection of the memory occurs. If the two ideal reading weights are 0.8 and 0.2, a certain projection followed by perfect reversal gives return probability $0.8^2+0.2^2=0.68$. This calculation distinguishes loss of phase from merely leaving a copy somewhere.
 

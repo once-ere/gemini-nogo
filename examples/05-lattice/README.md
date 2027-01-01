@@ -16,6 +16,8 @@
 
 **Wilson term.** W_Wilson is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a corner W_Wilson = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid equals the kinetic column plus W_Wilson^2, with the sum multiplying the identity matrix. Dagger means transpose and complex conjugation. Only the origin keeps zero mass.
 
+**Reading the program.** Each bit of k selects zero or pi for one u_grid. A local h counts the pi entries and w is W_Wilson. A variable called kin or kinetic is a sum of squared sines. The orientation uses the product of cosines, including their signs.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

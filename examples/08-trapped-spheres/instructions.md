@@ -16,6 +16,8 @@
 
 **Trapped or marginal.** A future trapped sphere has both expansions negative. If the outward one is zero and the inward one negative, the sphere is marginal. Tiny computed values near zero require a mathematical sign check. This local test alone does not locate a global event horizon.
 
+**Reading the program.** The local angle eta, e or x is eta_shell. Its sine divided by one plus its cosine equals tan(eta_shell/2). The velocity v or vel is dR/dt. Add 0.2 to this velocity for the outward front and subtract it for the inward front before multiplying by 2/R.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

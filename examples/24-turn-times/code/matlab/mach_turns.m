@@ -25,6 +25,10 @@
 % I1 and the comparison. I1 asks whether matter alone fixes free fall under fixed laws.
 % Synchronous rest means all layers turn together. Only the middle row obeys that law.
 % Other rows deliberately drop it while keeping the same particle counts and binding law.
+% Reading the program. The local phase is eta_shell and offset is B_turn. The
+% shape factor is one plus the cosine of the phase. The speed is the time
+% derivative of R. The last result, scale or radialScale, gives X_rad at fixed
+% time, including the change of turn time across layers.
 % CSV means comma-separated values. Each line starts with the example and row numbers,
 % followed by phase, offset, radius, speed, scale.
 % Differentiate the shell radius at fixed time. Neighboring layers have different turn

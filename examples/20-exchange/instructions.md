@@ -16,6 +16,8 @@
 
 **Rotating-wave approximation.** Keep only transitions that conserve the number of matter plus field excitations. Starting excited in vacuum leaves two states. The full model also allows both systems to gain or lose a quantum together. The ground-state probability times 1.2 must equal field plus interaction energy for this initial state.
 
+**Reading the program.** The input t is t_mode. The position in the state vector counts oscillator quanta from zero. Odd occupation selects the matter ground state, so its probability pg or ground sums those weights. In MATLAB mix is the interaction matrix and H includes both free energies.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

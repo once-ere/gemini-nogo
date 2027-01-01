@@ -29,6 +29,10 @@
 // x_real + i x_imag, squared magnitude is x_real^2 + x_imag^2. The two weights
 // sum to one. The second weight depends on the choice of basis. It does not
 // count newly created particles.
+// Reading the program. The local mass m or mu is mu_mass. The off-diagonal
+// entry l, ell, lam or lambda is lambda_n. H or h is the two-component
+// Hamiltonian and U or u its evolution over one circuit. In C, c and d are the
+// real and imaginary parts of U11 and b is the imaginary part of U21.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

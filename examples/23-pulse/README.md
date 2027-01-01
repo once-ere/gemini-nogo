@@ -16,6 +16,8 @@
 
 **Energy and scale.** The mean radiated energy is 15 sqrt(pi) d_noise divided by 4 sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is logarithmic, so equal steps multiply values by the same factor. Infinite Gaussian tails mean the pulse never stops exactly.
 
+**Reading the program.** The variable t is the width T_pulse. The ratio p is p_width. The value d, called chi in C and Wolfram, is d_noise. The amplitude is A_pulse. When phase is computed before the amplitude, it is the phase for unit amplitude.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

@@ -16,6 +16,8 @@
 
 **Deficit.** The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and the deficit is (1 - V)/4. Energy conservation would require another system to gain this amount. The unchanged clock supplies no such term.
 
+**Reading the program.** The local t or tau is u_clock. H or h includes mixing and Q or z is q_flavor. In matrix calculations rho is the two-state density matrix. A variable off gives one off-diagonal entry, V/2. The deficit subtracts the current mixed energy from its initial value 2.25.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

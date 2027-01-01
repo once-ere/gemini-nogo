@@ -16,6 +16,8 @@
 
 **Memory.** Earlier forces affect later motion of the same field modes. Partial recovery of contrast can occur as their phases realign. The comparison model forgets a fixed fraction in each equal time step and gives 2^(-x_time).
 
+**Reading the program.** The input t is x_time. Python chi and C a give chi_loss. The rate column is the derivative of chi_loss with respect to x_time. To get the slope of visibility multiply that column by minus the current visibility.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

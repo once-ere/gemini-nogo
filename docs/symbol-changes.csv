@@ -1,0 +1,627 @@
+name at 3cc7ff1,current name,meaning at 3cc7ff1,current meaning
+A,A,first internal flavor in the clock study,first internal flavor in the clock study
+A_area,A_area,area of a symmetry sphere,area of a symmetry sphere
+A_dust,A_dust,conserved dust length,conserved dust length
+A_map,A_map,integer matrix acting on the horizontal coordinates in the twist,integer matrix acting on the horizontal coordinates in the twist
+A_pulse,A_pulse,peak amplitude of the applied Gaussian force,peak amplitude of the applied Gaussian force
+A_trace,A_trace,coefficient of the Euler density in the trace anomaly,coefficient of the Euler density in the trace anomaly
+B,B,second internal flavor in the clock study,second internal flavor in the clock study
+B_corr,B_corr,normalized spatial correlation of two tidal responses,normalized spatial correlation of two tidal responses
+B_max,B_max,upper scale for squared expansion,upper scale for squared expansion
+B_obs,B_obs,observable in the field algebra,observable in the field algebra
+B_rad,B_rad,positive radiation length,positive radiation length
+B_scalar,B_scalar,scalar fermion bilinear formed with the Dirac adjoint,scalar fermion bilinear formed with the Dirac adjoint
+B_turn,B_turn,signed difference between outermost and central turn times when simultaneity is relaxed,signed difference between outermost and central turn times when simultaneity is relaxed
+Box,Box,wave operator formed by contraction of two covariant derivatives,wave operator formed by contraction of two covariant derivatives
+C_abcd,C_abcd,Weyl curvature tensor,Weyl curvature tensor
+C_bound,C_bound,positive lower comparison constant for spatial metrics,positive lower comparison constant for spatial metrics
+C_claim,C_claim,conclusion of a theorem,conclusion of a theorem
+C_epsilon,C_epsilon,constant in the operator estimate at the chosen relative bound,constant in the operator estimate at the chosen relative bound
+C_i,C_i,Clifford multiplication along spatial direction i,Clifford multiplication along spatial direction i
+C_shift,C_shift,candidate constant translation of the dust clock,candidate constant translation of the dust clock
+C_size,C_size,quadrature sum of the dust and radiation lengths,quadrature sum of the dust and radiation lengths
+C_spec,C_spec,coefficient of the fifth power in the spectral density,coefficient of the fifth power in the spectral density
+C_star,C_star,norm-complete complex operator algebra obeying the adjoint norm identity,norm-complete complex operator algebra obeying the adjoint norm identity
+C_sum,C_sum,positive lower bound coefficient for the contribution of a mode,positive lower bound coefficient for the contribution of a mode
+D,D,spatial covariant derivative,spatial covariant derivative
+D_Sigma,D_Sigma,spatial Dirac operator on the twisted space,spatial Dirac operator on the twisted space
+D_b,D_b,eight pi times Newton’s constant times the radiation bounce density divided by three,eight pi times Newton’s constant times the radiation bounce density divided by three
+D_density,D_density,density term in the proposed bounded expansion law,density term in the proposed bounded expansion law
+D_disp,D_disp,unitary displacement of a bosonic mode,unitary displacement of a bosonic mode
+D_edge,D_edge,matrix of the Dirac operator on the spatial graph,matrix of the Dirac operator on the spatial graph
+D_epsilon,D_epsilon,spatial Dirac operator for the specified spin sign,spatial Dirac operator for the specified spin sign
+D_grid,D_grid,Dirac operator on the regular grid,Dirac operator on the regular grid
+D_local,D_local,hypothetical finite Hilbert space dimension,hypothetical finite Hilbert space dimension
+D_m,D_m,spacetime Dirac operator including its mass term,spacetime Dirac operator including its mass term
+D_record,mathcal_D_record,channel retaining diagonal blocks of a record,operation retaining diagonal blocks in the memory basis
+D_shape,D_shape,normalized trace-free detector shape,normalized trace-free detector shape
+D_source,D_source,dimensionless sum of clock and radiation sources,dimensionless sum of clock and radiation sources
+Delta,Delta,finite change in the following quantity,finite change in the following quantity
+Delta_window,Delta_window,central collapse time minus the formal crossing time of a chosen sphere,central collapse time minus the formal crossing time of a chosen sphere
+Dom,Dom,domain of an operator or quadratic form,domain of an operator or quadratic form
+E,E,conformal energy before division by the scale factor,conformal energy before division by the scale factor
+E_Euler,E_Euler,Euler curvature combination in four spacetime dimensions,Euler curvature combination in four spacetime dimensions
+E_axial_minus,E_axial_minus,lower-sign positive-energy branch of the axial dispersion formula,lower-sign positive-energy branch of the axial dispersion formula
+E_axial_plus,E_axial_plus,upper-sign positive-energy branch of the axial dispersion formula,upper-sign positive-energy branch of the axial dispersion formula
+E_effect,E_effect,positive measurement effect bounded above by the identity,positive measurement effect bounded above by the identity
+E_i,E_frame,spatial orthonormal frame vector,spatial orthonormal frame vector
+E_ij,E_ij,electric part of the curvature tensor,electric part of the curvature tensor
+E_m,E_m,positive spectral energy for the mass indicated by the subscript,positive spectral energy for the mass indicated by the subscript
+E_mean,E_mean,mean energy,mean energy
+E_n,E_n,positive conformal energy of spatial mode n,positive conformal energy of spatial mode n
+E_s,E_s,positive measurement effect for result s,positive measurement effect for result s
+E_shape_minus,E_shape_minus,positive energy on the lower spatial eigenvalue branch in the shape test,positive energy on the lower spatial eigenvalue branch in the shape test
+E_shape_plus,E_shape_plus,positive energy on the upper spatial eigenvalue branch in the shape test,positive energy on the upper spatial eigenvalue branch in the shape test
+E_shell,E_shell,specific energy of a spherical matter shell,specific energy of a spherical matter shell
+F,F,collective force operator,collective force operator
+F_corr,F_corr,multiplicative correction to the classical clock integrand,multiplicative correction to the classical clock integrand
+F_int,F_int,integral of the inverse kernel over its second argument,integral of the inverse kernel over its second argument
+F_j,F_j,Hermitian matter operator multiplying the indexed smeared field,Hermitian matter operator multiplying the indexed smeared field
+F_map,F_map,spatial action of the twist,spatial action of the twist
+F_shell,F_shell,one plus cosine of the shell phase,one plus cosine of the shell phase
+G,G,Newton gravitational constant,Newton gravitational constant
+G_ab,G_ab,Einstein tensor,Einstein tensor
+G_eff,G_eff,effective Newton coupling,effective Newton coupling
+Gamma,Gamma,discrete spatial lattice,discrete spatial lattice
+Gamma_conn,Gamma_conn,Levi-Civita connection coefficients with respect to the spatial orthonormal frame,Levi-Civita connection coefficients with respect to the spatial orthonormal frame
+H,H,fractional change of scale factor per proper time,fractional change of scale factor per proper time
+H_Dirac,H_Dirac,free Dirac Hamiltonian as a function of the fermion mass,free Dirac Hamiltonian as a function of the fermion mass
+H_base,H_base,reference Hamiltonian underlying the stabilized energy form,reference Hamiltonian underlying the stabilized energy form
+H_copy,H_copy,generator of pointer transfer to memory,generator of pointer transfer to memory
+H_energy,H_energy,Hamiltonian generating evolution with the stated time coordinate,Hamiltonian generating evolution with the stated time coordinate
+H_exchange,H_exchange,term exchanging energy between the two-state system and the mode,term exchanging energy between the two-state system and the mode
+H_field,H_field,free energy operator of the gravitational wave field,free energy operator of the gravitational wave field
+H_group,H_group,three-dimensional Heisenberg group,three-dimensional Heisenberg group
+H_matter,H_matter,energy operator of the uncoupled matter system,energy operator of the uncoupled matter system
+H_max,H_max,positive upper scale of expansion used in the source discriminant,positive upper scale of expansion used in the source discriminant
+H_mix,H_mix,two-flavor Hamiltonian with tunable mixing,two-flavor Hamiltonian with tunable mixing
+H_mu,H_mu,generator of conformal time evolution with the rescaled mass,generator of conformal time evolution with the rescaled mass
+H_n,H_n,Hamiltonian restricted to the return study's mode n,Hamiltonian restricted to the return study's mode n
+H_premise,H_premise,assumptions of a theorem,assumptions of a theorem
+H_shear,H_shear,one third of the bending trace after adding the independent shear,one third of the trace of the adjusted second fundamental form in the shear comparison
+H_shell,H_shell,shell phase plus its sine,shell phase plus its sine
+H_slice,H_slice,one third of the trace of the second fundamental form,one third of the trace of the second fundamental form
+H_tide,H_tide,Hamiltonian contribution coupling the quadrupole to the tide,Hamiltonian contribution coupling the quadrupole to the tide
+I,I,identity operator,identity operator
+I_2,I_2,identity on the two displayed blocks,identity on the two displayed blocks
+I_ab,I_ab,metric variation of integrated squared scalar curvature per invariant volume,metric variation of integrated squared scalar curvature per invariant volume
+I_lines,I_lines,number of internal lines in a connected diagram,number of internal lines in a connected diagram
+I_time,I_time,common regular dust time interval,common regular dust time interval
+J^mu,J^mu,component of a conserved spacetime current,component of a conserved spacetime current
+J_5,J_5,axial spinor current,axial spinor current
+J_ab,J_ab,metric variation of integrated squared Weyl curvature per invariant volume,metric variation of integrated squared Weyl curvature per invariant volume
+J_embed,J_embed,map inserting a one-particle state into field state space,map inserting a one-particle state into field state space
+J_i,J_i,orbital angular momentum generator,orbital angular momentum generator
+J_matter,J_matter,spatial matter momentum density,spatial matter momentum density
+J_spec,J_spec,density of squared coupling per angular frequency,density of squared coupling per angular frequency
+K,K,second fundamental form of a spatial slice,second fundamental form of a spatial slice
+K_i,K_i,relative acceleration per unit separation in a chosen principal direction,relative acceleration per unit separation in a chosen principal direction
+K_pair,K_pair,kernel coupling scalar fermion bilinears at two events,kernel coupling scalar fermion bilinears at two events
+K_perp,K_perp,relative acceleration per unit tangential separation,relative acceleration per unit tangential separation
+K_r,K_r,relative acceleration per unit radial separation,relative acceleration per unit radial separation
+K_response,K_response,frequency-dependent response with an upper frequency cutoff,frequency-dependent response with an upper frequency cutoff
+K_s,K_s,measurement operator for outcome s,measurement operator for outcome s
+K_shift,K_shift,negative proper-time slope of redshift at the central launch,negative proper-time slope of redshift at the central launch
+K_spatial,K_spatial,translation-invariant spatial kernel acting on a plane wave,translation-invariant spatial kernel acting on a plane wave
+K_torsion,K_torsion,contorsion tensor added to the Levi-Civita connection,contorsion tensor added to the Levi-Civita connection
+L,L,trace-free symmetric gradient in the momentum constraint,trace-free symmetric gradient in the momentum constraint
+L_clock,L_clock,reference length for the scalar clock study,reference length for the scalar clock study
+L_closed,L_closed,closure of the interaction operator on the chosen domain,closure of the interaction operator on the chosen domain
+L_delay,L_delay,proper duration of the central light echo,proper duration of the central light echo
+L_dust,L_dust,central value of the dust length profile,central value of the dust length profile
+L_frame,L_frame,matrix converting independent label differentials to a coframe,matrix converting independent label differentials to a coframe
+L_loop,L_loop,number of independent momentum loops,number of independent momentum loops
+L_shape,L_shape,horizontal length in the equal-horizontal-axis spectral family,horizontal length in the equal-horizontal-axis spectral family
+Lambda,Lambda,cosmological constant,cosmological constant
+Lambda_UV,Lambda_UV,upper energy scale in the heat kernel integral,upper energy scale in the heat kernel integral
+Lambda_cut,Lambda_cut,largest angular frequency retained in a field integral,largest angular frequency retained in a field integral
+M,M,spacetime manifold,spacetime manifold
+M_cyc,M_cyc,quotient spacetime after the time translation and twist,quotient spacetime after the time translation and twist
+M_dust,M_dust,total conserved rest mass of the pressureless fluid,total conserved rest mass of the pressureless fluid
+M_eff,M_eff,effective mass coefficient in the dispersion test,effective mass coefficient in the dispersion test
+M_hole,M_hole,mass parameter of the spherical metric,mass parameter of the spherical metric
+M_obs,M_obs,one-particle observable before extension to many particles,one-particle observable before extension to many particles
+N_A,N_A,number of particles of flavor A,number of particles of flavor A
+N_B,N_B,number of particles of flavor B,number of particles of flavor B
+N_cap,N_cap,total rest mass of a material cap,total rest mass of a material cap
+N_cut,N_cut,number of retained oscillator levels,number of retained oscillator levels
+N_lapse,N_lapse,normal proper time per unit scalar reading,normal proper time per unit scalar reading
+N_modes,N_modes,number of independent fermion modes,number of independent fermion modes
+N_rest,N_rest,cumulative rest mass of spherical layers,cumulative rest mass of spherical layers
+N_shell,N_shell,larger absolute value of the two horizontal mode numbers,larger absolute value of the two horizontal mode numbers
+N_shift,N_shift,tangential shift vector in the scalar slicing,tangential shift vector in the scalar slicing
+N_terms,N_terms,number of terms in the interaction sum,number of terms in the interaction sum
+O,O,asymptotic upper bound up to a constant,asymptotic upper bound up to a constant
+Omega,Omega,oriented area form on horizontal vectors,oriented area form on horizontal vectors
+Omega_copy,Omega_copy,coupling rate for the transfer of a pointer reading to memory,coupling rate for the transfer of a pointer reading to memory
+Omega_minus,Omega_minus,tensor frequency for the lower sign of the helicity splitting,tensor frequency for the lower sign of the helicity splitting
+Omega_plus,Omega_plus,tensor frequency for the upper sign of the helicity splitting,tensor frequency for the upper sign of the helicity splitting
+Omega_sphere,Omega_sphere,unit two-sphere angular metric in the squared line element,unit two-sphere angular metric in the squared line element
+P(delta_scan),P(delta_scan),positive analyzer probability at the selected phase,positive analyzer probability at the selected phase
+P_g,P_g,probability of the matter ground state,probability of the matter ground state
+P_g_RW,P_g_RW,ground-state probability in the rotating-wave approximation,ground-state probability in the rotating-wave approximation
+P_high,P_high,highest positive-reading probability in the analyzer scan,highest positive-reading probability in the analyzer scan
+P_low,P_low,lowest positive-reading probability in the analyzer scan,lowest positive-reading probability in the analyzer scan
+P_m,P_m,positive energy projection for the specified mass,positive energy projection for the specified mass
+P_minus_pointer,P_minus_pointer,projection onto the negative pointer reading,projection onto the negative pointer reading
+P_mu,P_mu,spacetime translation generator,spacetime translation generator
+P_n,P_transfer,squared transfer amplitude in a specified two-component basis,squared transfer amplitude in a specified two-component basis
+P_occupied,P_occupied,orthogonal projection onto the occupied subspace of the labeled fermion mode,orthogonal projection onto the occupied subspace of the labeled fermion mode
+P_path,P_path,proposed two-point tensor obtained from the path cost,proposed two-point tensor obtained from the path cost
+P_plane,P_plane,projector onto the plane perpendicular to propagation,projector onto the plane perpendicular to propagation
+P_return,P_return,probability of recovering the prepared state after reversal,probability of recovering the prepared state after reversal
+P_s,P_s,projection onto memory reading s,projection onto memory reading s
+P_width,P_width,cubic polynomial in the bounded pulse width variable,cubic polynomial in the bounded pulse width variable
+Phi,Phi,equal coherent superposition of matching flavors,equal coherent superposition of matching flavors
+Phi_iso,Phi_iso,candidate metric isometry,candidate metric isometry
+Phi_pulse,Phi_pulse,phase coefficient of the squared force,phase coefficient of the squared force
+Pr,Pr,probability of the event in parentheses,probability of the event in parentheses
+Psi,Psi,two-flavor Dirac field,two-flavor Dirac field
+Psi_pair,Psi_pair,opposite-flavor equal pair superposition,opposite-flavor equal pair superposition
+Psi_test,Psi_test,trial vector in the energy estimate,trial vector in the energy estimate
+Q,Q,charge operator generating a phase rotation,charge operator generating a phase rotation
+Q_alpha,Q_alpha,odd spinor generator in a supersymmetry algebra,odd spinor generator in a supersymmetry algebra
+Q_rad,Q_rad,conserved product of radiation energy and scale factor,conserved product of radiation energy and scale factor
+Q_symmetry,Q_symmetry,charge integrated against a spacetime symmetry field,charge integrated against a spacetime symmetry field
+R,R,areal radius of a dust sphere,areal radius of a dust sphere
+R_0,R_0,areal radius at maximum shell size,areal radius at maximum shell size
+R_0i0j,R_0i0j,frame components of the Riemann tensor giving the local electric tidal tensor,frame components of the Riemann tensor giving the local electric tidal tensor
+R_ab,R_ab,Ricci tensor,Ricci tensor
+R_abcd,R_abcd,Riemann curvature tensor,Riemann curvature tensor
+R_fall,R_fall,radius of a falling shell,radius of a falling shell
+R_h,R_h,scalar curvature of a spatial metric,scalar curvature of a spatial metric
+R_memory,R_memory,system holding a copy of the pointer sign,system holding a copy of the pointer sign
+R_rot,R_rot,rotation around the polar axis,rotation around the polar axis
+R_scalar,R_scalar,spacetime scalar curvature,spacetime scalar curvature
+Rightarrow,Rightarrow,logical implication,logical implication
+S,S,length profile of the spherical dust distribution,length profile of the spherical dust distribution
+S_action,S_action,total action,total action
+S_entropy,S_entropy,entropy inferred at fixed core parameter,entropy inferred at fixed core parameter
+S_epsilon,S_epsilon,spatial spinor bundle with specified gluing sign,spatial spinor bundle with specified gluing sign
+S_mat,S_mat,matter contribution to the action,matter contribution to the action
+S_spin,S_spin,spatial spin bundle,spatial spin bundle
+S_u,S_u,derivative of the dust length profile with respect to the material fraction,derivative of the dust length profile with respect to the material fraction
+Sigma,Sigma,spatial slice,spatial slice
+Sigma_3,Sigma_3,Dirac spin sign matrix along the third axis,Dirac spin sign matrix along the third axis
+T^lambda_munu,T^lambda_munu,torsion tensor with one upper and two lower indices,torsion tensor with one upper and two lower indices
+T_0,T_0,time component of the torsion trace,time component of the torsion trace
+T_H,T_H,signed horizon temperature at the static normalization,signed horizon temperature at the static normalization
+T_Psi_ab,T_Psi_ab,stress-energy tensor of the Dirac field,stress-energy tensor of the Dirac field
+T_a,T_a,torsion trace in the frame direction a,torsion trace in the frame direction a
+T_ab,T_ab,stress-energy tensor,stress-energy tensor
+T_clock_ab,T_clock_ab,stress-energy tensor of the scalar clock,stress-energy tensor of the scalar clock
+T_lap,T_lap,duration of the time translation used in the quotient,duration of the time translation used in the quotient
+T_pulse,T_pulse,Gaussian control duration in inverse frequency units,Gaussian control duration in inverse frequency units
+T_torsion,T_torsion,torsion scalar in the proposed action,torsion scalar in the proposed action
+T_warm,T_warm,temperature in energy units of the warmer mode population,temperature in energy units of the warmer mode population
+Theta,Theta,fractional volume expansion rate of the dust,fractional volume expansion rate of the dust
+U,U,future unit fluid four-velocity,future unit fluid four-velocity
+U11,U11,first entry of the first column of the return matrix for mode n,first entry of the first column of the return matrix for mode n
+U21,U21,second entry of the first column of the return matrix for mode n,second entry of the first column of the return matrix for mode n
+U_L,U_L,phase rotation on the left packet,phase rotation on the left packet
+U_R,U_R,phase rotation on the right packet,phase rotation on the right packet
+U_edge,U_edge,spin transport from a neighboring graph vertex,spin transport from a neighboring graph vertex
+U_evol,U_evol,unitary evolution between two times,unitary evolution between two times
+U_free,U_free,free unitary propagation between scalar slices,free unitary propagation between scalar slices
+U_gate,U_gate,unitary phase operation on source and pointer,unitary phase operation on source and pointer
+U_n,U_n,spinor evolution matrix for spatial mode n,spinor evolution matrix for spatial mode n
+U_phase,U_phase,constant complex phase transformation,constant complex phase transformation
+U_record,U_record,unitary interaction followed by copying to memory,unitary interaction followed by copying to memory
+V,V,interference visibility,interference visibility
+V_0,V_0,volume of the unit projective spatial slice,volume of the unit projective spatial slice
+V_Phi,V_Phi,contrast of the matching-flavor pair under common phase fluctuations,contrast of the matching-flavor pair under common phase fluctuations
+V_Psi_pair,V_Psi_pair,contrast of the opposite-flavor pair under shared phase noise,contrast of the opposite-flavor pair under shared phase noise
+V_independent,V_independent,pair visibility under independent fluctuations,pair visibility under independent fluctuations
+V_lift,V_lift,spin lift of a spatial isometry,spin lift of a spatial isometry
+V_minus,V_minus,contrast for two opposite charge differences,contrast for two opposite charge differences
+V_plus,V_plus,contrast for two equal charge differences,contrast for two equal charge differences
+V_vector,V_vector,vector field used as an input to a geometric derivative or curvature map,vector field used as an input to a geometric derivative or curvature map
+V_vertices,V_vertices,number of interaction vertices in a diagram,number of interaction vertices in a diagram
+V_volume,V_volume,infinitesimal volume carried by matter,infinitesimal volume carried by matter
+W,W,vector generating the longitudinal part of spatial bending,vector generating the longitudinal part of spatial bending
+W_Wilson,W_Wilson,momentum-dependent Wilson mass,momentum-dependent Wilson mass
+W_dir,W_dir,angle-dependent norm squared of the projected detector,angle-dependent norm squared of the projected detector
+W_kernel,W_kernel,integral kernel in the proposed gravitational action,integral kernel in the proposed gravitational action
+W_poly,W_poly,polynomial interaction operator before closure,polynomial interaction operator before closure
+X,X,first Pauli matrix,first Pauli matrix
+X_A,X_A,radial metric scale at the formal marginal crossing,radial metric scale at the formal marginal crossing
+X_field,X_field,spatial or spacetime vector field used to test an equation,spatial or spacetime vector field used to test an equation
+X_group,X_group,left-invariant differentiation on the covering group,left-invariant differentiation on the covering group
+X_lab,X_lab,laboratory displacement relative to a freely falling observer,laboratory displacement relative to a freely falling observer
+X_label,X_label,independent scalar coordinate labels of the proposed frame,independent scalar coordinate labels of the proposed frame
+X_memory,X_memory,operation interchanging the memory states,operation interchanging the memory states
+X_pointer,X_pointer,Pauli x operator on the pointer,Pauli x operator on the pointer
+X_rad,X_rad,proper radial length per unit material angle,proper radial length per unit material angle
+X_source,X_source,Pauli x operator on the source,Pauli x operator on the source
+Y,Y,second Pauli matrix,second Pauli matrix
+Y_pointer,Y_pointer,Pauli y operator on the pointer,Pauli y operator on the pointer
+Z,Z,third Pauli matrix,third Pauli matrix
+Z^IJ,Z^IJ,central charges in the supersymmetry algebra,central charges in the supersymmetry algebra
+Z_pointer,Z_pointer,Pauli z operator on the pointer,Pauli z operator on the pointer
+Z_source,Z_source,Pauli z operator on the source,Pauli z operator on the source
+a,a,scale factor converting comoving distances to physical distances,scale factor converting comoving distances to physical distances
+a_b,a_b,minimum size in the comparison radiation bounce,minimum size in the comparison radiation bounce
+a_crit,a_crit,critical scale in the proposed discriminant,critical scale in the proposed discriminant
+a_int,a_int,running scale factor in the age integral,running scale factor in the age integral
+a_launch,a_launch,scale factor at light emission,scale factor at light emission
+a_min,a_min,proposed minimum scale in the source discriminant,proposed minimum scale in the source discriminant
+a_minus,a_minus,amplitude of the negative sign branch,amplitude of the negative sign branch
+a_plus,a_plus,amplitude of the positive sign branch,amplitude of the positive sign branch
+a_rescale,a_rescale,constant multiplying all lengths in the dust rescaling test,constant multiplying all lengths in the dust rescaling test
+a_return,a_return,scale factor at light reception,scale factor at light reception
+a_star,a_star,largest scale factor in the echo universe,largest scale factor in the echo universe
+adj(i),adj(i),vertices connected by an edge to vertex i,vertices connected by an edge to vertex i
+alpha,alpha,first invariant horizontal one-form,first invariant horizontal one-form
+alpha_disp,alpha_disp,complex oscillator displacement,complex oscillator displacement
+alpha_path,alpha_path,coefficient of the product of first derivatives in the path tensor,coefficient of the product of first derivatives in the path tensor
+alpha_rot,alpha_rot,automorphism rotating an observable by a phase angle,automorphism rotating an observable by a phase angle
+alpha_trace,alpha_trace,dimensionless trace-anomaly correction coefficient,dimensionless trace-anomaly correction coefficient
+approx,approx,approximately equal,approximately equal
+arcsin,arcsin,principal inverse sine,principal inverse sine
+arctan,arctan,principal inverse tangent,principal inverse tangent
+b,b,bosonic annihilation operator,bosonic annihilation operator
+b_1,b_1,coefficient of the scalar curvature variation I_ab,coefficient of the scalar curvature variation I_ab
+b_2,b_2,coefficient of the Weyl curvature variation J_ab,coefficient of the Weyl curvature variation J_ab
+b_bound,b_bound,lower bound for the reference Hamiltonian,lower bound for the reference Hamiltonian
+b_core,b_core,squared core length of the spherical metric,squared core length of the spherical metric
+b_tide,b_tide,enclosed gravitational length divided by cubed area radius,enclosed gravitational length divided by cubed area radius
+backslash,backslash,left quotient in the spatial construction,left quotient in the spatial construction
+bar_E_i,bar_E_frame,reference spatial frame on the unit projective manifold,reference spatial frame on the unit projective manifold
+bar_N_A,bar_N_A,antiparticle count for flavor A,antiparticle count for flavor A
+bar_N_B,bar_N_B,antiparticle count for flavor B,antiparticle count for flavor B
+bar_g,bar_g,reference metric after removing the conformal scale,reference metric after removing the conformal scale
+bar_n,bar_n,expected occupation after averaging over the two pointer branches,expected occupation after averaging over the two pointer branches
+beta,beta,second invariant horizontal one-form,second invariant horizontal one-form
+beta_Dirac,beta_Dirac,Dirac mass matrix,Dirac mass matrix
+beta_core,beta_core,multiplier of the squared area parameter in the original metric,multiplier of the squared area parameter in the original metric
+beta_vac,beta_vac,coefficient of the fourth power of expansion in the vacuum density,coefficient of the fourth power of expansion in the vacuum density
+bmod,bmod,remainder modulo the stated period,remainder modulo the stated period
+boldsymbol_alpha,boldsymbol_alpha,three Dirac velocity matrices,three Dirac velocity matrices
+boldsymbol_sigma,boldsymbol_sigma,three Pauli matrices in order of spatial axes,three Pauli matrices in order of spatial axes
+c,c,speed of light,speed of light
+c_fermion,c_fermion,fermionic removal operator or generator of the anticommutation algebra,fermionic removal operator or generator of the anticommutation algebra
+c_g,c_g,wave propagation parameter in the helicity test,wave propagation parameter in the helicity test
+c_j,c_j,coefficient of the indexed higher-curvature term,coefficient of the indexed higher-curvature term
+c_phase,c_phase,residual off-diagonal coefficient of a selective pointer map,residual off-diagonal coefficient of a selective pointer map
+cap,cap,intersection,intersection
+cdot,cdot,multiplication of scalars or contraction of components according to the arguments,multiplication of scalars or contraction of components according to the arguments
+chi,chi,angular radial coordinate,angular radial coordinate
+chi_loss,chi_loss,loss exponent for a unit difference of forces,loss exponent for a unit difference of forces
+chi_run,chi_run,material integration angle on the radial interval,material integration angle on the radial interval
+chi_shape,chi_shape,vertical to horizontal length ratio,vertical to horizontal length ratio
+chi_spinor,chi_spinor,spinor rescaled by the three-halves power of size,spinor rescaled by the three-halves power of size
+circ,circ,composition of maps,composition of maps
+cos,cos,cosine,cosine
+d,d,differential,differential
+dGamma,dGamma,sum of a one-particle observable over all particles in a Fock sector,sum of a one-particle observable over all particles in a Fock sector
+dOmega_sphere^2,dOmega_sphere^2,squared line element on a unit round two-sphere,squared line element on a unit round two-sphere
+d_charge,d_charge,difference of total rotation charges,difference of total rotation charges
+d_dim,d_dim,dimension of a sphere,dimension of a sphere
+d_echo,d_echo,emission conformal time minus central launch phase,emission conformal time minus central launch phase
+d_edge,d_edge,proper length of a graph edge,proper length of a graph edge
+d_free,d_free,amplitude of divergence-free initial shear,amplitude of divergence-free initial shear
+d_lambda,d_lambda,Hilbert-Schmidt distance between the two mass projectors on one spatial eigenmode,Hilbert-Schmidt distance between the two mass projectors on one spatial eigenmode
+d_n,d_n,multiplicity at spatial mode n,multiplicity at spatial mode n
+d_noise,d_noise,half the final squared field displacement per squared force,half the final squared field displacement per squared force
+d_sep,d_sep,distance between detector centers,distance between detector centers
+dagger,dagger,adjoint,adjoint
+ddot,ddot,second time derivative,second time derivative
+delta,delta,first variation,first variation
+delta_Dirac,delta_Dirac,Dirac delta distribution selecting a frequency under an integral,Dirac delta distribution selecting a frequency under an integral
+delta_angle,delta_angle,deviation from the target two-device phase,deviation from the target two-device phase
+delta_ij,delta_ij,identity matrix entries in orthonormal coordinates,identity matrix entries in orthonormal coordinates
+delta_scan,delta_scan,relative phase of the flavor analyzer,relative phase of the flavor analyzer
+delta_size,delta_size,fractional size change from the proposed minimum,fractional size change from the proposed minimum
+det,det,determinant,determinant
+dot,dot,first time derivative,first time derivative
+e,e,base of the natural logarithm,base of the natural logarithm
+e_a,e_a,local frame vector,local frame vector
+e_frame,e_frame,determinant of the coframe component matrix,determinant of the coframe component matrix
+ell,ell,proper spatial distance,proper spatial distance
+ell_grid,ell_grid,lattice spacing,lattice spacing
+epsilon,epsilon,positive relative bound in the operator estimate,positive relative bound in the operator estimate
+epsilon_alphabeta,epsilon_alphabeta,antisymmetric two-component spinor form with indices alpha and beta,antisymmetric two-component spinor form with indices alpha and beta
+epsilon_error,epsilon_error,wrong-sign probability at the calibrated pulse phase,wrong-sign probability at the calibrated pulse phase
+epsilon_lift,epsilon_lift,lattice sign character for the alternative spin lift,lattice sign character for the alternative spin lift
+epsilon_mix,epsilon_mix,coefficient of the flavor exchange matrix,coefficient of the flavor exchange matrix
+epsilon_spin,epsilon_spin,sign of the antipodal spin identification,sign of the antipodal spin identification
+eta,eta,conformal time,conformal time
+eta_A,eta_A,shell phase at the formal crossing,shell phase at the formal crossing
+eta_ab,eta_ab,Minkowski metric in an orthonormal frame,Minkowski metric in an orthonormal frame
+eta_e,eta_e,conformal time at emission,conformal time at emission
+eta_f,eta_f,end of the conformal interval,end of the conformal interval
+eta_form,eta_form,central invariant one-form of the Heisenberg group,central invariant one-form of the Heisenberg group
+eta_r,eta_r,conformal time at return,conformal time at return
+eta_shell,eta_shell,phase of the spherical dust solution,phase of the spherical dust solution
+eta_stable,eta_stable,positive coefficient of the stabilizing quadratic term,positive coefficient of the stabilizing quadratic term
+eta_star,eta_star,conformal time of maximum expansion in the echo universe,conformal time of maximum expansion in the echo universe
+exp,exp,exponential to base e,exponential to base e
+f,f,test state for a quantum field,test state for a quantum field
+f_control,f_control,time profile of the force applied to the continuum of oscillators,time profile of the force applied to the continuum of oscillators
+f_cross,f_cross,angular factor in the marginal crossing time,angular factor in the marginal crossing time
+f_density,f_density,radiation density divided by critical density,radiation density divided by critical density
+f_j,f_j,one-particle test function indexed by mode or coupling,one-particle test function indexed by mode or coupling
+f_metric,f_metric,static spherical metric coefficient,static spherical metric coefficient
+f_pulse,f_pulse,Gaussian force as a function of time,Gaussian force as a function of time
+f_ref,f_ref,second test state in an inner product,second test state in an inner product
+g,g,spacetime metric,spacetime metric
+g_A,g_A,source coupling to the oscillator,source coupling to the oscillator
+g_B,g_B,pointer coupling to the oscillator,pointer coupling to the oscillator
+g_cyc,g_cyc,metric on the quotient with time identification,metric on the quotient with time identification
+g_link,g_link,exchange coupling between matter and oscillator,exchange coupling between matter and oscillator
+g_star,g_star,dimensionless gravitational coefficient for the scalar clock study,dimensionless gravitational coefficient for the scalar clock study
+gamma^a,gamma^a,Clifford matrix for spacetime direction a,Clifford matrix for spacetime direction a
+gamma_4,gamma_4,fourth Clifford matrix for a Euclidean time direction,fourth Clifford matrix for a Euclidean time direction
+gamma_5,gamma_5,chirality matrix,chirality matrix
+gamma_ab,gamma_ab,half the commutator of the gamma matrices for the two indicated directions,half the commutator of the gamma matrices for the two indicated directions
+gamma_loss,gamma_loss,coefficient of the double-commutator dephasing law,coefficient of the double-commutator dephasing law
+gamma_n,gamma_n,Euclidean Clifford matrix along the edge tangent,Euclidean Clifford matrix along the edge tangent
+gamma_path,gamma_path,curve joining two events in the weighted path definition,curve joining two events in the weighted path definition
+geq,geq,greater than or equal to,greater than or equal to
+gg,gg,much greater than,much greater than
+h,h,spatial metric,spatial metric
+h_classical,h_classical,dimensionless expansion rate at zero anomaly correction,dimensionless expansion rate at zero anomaly correction
+h_corner,h_corner,count of momentum angles equal to pi at a grid corner,count of momentum angles equal to pi at a grid corner
+h_perp,h_perp,proper-time tangential expansion rate,proper-time tangential expansion rate
+h_r,h_r,proper-time radial expansion rate,proper-time radial expansion rate
+h_rate,h_rate,expansion rate times the clock reference length,expansion rate times the clock reference length
+h_wave,h_wave,linear metric perturbation of a gravitational wave,linear metric perturbation of a gravitational wave
+hbar,hbar,Planck constant divided by two pi,Planck constant divided by two pi
+i,i,imaginary unit in scalar products and phases,imaginary unit in scalar products and phases
+in,in,membership,membership
+inf,inf,greatest lower bound,greatest lower bound
+infty,infty,infinite limit,infinite limit
+int,int,integral over the specified domain,integral over the specified domain
+j,j,orbital angular momentum quantum number,orbital angular momentum quantum number
+j_edge,j_edge,positive integer labeling a sampled edge,positive integer labeling a sampled edge
+j_end,j_end,spatial index at the second argument of a two-point tensor,spatial index at the second argument of a two-point tensor
+j_flow,j_flow,amplitude of the first component of the momentum density,amplitude of the first component of the momentum density
+j_total,j_total,total angular momentum after combining orbital and spin parts,total angular momentum after combining orbital and spin parts
+k,k,zero-based example row number,zero-based example row number
+k_minus,k_minus,inward future null tangent,inward future null tangent
+k_mom,k_mom,magnitude of comoving momentum,magnitude of comoving momentum
+k_plus,k_plus,outward future null tangent,outward future null tangent
+k_ray,k_ray,affinely parametrized light-ray tangent,affinely parametrized light-ray tangent
+kappa_Cartan,kappa_Cartan,Einstein–Cartan coupling equal to eight pi times Newton's constant,Einstein–Cartan coupling equal to eight pi times Newton's constant
+kappa_gravity,kappa_gravity,gravitational coupling with square equal to thirty-two pi times Newton's constant,gravitational coupling with square equal to thirty-two pi times Newton's constant
+ker,ker,kernel of a linear map,kernel of a linear map
+l,l,nonnegative integer twice the orbital angular momentum quantum number,nonnegative integer twice the orbital angular momentum quantum number
+l_x,l_x,length scale along the first horizontal axis,length scale along the first horizontal axis
+l_y,l_y,length scale along the second horizontal axis,length scale along the second horizontal axis
+l_z,l_z,length scale along the central axis,length scale along the central axis
+lambda,lambda,signed spatial eigenvalue,signed spatial eigenvalue
+lambda_jump,lambda_jump,rate of random record projections,rate of random record projections
+lambda_n,lambda_n,signed eigenvalue of the spatial Dirac operator,signed eigenvalue of the spatial Dirac operator
+lambda_pair,lambda_pair,strength of the bilocal fermion interaction,strength of the bilocal fermion interaction
+lambda_pol,lambda_pol,wave polarization label,wave polarization label
+lambda_ray,lambda_ray,affine parameter along a light ray,affine parameter along a light ray
+lambda_spin,lambda_spin,helicity in the angular momentum selection rule,helicity in the angular momentum selection rule
+lambda_time,lambda_time,alternative increasing parameter along clock evolution,alternative increasing parameter along clock evolution
+ldots,ldots,continuation of a displayed pattern,continuation of a displayed pattern
+leq,leq,less than or equal to,less than or equal to
+ln,ln,natural logarithm,natural logarithm
+log,log,natural logarithm,natural logarithm
+m,m,mass index in a family of spinor operators,mass index in a family of spinor operators
+m_body,m_body,mass of a localized test body,mass of a localized test body
+m_enc,m_enc,enclosed gravitational mass in length units,enclosed gravitational mass in length units
+m_fermion,m_fermion,Dirac mass parameter,Dirac mass parameter
+m_read,m_read,difference of positive-reading probabilities for source signs,difference of positive-reading probabilities for source signs
+m_ref,m_ref,second fermion mass for comparing vacuum projections,second fermion mass for comparing vacuum projections
+m_window,m_window,half-width of the truncation window in pulse widths,half-width of the truncation window in pulse widths
+mapsto,mapsto,rule associating each argument with its image,rule associating each argument with its image
+mathbb_C,mathbb_C,complex numbers,complex numbers
+mathbb_R,mathbb_R,real numbers,real numbers
+mathbb_RP,mathbb_RP,real projective space in the indicated dimension,real projective space in the indicated dimension
+mathbb_Z,mathbb_Z,integers,integers
+mathbf_1,mathbf_1,indicator function used for a spectral projection,indicator function used for a spectral projection
+mathbf_J,mathbf_J,orbital angular momentum vector operator,orbital angular momentum vector operator
+mathbf_S,mathbf_S,spin angular momentum operator,spin angular momentum operator
+mathbf_X_lab,mathbf_X_lab,displacement vector in freely falling laboratory coordinates,displacement vector in freely falling laboratory coordinates
+mathbf_k,mathbf_k,spatial wave vector,spatial wave vector
+mathbf_n,mathbf_n,unit spatial direction,unit spatial direction
+mathbf_p,mathbf_p,spatial momentum vector,spatial momentum vector
+mathbf_x,mathbf_x,vector of comoving Cartesian coordinates,vector of comoving Cartesian coordinates
+mathcal_C,mathcal_C,general quantum channel,general quantum channel
+mathcal_D_record,mathcal_D_record,operation retaining diagonal blocks in the memory basis,operation retaining diagonal blocks in the memory basis
+mathcal_D_u_clock,mathcal_D_u_clock,average of phase rotations on states over the clock interval,average of phase rotations on states over the clock interval
+mathcal_E_u_clock,mathcal_E_u_clock,dual average of phase rotations on observables,dual average of phase rotations on observables
+mathcal_I_s,mathcal_I_s,output operation associated with reading s,output operation associated with reading s
+mathcal_K,mathcal_K,Hilbert space of square-integrable spinor data,Hilbert space of square-integrable spinor data
+mathcal_N,mathcal_N,normalization of the weighted paths,normalization of the weighted paths
+mathcal_Q,mathcal_Q,trace-free mass quadrupole,trace-free mass quadrupole
+mathcal_R,mathcal_R,curvature endomorphism acting on vectors,curvature endomorphism acting on vectors
+mathfrak_so(3),mathfrak_so(3),Lie algebra of spatial rotations,Lie algebra of spatial rotations
+mathsf_T,mathsf_T,matrix transpose,matrix transpose
+max,max,maximum,maximum
+min,min,minimum,minimum
+mu_axial,mu_axial,coefficient of the axial spin term,coefficient of the axial spin term
+mu_dir,mu_dir,direction cosine along the separation axis,direction cosine along the separation axis
+mu_eff,mu_eff,coefficient of the parity-dependent wave term,coefficient of the parity-dependent wave term
+mu_mass,mu_mass,scale factor times the fermion mass,scale factor times the fermion mass
+mu_probe,mu_probe,mass of the test spinor in the dust solution,mass of the test spinor in the dust solution
+mu_u_clock,mu_u_clock,Gaussian phase distribution at the specified elapsed scalar time,Gaussian phase distribution at the specified elapsed scalar time
+n,n,spatial mode number,spatial mode number
+n_digits,n_digits,number of inverse powers of ten in a decimal example,number of inverse powers of ten in a decimal example
+n_ij,n_ij,unit edge tangent at the receiving vertex,unit edge tangent at the receiving vertex
+n_level,n_level,oscillator occupation number,oscillator occupation number
+n_minus,n_minus,occupation of the cooler fermionic mode,occupation of the cooler fermionic mode
+n_normal,n_normal,future-directed unit normal to a spatial hypersurface,future-directed unit normal to a spatial hypersurface
+n_order,n_order,nonnegative integer indicating the order in an expansion or estimate,nonnegative integer indicating the order in an expansion or estimate
+n_plus,n_plus,occupation of the warmer fermionic mode,occupation of the warmer fermionic mode
+n_z,n_z,component of the direction along the separation axis,component of the direction along the separation axis
+nabla,nabla,covariant derivative,covariant derivative
+ne,ne,unequal,unequal
+neg,neg,logical negation,logical negation
+nu,nu,angular frequency argument of the spectral density,angular frequency argument of the spectral density
+nu_end,nu_end,spacetime index at the second argument of a two-point tensor,spacetime index at the second argument of a two-point tensor
+omega,omega,angular frequency,angular frequency
+omega_0,omega_0,reference angular frequency of an oscillator,reference angular frequency of an oscillator
+omega_average,omega_average,field state obtained by averaging the phase rotation at the given elapsed clock reading,field state obtained by averaging the phase rotation at the given elapsed clock reading
+omega_bounce,omega_bounce,comparison frequency near the proposed minimum,comparison frequency near the proposed minimum
+omega_free,omega_free,field state propagated without the extra dephasing,field state propagated without the extra dephasing
+omega_initial,omega_initial,field state at the initial slice,field state at the initial slice
+omega_muab,omega_muab,spin connection in components of a chosen frame,spin connection in components of a chosen frame
+oplus,oplus,direct sum,direct sum
+otimes,otimes,tensor product,tensor product
+p,p,momentum,momentum
+p_anomaly,p_anomaly,pressure associated with the trace anomaly,pressure associated with the trace anomaly
+p_fixed,p_fixed,the spatial point fixed by the twist used for the closed curve,the spatial point fixed by the twist used for the closed curve
+p_fluid,p_fluid,isotropic fluid pressure,isotropic fluid pressure
+p_in_minus,p_in_minus,initial probability of a negative source sign,initial probability of a negative source sign
+p_in_plus,p_in_plus,initial probability of a positive source sign,initial probability of a positive source sign
+p_plus,p_plus,probability of a positive detector reading,probability of a positive detector reading
+p_point,p_point,a point of the spatial manifold,a point of the spatial manifold
+p_rad,p_rad,pressure of the radiation component,pressure of the radiation component
+p_ref,p_ref,second momentum in a pair,second momentum in a pair
+p_s,p_s,probability of detector reading s,probability of detector reading s
+p_wave,p_wave,magnitude of wave momentum,magnitude of wave momentum
+p_width,p_width,squared pulse duration divided by one plus squared duration,squared pulse duration divided by one plus squared duration
+partial,partial,partial derivative,partial derivative
+perp,perp,orthogonal direction,orthogonal direction
+phi_azimuth,phi_azimuth,azimuthal angle around the polar axis,azimuthal angle around the polar axis
+phi_clock,phi_clock,massless scalar serving as clock,massless scalar serving as clock
+phi_echo,phi_echo,central emission phase of the echo,central emission phase of the echo
+pi,pi,ratio of circumference to diameter of a Euclidean circle,ratio of circumference to diameter of a Euclidean circle
+pm,pm,positive and negative alternatives,positive and negative alternatives
+prime,prime,derivative with respect to the stated variable,derivative with respect to the stated variable
+propto,propto,proportional to,proportional to
+psi,psi,wavefunction or spinor representing a state,"state vector in the indicated quantum space, with spinor components for a Dirac field"
+psi_0,psi_0,spinor used as the background for the linear variation,spinor used as the background for the linear variation
+psi_A,psi_A,first component of the two-flavor field,first component of the two-flavor field
+psi_B,psi_B,second component of the two-flavor field,second component of the two-flavor field
+psi_cut,psi_cut,truncated state embedded in the full oscillator space,truncated state embedded in the full oscillator space
+psi_flat,psi_flat,flat-space spinor after conformal rescaling,flat-space spinor after conformal rescaling
+psi_ref,psi_ref,second spinor solution in a conserved pairing,second spinor solution in a conserved pairing
+q,q,point on the covering three-sphere,point on the covering three-sphere
+q_0,q_0,reference closed energy form of the baseline Hamiltonian,reference closed energy form of the baseline Hamiltonian
+q_flavor,q_flavor,one-particle flavor charge operator,one-particle flavor charge operator
+q_force,q_force,eigenvalue of the collective force,eigenvalue of the collective force
+q_i,q_i,eigenvalue of the phase rotation generator on eigenstate i,eigenvalue of the phase rotation generator on eigenstate i
+q_ref,q_ref,second eigenvalue label for the same collective force,second eigenvalue label for the same collective force
+q_stable,q_stable,stabilized energy quadratic form,stabilized energy quadratic form
+q_twist,q_twist,vertical scale divided by the product of horizontal scales,vertical scale divided by the product of horizontal scales
+r,r,areal coordinate of the static spherical metric,areal coordinate of the static spherical metric
+r_W,r_W,coefficient of the Wilson term,coefficient of the Wilson term
+r_keep,r_keep,probability of no stochastic projection during storage,probability of no stochastic projection during storage
+r_rad,r_rad,dimensionless radiation strength in the expansion law,dimensionless radiation strength in the expansion law
+r_s,r_s,memory state storing the pointer result s,memory state storing the pointer result s
+r_wave,r_wave,first horizontal Fourier index,first horizontal Fourier index
+rho,rho,local energy density,local energy density
+rho_0,rho_0,density on the time-symmetric dust slice,density on the time-symmetric dust slice
+rho_anomaly,rho_anomaly,energy density associated with the trace anomaly after fixing the radiation term,energy density associated with the trace anomaly after fixing the radiation term
+rho_b,rho_b,critical density of the radiation bounce,critical density of the radiation bounce
+rho_bar,rho_bar,gravitational mass divided by Euclidean ball volume,gravitational mass divided by Euclidean ball volume
+rho_cond,rho_cond,scalar condensate used to weight paths,scalar condensate used to weight paths
+rho_crit,rho_crit,critical energy density,critical energy density
+rho_d,rho_d,energy density of the pressureless fluid,energy density of the pressureless fluid
+rho_flavor,rho_flavor,state reduced to the flavor subsystem,state reduced to the flavor subsystem
+rho_m,rho_m,mass density in the laboratory quadrupole integral,mass density in the laboratory quadrupole integral
+rho_output,rho_output,density operator after the force pulse,density operator after the force pulse
+rho_r,rho_r,radiation energy density in the echo study,radiation energy density in the echo study
+rho_rad,rho_rad,radiation energy density,radiation energy density
+rho_state,rho_state,quantum density operator,quantum density operator
+rho_tot,rho_tot,total source density in the proposed expansion law,total source density in the proposed expansion law
+s,s,recorded sign in the measurement rule,recorded sign in the measurement rule
+s_clock,s_clock,constant clock momentum in the dimensionless homogeneous equations,constant clock momentum in the dimensionless homogeneous equations
+s_dust,s_dust,coefficient of the variation of shell length with composition,coefficient of the variation of shell length with composition
+s_heat,s_heat,heat evolution parameter with units of length squared,heat evolution parameter with units of length squared
+s_interval,s_interval,conformal duration of propagation,conformal duration of propagation
+s_lag,s_lag,nonnegative separation between two times of interaction,nonnegative separation between two times of interaction
+s_path,s_path,parameter from zero to one on a curve in the weighted path integral,parameter from zero to one on a curve in the weighted path integral
+s_shear,s_shear,off-diagonal component of the bending tensor,off-diagonal component of the bending tensor
+s_wave,s_wave,second horizontal Fourier index,second horizontal Fourier index
+sigma^mu,sigma^mu,four matrices comprising the identity and the three Pauli matrices in the spinor translation formula,four matrices comprising the identity and the three Pauli matrices in the spinor translation formula
+sigma_free,sigma_free,divergence-free trace-free part of initial bending,divergence-free trace-free part of initial bending
+sigma_i,sigma_i,Pauli matrix with axis index i,Pauli matrix with axis index i
+sigma_path,sigma_path,squared lower bound of the weighted path lengths,infimum of squared weighted path lengths
+sigma_switch,sigma_switch,width of the smooth switching function,width of the smooth switching function
+sim,sim,asymptotic equivalence with ratio tending to one,asymptotic equivalence with ratio tending to one
+simeq,simeq,isomorphism of the indicated spaces,isomorphism of the indicated spaces
+sin,sin,sine,sine
+slash_nabla,slash_nabla,contraction of the spin covariant derivative with the gamma matrices,contraction of the spin covariant derivative with the gamma matrices
+sqrt,sqrt,nonnegative square root of a real nonnegative number,nonnegative square root of a real nonnegative number
+star_y_space,star_y_space,deformed product with derivatives in the spatial integration variable y_space,deformed product with derivatives in the spatial integration variable y_space
+sum,sum,sum of indexed terms,sum of indexed terms
+t,t,physical time in the stated units,physical time in the stated units
+t_A,t_A,"formal time of marginal crossing, which need not belong to the shared history","formal time of marginal crossing, which need not belong to the shared history"
+t_b,t_b,time of the comparison bounce,time of the comparison bounce
+t_e,t_e,proper time at emission,proper time at emission
+t_mode,t_mode,time in units of inverse oscillator angular frequency,time in units of inverse oscillator angular frequency
+t_physical,t_physical,elapsed physical time,elapsed physical time
+t_r,t_r,proper time at return,proper time at return
+tan,tan,tangent,tangent
+tau,tau,trace of the spatial second fundamental form,trace of the spatial second fundamental form
+tau_clock,tau_clock,rescaled physical scalar clock reading,rescaled physical scalar clock reading
+tau_hold,tau_hold,duration of record storage,duration of record storage
+tau_i,tau_i,Pauli matrices on the two copies of the spatial spin bundle,Pauli matrices on the two copies of the spatial spin bundle
+tau_label,tau_label,time label in the original path prescription,time label in the original path prescription
+theta,theta,two-device phase angle in the pointer experiment,two-device phase angle in the pointer experiment
+theta_area,theta_area,area parameter in the proposed core geometry,area parameter in the proposed core geometry
+theta_bracket,theta_bracket,antisymmetric bracket tensor,antisymmetric bracket tensor
+theta_frame,theta_frame,orthonormal coframe one-forms on the spatial Heisenberg quotient,orthonormal coframe one-forms on the spatial Heisenberg quotient
+theta_minus,theta_minus,fractional area rate for the inward light front,fractional area rate for the inward light front
+theta_plus,theta_plus,fractional area rate for the outward light front,fractional area rate for the outward light front
+theta_polar,theta_polar,angle from the polar axis,angle from the polar axis
+theta_ray,theta_ray,fractional area derivative in affine parameter,fractional area derivative in affine parameter
+times,times,product of the specified factors,product of the specified factors
+to,to,limit or destination of the given map,limit or destination of the given map
+u_bounce,u_bounce,dimensionless time from the radiation bounce,dimensionless time from the radiation bounce
+u_classical,u_classical,elapsed scalar clock interval at zero anomaly correction,elapsed scalar clock interval at zero anomaly correction
+u_clock,u_clock,elapsed rescaled scalar clock reading,elapsed rescaled scalar clock reading
+u_dust,u_dust,conserved composition fraction of a shell,conserved composition fraction of a shell
+u_grid,u_grid,momentum angle on the regular lattice,momentum angle on the regular lattice
+u_torsion,u_torsion,amplitude of the chosen spatial torsion,amplitude of the chosen spatial torsion
+v,v,two-component column in the stated basis,horizontal coordinate column of the first Heisenberg group element
+v_0,v_0,constant two-component spinor multiplying a horizontal Fourier wave,constant two-component spinor multiplying a horizontal Fourier wave
+v_bounce,v_bounce,comparison time offset times the comparison frequency,comparison time offset times the comparison frequency
+v_in,v_in,ingoing null time coordinate,ingoing null time coordinate
+v_interval,v_interval,second elapsed interval in channel composition,second elapsed interval in channel composition
+v_keep,v_keep,fraction of transverse contrast retained by the measurement,fraction of transverse contrast retained by the measurement
+v_mode,v_mode,running oscillator time in the leakage bound,running oscillator time in the leakage bound
+v_ref,v_ref,horizontal coordinate pair at the second group element,horizontal coordinate pair at the second group element
+varepsilon,varepsilon,alternating symbol on the specified component space,oriented volume components in an orthonormal frame in the indicated dimension
+varphi(f),varphi(f),field operator smeared with test function f,field operator smeared with test function f
+varphi_turn,varphi_turn,angular coordinate of the circle in the spin lift example,angular coordinate of the circle in the spin lift example
+vartheta,vartheta,deformation coefficient for two commuting directions,deformation coefficient for two commuting directions
+vartheta_phase,vartheta_phase,angle of the global spinor phase,angle of the global spinor phase
+w,w,azimuthally averaged angular weight,azimuthally averaged angular weight
+w_1,w_1,first Stiefel-Whitney class testing orientability,first Stiefel-Whitney class testing orientability
+w_2,w_2,second Stiefel-Whitney class testing the spin obstruction after orientation,second Stiefel-Whitney class testing the spin obstruction after orientation
+w_dust,w_dust,rest mass per material angle multiplied by Newton's constant,rest mass per material angle multiplied by Newton's constant
+w_flow,w_flow,amplitude of the vector solving the momentum constraint,amplitude of the vector solving the momentum constraint
+w_int,w_int,inverse-hyperbolic-sine integration variable,inverse-hyperbolic-sine integration variable
+w_measure,w_measure,spatial measure weight in the product test,spatial measure weight in the product test
+wedge,wedge,exterior product,exterior product
+x,x,first Cartesian coordinate in a spatial chart,first Cartesian coordinate in a spatial chart
+x_event,x_event,first spacetime event in the field or path calculation,first spacetime event in the field or path calculation
+x_imag,x_imag,imaginary part of a complex amplitude,imaginary part of a complex amplitude
+x_inv,x_inv,inverse scale at an intermediate point in the clock integral,inverse scale at an intermediate point in the clock integral
+x_mom,x_mom,momentum divided by the warmer temperature,momentum divided by the warmer temperature
+x_rate,x_rate,squared expansion rate divided by the upper scale,squared expansion rate divided by the upper scale
+x_real,x_real,real part of a complex amplitude,real part of a complex amplitude
+x_ref,x_ref,first horizontal coordinate of the second group element,first horizontal coordinate of the second group element
+x_scalar,x_scalar,real variable used in a scalar arithmetic rule or bound,real variable used in a scalar arithmetic rule or bound
+x_sep,x_sep,angular frequency times separation in units with light speed one,angular frequency times separation in units with light speed one
+x_space,x_space,three-dimensional spatial position at which the convolution is evaluated,three-dimensional spatial position at which the convolution is evaluated
+x_time,x_time,elapsed time times the spectral cutoff frequency,elapsed time times the spectral cutoff frequency
+xi,xi,column of invariant horizontal one-forms,column of invariant horizontal one-forms
+xi_gauge,xi_gauge,infinitesimal coordinate change of the linear metric perturbation,infinitesimal coordinate change of the linear metric perturbation
+xi_noise,xi_noise,random angle of the residual pulse rotation,random angle of the residual pulse rotation
+xi_phase,xi_phase,Gaussian angle generating the common flavor rotation,Gaussian angle generating the common flavor rotation
+xi_width,xi_width,range of the Gaussian interaction kernel,range of the Gaussian interaction kernel
+y,y,second Cartesian coordinate in a spatial chart,second Cartesian coordinate in a spatial chart
+y_cut,y_cut,cutoff angular frequency times smooth switching duration,cutoff angular frequency times smooth switching duration
+y_density,y_density,density source divided by the upper scale for squared expansion,density source divided by the upper scale for squared expansion
+y_event,y_event,second spacetime event in the field or path calculation,second spacetime event in the field or path calculation
+y_mass,y_mass,dimensionless strength of the radiation-dependent fermion mass,dimensionless strength of the radiation-dependent fermion mass
+y_ref,y_ref,second horizontal coordinate of the second group element,second horizontal coordinate of the second group element
+y_space,y_space,three-dimensional spatial position integrated over in the convolution,three-dimensional spatial position integrated over in the convolution
+y_time,y_time,proper time divided by the clock reference length,proper time divided by the clock reference length
+z,z,"third spatial coordinate, central in the Heisenberg chart","third spatial coordinate, central in the Heisenberg chart"
+z_freq,z_freq,positive imaginary-axis response frequency,positive imaginary-axis response frequency
+z_inv,z_inv,inverse scale factor,inverse scale factor
+z_mean,z_mean,expectation of the source sign,expectation of the source sign
+z_red,z_red,fractional change in wavelength between emission and reception,fractional change in wavelength between emission and reception
+z_ref,z_ref,central coordinate of the second group element,central coordinate of the second group element
+z_sample,z_sample,point integrated over a fixed clock slice,point integrated over a fixed clock slice
+z_sign,z_sign,source eigenvalue equal to plus or minus one,source eigenvalue equal to plus or minus one

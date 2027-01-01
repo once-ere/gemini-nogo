@@ -16,6 +16,8 @@
 
 **Physical interval.** Keep the contracting part with 0 < t_A < pi in the chosen units. The dashed continuation lies outside the model. Bisection locates a boundary by repeatedly halving an interval that brackets the crossing.
 
+**Reading the program.** The argument x is chi and u is u_dust. The slope variable, also called dt or d, is the derivative of t_A with respect to chi. The value radial, X in C and a in Rust, is X_A. The last column subtracts the squared slope from X_A squared. The graph plots crossing time against angle.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

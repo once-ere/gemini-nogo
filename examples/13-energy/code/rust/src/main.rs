@@ -26,6 +26,10 @@
 // Deficit. The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and
 // the deficit is (1 - V)/4. Energy conservation would require another system to
 // gain this amount. The unchanged clock supplies no such term.
+// Reading the program. The local t or tau is u_clock. H or h includes mixing
+// and Q or z is q_flavor. In matrix calculations rho is the two-state density
+// matrix. A variable off gives one off-diagonal entry, V/2. The deficit
+// subtracts the current mixed energy from its initial value 2.25.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

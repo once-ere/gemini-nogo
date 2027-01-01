@@ -42,13 +42,13 @@
 
 **Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor $a$, $\ddot a$ is its second derivative in proper time. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
 **Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
 
-**Curvature.** The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
+**Curvature.** The Riemann tensor $R_{abcd}$ records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
 
 ### Quantum operators and domains
 
@@ -56,19 +56,19 @@
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
-**Function spaces.** $L^2$ means square integrable for the stated measure. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+**Function spaces.** $L^1$ requires finite integral of absolute value. $L^2$ requires finite integral of squared magnitude. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on $L$ or the derivative order on $H$. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-i\psi_2,i\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms $e^a$ returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
-**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
+**Field algebra.** A $C^*$ algebra is a complete normed complex algebra with an adjoint satisfying $\|B_{\rm obs}^*B_{\rm obs}\|=\|B_{\rm obs}\|^2$ for every observable or algebra element $B_{\rm obs}$. A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
 
 **Symmetry and locality.** A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
 
@@ -80,7 +80,7 @@
 
 **Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-**Topology.** $S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+**Topology.** $\mathbb S^{d_{\rm dim}}$ is a sphere of dimension $d_{\rm dim}$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $\mathbb S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 **Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -102,11 +102,11 @@
 
 ### The expanding space and its light signal
 
-**Size and clocks.** A point on the unit three-sphere is $q$. Its opposite $-q$ represents the same place. The unit spatial volume is $V_0=\pi^2$. Conformal time $\eta$ measures how far light travels on that unit map. Wristwatch time satisfies $dt=a\,d\eta$. A prime differentiates with respect to $\eta$. A dot differentiates with respect to $t$. The symbol $U$ in the fluid equations is the velocity of a comoving observer.
+**Size and clocks.** A point on the unit three-sphere is $q$. Its opposite $-q$ represents the same place. The unit spatial volume is $V_0=\pi^2$. Conformal time $\eta$ measures how far light travels on that unit map. Wristwatch time satisfies $dt=a\,d\eta$. A prime as in $a'$ takes the derivative of the scale factor $a$ with respect to $\eta$. A dot differentiates with respect to $t$. The symbol $U$ in the fluid equations is the velocity of a comoving observer.
 
 **Matter.** $\rho_d,\rho_r$ are matter and radiation energy densities. Their pressures are zero and $\rho_r/3$. $M_{\rm dust}$ is total dust mass. $Q_{\rm rad}$ is radiation energy times size. These conserved quantities fix $A_{\rm dust}=4\pi G M_{\rm dust}/(3V_0)$ and $B_{\rm rad}^2=8\pi G Q_{\rm rad}/(3V_0)$. Both length parameters are positive. $C_{\rm size}$ is the square root of their squared sum.
 
-**Light echo.** An echo is light reaching the emitter again at a later event. $\phi_{\rm echo}$ is the inverse tangent of the dust length divided by the radiation length. $\eta_f$ ends the allowed interval and $\eta_*$ gives maximum size $a_*$. Subscripts $e,r$ on times mark emission and reception. $d_{\rm echo}$ measures the offset of emission from $\phi_{\rm echo}$.
+**Light echo.** An echo is light reaching the emitter again at a later event. $\phi_{\rm echo}$ is the inverse tangent of the dust length divided by the radiation length. $\eta_f$ ends the allowed interval and $\eta_*$ gives maximum size $a_*$. $\eta_e,\eta_r$ are the conformal times of emission and reception. $t_e,t_r$ are the corresponding proper times. $d_{\rm echo}$ measures the offset of emission from $\phi_{\rm echo}$.
 
 **Measurements.** $a_{\rm launch}$ is the scale at emission and $a_{\rm return}$ the scale at reception. On $t,\eta$ the corresponding labels are $e,r$. $1+z_{\rm red}=a_{\rm return}/a_{\rm launch}$ compares the wavelengths, and $\Delta t$ measures the travel time. $L_{\rm delay}$ is the delay for zero redshift and $K_{\rm shift}$ is minus the redshift slope against emission time there. A negative redshift means a shorter returning wavelength. A limit at zero size is outside the model.
 
@@ -116,7 +116,7 @@
 
 **Modes.** $n$ counts spatial levels from zero. The spatial Dirac eigenvalue $\lambda_n$ has magnitude $n+3/2$ with sign fixed by $\epsilon_{\rm spin}$ and whether $n$ is even or odd. $d_n=(n+1)(n+2)$ is the number of independent states with that eigenvalue. Energy $E_n$ is the positive square root of $\lambda_n^2+\mu_{\rm mass}^2$. The two signs can give identical energies.
 
-**Return.** $U_n$ advances the pair of amplitudes by the specified interval $s_{\rm interval}$ of conformal time. A circuit takes $\pi$. A lower component of magnitude $0.6$ gives weight $0.36$. $P_n$ is this squared magnitude for initial vector $(1,0)$. It depends on the basis. It does not count creation of particles.
+**Return.** $U_n$ advances the pair of amplitudes by the specified interval $s_{\rm interval}$ of conformal time. A circuit takes $\pi$. A lower component of magnitude $0.6$ gives weight $0.36$. $P_{\rm transfer}(n)$ is this squared magnitude for initial vector $(1,0)$. It depends on the basis. It does not count creation of particles.
 
 **Grid.** The four angles $u_{\rm grid}$ label momenta in a flat grid comparison. Each can be zero or $\pi$ at a corner. $h_{\rm corner}$ counts the latter choices. Each gives an extra sign reversal to the slope. ${W_{\rm Wilson}}$ is the Wilson mass, twice that count at a corner. It lifts extra zeros of $D_{\rm grid}$ by adding a momentum-dependent scalar to the operator.
 
@@ -124,7 +124,7 @@
 
 ### Spinor calculation and representations
 
-**Spatial frame.** $\bar E_i$ and $E_i$ denote the unit-map and physical orthonormal axes. $\pi_1\Sigma$ records loops up to continuous deformation and $\mathbb Z_2$ is the two-element group of sign choices. A homomorphism preserves group multiplication. The spin bundle $S_\epsilon$ carries spinors with the stated sign and $D_\epsilon$ differentiates them spatially.
+**Spatial frame.** $\overline{E_{\rm frame}}_i$ and ${E_{\rm frame}}_i$ denote the unit-map and physical orthonormal axes. The fundamental group $\pi_1\Sigma$ records loops up to continuous deformation and $\mathbb Z_2$ is the two-element group of sign choices. A homomorphism preserves group multiplication. The spin bundle $S_\epsilon$ carries spinors with the stated sign and $D_\epsilon$ differentiates them spatially.
 
 **Conformal rescaling.** $\bar g$ removes the factor $a^2$ from the spacetime metric. $\chi_{\rm spinor}=a^{3/2}\psi$ removes the spatial volume weight from the wavefunction. The positive-energy projection selects the vacuum for the generator $H_\mu$ of conformal evolution. $\mathcal K$ contains the square-integrable pairs of spinors. $c_{\rm fermion}(f)$ is the fermion field smeared against $f$.
 

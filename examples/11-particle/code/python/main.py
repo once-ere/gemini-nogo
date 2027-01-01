@@ -27,6 +27,10 @@
 # interference amplitudes elsewhere. Its eigenvalues are the probabilities in
 # axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is
 # their squared sum (1 + V^2)/2. A pure state has purity one.
+# Reading the program. The local t or tau is u_clock and v is V. A variable
+# named px, p or fringe is the click probability at the current angle. The
+# smaller eigenvalue (1 - V)/2 is called lambda in MATLAB. It equals the
+# minimum probability over all analyzer angles.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

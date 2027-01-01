@@ -16,6 +16,8 @@
 
 **Transfer weight.** For real components x_real and x_imag of a complex amplitude x_real + i x_imag, squared magnitude is x_real^2 + x_imag^2. The two weights sum to one. The second weight depends on the choice of basis. It does not count newly created particles.
 
+**Reading the program.** The local mass m or mu is mu_mass. The off-diagonal entry l, ell, lam or lambda is lambda_n. H or h is the two-component Hamiltonian and U or u its evolution over one circuit. In C, c and d are the real and imaginary parts of U11 and b is the imaginary part of U21.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

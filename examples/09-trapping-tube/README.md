@@ -16,6 +16,8 @@
 
 **Physical interval.** Keep the contracting part with 0 < t_A < pi in the chosen units. The dashed continuation lies outside the model. Bisection locates a boundary by repeatedly halving an interval that brackets the crossing.
 
+**Reading the program.** The argument x is chi and u is u_dust. The slope variable, also called dt or d, is the derivative of t_A with respect to chi. The value radial, X in C and a in Rust, is X_A. The last column subtracts the squared slope from X_A squared. The graph plots crossing time against angle.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
@@ -76,7 +78,7 @@ Find the point on every shell where the outward rate vanishes during contraction
 
 Set ${L_{\mathrm{dust}}}=1$ and ${s_{\mathrm{dust}}}=2$. Use $\chi=k\pi/64$. The formal crossing time is $t_A=(1+2\sin^2\chi)(\pi-2\chi+\sin 2\chi)$. Keep only interior points with $0<t_A<\pi$. The first and last rows are limits. Bits of roundoff at the seam do not represent a physical sphere.
 
-Each headerless [results table](results/) contains 33 rows. The first two columns are the example number 9 and the zero-based case index $k$. The other fields in order are material angle $\chi$, time $t_A$, slope $t_A'$, radial scale ${X_{\mathrm{rad}}}_A$ and ${X_{\mathrm{rad}}}_A^2-(t_A')^2$.
+Each headerless [results table](results/) contains 33 rows. The first two columns are the example number 9 and the zero-based case index $k$. The other fields in order are material angle $\chi$, time $t_A$, slope $t_A'$, radial scale $X_A$ and $X_A^2-(t_A')^2$.
 
 Only indices 27 through 31 sample the open physical tube. The last field is positive there, so its induced radial metric is negative in the chosen time-positive convention. The spacelike boundary separates the future trapped region on the larger-angle side. The graph uses bisection for the intersection with the time limit.
 

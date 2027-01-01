@@ -16,6 +16,8 @@
 
 **Coherence.** An off-diagonal entry of a density matrix gives an interference amplitude between different states. Visibility V measures the remaining contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy depends on the sum, so it cannot determine this difference.
 
+**Reading the program.** A local x is x_mom. The variables p and m, also called plus and minus, are n_plus and n_minus. The constant norm or normFD is the integral of their sum weighted by the cube of x. It includes both temperatures.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

@@ -107,13 +107,13 @@
 
 {\bfseries\color{Ink}Sets and maps.} \(\mathbb R,\mathbb C,\mathbb Z\) denote real numbers, complex numbers and integers. \(\in\) denotes membership. An open interval excludes its ends. \(\times\) forms pairs, \(\oplus\) joins independent spaces, \(\otimes\) combines systems, and \(\mapsto\) specifies an image. \(\simeq\) means that the indicated spaces have the same mathematical structure. \(\Rightarrow\) means implies. \(\neg\) negates a statement.
 
-{\bfseries\color{Ink}Calculus.} \(d\) takes a differential, \(\partial\) a derivative holding the other coordinates fixed and \(\nabla\) includes transport of the basis. A dot takes one time derivative. Two dots as in \(\ddot a\) take two. A prime \(^\prime\) denotes differentiation with respect to the stated variable. \(\Delta\) is a finite difference. \(\delta\) in a variation means first-order change. \(\sum\) adds indexed terms. \(\int\) takes a continuous sum. For a fixed power \(n_{\rm order}\), \(O(x_{\rm scalar}^{n_{\rm order}})\) limits magnitude by a constant times \(|x_{\rm scalar}|^{n_{\rm order}}\) near the specified limit. \(\sim\) between estimates means ratio tending to one.
+{\bfseries\color{Ink}Calculus.} \(d\) takes a differential, \(\partial\) a derivative holding the other coordinates fixed and \(\nabla\) includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor \(a\), \(\ddot a\) is its second derivative in proper time. A prime \(^\prime\) denotes differentiation with respect to the stated variable. \(\Delta\) is a finite difference. \(\delta\) in a variation means first-order change. \(\sum\) adds indexed terms. \(\int\) takes a continuous sum. For a fixed power \(n_{\rm order}\), \(O(x_{\rm scalar}^{n_{\rm order}})\) limits magnitude by a constant times \(|x_{\rm scalar}|^{n_{\rm order}}\) near the specified limit. \(\sim\) between estimates means ratio tending to one.
 
 {\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger \(^\dagger\) takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For two matrices \(M_1,M_2\), \([M_1,M_2]=M_1M_2-M_2M_1\) is a commutator and \(\{M_1,M_2\}=M_1M_2+M_2M_1\) an anticommutator. \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
 
 {\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume. Component letters \(a,b,c,d\) and \(\mu,\nu\) run over spacetime. The indices \(i,j,k\) run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit \(i\) outside index position satisfies \(i^2=-1\).
 
-{\bfseries\color{Ink}Curvature.} The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature \(R_{ab}\). Tracing again gives scalar curvature \(R_{\rm scalar}\). \(G_{ab}\) is Ricci minus half that scalar times the metric. \(T_{ab}\) is stress and energy. An isometry preserves metric distances.
+{\bfseries\color{Ink}Curvature.} The Riemann tensor \(R_{abcd}\) records how covariant derivatives fail to commute. Contracting it gives Ricci curvature \(R_{ab}\). Tracing again gives scalar curvature \(R_{\rm scalar}\). \(G_{ab}\) is Ricci minus half that scalar times the metric. \(T_{ab}\) is stress and energy. An isometry preserves metric distances.
 
 \clearpage
 
@@ -123,9 +123,9 @@
 
 {\bfseries\color{Ink}Spectrum.} The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. \(\mathbf{1}_{(0,\infty)}\) selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
-{\bfseries\color{Ink}Function spaces.} \(L^2\) means square integrable for the stated measure. \(H^1\) requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+{\bfseries\color{Ink}Function spaces.} \(L^1\) requires finite integral of absolute value. \(L^2\) requires finite integral of squared magnitude. \(H^1\) requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on \(L\) or the derivative order on \(H\). A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-{\bfseries\color{Ink}Spin algebra.} The Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((v_1,v_2)\) respectively to \((v_2,v_1)\), \((-iv_2,iv_1)\) and \((v_1,-v_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+{\bfseries\color{Ink}Spin algebra.} For a two-component spinor with entries \(\psi_1,\psi_2\), the Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((\psi_1,\psi_2)\) respectively to \((\psi_2,\psi_1)\), \((-i\psi_2,i\psi_1)\) and \((\psi_1,-\psi_2)\). Gamma matrices \(\gamma^a\) implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 {\bfseries\color{Ink}Fields.} Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
@@ -133,11 +133,11 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{From geometry to a Dirac field}{terms6}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 06\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont From geometry to a Dirac field\par}
 
-{\bfseries\color{Ink}Metric and volume.} \(M\) is spacetime, \(\Sigma\) a spatial slice and \(h\) its positive spatial metric. \(d\Omega_{\rm sphere}^2\) is the unit two-sphere metric. A tetrad gives four orthonormal axes \(e_a\) at each point. The dual coframe consists of one-forms returning the components along these axes. \({n_{\rm normal}}_a\) is a unit normal covector. \(dV_h\) is volume computed with \(h\).
+{\bfseries\color{Ink}Metric and volume.} \(M\) is spacetime, \(\Sigma\) a spatial slice and \(h\) its positive spatial metric. \(d\Omega_{\rm sphere}^2\) is the unit two-sphere metric. A tetrad gives four orthonormal axes \(e_a\) at each point. The dual coframe consists of one-forms \(e^a\) returning the components along these axes. \({n_{\rm normal}}_a\) is a unit normal covector. \(dV_h\) is volume computed with \(h\).
 
 {\bfseries\color{Ink}Derivative.} The Levi-Civita connection preserves the metric and has zero torsion. \(\omega_{\mu ab}\) records rotation of local axes along coordinate direction \(\mu\). The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint \(\bar\psi\) multiplies the conjugate transpose of \(\psi\) by the time gamma matrix.
 
-{\bfseries\color{Ink}Field algebra.} A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. \(c_{\rm fermion}(f)\) removes a fermion in a test state \(f\) in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix \(\gamma_5\) in four dimensions.
+{\bfseries\color{Ink}Field algebra.} A \(C^*\) algebra is a complete normed complex algebra with an adjoint satisfying \(\|B_{\rm obs}^*B_{\rm obs}\|=\|B_{\rm obs}\|^2\) for every observable or algebra element \(B_{\rm obs}\). A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. \(c_{\rm fermion}(f)\) removes a fermion in a test state \(f\) in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix \(\gamma_5\) in four dimensions.
 
 {\bfseries\color{Ink}Symmetry and locality.} A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
 
@@ -151,7 +151,7 @@
 
 {\bfseries\color{Ink}Allowed transformations.} A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
 
-{\bfseries\color{Ink}Topology.} \(S^{d_{\rm dim}}\) is a sphere of dimension \(d_{\rm dim}\). A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space \(\mathbb{RP}^3\) pairs opposite points of \(S^3\). A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+{\bfseries\color{Ink}Topology.} \(\mathbb S^{d_{\rm dim}}\) is a sphere of dimension \(d_{\rm dim}\). A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space \(\mathbb{RP}^3\) pairs opposite points of \(\mathbb S^3\). A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
 
 {\bfseries\color{Ink}Rotations.} \(SO(3)\) is the group of proper rotations in three dimensions. \(SU(2)\) is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples \(\epsilon_{\rm spin}=\pm1\) relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
 
@@ -177,11 +177,11 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{The expanding space and its light signal}{terms9}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 09\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont The expanding space and its light signal\par}
 
-{\bfseries\color{Ink}Size and clocks.} A point on the unit three-sphere is \(q\). Its opposite \(-q\) represents the same place. The unit spatial volume is \(V_0=\pi^2\). Conformal time \(\eta\) measures how far light travels on that unit map. Wristwatch time satisfies \(dt=a\,d\eta\). A prime differentiates with respect to \(\eta\). A dot differentiates with respect to \(t\). The symbol \(U\) in the fluid equations is the velocity of a comoving observer.
+{\bfseries\color{Ink}Size and clocks.} A point on the unit three-sphere is \(q\). Its opposite \(-q\) represents the same place. The unit spatial volume is \(V_0=\pi^2\). Conformal time \(\eta\) measures how far light travels on that unit map. Wristwatch time satisfies \(dt=a\,d\eta\). A prime as in \(a'\) takes the derivative of the scale factor \(a\) with respect to \(\eta\). A dot differentiates with respect to \(t\). The symbol \(U\) in the fluid equations is the velocity of a comoving observer.
 
 {\bfseries\color{Ink}Matter.} \(\rho_d,\rho_r\) are matter and radiation energy densities. Their pressures are zero and \(\rho_r/3\). \(M_{\rm dust}\) is total dust mass. \(Q_{\rm rad}\) is radiation energy times size. These conserved quantities fix \(A_{\rm dust}=4\pi G M_{\rm dust}/(3V_0)\) and \(B_{\rm rad}^2=8\pi G Q_{\rm rad}/(3V_0)\). Both length parameters are positive. \(C_{\rm size}\) is the square root of their squared sum.
 
-{\bfseries\color{Ink}Light echo.} An echo is light reaching the emitter again at a later event. \(\phi_{\rm echo}\) is the inverse tangent of the dust length divided by the radiation length. \(\eta_f\) ends the allowed interval and \(\eta_*\) gives maximum size \(a_*\). Subscripts \(e,r\) on times mark emission and reception. \(d_{\rm echo}\) measures the offset of emission from \(\phi_{\rm echo}\).
+{\bfseries\color{Ink}Light echo.} An echo is light reaching the emitter again at a later event. \(\phi_{\rm echo}\) is the inverse tangent of the dust length divided by the radiation length. \(\eta_f\) ends the allowed interval and \(\eta_*\) gives maximum size \(a_*\). \(\eta_e,\eta_r\) are the conformal times of emission and reception. \(t_e,t_r\) are the corresponding proper times. \(d_{\rm echo}\) measures the offset of emission from \(\phi_{\rm echo}\).
 
 {\bfseries\color{Ink}Measurements.} \(a_{\rm launch}\) is the scale at emission and \(a_{\rm return}\) the scale at reception. On \(t,\eta\) the corresponding labels are \(e,r\). \(1+z_{\rm red}=a_{\rm return}/a_{\rm launch}\) compares the wavelengths, and \(\Delta t\) measures the travel time. \(L_{\rm delay}\) is the delay for zero redshift and \(K_{\rm shift}\) is minus the redshift slope against emission time there. A negative redshift means a shorter returning wavelength. A limit at zero size is outside the model.
 
@@ -193,7 +193,7 @@
 
 {\bfseries\color{Ink}Modes.} \(n\) counts spatial levels from zero. The spatial Dirac eigenvalue \(\lambda_n\) has magnitude \(n+3/2\) with sign fixed by \(\epsilon_{\rm spin}\) and whether \(n\) is even or odd. \(d_n=(n+1)(n+2)\) is the number of independent states with that eigenvalue. Energy \(E_n\) is the positive square root of \(\lambda_n^2+\mu_{\rm mass}^2\). The two signs can give identical energies.
 
-{\bfseries\color{Ink}Return.} \(U_n\) advances the pair of amplitudes by the specified interval \(s_{\rm interval}\) of conformal time. A circuit takes \(\pi\). A lower component of magnitude \(0.6\) gives weight \(0.36\). \(P_n\) is this squared magnitude for initial vector \((1,0)\). It depends on the basis. It does not count creation of particles.
+{\bfseries\color{Ink}Return.} \(U_n\) advances the pair of amplitudes by the specified interval \(s_{\rm interval}\) of conformal time. A circuit takes \(\pi\). A lower component of magnitude \(0.6\) gives weight \(0.36\). \(P_{\rm transfer}(n)\) is this squared magnitude for initial vector \((1,0)\). It depends on the basis. It does not count creation of particles.
 
 {\bfseries\color{Ink}Grid.} The four angles \(u_{\rm grid}\) label momenta in a flat grid comparison. Each can be zero or \(\pi\) at a corner. \(h_{\rm corner}\) counts the latter choices. Each gives an extra sign reversal to the slope. \({W_{\rm Wilson}}\) is the Wilson mass, twice that count at a corner. It lifts extra zeros of \(D_{\rm grid}\) by adding a momentum-dependent scalar to the operator.
 
@@ -203,7 +203,7 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Spinor calculation and representations}{terms11}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 11\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Spinor calculation and representations\par}
 
-{\bfseries\color{Ink}Spatial frame.} \(\bar E_i\) and \(E_i\) denote the unit-map and physical orthonormal axes. \(\pi_1\Sigma\) records loops up to continuous deformation and \(\mathbb Z_2\) is the two-element group of sign choices. A homomorphism preserves group multiplication. The spin bundle \(S_\epsilon\) carries spinors with the stated sign and \(D_\epsilon\) differentiates them spatially.
+{\bfseries\color{Ink}Spatial frame.} \(\overline{E_{\rm frame}}_i\) and \({E_{\rm frame}}_i\) denote the unit-map and physical orthonormal axes. The fundamental group \(\pi_1\Sigma\) records loops up to continuous deformation and \(\mathbb Z_2\) is the two-element group of sign choices. A homomorphism preserves group multiplication. The spin bundle \(S_\epsilon\) carries spinors with the stated sign and \(D_\epsilon\) differentiates them spatially.
 
 {\bfseries\color{Ink}Conformal rescaling.} \(\bar g\) removes the factor \(a^2\) from the spacetime metric. \(\chi_{\rm spinor}=a^{3/2}\psi\) removes the spatial volume weight from the wavefunction. The positive-energy projection selects the vacuum for the generator \(H_\mu\) of conformal evolution. \(\mathcal K\) contains the square-integrable pairs of spinors. \(c_{\rm fermion}(f)\) is the fermion field smeared against \(f\).
 
@@ -217,7 +217,7 @@
 
 \thispagestyle{empty}\pdfbookmark[1]{Further notation for the derivations}{terms12}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 12\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Further notation for the derivations\par}
 
-{\bfseries\color{Ink}Matter and waves.} \(U\) is the fluid four-velocity, the unit tangent to its paths. Differentiating along it gives \(\nabla_U\). \(\ell\) measures the physical separation of neighboring observers. \({p_{\rm fluid}}\) is pressure and \({p_{\rm fluid}}_d,{p_{\rm fluid}}_r\) separate the pressureless matter and radiation contributions. \(\beta\) in a tensor component is a spacetime index.
+{\bfseries\color{Ink}Matter and waves.} \(U\) is the fluid four-velocity, the unit tangent to its paths. Differentiating along it gives \(\nabla_U\). \(\ell\) measures the physical separation of neighboring observers. \({p_{\rm fluid}}\) is pressure and \({p_{\rm fluid}}_d,{p_{\rm fluid}}_r\) separate the pressureless matter and radiation contributions. An index on \(U\) selects a component of this same velocity.
 
 {\bfseries\color{Ink}Energies and angles.} \(U_{\rm evol}\) evolves all spinor modes over an interval. \(U_n\) is the restriction to mode \(n\). \(E\) is a conformal energy and \(E_n\) its positive value in one mode. \(j_{\rm total}\) labels combined orbital and spin angular momentum. \(\mathbf J\) collects its orbital generators \(J_i\). \(f(q)\) is the value of a spinor test function at a representative \(q\).
 
@@ -235,7 +235,7 @@
 
 {\bfseries\color{Ink}Modes.} \(H_\mu\) is the conformal generator with mass parameter \(\mu_{\rm mass}\). For a signed spatial eigenvalue, \(H_n\) is the two by two restriction. \(S_\epsilon\) and \(D_\epsilon\) refer to the spin sign \(\epsilon_{\rm spin}\). For a normalized test mode \(f_j\), \(c_{{\rm fermion},j}\) removes the mode and its adjoint inserts it. The occupation projector removes the mode and then reinserts it. It gives one on occupied states and zero on empty states.
 
-{\bfseries\color{Ink}One circuit.} The first column of the two by two propagator \(U_n\) gives the final components for input \((1,0)\). The labels U11 and U21 mean its first and second entries. The column norm is one because the evolution preserves inner products. \(P_n\) is the squared magnitude of U21. A zero of the grid operator means there is a nonzero vector it maps to zero.
+{\bfseries\color{Ink}One circuit.} The first column of the two by two propagator \(U_n\) gives the final components for input \((1,0)\). The labels U11 and U21 mean its first and second entries. The column norm is one because the evolution preserves inner products. \(P_{\rm transfer}(n)\) is the squared magnitude of U21. A zero of the grid operator means there is a nonzero vector it maps to zero.
 
 \clearpage
 
@@ -292,10 +292,10 @@ Use three spatial dimensions of positive curvature. Identify antipodal points on
 
 \clearpage\sectionhead{2}{A precise spacetime and a physical clock}
 
-Take the unit quaternions \(S^3=SU(2)\) with their round metric of sectional curvature \(+1\). The central subgroup \(\{1,-1\}\) acts freely by isometries. The quotient and physical spacetime are
+Take the unit quaternions \(\mathbb S^3=SU(2)\) with their round metric of sectional curvature \(+1\). The central subgroup \(\{1,-1\}\) acts freely by isometries. The quotient and physical spacetime are
 
 \[\fitdisplay{
-\Sigma=S^3/\{\pm 1\}=\mathbb{RP}^3\simeq SO(3),\qquad
+\Sigma=\mathbb S^3/\{\pm 1\}=\mathbb{RP}^3\simeq SO(3),\qquad
 M=(0,\eta_f)\times\Sigma,\qquad
 g=a^2(\eta)(d\eta^2-h).
 }\]
@@ -363,7 +363,7 @@ The zero is a limiting value of this explicit formula. No regular initial slice 
 
 \subhead{A measurable meaning of inertia}
 
-The total fluid has \(\rho+p_{\rm fluid}>0\). Its future unit timelike eigenvector specifies \(U\) uniquely. The flow is geodesic, hypersurface orthogonal and shear-free. In proper time, for any time-independent spatial frame \(\bar E_i\) orthonormal for \(h\), the Christoffel term is \(\nabla_U\bar E_i=H\bar E_i\). Consequently \(E_i=a^{-1}\bar E_i\) is parallel along the fluid worldlines. A freely carried gyroscope keeps its components relative to these axes. The relative acceleration of nearby comoving points separated by \(\ell=a\,\Delta\chi\) is
+The total fluid has \(\rho+p_{\rm fluid}>0\). Its future unit timelike eigenvector specifies \(U\) uniquely. The flow is geodesic, hypersurface orthogonal and shear-free. In proper time, for any time-independent spatial frame \(\overline{E_{\rm frame}}_i\) orthonormal for \(h\), the Christoffel term is \(\nabla_U\overline{E_{\rm frame}}_i=H\overline{E_{\rm frame}}_i\). Consequently \({E_{\rm frame}}_i=a^{-1}\overline{E_{\rm frame}}_i\) is parallel along the fluid worldlines. A freely carried gyroscope keeps its components relative to these axes. The relative acceleration of nearby comoving points separated by \(\ell=a\,\Delta\chi\) is
 
 \[\fitdisplay{
 \frac{\ddot\ell}{\ell}=-\frac{{A_{\mathrm{dust}}}}{a^3}-\frac{{B_{\mathrm{rad}}}^2}{a^4}.
@@ -616,7 +616,7 @@ The equality uses comoving frame identification. The volume change cancels the r
 
 \subhead{What the numbers measure}
 
-For initial column \((1,0)\), the squared second component is \(P_n=\lambda_n^2\sin^2(\pi E_n)/E_n^2\). With \({\mu_{\mathrm{mass}}}=2\), \(E_0=5/2\) and \(P_0=9/25\). The next weight is approximately \(0.213516\). The uniform exchange is lost. This is a basis-specific test of the propagator. It is independent of \({\epsilon_{\mathrm{spin}}}\) and does not measure pair production. In fact \(U_{\rm evol}\) commutes with the positive-energy projection of section 07. A claim to observe the overall spin sign would need a specified interference experiment.
+For initial column \((1,0)\), the squared second component is \(P_{\rm transfer}(n)=\lambda_n^2\sin^2(\pi E_n)/E_n^2\). With \({\mu_{\mathrm{mass}}}=2\), \(E_0=5/2\) and \(P_{\rm transfer}(0)=9/25\). The next weight is approximately \(0.213516\). The uniform exchange is lost. This is a basis-specific test of the propagator. It is independent of \({\epsilon_{\mathrm{spin}}}\) and does not measure pair production. In fact \(U_{\rm evol}\) commutes with the positive-energy projection of section 07. A claim to observe the overall spin sign would need a specified interference experiment.
 
 \clearpage\sectionhead{10}{What happens to scattering symmetries?}
 

@@ -27,6 +27,10 @@
 # at reception. z_red = a_return/a_launch - 1 is the fractional change in
 # wavelength. Positive means stretching. The delay is the integral of a over the
 # light trip in conformal time. Its value alone need not fix the redshift.
+# Reading the program. A and B, also written aa and bb, are the two lengths
+# A_dust and B_rad. The argument of the size function is conformal time.
+# Python x and y are emission and reception times in that coordinate. Rust x
+# and y are instead the two sizes, a_launch and a_return.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

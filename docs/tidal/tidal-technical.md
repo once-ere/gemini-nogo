@@ -42,13 +42,13 @@
 
 **Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots take two derivatives. For the cosmic scale factor $a$, $\ddot a$ is its second derivative in proper time. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
 **Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume. Component letters $a,b,c,d$ and $\mu,\nu$ run over spacetime. The indices $i,j,k$ run over spatial axes or the finite set of basis states indicated at the sum. An index in a contraction is local to that expression. The imaginary unit $i$ outside index position satisfies $i^2=-1$.
 
-**Curvature.** The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances. Raising the first spatial index with the Euclidean metric gives $E^i{}_j$.
+**Curvature.** The Riemann tensor $R_{abcd}$ records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances. Raising the first spatial index with the Euclidean metric gives $E^i{}_j$.
 
 ### Quantum operators and domains
 
@@ -56,19 +56,19 @@
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
-**Function spaces.** $L^2$ means square integrable for the stated measure. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+**Function spaces.** $L^1$ requires finite integral of absolute value. $L^2$ requires finite integral of squared magnitude. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. In these space names the superscript indicates the integrability exponent on $L$ or the derivative order on $H$. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
 
-**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+**Spin algebra.** For a two-component spinor with entries $\psi_1,\psi_2$, the Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(\psi_1,\psi_2)$ respectively to $(\psi_2,\psi_1)$, $(-i\psi_2,i\psi_1)$ and $(\psi_1,-\psi_2)$. Gamma matrices $\gamma^a$ implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
 
 **Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms $e^a$ returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
-**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
+**Field algebra.** A $C^*$ algebra is a complete normed complex algebra with an adjoint satisfying $\|B_{\rm obs}^*B_{\rm obs}\|=\|B_{\rm obs}\|^2$ for every observable or algebra element $B_{\rm obs}$. A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $c_{\rm fermion}(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For orthogonal modes it vanishes. Chirality is the eigenvalue of the handedness matrix $\gamma_5$ in four dimensions.
 
 **Symmetry and locality.** A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
 
@@ -96,7 +96,7 @@
 
 **Signs.** Source A and pointer B each have two possible signs. The matrices $X,Y,Z$ are three spin measurements with outcomes $+1,-1$. $Z$ distinguishes the two reference states. $X$ compares equal sums and differences. $Y$ tests a relative quarter-turn. A negative sign in front of $Y$ exchanges those two outcome labels. Subscripts A and B specify the system.
 
-**Coupling.** $g_A$ couples the source to the wave and $g_B$ couples the pointer to it. A full circuit generates a two-body phase with angle $\theta=4\pi g_Ag_B$. $m_{\rm read}=\sin(2\theta)$ measures the difference between plus-reading probabilities for two definite inputs. $v_{\rm keep}$ measures how much of the input interference remains after ignoring the reading. For the ideal one-mode apparatus their squared values sum to one.
+**Coupling.** $g_A$ couples the source to the wave and $g_B$ couples the pointer to it. A full circuit generates a two-body phase with angle $\theta=4\pi g_A\,g_B$. $m_{\rm read}=\sin(2\theta)$ measures the difference between plus-reading probabilities for two definite inputs. $v_{\rm keep}$ measures how much of the input interference remains after ignoring the reading. For the ideal one-mode apparatus their squared values sum to one.
 
 **Reversal.** $r_{\rm keep}$ is the probability that no random projection of the memory occurs. If the two ideal reading weights are 0.8 and 0.2, a certain projection followed by perfect reversal gives return probability $0.8^2+0.2^2=0.68$. This calculation distinguishes loss of phase from merely leaving a copy somewhere.
 
@@ -124,7 +124,7 @@
 
 ### Readout, pulse and reversal
 
-**Instrument.** $U_{\rm gate}$ is the joint gate. $K_s$ maps the source amplitude to the component for reading $s$. The effect $E_s=K_s^\dagger K_s$ gives its probabilities. $z_{\rm mean}$ in the single-mode calculation denotes mean source sign and $z_{\rm mean,+}$ the mean conditioned on plus. $p_+$ is the chance of that reading. $R_{\rm memory}$ on a state means the memory. $|r_s\rangle$ is its stored state. $\Omega_{\rm copy}$ is the frequency of the copy operation.
+**Instrument.** $U_{\rm gate}$ is the joint gate. $K_s$ maps the source amplitude to the component for reading $s$. The effect $E_s=K_s^\dagger K_s$ gives its probabilities. $z_{\rm mean}$ in the single-mode calculation denotes mean source sign and $z_{\rm mean,+}$ the mean conditioned on plus. $p_+$ and $p_-=1-p_+$ are the probabilities of positive and negative readings. $R_{\rm memory}$ names the memory subsystem. $|r_s\rangle$ is its stored state. $\Omega_{\rm copy}$ is the frequency of the copy operation.
 
 **Continuum pulse.** $f_{\rm control}(t)$ is applied force and $\widetilde f_{\rm control}$ is its Fourier transform using positive exponential phase. $q_{\rm force}$ labels eigenvalues of the collective force. ${\Phi_{\rm pulse}}$ is its accumulated phase coefficient. ${\xi_{\rm noise}}$ is a random phase of variance $2d_{\rm noise}$ in the equivalent averaged description. $z_{\rm sign}$ is a definite input sign. $a_{\rm plus},a_{\rm minus}$ are the two complex input weights. $q_{\rm ref}$ labels a second eigenvalue of the same force operator. $C_{\rm spec}$ is spectral strength. $p_{\rm width}=T_{\rm pulse}^2/(1+T_{\rm pulse}^2)$ and $P_{\rm width}$ is the cubic calibration polynomial. $\rho_{\rm output}$ is the state after the force pulse. The integer $n_{\rm order}$ counts interaction insertions in the time-ordered expansion. Its factorial multiplies the integers up to that order, with $0!=1$.
 
@@ -136,7 +136,7 @@
 
 **Memory.** $x_{\rm time}$ is time multiplied by the cutoff frequency. $J_{\rm spec}$ here includes exponential suppression. A memoryless constant-rate comparison loses the same fraction in each equal interval. A negative derivative of the loss exponent in the field calculation permits renewed contrast. It does not imply negative probability.
 
-**Transitions.** $|e\rangle,|g\rangle$ are upper and lower matter states. $P_g$ is ground probability and its superscript RW labels the rotating-wave result. $g_{\rm link}$ is the transition coupling. $N_{\rm cut}$ counts retained levels. $\psi_{\rm cut}$ is the truncated wave. ${n_{\rm level}}!$ is the product of positive integers through ${n_{\rm level}}$, with $0!=1$. The bound controls leakage at the upper edge.
+**Transitions.** $|\mathrm{excited}\rangle,|\mathrm{ground}\rangle$ are upper and lower matter states. $P_g$ is the ground-state probability. $P_g^{\rm RW}$ is its rotating-wave approximation, which omits simultaneous excitation or de-excitation of both systems. $g_{\rm link}$ is the transition coupling. $N_{\rm cut}$ counts retained levels. $\psi_{\rm cut}$ is the truncated wave. ${n_{\rm level}}!$ is the product of positive integers through ${n_{\rm level}}$, with $0!=1$. The bound controls leakage at the upper edge.
 
 **Angular average.** $\mathbf n$ is propagation direction. The spatial projector $P_{\rm plane}$ removes its longitudinal part. $D_{\rm shape}$ here specifies the shape of the quadrupole. $W_{\rm dir}$ is the resulting directional weight. $w$ averages it over azimuth $\phi_{\rm azimuth}$. The normalized collective eigenvalues $1\pm B_{\rm corr}$ determine which pair retains more contrast. $n_z$ is the component along the separation axis. $V_\pm$ gives the contrast for equal or opposite charge differences.
 
@@ -162,7 +162,7 @@
 
 **Oscillator.** $n_{\rm level}$ is an individual occupation number. $\bar n$ is the mean over the two pointer histories. $v_{\rm mode}$ is a running time in the integral over oscillator evolution. $\psi_{\rm cut}$ is the truncated state embedded by setting all omitted components to zero. The interaction contribution to the Hamiltonian carries the subscript int. The symbol RW denotes the approximation keeping only resonant exchange.
 
-**Pointer.** $X_{\rm source}$ and $Z_{\rm source}$ act on the measured system. $X_{\rm pointer}$, $Y_{\rm pointer}$ and $Z_{\rm pointer}$ act on its readout device. $|r_s\rangle$ stores sign $s$ in memory. A ket subscript identifies the system carrying the state. $X_{\rm memory}$ interchanges its two states. $P_-^{\rm pointer}$ projects onto a negative pointer reading. The two probabilities $p_{{\rm in},\pm}$ are the populations of the input source signs. $p_s$ is the probability of the observed reading $s$. They agree for an ideal sign measurement. $\mathcal C$ denotes a general channel. $U_{\rm record}$ carries out the interaction and copy before the reversal.
+**Pointer.** $X_{\rm source}$ and $Z_{\rm source}$ act on the measured system. $X_{\rm pointer}$, $Y_{\rm pointer}$ and $Z_{\rm pointer}$ act on its readout device. $|r_s\rangle$ stores sign $s$ in memory. A ket is a state vector. Its subscript identifies the system carrying the state. $X_{\rm memory}$ interchanges its two states. $P_-^{\rm pointer}$ projects onto a negative pointer reading. The two probabilities $p_{{\rm in},\pm}$ are the populations of the input source signs. $p_s$ is the probability of the observed reading $s$. They agree for an ideal sign measurement. $\mathcal C$ denotes a general channel. $U_{\rm record}$ carries out the interaction and copy before the reversal.
 
 **Pulse.** $f_{\rm pulse}$ is the Gaussian control. $s_{\rm lag}$ is the nonnegative difference between two interaction times. $\sigma_{\rm switch}$ is the smoothing time for the separate switching test. The symbol $q_{\rm stable}$ denotes the energy quadratic form with the stabilizing term included. Its domain consists of vectors in the two stated domains. The parameter in the positive term is $\eta_{\rm stable}$.
 
@@ -272,7 +272,7 @@ $$
 At $2\pi$ both oscillator factors become identity on every number state. The remaining matter unitary, up to a scalar phase, is
 
 $$
-U_{\rm gate}=e^{i\theta Z_{\rm source}Z_{\rm pointer}},\qquad \theta=4\pi g_Ag_B.
+U_{\rm gate}=e^{i\theta Z_{\rm source}Z_{\rm pointer}},\qquad \theta=4\pi g_A\,g_B.
 $$
 
 For $g_A=g_B=1/4$ this gives $\theta=\pi/4$. Any initial field state returns after a period. The interaction has left a controlled phase on the matter.
@@ -356,10 +356,10 @@ The result follows by integrating $\omega^3e^{-(1-i{x_{\mathrm{time}}})\omega}$.
 The general Hamiltonian of section 03 permits noncommuting couplings. Consider one matter excitation exchanging energy with a single mode. In oscillator units,
 
 $$
-{H_{\mathrm{energy}}}=b^\dagger b+1.2\,|e\rangle\langle e|+0.2\,X(b+b^\dagger).
+{H_{\mathrm{energy}}}=b^\dagger b+1.2\,|\mathrm{excited}\rangle\langle\mathrm{excited}|+0.2\,X(b+b^\dagger).
 $$
 
-Start in $|e,0\rangle$. The interaction flips the matter and changes the graviton count by one. The reachable chain is $|e,0\rangle,|g,1\rangle,|e,2\rangle,\ldots$. Its diagonal entries are ${n_{\rm level}}+1.2$ at even ${n_{\rm level}}$ and ${n_{\rm level}}$ at odd ${n_{\rm level}}$. Adjacent entries are $0.2\sqrt{{n_{\rm level}}+1}$.
+Start in $|\mathrm{excited},0\rangle$. The interaction flips the matter and changes the graviton count by one. The reachable chain is $|\mathrm{excited},0\rangle,|\mathrm{ground},1\rangle,|\mathrm{excited},2\rangle,\ldots$. Its diagonal entries are ${n_{\rm level}}+1.2$ at even ${n_{\rm level}}$ and ${n_{\rm level}}$ at odd ${n_{\rm level}}$. Adjacent entries are $0.2\sqrt{{n_{\rm level}}+1}$.
 
 Discarding the counter-rotating terms leaves only the first two states for this input. The resulting rotating-wave prediction is $P_g^{\rm RW}=0.8\sin^2({t_{\mathrm{mode}}}/\sqrt{20})$. Keeping them tests the error of that simplification.
 

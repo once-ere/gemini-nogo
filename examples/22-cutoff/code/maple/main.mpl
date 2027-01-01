@@ -29,6 +29,10 @@
 # original interference. The smooth exponent tends to one, while the abrupt one
 # grows as the fourth power of cutoff. Removing terms from the response does not
 # remove this physical loss of contrast.
+# Reading the program. The input y is Lambda_cut in the chosen frequency
+# units. The variable raw gives the response integral before subtraction. The
+# result sub or rempart removes the three powers of the cutoff. The smooth
+# result measures the loss exponent for Gaussian switching.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

@@ -29,6 +29,10 @@
 # Energy. mu_mass is mass times the scale factor. Energy in conformal units is
 # the positive square root of lambda_n^2 + mu_mass^2. Dividing by the scale
 # factor gives the corresponding local energy. Squaring discards the sign.
+# Reading the program. A local l, ell, lam or lambda stores lambda_n. A sign
+# s, eps or sgn denotes epsilon_spin. An odd row chooses its negative value.
+# The constant 4 under the square root is mu_mass squared, with mu_mass equal
+# to 2.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

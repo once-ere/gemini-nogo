@@ -16,6 +16,8 @@
 
 **Weyl curvature.** This part of spacetime curvature describes unequal distortions beyond the local density contribution. In C_abcd C^abcd, C is the Weyl tensor. Raise all four indices with the inverse metric and sum each repeated index over four coordinates. This gives (16/3)(K_r - K_perp)^2, in inverse fourth powers of length.
 
+**Reading the program.** The input u is u_dust. Python inv and MATLAB b are b_tide. In C the variable t is the negative of that scale, r is K_r and b is 4 pi G rho. In Rust the sample uses t for K_perp. The density column already includes 4 pi G.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

@@ -16,6 +16,8 @@
 
 **Redshift and delay.** a_launch is the size at emission and a_return is the size at reception. z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
 
+**Reading the program.** A and B, also written aa and bb, are the two lengths A_dust and B_rad. The argument of the size function is conformal time. Python x and y are emission and reception times in that coordinate. Rust x and y are instead the two sizes, a_launch and a_return.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

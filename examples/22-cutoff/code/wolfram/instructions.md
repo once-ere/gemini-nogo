@@ -16,6 +16,8 @@
 
 **Visibility.** A loss exponent chi_loss leaves a fraction exp(-chi_loss) of the original interference. The smooth exponent tends to one, while the abrupt one grows as the fourth power of cutoff. Removing terms from the response does not remove this physical loss of contrast.
 
+**Reading the program.** The input y is Lambda_cut in the chosen frequency units. The variable raw gives the response integral before subtraction. The result sub or rempart removes the three powers of the cutoff. The smooth result measures the loss exponent for Gaussian switching.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

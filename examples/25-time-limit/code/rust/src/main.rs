@@ -25,6 +25,10 @@
 // I1 and the time limit. I1 asks for trapping inside the recovered spacetime. Its central
 // worldline ends at t = pi, excluded. Delta_window is pi minus t_A. Only a positive value
 // admits this crossing and a later trapped interval for the chosen layer.
+// Reading the program. The variable profile or riseIndex is s_dust.
+// Multiplying by 24/25 gives rise, the change of S from one. The value trial
+// is t_A and remaining is Delta_window. The radius is evaluated at the formal
+// crossing. The tide ratio is evaluated at rest.
 // CSV means comma-separated values. Each line starts with the example and row numbers,
 // followed by profile, trial, remaining, radius, tide.
 // Compute the formal crossing first. A nonpositive time left puts the root outside the

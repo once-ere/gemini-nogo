@@ -28,6 +28,10 @@ function mach_trapped(filename)
 % the outward one is zero and the inward one negative, the sphere is marginal.
 % Tiny computed values near zero require a mathematical sign check. This local
 % test alone does not locate a global event horizon.
+% Reading the program. The local angle eta, e or x is eta_shell. Its sine
+% divided by one plus its cosine equals tan(eta_shell/2). The velocity v or
+% vel is dR/dt. Add 0.2 to this velocity for the outward front and subtract it
+% for the inward front before multiplying by 2/R.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

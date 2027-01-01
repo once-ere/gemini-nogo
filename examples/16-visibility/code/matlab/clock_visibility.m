@@ -29,6 +29,10 @@ function clock_visibility(filename)
 % interference contrast. gamma_loss is the rate of phase loss. The three columns
 % use different radiation strengths. Infinite proper time is represented only by
 % a limiting row.
+% Reading the program. The input z is z_inv and r is r_rad. The integration
+% variable is inverse scale. In C, x and w store the numerical integration
+% nodes and weights. A result called t or time is u_clock for r_rad = 0.64. It
+% is a scalar reading, distinct from proper time.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

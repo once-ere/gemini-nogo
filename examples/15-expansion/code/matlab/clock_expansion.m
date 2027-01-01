@@ -28,6 +28,10 @@ function clock_expansion(filename)
 % iteration repeatedly substitutes the previous estimate. The spatial Einstein
 % equation relates acceleration to pressure. The last column is 10^6
 % (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
+% Reading the program. The coefficient alpha is alpha_trace. A local d is
+% D_source. The variable x in the C, Rust and MATLAB calculations is h_rate
+% squared. Python h and Maple speed are h_rate itself. The slope is the
+% derivative of h_rate with respect to t/L_clock.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

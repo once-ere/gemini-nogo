@@ -20,6 +20,12 @@ A **scalar clock** is a field that assigns one number to each event and increase
 
 A **source** is the system being measured. A **pointer** is a second system whose recorded sign gives information about the source. $m_{\rm read}$ is the probability of a positive pointer reading given a positive source sign minus that probability given a negative source sign. A **conditional mean** is the average for trials with a specified result. An **unconditional mean** includes all trials. **Projection** here keeps the component of a state for one recorded result.
 
+### Reading the comparison tables
+
+A **frame** is an ordered set of independent directions. The names E_frame and bar_E_frame denote an orthonormal spatial frame vector and its reference value before changing the length scale. Orthonormal means each vector has unit length and different vectors are perpendicular. P_transfer is a probability computed by squaring the magnitude of the second component of a normalized two-component state after one circuit. The name mathcal_D_record denotes a quantum operation that keeps entries of a state matrix within each recorded alternative and sets entries connecting different alternatives to zero.
+
+A **line index** is a list of source locations. A **match** is a spelling or mathematical expression identified at a location. A **source path** lists the folders and file containing that location. **CSV** is a text table with columns separated by commas. A **revision** is a saved state of the project. Its short identifier in this review starts with the same characters as its full Git identifier.
+
 ### Reading the review
 
 **I1** is the instruction to test whether matter determines the geometry of free fall in three space dimensions and one time dimension, to identify missing assumptions in five no-go arguments and to analyze attraction and trapped surfaces. A **trapped surface** here has two future light fronts that both initially shrink. A **Hamiltonian** is the operator generating time evolution. A **mode** is a single wave pattern. A **projector** selects a component of a state and leaves it unchanged when applied again. A **graph** consists of vertices and connecting edges. A **trace anomaly** is a quantum contribution to the contraction of the stress tensor that is absent in the corresponding classical scale-invariant theory.
@@ -82,16 +88,55 @@ Two corrections required reading the expressions in context. A prime distinguish
 
 The register distinguishes a physical name from a position in a tensor, an integration variable and a programming identifier. For example, a programmer may use the same loop counter in two independent routines. In a printed equation, the same free physical symbol must refer to the same quantity. The register supplements the definitions at the beginning of each document.
 
+## Review of the 626 entries in revision 3cc7ff1
+
+The [comparison table](symbol-changes.csv) pairs each earlier definition with its current wording. The [current register](symbols.csv) contains 638 names. Of the original entries, three changed spelling and two described the same operation. The result is 625 distinct names inherited from the earlier register and 13 newly recorded names. The duplicate concerned a quantum memory. Its operation removes matrix entries between different records and retains all entries within each record, including interference between states with the same record.
+
+| Earlier spelling | Current spelling | Reason for the change |
+|---|---|---|
+| E_i | E_frame with component index i | A direction must remain distinguishable from an energy when its index becomes a number. |
+| bar_E_i | bar_E_frame with component index i | The reference direction needs the same distinction before the spatial scale changes. |
+| P_n | P_transfer with mode number n as its argument | Mode zero gives a probability. A translation generator with index zero gives the time component of momentum. |
+| D_record | mathcal_D_record | Both entries described the same operation. The calligraphic typeface is now retained in the written name. |
+
+### Decisions made by reading the calculations
+
+| Where the distinction matters | How to tell the meanings apart |
+|---|---|
+| A frame and an energy level | A spatial frame is a set of unit vectors pointing along perpendicular axes. A frame vector differentiates a function along one of those axes. In the spectrum calculation its label now includes the word “frame.” The bar denotes the reference frame before rescaling. A mode energy is a number obtained by taking a positive square root. The distinction survives replacing a general index by 1. |
+| A momentum and a transfer probability | A translation generator has one component for each spacetime direction. The transfer probability is the squared magnitude of one entry of a two by two evolution matrix. Its argument counts modes. With scaled mass two the lowest mode has energy five halves and transfers with probability nine twenty-fifths. |
+| The sphere and the square of a length | A double-struck capital S with superscript two denotes the unit sphere. A plain capital S denotes the shell length profile. Squaring the profile in the denominator of the tidal acceleration produces inverse length squared in units with light speed one. A unit sphere cannot supply those dimensions. |
+| A wave count and a mode number | On a loop, dividing the circumference by the number of complete waves gives the wavelength only for a positive count. The lowest spinor mode on the projective space has number zero and a nonzero frequency magnitude of three halves in conformal units. |
+| Real numbers and spatial positions | The real argument of inverse hyperbolic sine has no preferred spatial direction. A coordinate in the metric labels a position on a constant-clock slice. A spatial vector in the plane-wave integral has three components. The integration variable is the entire vector. |
+| Bending at a fixed density | The original expansion of the slice and the adjusted expansion after adding shear are distinct. The change of six times the squared expansion equals twice the squared shear amplitude. This cancels the extra contribution to the gravitational constraint at fixed density. |
+| A record and a preparation | A true source sign labels the input. The observed sign labels a detector result. The two probabilities of opposite readings sum to one even for an imperfect measurement. A sign on an input population does not label the output. |
+| Three uses of an integer | A lattice coordinate locates a group element. An angular momentum number labels a rotation representation. A row number identifies a numerical sample. For example, paired rows in the spin spectrum have the same mode number and opposite gluing signs. |
+
+The other definition edits narrow the meaning of the horizontal coordinate column, the state vector, the oriented volume components and the squared path cost. The last is an infimum, the greatest lower bound over all allowed paths. Any smaller lower bound would satisfy an inequality without giving the proposed cost.
+
+### Reading the evidence
+
+In the [line index](symbol-locations.csv), the source path starts at the repository root. The first line of a file is line 1. The matches column counts recognized appearances. Repeated numbers in the final column represent repeated appearances on a single line. For a sign pair, both branches are listed. A single occurrence of a compound expression can also include an independently named argument.
+
+The contexts “equation” and “typeset equation” distinguish mathematical source from the LaTeX edition. They include figure labels. “Text match” and “program match” locate spelling matches to inspect. For example, the article “a” is common in English prose. It is a scale factor only in a calculation that assigns it that role. Local variable names also depend on the function. In the return-time example the two local Python variables for emission and reception are conformal times. The Rust calculation evaluates the two sizes directly. The wavelength ratio equals the size at reception divided by the size at emission. It also equals the ratio of infinitesimal proper-time intervals between adjacent arrivals and adjacent emissions. Dividing the two absolute conformal times would give a different answer.
+
+The manual review worked from the register, the mathematical expressions and surrounding definitions in the ten books, the figures, and the calculations and output columns for all 25 examples. The repeated definitions in program headers, generated guides and drawing sheets were compared with their common source by software. The index compares 7,649 recognized mathematical matches across the ten books, including their embedded figures, with the corresponding LaTeX by book and name. The four spellings U11, U21, x_real and x_imag occur in written instructions. They denote the two entries in the first column of the return matrix and the real and imaginary components of a complex number, respectively.
+
+The counts describe the locator's coverage. A match can be a bound index or an ordinary word. The locator can also miss an unfamiliar way to typeset a symbol. Numerical tables without headings are checked by their column definitions. A rendered page, a raster image and a file inside a release archive are derived copies. They are checked through rendering, extraction or comparison with the source as appropriate. They have not each received a separate manual reading of every printed character. The two historical inputs retain the notation of their original authors.
+
 ## Evidence and limits
 
 The review uses the project's equations, numerical examples, source records and build instructions. The baseline is repository revision 73c1c5e. The two original input documents are retained as received. Rewriting an input would obscure what the earlier authors actually said.
 
 The check in tools/manuals/audit_terms.py reads each tracked or newly added file that Git includes. It lists line and page counts, locates descriptive mathematical subscripts in the books, checks the placement of definitions, and compares the contents of each archive with the working files. It reads the text available in PDFs. It checks the file signature of each raster image, which is a rectangular array of pixels. Images of equations require separate visual review.
 
-From the repository root, run the following commands with Python 3. The first checks introductory notation and selected equations, the second compares columns in all six implementations of each example, and the last inspects the entire publication with the pdftotext utility.
+From the repository root, run the following commands with Python 3. They check introductory notation, test known symbol collisions, compare the line index to the current source, display the transfer probability in context, compare the numerical columns in all six implementations and inspect the publication with the pdftotext utility. To update the line index after edits, replace the check option on the third command with `--write` and review the resulting differences.
 
 ~~~text
 python tools/manuals/symbol_audit.py
+python tools/manuals/test_occurrences.py
+python tools/manuals/occurrences.py --check
+python tools/manuals/occurrences.py P_transfer --equations
 python tools/manuals/identities.py
 python tools/manuals/audit_terms.py
 ~~~

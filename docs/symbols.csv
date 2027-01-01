@@ -33,7 +33,6 @@ D_epsilon,spatial Dirac operator for the specified spin sign
 D_grid,Dirac operator on the regular grid
 D_local,hypothetical finite Hilbert space dimension
 D_m,spacetime Dirac operator including its mass term
-D_record,channel retaining diagonal blocks of a record
 D_shape,normalized trace-free detector shape
 D_source,dimensionless sum of clock and radiation sources
 Delta,finite change in the following quantity
@@ -44,7 +43,7 @@ E_Euler,Euler curvature combination in four spacetime dimensions
 E_axial_minus,lower-sign positive-energy branch of the axial dispersion formula
 E_axial_plus,upper-sign positive-energy branch of the axial dispersion formula
 E_effect,positive measurement effect bounded above by the identity
-E_i,spatial orthonormal frame vector
+E_frame,spatial orthonormal frame vector
 E_ij,electric part of the curvature tensor
 E_m,positive spectral energy for the mass indicated by the subscript
 E_mean,mean energy
@@ -65,6 +64,7 @@ G_eff,effective Newton coupling
 Gamma,discrete spatial lattice
 Gamma_conn,Levi-Civita connection coefficients with respect to the spatial orthonormal frame
 H,fractional change of scale factor per proper time
+H^1,space of square-integrable functions or sections with square-integrable first weak derivatives
 H_Dirac,free Dirac Hamiltonian as a function of the fermion mass
 H_base,reference Hamiltonian underlying the stabilized energy form
 H_copy,generator of pointer transfer to memory
@@ -78,7 +78,7 @@ H_mix,two-flavor Hamiltonian with tunable mixing
 H_mu,generator of conformal time evolution with the rescaled mass
 H_n,Hamiltonian restricted to the return study's mode n
 H_premise,assumptions of a theorem
-H_shear,one third of the bending trace after adding the independent shear
+H_shear,one third of the trace of the adjusted second fundamental form in the shear comparison
 H_shell,shell phase plus its sine
 H_slice,one third of the trace of the second fundamental form
 H_tide,Hamiltonian contribution coupling the quadrupole to the tide
@@ -105,6 +105,8 @@ K_shift,negative proper-time slope of redshift at the central launch
 K_spatial,translation-invariant spatial kernel acting on a plane wave
 K_torsion,contorsion tensor added to the Levi-Civita connection
 L,trace-free symmetric gradient in the momentum constraint
+L^1,space of absolutely integrable functions for the specified measure
+L^2,space of square-integrable functions or sections for the specified measure
 L_clock,reference length for the scalar clock study
 L_closed,closure of the interaction operator on the chosen domain
 L_delay,proper duration of the central light echo
@@ -145,12 +147,12 @@ P_low,lowest positive-reading probability in the analyzer scan
 P_m,positive energy projection for the specified mass
 P_minus_pointer,projection onto the negative pointer reading
 P_mu,spacetime translation generator
-P_n,squared transfer amplitude in a specified two-component basis
 P_occupied,orthogonal projection onto the occupied subspace of the labeled fermion mode
 P_path,proposed two-point tensor obtained from the path cost
 P_plane,projector onto the plane perpendicular to propagation
 P_return,probability of recovering the prepared state after reversal
 P_s,projection onto memory reading s
+P_transfer,squared transfer amplitude in a specified two-component basis
 P_width,cubic polynomial in the bounded pulse width variable
 Phi,equal coherent superposition of matching flavors
 Phi_iso,candidate metric isometry
@@ -266,7 +268,7 @@ b_bound,lower bound for the reference Hamiltonian
 b_core,squared core length of the spherical metric
 b_tide,enclosed gravitational length divided by cubed area radius
 backslash,left quotient in the spatial construction
-bar_E_i,reference spatial frame on the unit projective manifold
+bar_E_frame,reference spatial frame on the unit projective manifold
 bar_N_A,antiparticle count for flavor A
 bar_N_B,antiparticle count for flavor B
 bar_g,reference metric after removing the conformal scale
@@ -295,6 +297,7 @@ cos,cosine
 d,differential
 dGamma,sum of a one-particle observable over all particles in a Fock sector
 dOmega_sphere^2,squared line element on a unit round two-sphere
+dV,volume element for the indicated metric or hypersurface
 d_charge,difference of total rotation charges
 d_dim,dimension of a sphere
 d_echo,emission conformal time minus central launch phase
@@ -314,7 +317,9 @@ delta_scan,relative phase of the flavor analyzer
 delta_size,fractional size change from the proposed minimum
 det,determinant
 dot,first time derivative
+ds^2,squared spacetime interval
 e,base of the natural logarithm
+e^a,dual coframe one-form evaluating to one on its corresponding frame vector and zero on the others
 e_a,local frame vector
 e_frame,determinant of the coframe component matrix
 ell,proper spatial distance
@@ -376,6 +381,7 @@ j,orbital angular momentum quantum number
 j_edge,positive integer labeling a sampled edge
 j_end,spatial index at the second argument of a two-point tensor
 j_flow,amplitude of the first component of the momentum density
+j_lattice,integer triple labeling a Heisenberg lattice element before the central component is halved
 j_total,total angular momentum after combining orbital and spin parts
 k,zero-based example row number
 k_minus,inward future null tangent
@@ -412,6 +418,7 @@ mapsto,rule associating each argument with its image
 mathbb_C,complex numbers
 mathbb_R,real numbers
 mathbb_RP,real projective space in the indicated dimension
+mathbb_S,unit sphere of the dimension shown in the superscript
 mathbb_Z,integers
 mathbf_1,indicator function used for a spectral projection
 mathbf_J,orbital angular momentum vector operator
@@ -420,6 +427,7 @@ mathbf_X_lab,displacement vector in freely falling laboratory coordinates
 mathbf_k,spatial wave vector
 mathbf_n,unit spatial direction
 mathbf_p,spatial momentum vector
+mathbf_p_ref,second spatial momentum vector in the plane wave integral
 mathbf_x,vector of comoving Cartesian coordinates
 mathcal_C,general quantum channel
 mathcal_D_record,operation retaining diagonal blocks in the memory basis
@@ -448,6 +456,7 @@ n_minus,occupation of the cooler fermionic mode
 n_normal,future-directed unit normal to a spatial hypersurface
 n_order,nonnegative integer indicating the order in an expansion or estimate
 n_plus,occupation of the warmer fermionic mode
+n_waves,positive number of whole wavelengths fitting around a loop
 n_z,component of the direction along the separation axis
 nabla,covariant derivative
 ne,unequal
@@ -469,6 +478,7 @@ p_fixed,the spatial point fixed by the twist used for the closed curve
 p_fluid,isotropic fluid pressure
 p_in_minus,initial probability of a negative source sign
 p_in_plus,initial probability of a positive source sign
+p_minus,probability of a negative detector reading
 p_plus,probability of a positive detector reading
 p_point,a point of the spatial manifold
 p_rad,pressure of the radiation component
@@ -482,10 +492,11 @@ phi_azimuth,azimuthal angle around the polar axis
 phi_clock,massless scalar serving as clock
 phi_echo,central emission phase of the echo
 pi,ratio of circumference to diameter of a Euclidean circle
+pi_1,fundamental group of based loops up to continuous deformation
 pm,positive and negative alternatives
 prime,derivative with respect to the stated variable
 propto,proportional to
-psi,wavefunction or spinor representing a state
+psi,"state vector in the indicated quantum space, with spinor components for a Dirac field"
 psi_0,spinor used as the background for the linear variation
 psi_A,first component of the two-flavor field
 psi_B,second component of the two-flavor field
@@ -533,7 +544,7 @@ s_wave,second horizontal Fourier index
 sigma^mu,four matrices comprising the identity and the three Pauli matrices in the spinor translation formula
 sigma_free,divergence-free trace-free part of initial bending
 sigma_i,Pauli matrix with axis index i
-sigma_path,squared lower bound of the weighted path lengths
+sigma_path,infimum of squared weighted path lengths
 sigma_switch,width of the smooth switching function
 sim,asymptotic equivalence with ratio tending to one
 simeq,isomorphism of the indicated spaces
@@ -571,7 +582,7 @@ u_clock,elapsed rescaled scalar clock reading
 u_dust,conserved composition fraction of a shell
 u_grid,momentum angle on the regular lattice
 u_torsion,amplitude of the chosen spatial torsion
-v,two-component column in the stated basis
+v,horizontal coordinate column of the first Heisenberg group element
 v_0,constant two-component spinor multiplying a horizontal Fourier wave
 v_bounce,comparison time offset times the comparison frequency
 v_in,ingoing null time coordinate
@@ -579,7 +590,7 @@ v_interval,second elapsed interval in channel composition
 v_keep,fraction of transverse contrast retained by the measurement
 v_mode,running oscillator time in the leakage bound
 v_ref,horizontal coordinate pair at the second group element
-varepsilon,alternating symbol on the specified component space
+varepsilon,oriented volume components in an orthonormal frame in the indicated dimension
 varphi(f),field operator smeared with test function f
 varphi_turn,angular coordinate of the circle in the spin lift example
 vartheta,deformation coefficient for two commuting directions
@@ -593,6 +604,7 @@ w_int,inverse-hyperbolic-sine integration variable
 w_measure,spatial measure weight in the product test
 wedge,exterior product
 x,first Cartesian coordinate in a spatial chart
+x_chart,spatial coordinate triple in the general scalar-clock foliation
 x_event,first spacetime event in the field or path calculation
 x_imag,imaginary part of a complex amplitude
 x_inv,inverse scale at an intermediate point in the clock integral

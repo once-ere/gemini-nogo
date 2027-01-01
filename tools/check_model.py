@@ -92,7 +92,7 @@ Test results
 """)
 print("02, 06  Lattice action, coframe volume and Lie brackets passed")
 
-# Koszul matrices: column k is the derivative of E_k in direction E_i.
+# Koszul matrices: column k is the derivative of spatial frame vector k along spatial frame vector i.
 D = [sp.Matrix(3, 3, lambda d, k: (B[i,k,d]-B[k,d,i]+B[d,i,k])/2) for i in ix]
 assert all((M + M.T).is_zero_matrix for M in D)
 # The three sectional curvatures determine the scalar curvature in this orthonormal spatial frame.

@@ -28,6 +28,10 @@ function tidal_distance(filename)
 % reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and
 % 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign
 % of the correlation.
+% Reading the program. The local x or sep is x_sep. Integration runs over the
+% direction cosine mu_dir, usually called u or mu. A local b is B_corr. The
+% last result is the smaller response eigenvalue, whereas the two preceding
+% results are visibilities.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

@@ -16,6 +16,8 @@
 
 **Disturbance and reversal.** Average X includes both results. Divide by its initial value 0.8 to obtain the retained contrast v_keep. A sharp reading distinguishes the signs perfectly. In the reversal test a sharp measurement has p_plus equal to the initial plus weight and r_keep is the probability of no random projection of the memory. A projection keeps only the recorded alternative.
 
+**Reading the program.** The input g is g_B, and m is m_read. In C and Python p gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two joint probabilities that must be added for p_plus. The last output is the initial contrast 0.8 multiplied by v_keep.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

@@ -16,6 +16,8 @@
 
 **Visibility.** V = exp(-gamma_loss u_clock) is the remaining fraction of interference contrast. gamma_loss is the rate of phase loss. The three columns use different radiation strengths. Infinite proper time is represented only by a limiting row.
 
+**Reading the program.** The input z is z_inv and r is r_rad. The integration variable is inverse scale. In C, x and w store the numerical integration nodes and weights. A result called t or time is u_clock for r_rad = 0.64. It is a scalar reading, distinct from proper time.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

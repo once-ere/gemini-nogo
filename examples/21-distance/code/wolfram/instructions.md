@@ -16,6 +16,8 @@
 
 **Contrast.** Matching means the two changes have the same sign. Opposite means reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign of the correlation.
 
+**Reading the program.** The local x or sep is x_sep. Integration runs over the direction cosine mu_dir, usually called u or mu. A local b is B_corr. The last result is the smaller response eigenvalue, whereas the two preceding results are visibilities.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

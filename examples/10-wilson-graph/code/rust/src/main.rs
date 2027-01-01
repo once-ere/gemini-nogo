@@ -28,6 +28,10 @@
 // absolute entries. It gives sqrt(1 + r_W^2)/d_edge for the link and 2
 // abs(r_W)/d_edge for the anticommutator. sqrt means positive square root and
 // abs means absolute value.
+// Reading the program. In this calculation the link is one off-diagonal block
+// of the graph operator. A local x is chi, r is r_W and d is d_edge. The two
+// choices of matrix ordering exchange which pair of components is adjacent.
+// This leaves both sums of squared entries unchanged.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

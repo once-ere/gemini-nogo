@@ -7,6 +7,20 @@ import re
 import subprocess
 from pathlib import Path
 import shutil
+import tempfile
+
+
+def publish_pdf(compiled, destination):
+    """Replace a complete PDF in one operation, leaving a reader's old view intact."""
+    # Windows can refuse to truncate a PDF mapped by a viewer. Copy to the
+    # study build directory first so a failed copy never damages a release.
+    with tempfile.NamedTemporaryFile(dir=TMP, suffix=".pdf", delete=False) as staging:
+        temporary = Path(staging.name)
+    try:
+        shutil.copyfile(compiled, temporary)
+        temporary.replace(destination)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 ROOT = Path(__file__).resolve().parents[1]
 TMP = ROOT / "build" / "pdfs"
@@ -144,7 +158,7 @@ def example_art(first, last, render):
             subprocess.run([sys.executable, case / "code/python/plot.py"], check=True)
             # Relative inputs in draw.tex require the example's own figures directory.
             sheet = folder / "draw.tex"
-            shutil.copyfile(compile_tex(sheet, 1, cwd=folder), sheet.with_suffix(".pdf"))
+            publish_pdf(compile_tex(sheet, 1, cwd=folder), sheet.with_suffix(".pdf"))
         for drawing in folder.glob("*.tikz"):
             sources[drawing.stem] = drawing
     return sources
@@ -185,7 +199,7 @@ def publish_plot(stem, pre, art):
                    inline(PLOT_KEYS[stem], {}) + r"\par\vspace{15pt}")
     sheet = TMP / (stem+"-explained.tex")
     sheet.write_text(opening+"\n"+r"\centering"+"\n"+art+"\n"+r"\end{document}", encoding="utf8")
-    shutil.copyfile(compile_tex(sheet, 1), source.with_suffix(".pdf"))
+    publish_pdf(compile_tex(sheet, 1), source.with_suffix(".pdf"))
 
 
 def definition_pages(text, refs):
@@ -279,8 +293,8 @@ def build(name,args):
         summary=subprocess.check_output(["pdfinfo",str(pdf)]).decode("utf-8","replace")
         if int(re.search(r"^Pages:\s+(\d+)",summary,re.M)[1]) != total+extra:
             raise RuntimeError("Unexpected page count. Check the chapter breaks.")
-        shutil.copyfile(pdf,OUT/pdf.name)
-        shutil.copyfile(pdf,tex.with_suffix(".pdf"))
+        publish_pdf(pdf, OUT/pdf.name)
+        publish_pdf(pdf, tex.with_suffix(".pdf"))
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser()

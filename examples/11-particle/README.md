@@ -16,6 +16,8 @@
 
 **State and purity.** A density matrix stores probabilities on its diagonal and interference amplitudes elsewhere. Its eigenvalues are the probabilities in axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is their squared sum (1 + V^2)/2. A pure state has purity one.
 
+**Reading the program.** The local t or tau is u_clock and v is V. A variable named px, p or fringe is the click probability at the current angle. The smaller eigenvalue (1 - V)/2 is called lambda in MATLAB. It equals the minimum probability over all analyzer angles.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

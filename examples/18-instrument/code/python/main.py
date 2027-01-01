@@ -29,6 +29,10 @@
 # has p_plus equal to the initial plus weight and r_keep is the probability of
 # no random projection of the memory. A projection keeps only the recorded
 # alternative.
+# Reading the program. The input g is g_B, and m is m_read. In C and Python p
+# gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two
+# joint probabilities that must be added for p_plus. The last output is the
+# initial contrast 0.8 multiplied by v_keep.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

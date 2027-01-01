@@ -16,6 +16,8 @@
 
 **Energy.** mu_mass is mass times the scale factor. Energy in conformal units is the positive square root of lambda_n^2 + mu_mass^2. Dividing by the scale factor gives the corresponding local energy. Squaring discards the sign.
 
+**Reading the program.** A local l, ell, lam or lambda stores lambda_n. A sign s, eps or sgn denotes epsilon_spin. An odd row chooses its negative value. The constant 4 under the square root is mu_mass squared, with mu_mass equal to 2.
+
 ### Reading the commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

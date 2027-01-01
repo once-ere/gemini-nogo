@@ -29,6 +29,10 @@
 # sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is
 # logarithmic, so equal steps multiply values by the same factor. Infinite
 # Gaussian tails mean the pulse never stops exactly.
+# Reading the program. The variable t is the width T_pulse. The ratio p is
+# p_width. The value d, called chi in C and Wolfram, is d_noise. The amplitude
+# is A_pulse. When phase is computed before the amplitude, it is the phase for
+# unit amplitude.
 # CSV means comma-separated values. Read each row as example number, index k and
 # five measured or calculated values. The names in the equations above identify
 # physical quantities. The source below uses local variable names for

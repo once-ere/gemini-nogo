@@ -113,6 +113,9 @@ def scan(name):
             if base == r"\rangle":  # This is a closing bracket with a prescription.
                 continue
             symbol = base + "_" + qualifier
+            # The calligraphic D is part of the memory channel's full name.
+            if symbol == "D_record" and r"\mathcal D_" in line:
+                symbol = "mathcal_D_record"
             symbols.append((name, number, symbol, "definition" if in_front else "body"))
             if in_front:
                 definitions.add(symbol)

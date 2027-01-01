@@ -64,6 +64,8 @@
 
 **Friedmann constraint.** The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The gravity equation sets it to zero. A small computed value measures rounding error. The two a = 0 rows are limiting values, outside the spacetime.
 
+**Reading the program.** A or aa is A_dust and B or bb is B_rad. The angle phi is atan(A_dust/B_rad). The argument of size or radius is conformal time eta even when called t. The age function gives proper time. The slope p is the derivative of a with respect to eta.
+
 ### 02 / Light Echo
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -77,6 +79,8 @@
 **Emission phase.** phi_echo = atan(A_dust/B_rad) is the principal inverse tangent of the ratio. The offset d_echo equals the launch value of eta minus phi_echo. Add pi to launch time in conformal units to get return time.
 
 **Redshift and delay.** a_launch is the size at emission and a_return is the size at reception. z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
+
+**Reading the program.** A and B, also written aa and bb, are the two lengths A_dust and B_rad. The argument of the size function is conformal time. Python x and y are emission and reception times in that coordinate. Rust x and y are instead the two sizes, a_launch and a_return.
 
 ### 03 / Spin Spectrum
 
@@ -92,6 +96,8 @@
 
 **Energy.** mu_mass is mass times the scale factor. Energy in conformal units is the positive square root of lambda_n^2 + mu_mass^2. Dividing by the scale factor gives the corresponding local energy. Squaring discards the sign.
 
+**Reading the program.** A local l, ell, lam or lambda stores lambda_n. A sign s, eps or sgn denotes epsilon_spin. An odd row chooses its negative value. The constant 4 under the square root is mu_mass squared, with mu_mass equal to 2.
+
 ### 04 / Spinor Return
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -105,6 +111,8 @@
 **Return.** One circuit lasts pi in conformal time, the time light measures on the unit map. U_n propagates the coefficients of mode n. Its column labels U11 and U21 give the first and second final coefficients for input (1,0). With i^2 = -1 they equal cos(pi E_n) - i mu_mass sin(pi E_n)/E_n and -i lambda_n sin(pi E_n)/E_n.
 
 **Transfer weight.** For real components x_real and x_imag of a complex amplitude x_real + i x_imag, squared magnitude is x_real^2 + x_imag^2. The two weights sum to one. The second weight depends on the choice of basis. It does not count newly created particles.
+
+**Reading the program.** The local mass m or mu is mu_mass. The off-diagonal entry l, ell, lam or lambda is lambda_n. H or h is the two-component Hamiltonian and U or u its evolution over one circuit. In C, c and d are the real and imaginary parts of U11 and b is the imaginary part of U21.
 
 ### 05 / Lattice
 
@@ -120,6 +128,8 @@
 
 **Wilson term.** W_Wilson is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a corner W_Wilson = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid equals the kinetic column plus W_Wilson^2, with the sum multiplying the identity matrix. Dagger means transpose and complex conjugation. Only the origin keeps zero mass.
 
+**Reading the program.** Each bit of k selects zero or pi for one u_grid. A local h counts the pi entries and w is W_Wilson. A variable called kin or kinetic is a sum of squared sines. The orientation uses the product of cosines, including their signs.
+
 ### 06 / Matter
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -133,6 +143,8 @@
 **Enclosed mass.** m_enc is gravitational mass expressed as a length. Integrate w_dust cos(chi) over chi from the center to obtain S sin(chi)^3. The cosine distinguishes this mass from the sum of rest masses.
 
 **Geometry at rest.** A sphere of areal radius R has area 4 pi R^2. At maximum size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its continuous limit at the equator.
+
+**Reading the program.** The input u is u_dust. The expression 1 + 2 u is S, stored as scale, s, a or b. The variable mass or m is m_enc. The third numerical result is this enclosed mass. The fourth is R_0, twice S times the square root of u.
 
 ### 07 / Attraction
 
@@ -148,6 +160,8 @@
 
 **Weyl curvature.** This part of spacetime curvature describes unequal distortions beyond the local density contribution. In C_abcd C^abcd, C is the Weyl tensor. Raise all four indices with the inverse metric and sum each repeated index over four coordinates. This gives (16/3)(K_r - K_perp)^2, in inverse fourth powers of length.
 
+**Reading the program.** The input u is u_dust. Python inv and MATLAB b are b_tide. In C the variable t is the negative of that scale, r is K_r and b is 4 pi G rho. In Rust the sample uses t for K_perp. The density column already includes 4 pi G.
+
 ### 08 / Trapped Spheres
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -161,6 +175,8 @@
 **Null expansions.** Null means moving at light speed. Each expansion is fractional area change per unit advance of a light front, normalized to unit dust time at emission. theta_plus and theta_minus equal 2 (dR/dt plus or minus cos(chi))/R. Plus goes away from the center, minus toward it.
 
 **Trapped or marginal.** A future trapped sphere has both expansions negative. If the outward one is zero and the inward one negative, the sphere is marginal. Tiny computed values near zero require a mathematical sign check. This local test alone does not locate a global event horizon.
+
+**Reading the program.** The local angle eta, e or x is eta_shell. Its sine divided by one plus its cosine equals tan(eta_shell/2). The velocity v or vel is dR/dt. Add 0.2 to this velocity for the outward front and subtract it for the inward front before multiplying by 2/R.
 
 ### 09 / Trapping Tube
 
@@ -176,6 +192,8 @@
 
 **Physical interval.** Keep the contracting part with 0 < t_A < pi in the chosen units. The dashed continuation lies outside the model. Bisection locates a boundary by repeatedly halving an interval that brackets the crossing.
 
+**Reading the program.** The argument x is chi and u is u_dust. The slope variable, also called dt or d, is the derivative of t_A with respect to chi. The value radial, X in C and a in Rust, is X_A. The last column subtracts the squared slope from X_A squared. The graph plots crossing time against angle.
+
 ### 10 / Wilson Graph
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -189,6 +207,8 @@
 **Chirality.** gamma_5 distinguishes the two handed parts of a spinor. Ordinary chiral symmetry requires gamma_5 D_edge + D_edge gamma_5 = 0. The left side is the anticommutator. It measures failure of this condition when nonzero.
 
 **Matrix sizes.** The Frobenius norm is the square root of the sum of squared absolute entries. It gives sqrt(1 + r_W^2)/d_edge for the link and 2 abs(r_W)/d_edge for the anticommutator. sqrt means positive square root and abs means absolute value.
+
+**Reading the program.** In this calculation the link is one off-diagonal block of the graph operator. A local x is chi, r is r_W and d is d_edge. The two choices of matrix ordering exchange which pair of components is adjacent. This leaves both sums of squared entries unchanged.
 
 ### 11 / Particle
 
@@ -204,6 +224,8 @@
 
 **State and purity.** A density matrix stores probabilities on its diagonal and interference amplitudes elsewhere. Its eigenvalues are the probabilities in axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is their squared sum (1 + V^2)/2. A pure state has purity one.
 
+**Reading the program.** The local t or tau is u_clock and v is V. A variable named px, p or fringe is the click probability at the current angle. The smaller eigenvalue (1 - V)/2 is called lambda in MATLAB. It equals the minimum probability over all analyzer angles.
+
 ### 12 / Pairs
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -217,6 +239,8 @@
 **Contrast.** u_clock is elapsed scalar clock reading. gamma_loss sets the dephasing rate. One shared random phase multiplies interference by exp(-gamma_loss u_clock times the squared total charge difference). Independent phases instead add the two squared local differences. Visibility V is the remaining fraction of initial contrast.
 
 **Negativity.** Each occupied packet acts as a qubit, a two-state system. Transpose the density matrix in just the right label. The sum of absolute values of its negative eigenvalues measures entanglement. For the matching state this equals half its visibility. Sixteen occupations count all empty or filled choices for four single-particle states.
+
+**Reading the program.** The time t or tau is u_clock. An array q lists total charges of AA, AB, BA and BB in that order. The argument of the exponential depends on the square of a difference of entries. Read the last output as half the matching contrast.
 
 ### 13 / Energy
 
@@ -232,6 +256,8 @@
 
 **Deficit.** The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and the deficit is (1 - V)/4. Energy conservation would require another system to gain this amount. The unchanged clock supplies no such term.
 
+**Reading the program.** The local t or tau is u_clock. H or h includes mixing and Q or z is q_flavor. In matrix calculations rho is the two-state density matrix. A variable off gives one off-diagonal entry, V/2. The deficit subtracts the current mixed energy from its initial value 2.25.
+
 ### 14 / Radiation
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -245,6 +271,8 @@
 **Radiation source.** The radiation column is 0.64 times 120 x_mom^3 (n_plus + n_minus) divided by [7 pi^4 (1 + 1/16)]. Its integral over all nonnegative momenta is the dimensionless radiation coefficient r_rad = 0.64. The cooler contribution has weight (1/2)^4 = 1/16. The integral includes the tail beyond the last row.
 
 **Coherence.** An off-diagonal entry of a density matrix gives an interference amplitude between different states. Visibility V measures the remaining contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy depends on the sum, so it cannot determine this difference.
+
+**Reading the program.** A local x is x_mom. The variables p and m, also called plus and minus, are n_plus and n_minus. The constant norm or normFD is the integral of their sum weighted by the cube of x. It includes both temperatures.
 
 ### 15 / Expansion
 
@@ -260,6 +288,8 @@
 
 **Physical solution.** Choose the root continuous at zero correction. Fixed-point iteration repeatedly substitutes the previous estimate. The spatial Einstein equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 
+**Reading the program.** The coefficient alpha is alpha_trace. A local d is D_source. The variable x in the C, Rust and MATLAB calculations is h_rate squared. Python h and Maple speed are h_rate itself. The slope is the derivative of h_rate with respect to t/L_clock.
+
 ### 16 / Visibility
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -273,6 +303,8 @@
 **Elapsed clock reading.** u_clock is the integral of s_clock/(a^4 h_rate) from size one to the final size. Equivalently integrate s_clock z_inv^2/h_rate from the final inverse scale to one. For positive radiation the latter integrand tends to s_clock/sqrt(r_rad) at zero. This limit explains why the reading can stay finite.
 
 **Visibility.** V = exp(-gamma_loss u_clock) is the remaining fraction of interference contrast. gamma_loss is the rate of phase loss. The three columns use different radiation strengths. Infinite proper time is represented only by a limiting row.
+
+**Reading the program.** The input z is z_inv and r is r_rad. The integration variable is inverse scale. In C, x and w store the numerical integration nodes and weights. A result called t or time is u_clock for r_rad = 0.64. It is a scalar reading, distinct from proper time.
 
 ### 17 / Mode
 
@@ -288,6 +320,8 @@
 
 **Reading.** The overlap is the magnitude of the inner product of the two possible field states. It equals one when they coincide. The signal is the mean negative Y reading of the pointer. A relative phase, or difference of wave angles, can survive a return to vacuum. Interaction energy is stored in the coupling between systems.
 
+**Reading the program.** The local t is t_mode. A complex a or displacement is the oscillator shift in the positive pointer branch. The local n or number is the mean occupation over both branches, half the squared magnitude of this shift. The interaction energy is its negative in these units.
+
 ### 18 / Instrument
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -301,6 +335,8 @@
 **Conditioning.** With initial mean Z equal to 0.6, the chance of a plus reading is p_plus = (1 + 0.6 m_read)/2. Selected Z means the mean among runs with that reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that a reading has occurred. It does not explain why one particular result occurred.
 
 **Disturbance and reversal.** Average X includes both results. Divide by its initial value 0.8 to obtain the retained contrast v_keep. A sharp reading distinguishes the signs perfectly. In the reversal test a sharp measurement has p_plus equal to the initial plus weight and r_keep is the probability of no random projection of the memory. A projection keeps only the recorded alternative.
+
+**Reading the program.** The input g is g_B, and m is m_read. In C and Python p gives p_plus. In Maple pos gives p_plus. In MATLAB pos and neg are the two joint probabilities that must be added for p_plus. The last output is the initial contrast 0.8 multiplied by v_keep.
 
 ### 19 / Memory
 
@@ -316,6 +352,8 @@
 
 **Memory.** Earlier forces affect later motion of the same field modes. Partial recovery of contrast can occur as their phases realign. The comparison model forgets a fixed fraction in each equal time step and gives 2^(-x_time).
 
+**Reading the program.** The input t is x_time. Python chi and C a give chi_loss. The rate column is the derivative of chi_loss with respect to x_time. To get the slope of visibility multiply that column by minus the current visibility.
+
 ### 20 / Exchange
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -329,6 +367,8 @@
 **Truncation.** Parity here fixes the matter level from whether occupation is even or odd. The calculation keeps 32 states numbered 0 through 31. Diagonalizing a matrix means finding independent patterns with definite energy. Repeating with 40 states checks sensitivity to the cutoff.
 
 **Rotating-wave approximation.** Keep only transitions that conserve the number of matter plus field excitations. Starting excited in vacuum leaves two states. The full model also allows both systems to gain or lose a quantum together. The ground-state probability times 1.2 must equal field plus interaction energy for this initial state.
+
+**Reading the program.** The input t is t_mode. The position in the state vector counts oscillator quanta from zero. Odd occupation selects the matter ground state, so its probability pg or ground sums those weights. In MATLAB mix is the interaction matrix and H includes both free energies.
 
 ### 21 / Distance
 
@@ -344,6 +384,8 @@
 
 **Contrast.** Matching means the two changes have the same sign. Opposite means reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign of the correlation.
 
+**Reading the program.** The local x or sep is x_sep. Integration runs over the direction cosine mu_dir, usually called u or mu. A local b is B_corr. The last result is the smaller response eigenvalue, whereas the two preceding results are visibilities.
+
 ### 22 / Cutoff
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -357,6 +399,8 @@
 **Switching.** An abrupt rectangular force has sharp ends. A Gaussian at elapsed time t has the smooth bell shape exp(-t^2/2) in these units. For abrupt switching take the long-time limit before increasing the cutoff. The abrupt loss exponent is Lambda_cut^4/(4 pi).
 
 **Visibility.** A loss exponent chi_loss leaves a fraction exp(-chi_loss) of the original interference. The smooth exponent tends to one, while the abrupt one grows as the fourth power of cutoff. Removing terms from the response does not remove this physical loss of contrast.
+
+**Reading the program.** The input y is Lambda_cut in the chosen frequency units. The variable raw gives the response integral before subtraction. The result sub or rempart removes the three powers of the cutoff. The smooth result measures the loss exponent for Gaussian switching.
 
 ### 23 / Pulse
 
@@ -372,6 +416,8 @@
 
 **Energy and scale.** The mean radiated energy is 15 sqrt(pi) d_noise divided by 4 sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is logarithmic, so equal steps multiply values by the same factor. Infinite Gaussian tails mean the pulse never stops exactly.
 
+**Reading the program.** The variable t is the width T_pulse. The ratio p is p_width. The value d, called chi in C and Wolfram, is d_noise. The amplitude is A_pulse. When phase is computed before the amplitude, it is the phase for unit amplitude.
+
 ### 24 / Turn Times
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -386,6 +432,8 @@
 
 **I1 and the comparison.** I1 asks whether matter alone fixes free fall under fixed laws. Synchronous rest means all layers turn together. Only the middle row obeys that law. Other rows deliberately drop it while keeping the same particle counts and binding law.
 
+**Reading the program.** The local phase is eta_shell and offset is B_turn. The shape factor is one plus the cosine of the phase. The speed is the time derivative of R. The last result, scale or radialScale, gives X_rad at fixed time, including the change of turn time across layers.
+
 ### 25 / Time Limit
 
 **Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
@@ -399,6 +447,8 @@
 **Trapping.** A future trapped sphere has both future light fronts losing area. At the trial time t_A the outward front first stops growing during collapse. R then equals twice the enclosed gravitational mass in length units. Time t is proper time measured from simultaneous rest.
 
 **I1 and the time limit.** I1 asks for trapping inside the recovered spacetime. Its central worldline ends at t = pi, excluded. Delta_window is pi minus t_A. Only a positive value admits this crossing and a later trapped interval for the chosen layer.
+
+**Reading the program.** The variable profile or riseIndex is s_dust. Multiplying by 24/25 gives rise, the change of S from one. The value trial is t_A and remaining is Delta_window. The radius is evaluated at the formal crossing. The tide ratio is evaluated at rest.
 
 ## Choose an example
 

@@ -16,6 +16,8 @@
 
 **Physical solution.** Choose the root continuous at zero correction. Fixed-point iteration repeatedly substitutes the previous estimate. The spatial Einstein equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 
+**Reading the program.** The coefficient alpha is alpha_trace. A local d is D_source. The variable x in the C, Rust and MATLAB calculations is h_rate squared. Python h and Maple speed are h_rate itself. The slope is the derivative of h_rate with respect to t/L_clock.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

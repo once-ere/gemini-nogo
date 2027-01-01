@@ -26,6 +26,10 @@
 // Memory. Earlier forces affect later motion of the same field modes. Partial
 // recovery of contrast can occur as their phases realign. The comparison model
 // forgets a fixed fraction in each equal time step and gives 2^(-x_time).
+// Reading the program. The input t is x_time. Python chi and C a give
+// chi_loss. The rate column is the derivative of chi_loss with respect to
+// x_time. To get the slope of visibility multiply that column by minus the
+// current visibility.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

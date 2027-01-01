@@ -47,12 +47,12 @@
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
     },
     "PROVENANCE.md": {
-      "bytes": 51235,
-      "sha256": "12b01631beb6acb998ab39ffefe71bee8d257a23e275bc6d63b66356811dd838"
+      "bytes": 52270,
+      "sha256": "1606c5970089b965d696cec16386fbcdb96b6ebcdb34a1852aa67d987391a3f2"
     },
     "README.md": {
-      "bytes": 95155,
-      "sha256": "8c1c8fddf88d7affa595c111f27157335a8613cb690955d19d233a3c6c10f8f0"
+      "bytes": 97647,
+      "sha256": "5a914baf0369253891786cbe172e8a803cf2381d7c86f2f05fa9f7a00695e25a"
     },
     "docs/figures/bounce.png": {
       "bytes": 42005,
@@ -79,36 +79,36 @@
       "sha256": "aa1f26ff5cec0fd7e9be3c4d9cdc1527a0013b1a2c1f6786cc6346e42d326d2c"
     },
     "docs/guide.md": {
-      "bytes": 41544,
-      "sha256": "8cc127df2fa7775138ccff1f41c6e849ca266324594c6ff45e3cd00652685b2c"
+      "bytes": 41789,
+      "sha256": "d56c11895e997e68eff8aba7d48fd5382cf939d933ff6eeb7d91ec9df25d24d4"
     },
     "docs/guide.pdf": {
-      "bytes": 401229,
-      "sha256": "7959bffc4f1631e5ba3b85aacab34370379784a417b4aa4429143d81c2e608a2"
+      "bytes": 402844,
+      "sha256": "3efd6cf70af015d3701d348215e4dcbe14482c9aaba44321faa61700fe07829f"
     },
     "docs/guide.tex": {
-      "bytes": 56263,
-      "sha256": "f8fede8530eded4af31c821bb9198cbc307434c53ee8469a4d2b45e8fded70bc"
+      "bytes": 56510,
+      "sha256": "76c0fe772f43f76fec84c9b97ba19056d277d26e6c1eaf0b421c229596d375bd"
     },
     "docs/technical.md": {
-      "bytes": 112329,
-      "sha256": "678d7c5f434d641ccee5fc6384e47d03cbb07f78e132419737d6a61225b3ed02"
+      "bytes": 114274,
+      "sha256": "337aa3b45e33bfb094caf43a57fe557a17e331b2ef7039a381b6f45b5a742a75"
     },
     "docs/technical.pdf": {
-      "bytes": 636793,
-      "sha256": "d34fc98c722930d3d33fc3fd28bb146c66bfaf2e8d0fedf4c184e536f5f0c4b1"
+      "bytes": 640604,
+      "sha256": "a7377d6fca8231ae066ee64bc23ef799d43c2da96e250f6785128686cd234e19"
     },
     "docs/technical.tex": {
-      "bytes": 138181,
-      "sha256": "08a9bdcd1f3d78ec72558052fbf8b7894c6abd9853a40e2853b5b6b4ba6d65ae"
+      "bytes": 140166,
+      "sha256": "e40b512447c034cdeafbc486933539698fa8d7ffb8c1c645b0db10f845842b5d"
     },
     "output/pdf/guide.pdf": {
-      "bytes": 401229,
-      "sha256": "7959bffc4f1631e5ba3b85aacab34370379784a417b4aa4429143d81c2e608a2"
+      "bytes": 402844,
+      "sha256": "3efd6cf70af015d3701d348215e4dcbe14482c9aaba44321faa61700fe07829f"
     },
     "output/pdf/technical.pdf": {
-      "bytes": 636793,
-      "sha256": "d34fc98c722930d3d33fc3fd28bb146c66bfaf2e8d0fedf4c184e536f5f0c4b1"
+      "bytes": 640604,
+      "sha256": "a7377d6fca8231ae066ee64bc23ef799d43c2da96e250f6785128686cd234e19"
     },
     "provenance/checks.txt": {
       "bytes": 4582,
@@ -116,19 +116,19 @@
     },
     "tools/bounce.pdf": {
       "bytes": 157020,
-      "sha256": "a89d29b92e7cdc5a0af3243b22951ad8f0272a68745e1b9ba41bb52bf260dafa"
+      "sha256": "980ea449c8d103e40c4faf27271084d52c784bb178d9539aed0d19c3823c81b6"
     },
     "tools/bounce.tikz": {
       "bytes": 1294,
       "sha256": "428ae1ba6f4c2ac4c97042dbc3fb5f8f1eb26fd2dcafc4fa3d7ec4864f8ea8b9"
     },
     "tools/check_model.py": {
-      "bytes": 13680,
-      "sha256": "0e42d8c8706d19911b13c9ed92ae784bb3d8bbdd2948cd14a91296b9001fd371"
+      "bytes": 13711,
+      "sha256": "d017cc14bec7a497c6e93263b499ff3671aeab34a3e7d32f3161b6512b8d4d44"
     },
     "tools/clocks.pdf": {
       "bytes": 155430,
-      "sha256": "2beaca9a2e02c088fb207a73d021c6f2367a985b4956580435a1d43a98e0dfa1"
+      "sha256": "0d6f6a77874d4aa96c98eb5a061fd6b6390b8f242edb6977af2fee5bff251d7b"
     },
     "tools/clocks.tikz": {
       "bytes": 1052,
@@ -136,19 +136,19 @@
     },
     "tools/doubling.pdf": {
       "bytes": 157136,
-      "sha256": "c9318b26fd422321a237543da1d671cdb9d100fcf172a1db89c5f997c1507cb7"
+      "sha256": "5d037556c02bf4d284396404353f3490c328357f3f45c204e0ce1a0402c89408"
     },
     "tools/doubling.tikz": {
       "bytes": 977,
       "sha256": "16b2c20b330755aaf840ba7c3c70634bc56a264622e5d22a779fa223b1968b20"
     },
     "tools/edition.py": {
-      "bytes": 15367,
-      "sha256": "7f37cd7cc9425d49cf20538a887f83c75c87317808e8541ff05544da0ec8b2f1"
+      "bytes": 15923,
+      "sha256": "b1533e72790e4d4e0df6770163d296c8ef0d5bca1ce4ea7070195a0653591444"
     },
     "tools/modes.pdf": {
       "bytes": 58309,
-      "sha256": "28e64f6db42d4f1a0f9cb68b367c0cd5f15c7a120d09ce8eb8b8d9764ecc9060"
+      "sha256": "92009bd8a9f22b42a4a1da9704b36e24f9d255c3bfc9e3ec096fa708dd6b33fc"
     },
     "tools/modes.tikz": {
       "bytes": 474,
@@ -160,7 +160,7 @@
     },
     "tools/signs.pdf": {
       "bytes": 96925,
-      "sha256": "7b6efa34a1b092027814ee6f6f2e101e0a3866df3d0413062ab6ba228c1870c1"
+      "sha256": "d8dcfe47b874a91cd86b4cf931f469ad8ece516f90a5fc8afdc9c18d554cb10a"
     },
     "tools/signs.tikz": {
       "bytes": 882,
@@ -168,7 +168,7 @@
     },
     "tools/turn.pdf": {
       "bytes": 118375,
-      "sha256": "b7369afe81e42f418bd4eee8cea4ffba0bca3ee15c489d3df77b8a24e83d9ccb"
+      "sha256": "2582d0a765d573fb2331f1aabb5e0f3e855d5c2e2d9c70338019b3a1693a6f9b"
     },
     "tools/turn.tikz": {
       "bytes": 1129,

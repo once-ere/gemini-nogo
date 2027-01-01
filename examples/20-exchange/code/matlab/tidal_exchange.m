@@ -29,6 +29,10 @@ function tidal_exchange(filename)
 % The full model also allows both systems to gain or lose a quantum together.
 % The ground-state probability times 1.2 must equal field plus interaction
 % energy for this initial state.
+% Reading the program. The input t is t_mode. The position in the state vector
+% counts oscillator quanta from zero. Odd occupation selects the matter ground
+% state, so its probability pg or ground sums those weights. In MATLAB mix is
+% the interaction matrix and H includes both free energies.
 % CSV means comma-separated values. Read each row as example number, index k and
 % five measured or calculated values. The names in the equations above identify
 % physical quantities. The source below uses local variable names for

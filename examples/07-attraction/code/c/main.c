@@ -29,6 +29,10 @@
 // Raise all four indices with the inverse metric and sum each repeated index
 // over four coordinates. This gives (16/3)(K_r - K_perp)^2, in inverse fourth
 // powers of length.
+// Reading the program. The input u is u_dust. Python inv and MATLAB b are
+// b_tide. In C the variable t is the negative of that scale, r is K_r and b is
+// 4 pi G rho. In Rust the sample uses t for K_perp. The density column already
+// includes 4 pi G.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for

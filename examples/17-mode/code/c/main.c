@@ -29,6 +29,10 @@
 // negative Y reading of the pointer. A relative phase, or difference of wave
 // angles, can survive a return to vacuum. Interaction energy is stored in the
 // coupling between systems.
+// Reading the program. The local t is t_mode. A complex a or displacement is
+// the oscillator shift in the positive pointer branch. The local n or number
+// is the mean occupation over both branches, half the squared magnitude of
+// this shift. The interaction energy is its negative in these units.
 // CSV means comma-separated values. Read each row as example number, index k and
 // five measured or calculated values. The names in the equations above identify
 // physical quantities. The source below uses local variable names for
