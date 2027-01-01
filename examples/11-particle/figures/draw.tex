@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Two alternatives.} A flavor is an internal label of a particle. Call the two possibilities A and B. A wave packet is a localized combination of waves. The basis moves with the packet to remove its common free evolution.\par
+\textbf{Scalar clock.} A scalar assigns one real value to each spacetime event. Its change u\_clock acts as elapsed time. gamma\_loss is the loss rate per unit clock reading. Dephasing means loss of a stable relative wave angle, without changing the two flavor probabilities here.\par
+\textbf{Analyzer.} The analyzer compares two waves at relative angle delta = 2 pi u\_clock. A click means a positive reading. V = exp(-gamma\_loss u\_clock) is the fringe visibility, the difference between maximum and minimum click probabilities divided by their sum. A click has probability (1 + V cos(delta))/2.\par
+\textbf{State and purity.} A density matrix stores probabilities on its diagonal and interference amplitudes elsewhere. Its eigenvalues are the probabilities in axes where the matrix is diagonal, here (1 + V)/2 and (1 \ensuremath{-} V)/2. Purity is their squared sum (1 + V\textasciicircum{}2)/2. A pure state has purity one.\par
+\endgroup\clearpage
 \centering
 \input{particle.tikz}
 \end{document}

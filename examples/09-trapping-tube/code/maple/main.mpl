@@ -1,3 +1,33 @@
+# Definitions and notation for example 9
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Labels and clock. chi measures material angle from the center. A shell has
+# composition u_dust = sin(chi)^2. L_dust fixes the central length and s_dust
+# sets the mass profile. Dust time t is zero when all shells are at rest. The
+# model keeps only -pi L_dust < t < pi L_dust.
+# Crossing. A marginal sphere has zero outward fractional area growth along
+# future light rays and negative inward growth. The family of such spheres forms
+# a tube. For the chosen parameters the formal crossing time is t_A = (1 + 2
+# u_dust)(pi - 2 chi + sin(2 chi)).
+# Causal character. X_rad is radial distance per unit angle at fixed time. X_A
+# is its value at crossing. The slope t_A' is change in crossing time per unit
+# angle. In units with light speed one, positive X_A^2 - (t_A')^2 means the tube
+# is spacelike. Nearby points along it cannot signal each other locally.
+# Physical interval. Keep the contracting part with 0 < t_A < pi in the chosen
+# units. The dashed continuation lies outside the model. Bisection locates a
+# boundary by repeatedly halving an interval that brackets the crossing.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 # E9. The moving boundary of the trapped spheres. Execute in Maple 2025.
 # Which points lie on the physical trapping boundary?
 # The batch worksheet sets destination before reading this file. A standalone run writes
@@ -5,12 +35,12 @@
 if not assigned('destination') then destination := "maple.csv" end if:
 Digits := 35:
 fd := fopen(destination,WRITE,TEXT):
-# CSV order after example and k: Angle x, Time, Slope, Radial scale, Difference.
+# CSV order after example and k: Angle chi, Time, Slope, Radial scale, Difference.
 emit := proc(k,values)
   global fd;
   fprintf(fd,"9,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n",k,op(evalf(values)));
 end proc:
-# Set L=1 and s=2. Sample material angles x=k pi/64. Apply the open time window 0 < time <
+# Set L_dust=1 and s_dust=2. Sample material angles chi=k pi/64. Apply the open time window 0 < time <
 # pi before interpreting the metric.
 # Differentiate the crossing time with respect to shell angle. Compare its squared slope
 # with the squared radial scale to determine the causal character.

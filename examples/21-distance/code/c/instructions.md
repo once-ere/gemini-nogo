@@ -1,5 +1,37 @@
 # 21 / C17 / Does separation reverse which pair is protected?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Geometry.** A quadrupole describes the directional part of the second moment of mass after removing its direction-independent part. Parallel devices have aligned axes. d_sep is separation and omega is angular frequency. With light speed one, x_sep = omega d_sep is the phase across that separation.
+
+**Projection.** Retain the part perpendicular to the wave direction and subtract its average diagonal component in that plane. This is the transverse traceless projection. For direction cosine mu_dir relative to the separation axis its averaged weight is (1 + 6 mu_dir^2 + mu_dir^4)/8.
+
+**Correlation.** B_corr is the weighted average of cos(x_sep mu_dir), divided by the same integral with cosine replaced by one. The two normalized collective responses have eigenvalues 1 + B_corr and 1 - B_corr. Their smaller value is 1 - abs(B_corr), where abs means absolute value.
+
+**Contrast.** Matching means the two changes have the same sign. Opposite means reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign of the correlation.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Windows and Linux.** C17 is the 2017 revision of the C language. WSL2 runs a Linux kernel on Windows. Ubuntu is the Linux distribution used here. Bash is its command shell. pwd prints the current folder. PATH lists places to look for programs. A variable such as cc stores a name and $cc retrieves it. An executable file passes the -x test.
+
+**Compiler and tests.** Clang translates C to machine instructions using LLVM compiler tools. LD_LIBRARY_PATH locates shared code. CMake reads CMakeLists.txt, takes sources from -S and creates build files under -B. A -D argument sets an option. Release enables optimization. CTest runs the registered test. The > sign writes output to a file. sed prints the requested lines, counting from one.
+
 [Printable instructions](instructions.pdf) · [Source](main.c) · [Full expected CSV](../../results/c.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -73,7 +105,7 @@ If Clang is missing, install clang, cmake and build-essential in Ubuntu. If the 
 
 ## Expected output
 
-Use parallel quadrupoles separated along the third axis. Sample separation in phase units x=k pi/8 for one narrow band.
+Use parallel quadrupoles separated along the third axis. Sample separation in phase units x_sep=k pi/8 for one narrow band.
 
 Average the direction-dependent cosine with the projected polarization weight. Normalize the result to one at zero distance before computing the two visibilities.
 

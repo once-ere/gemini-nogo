@@ -1,3 +1,34 @@
+# Definitions and notation for example 21
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Geometry. A quadrupole describes the directional part of the second moment of
+# mass after removing its direction-independent part. Parallel devices have
+# aligned axes. d_sep is separation and omega is angular frequency. With light
+# speed one, x_sep = omega d_sep is the phase across that separation.
+# Projection. Retain the part perpendicular to the wave direction and subtract
+# its average diagonal component in that plane. This is the transverse traceless
+# projection. For direction cosine mu_dir relative to the separation axis its
+# averaged weight is (1 + 6 mu_dir^2 + mu_dir^4)/8.
+# Correlation. B_corr is the weighted average of cos(x_sep mu_dir), divided by
+# the same integral with cosine replaced by one. The two normalized collective
+# responses have eigenvalues 1 + B_corr and 1 - B_corr. Their smaller value is 1
+# - abs(B_corr), where abs means absolute value.
+# Contrast. Matching means the two changes have the same sign. Opposite means
+# reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and
+# 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign
+# of the correlation.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E21 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +66,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{604197}
-\definecolor{Rust}{HTML}{00705F}
-\definecolor{Pale}{HTML}{EEEAF9}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
@@ -82,7 +96,7 @@ def distance():
         line([(269+174*j/32,37+96*r[idx]) for j,r in enumerate(rows)],c)
     label(391,119,"Opposite","Rust")
     label(391,101,"Matching","Sea")
-    label(235,10,r"Separation in phase units $x=\omega d$","Slate")
+    label(235,10,r"Separation in phase units ${x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}}$","Slate")
     save("distance")
 
 

@@ -15,8 +15,8 @@
   \fill[Sea] (\x,73) circle (3.1);
 }
 \node[Ink,above] at (283,100) {$0$};
-\node[Ink,above] at (355,100) {$T$};
-\node[Ink,above] at (427,100) {$2T$};
+\node[Ink,above] at (355,100) {${T_{\mathrm{lap}}}$};
+\node[Ink,above] at (427,100) {$2{T_{\mathrm{lap}}}$};
 \node[Slate] at (115,17) {The same event returns.};
 \node[Slate] at (356,17) {Different events, even at rest.};
 \end{tikzpicture}

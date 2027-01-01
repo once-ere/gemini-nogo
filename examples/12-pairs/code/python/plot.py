@@ -1,3 +1,36 @@
+# Definitions and notation for example 12
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Two packets. A fermion is a particle for which exchanging two identical
+# particles reverses the wave amplitude's sign. Each of two localized packets
+# holds one fermion. Its two possible internal labels A and B carry numerical
+# charges +1/2 and -1/2 that control how phases rotate.
+# Paired alternatives. Write the left label first. Matching compares AA with BB,
+# whose charges sum to +1 and -1. Opposite compares AB with BA, each of total
+# charge zero. The plus sign between alternatives means coherent addition of
+# amplitudes, each weighted by 1/sqrt(2) for a normalized equal pair.
+# Contrast. u_clock is elapsed scalar clock reading. gamma_loss sets the
+# dephasing rate. One shared random phase multiplies interference by
+# exp(-gamma_loss u_clock times the squared total charge difference).
+# Independent phases instead add the two squared local differences. Visibility V
+# is the remaining fraction of initial contrast.
+# Negativity. Each occupied packet acts as a qubit, a two-state system.
+# Transpose the density matrix in just the right label. The sum of absolute
+# values of its negative eigenvalues measures entanglement. For the matching
+# state this equals half its visibility. Sixteen occupations count all empty or
+# filled choices for four single-particle states.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E12 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +68,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

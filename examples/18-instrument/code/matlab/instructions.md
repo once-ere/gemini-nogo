@@ -1,5 +1,37 @@
 # 18 / MATLAB / What does a sharper reading cost the source?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Source and pointer.** A source is a two-state system to be measured. A pointer is a second system whose final sign supplies a reading. Pauli matrix Z assigns +1 and -1 to the source alternatives. X swaps them. Mean Z is the plus probability minus the minus probability. Mean X probes interference.
+
+**Strength.** g_A and g_B set source and pointer coupling to a wave mode. For g_A = 1/4 the measurement strength m_read = sin(2 pi g_B) is the difference in plus-reading probabilities for definite source signs. The likelihoods are (1 + m_read)/2 and (1 - m_read)/2.
+
+**Conditioning.** With initial mean Z equal to 0.6, the chance of a plus reading is p_plus = (1 + 0.6 m_read)/2. Selected Z means the mean among runs with that reading, (0.6 + m_read)/(1 + 0.6 m_read). This calculation assumes that a reading has occurred. It does not explain why one particular result occurred.
+
+**Disturbance and reversal.** Average X includes both results. Divide by its initial value 0.8 to obtain retained contrast. A sharp reading distinguishes the signs perfectly. In the reversal test p_plus is the initial plus weight for a sharp reading and r_keep is the probability of no random projection of the memory. A projection keeps only the recorded alternative.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**MATLAB.** MATLAB is a language and environment for numerical arrays. A function is a named calculation. Its filename stem is the name before .m. An argument is the value supplied in parentheses. Here it is the path of the new table. A license enables the installed software.
+
+**Batch mode.** The -batch option runs the function without an interactive desktop and then exits. Single quotes mark the output filename inside the command. The function checks the shape, meaning the number of rows and columns, and rejects nonfinite entries. The outer double quotes let PowerShell substitute the practice folder.
+
 [Printable instructions](instructions.pdf) · [Source](tidal_instrument.m) · [Full expected CSV](../../results/matlab.csv) · [Example notes](../../README.md)
 
 ## Start here

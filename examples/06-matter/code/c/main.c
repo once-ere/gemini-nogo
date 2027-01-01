@@ -1,9 +1,39 @@
-/* E6. Reconstruction from tagged dust. Length unit L, s=2. */
+// Definitions and notation for example 6
+// Notation and units. k counts rows from zero. An underscore attaches a
+// descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+// mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+// multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+// root.
+// Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+// angle subtending one radius of arc. cos and sin give horizontal and vertical
+// coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+// change and an integral adds contributions over an interval. exp uses base e,
+// about 2.71828. ln reverses exp.
+// Material labels. Dust means freely falling matter with negligible pressure. A
+// shell collects particles with the same composition. The blue fraction u_dust
+// is the share carrying one of two conserved tags. The angle chi runs from the
+// center to the equator, with u_dust = sin(chi)^2.
+// Mass and distance. Use light speed one. G is Newton's gravitational constant.
+// L_dust is the central length and s_dust controls the density profile. S =
+// L_dust (1 + s_dust u_dust). w_dust is G times the rest mass per unit chi. It
+// equals L_dust u_dust (3 + 5 s_dust u_dust).
+// Enclosed mass. m_enc is gravitational mass expressed as a length. Integrate
+// w_dust cos(chi) over chi from the center to obtain S sin(chi)^3. The cosine
+// distinguishes this mass from the sum of rest masses.
+// Geometry at rest. A sphere of areal radius R has area 4 pi R^2. At maximum
+// size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial
+// distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its
+// continuous limit at the equator.
+// CSV means comma-separated values. Read each row as example number, index k and
+// five measured or calculated values. The names in the equations above identify
+// physical quantities. The source below uses local variable names for
+// intermediate calculations.
+/* E6. Reconstruction from tagged dust. Length unit L_dust, s_dust=2. */
 // Can matter labels determine distances in this model?
 #include <math.h>
 #include <stdio.h>
 
-// CSV order after example and k: Fraction u, Count w, Mass m, Radius, Radial scale.
+// CSV order after example and k: Fraction u_dust, Count w_dust, Mass m_enc, Radius, Radial scale.
 static void row(int k, double a, double b, double c, double d, double e) {
     printf("6,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n",k,a,b,c,d,e);
 }
@@ -11,14 +41,14 @@ static void row(int k, double a, double b, double c, double d, double e) {
 // The tag count fixes the mass profile. The radial scale measures distance per angular
 // step and stays finite even where the areal radius stops increasing.
 int main(void) {
-    // Sample the blue fraction u=k/16. Use central length L=1 and profile parameter s=2 on
+    // Sample the blue fraction u_dust=k/16. Use central length L_dust=1 and profile parameter s_dust=2 on
     // the slice of maximum size.
     for(int k=0;k<17;k++) {
         double u=k/16., a=1+2*u;
         double w=3*u+10*u*u;
         double m=pow(u,1.5)*a;
-        // Integrating (3+10u) sqrt(u)/2 from the center yields (1+2u) u^(3/2). Use the
-        // regular radial scale at u=1.
+        // Integrating (3+10u_dust) sqrt(u_dust)/2 from the center yields (1+2u_dust) u_dust^(3/2). Use the
+        // regular radial scale at u_dust=1.
         row(k,u,w,m,2*a*sqrt(u),2+12*u);
     }
     return 0;

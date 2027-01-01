@@ -8,17 +8,17 @@
 \draw[Slate,thick] (41,78.2) -- (272,78.2);
 \foreach \x in {85,217}{\fill[Sea] (\x,78.2) circle (3.2);}
 \fill[Rust] (151,107) circle (3.3);
-\node[Ink,above] at (151,112) {$y=x(1-x)$};
+\node[Ink,above] at (151,112) {${y_{\mathrm{density}}}={x_{\mathrm{rate}}}(1-{x_{\mathrm{rate}}})$};
 \node[anchor=east,Ink] at (40,107) {$1/4$};
 \node[anchor=east,Ink] at (38,78.2) {0.16};
 \node[Ink,below] at (40,26) {0};
 \node[Ink,below] at (151,26) {0.5};
 \node[Ink,below] at (261,26) {1};
-\node[Slate,right] at (283,27) {$x$};
-\node[Slate,right] at (42,144) {$y$};
+\node[Slate,right] at (283,27) {${x_{\mathrm{rate}}}$};
+\node[Slate,right] at (42,144) {${y_{\mathrm{density}}}$};
 \node[Rust,anchor=west,font=\sffamily\bfseries] at (306,123) {One solution};
 \node[Ink,anchor=west] at (306,104) {at the peak};
 \node[Sea,anchor=west,font=\sffamily\bfseries] at (306,73) {Two solutions};
-\node[Ink,anchor=west] at (306,54) {at $y=0.16$};
-\node[Ink,anchor=west] at (306,35) {$x=0.2$ or $x=0.8$};
+\node[Ink,anchor=west] at (306,54) {at ${y_{\mathrm{density}}}=0.16$};
+\node[Ink,anchor=west] at (306,35) {${x_{\mathrm{rate}}}=0.2$ or ${x_{\mathrm{rate}}}=0.8$};
 \end{tikzpicture}

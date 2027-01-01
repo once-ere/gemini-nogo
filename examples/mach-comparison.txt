@@ -1,3 +1,128 @@
+Definitions and notation
+========================
+
+The letter E followed by a number identifies an example. Each row has a key
+(example number, row number k starting at zero) and five calculated numbers.
+Dimensions means the row and column counts. An implementation is one of six
+programs solving the same problem. The reference uses 60 decimal digits of
+working precision. This counts digits used in arithmetic, not guaranteed
+digits of accuracy. For each example and program the table gives the largest
+absolute difference from the reference, ignoring the sign of the difference.
+In 1e-10, e-10 means multiply by ten to the power minus ten. The symbol <=
+allows equality with the tolerance. PASS means the listed finite tests met
+their criteria. It makes no assertion about untested inputs.
+
+Tagged dust means pressureless matter with a specified label on each moving
+spherical shell. A slab is a time interval of the solution. Compactness is
+twice the enclosed gravitational length divided by the area radius. A tube
+joins the spheres on which one light expansion vanishes. Its signature
+distinguishes timelike, null and spacelike tangents in the time and radius
+plane. A residual measures disagreement between two sides of an equation.
+
+E6
+Notation and units. k counts rows from zero. An underscore attaches a
+descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+root.
+Angles and rates. pi is the ratio of circumference to diameter. A radian is
+an angle subtending one radius of arc. cos and sin give horizontal and
+vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
+local rate of change and an integral adds contributions over an interval.
+exp uses base e, about 2.71828. ln reverses exp.
+Material labels. Dust means freely falling matter with negligible pressure.
+A shell collects particles with the same composition. The blue fraction
+u_dust is the share carrying one of two conserved tags. The angle chi runs
+from the center to the equator, with u_dust = sin(chi)^2.
+Mass and distance. Use light speed one. G is Newton's gravitational
+constant. L_dust is the central length and s_dust controls the density
+profile. S = L_dust (1 + s_dust u_dust). w_dust is G times the rest mass per
+unit chi. It equals L_dust u_dust (3 + 5 s_dust u_dust).
+Enclosed mass. m_enc is gravitational mass expressed as a length. Integrate
+w_dust cos(chi) over chi from the center to obtain S sin(chi)^3. The cosine
+distinguishes this mass from the sum of rest masses.
+Geometry at rest. A sphere of areal radius R has area 4 pi R^2. At maximum
+size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper
+radial distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its
+continuous limit at the equator.
+
+E7
+Shell and scales. A spherical layer of pressureless matter is labeled by
+blue fraction u_dust = sin(chi)^2, where chi is its angle from the center. S
+= L_dust (1 + s_dust u_dust) is a length. L_dust sets the central length.
+s_dust controls how the profile changes with composition.
+Tidal acceleration. A tide is relative acceleration per unit separation of
+neighboring freely falling particles. Positive stretches, negative squeezes.
+At maximum size b_tide = 1/(8 S^2). Each of two tangential rates K_perp
+equals -b_tide. The radial rate K_r equals b_tide (s_dust u_dust - 1)/(1 + 3
+s_dust u_dust).
+Focusing. G is Newton's constant and rho is rest mass per proper volume. K_r
++ 2 K_perp = -4 pi G rho. At rest this is the volume acceleration divided by
+volume. The graph divides rates by b_tide, while the table gives the rates
+themselves.
+Weyl curvature. This part of spacetime curvature describes unequal
+distortions beyond the local density contribution. In C_abcd C^abcd, C is
+the Weyl tensor. Raise all four indices with the inverse metric and sum each
+repeated index over four coordinates. This gives (16/3)(K_r - K_perp)^2, in
+inverse fourth powers of length.
+
+E8
+Shell clock. Dust is freely falling pressureless matter. Its composition
+fraction u_dust = sin(chi)^2 labels a shell at angle chi. L_dust sets the
+length unit and s_dust sets the profile. S = L_dust (1 + s_dust u_dust).
+asin gives the principal inverse sine.
+Areal radius. eta_shell is the phase relative to maximum size. Dust clock
+time is t = S (eta_shell + sin(eta_shell)). A sphere of area 4 pi R^2 has R
+= S sin(chi) (1 + cos(eta_shell)). The shell speed is dR/dt = -sin(chi)
+tan(eta_shell/2).
+Null expansions. Null means moving at light speed. Each expansion is
+fractional area change per unit advance of a light front, normalized to unit
+dust time at emission. theta_plus and theta_minus equal 2 (dR/dt plus or
+minus cos(chi))/R. Plus goes away from the center, minus toward it.
+Trapped or marginal. A future trapped sphere has both expansions negative.
+If the outward one is zero and the inward one negative, the sphere is
+marginal. Tiny computed values near zero require a mathematical sign check.
+This local test alone does not locate a global event horizon.
+
+E9
+Labels and clock. chi measures material angle from the center. A shell has
+composition u_dust = sin(chi)^2. L_dust fixes the central length and s_dust
+sets the mass profile. Dust time t is zero when all shells are at rest. The
+model keeps only -pi L_dust < t < pi L_dust.
+Crossing. A marginal sphere has zero outward fractional area growth along
+future light rays and negative inward growth. The family of such spheres
+forms a tube. For the chosen parameters the formal crossing time is t_A = (1
++ 2 u_dust)(pi - 2 chi + sin(2 chi)).
+Causal character. X_rad is radial distance per unit angle at fixed time. X_A
+is its value at crossing. The slope t_A' is change in crossing time per unit
+angle. In units with light speed one, positive X_A^2 - (t_A')^2 means the
+tube is spacelike. Nearby points along it cannot signal each other locally.
+Physical interval. Keep the contracting part with 0 < t_A < pi in the chosen
+units. The dashed continuation lies outside the model. Bisection locates a
+boundary by repeatedly halving an interval that brackets the crossing.
+
+E10
+Geodesic edge. An edge joins two points along a locally straight spatial
+path. chi is its endpoint angle. With central length L_dust = 1 and density
+parameter s_dust = 2, integrating radial distance per angle gives d_edge = 8
+chi - 3 sin(2 chi). j_edge = floor(k/2) + 1 counts distances. floor rounds
+down.
+Dirac matrix. A spinor is a column of amplitudes transformed by rotations.
+In axes carried parallel along the edge, gamma_n is the four-component
+derivative matrix in its direction. I is the identity. The link D_edge =
+(gamma_n - r_W I)/(2 d_edge) couples the two endpoints. The Wilson
+coefficient r_W adds a scalar term.
+Chirality. gamma_5 distinguishes the two handed parts of a spinor. Ordinary
+chiral symmetry requires gamma_5 D_edge + D_edge gamma_5 = 0. The left side
+is the anticommutator. It measures failure of this condition when nonzero.
+Matrix sizes. The Frobenius norm is the square root of the sum of squared
+absolute entries. It gives sqrt(1 + r_W^2)/d_edge for the link and 2
+abs(r_W)/d_edge for the anticommutator. sqrt means positive square root and
+abs means absolute value.
+
+Measured errors
+---------------
+
 Tagged dust | five examples | 60 decimal digits in the reference
 Tolerance: absolute error <= 1e-10 for each of 630 values per implementation.
 Rows: E6=17, E7=17, E8=27, E9=33, E10=32. Keys and dimensions checked.

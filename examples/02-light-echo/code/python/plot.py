@@ -1,3 +1,33 @@
+# Definitions and notation for example 2
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Spatial identification. On the unit three-sphere, opposite points q and -q
+# represent the same physical place. They are two lifts, or representatives, of
+# that place. Light travels half a great circle, angle pi, between them. Each
+# ray returns at a later time.
+# Time and size. a is the scale converting map lengths to physical lengths.
+# Conformal time eta counts light travel on the unit map. Proper time t is
+# wristwatch time, with dt = a d(eta). A_dust and B_rad are lengths set by
+# pressureless matter and radiation. The size is A_dust (1 - cos(eta)) + B_rad
+# sin(eta).
+# Emission phase. phi_echo = atan(A_dust/B_rad) is the principal inverse tangent
+# of the ratio. The offset d_echo equals the launch value of eta minus phi_echo.
+# Add pi to launch time in conformal units to get return time.
+# Redshift and delay. z_red = a_return/a_launch - 1 is the fractional change in
+# wavelength. Positive means stretching. The delay is the integral of a over the
+# light trip in conformal time. Its value alone need not fix the redshift.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E2 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -94,7 +124,7 @@ def echo():
         line(points,style)
         dot(*points[15],"Ink")
     label(70,10,"Send","Sea");label(152,10,"Return","Rust")
-    label(357,10,r"Emission offset $d$","Slate")
+    label(357,10,r"Emission offset ${d_{\mathrm{echo}}}$","Slate")
     save("echo")
 
 

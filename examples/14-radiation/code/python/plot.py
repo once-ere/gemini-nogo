@@ -1,3 +1,33 @@
+# Definitions and notation for example 14
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Fermions. A fermion mode is a single available wave state, occupied zero or
+# one times. Its mean occupation is the probability of finding it filled. Flavor
+# labels A and B distinguish two internal states of equal mass.
+# Momentum scale. x_mom is momentum divided by the warmer temperature expressed
+# in energy units. k is the row number. n_plus = 1/(exp(x_mom) + 1) and n_minus
+# = 1/(exp(2 x_mom) + 1) are thermal occupations of the sum and difference of
+# the flavors at temperatures in the ratio two to one.
+# Radiation source. The radiation column is x_mom^3 (n_plus + n_minus).
+# Integrating over all nonnegative momenta gives the weight used for the
+# dimensionless radiation coefficient r_rad. The tail is the contribution beyond
+# the last tabulated momentum. At zero momentum the cubic factor vanishes.
+# Coherence. An off-diagonal entry of a density matrix gives an interference
+# amplitude between different states. Visibility V measures the remaining
+# contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy
+# depends on the sum, so it cannot determine this difference.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E14 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +65,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
@@ -86,7 +99,7 @@ def radiation():
     line(pts,"Sea,very thick")
     label(394,113,r"Area $=0.64$","Slate")
     label(394,96,"with tail","Slate")
-    label(235,10,r"Dimensionless comoving momentum $x$","Slate")
+    label(235,10,r"Dimensionless comoving momentum ${x_{\mathrm{mom}}}$","Slate")
     save("radiation")
 
 

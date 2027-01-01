@@ -1,5 +1,37 @@
 # 09 / MATLAB / Which points lie on the physical trapping boundary?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Labels and clock.** chi measures material angle from the center. A shell has composition u_dust = sin(chi)^2. L_dust fixes the central length and s_dust sets the mass profile. Dust time t is zero when all shells are at rest. The model keeps only -pi L_dust < t < pi L_dust.
+
+**Crossing.** A marginal sphere has zero outward fractional area growth along future light rays and negative inward growth. The family of such spheres forms a tube. For the chosen parameters the formal crossing time is t_A = (1 + 2 u_dust)(pi - 2 chi + sin(2 chi)).
+
+**Causal character.** X_rad is radial distance per unit angle at fixed time. X_A is its value at crossing. The slope t_A' is change in crossing time per unit angle. In units with light speed one, positive X_A^2 - (t_A')^2 means the tube is spacelike. Nearby points along it cannot signal each other locally.
+
+**Physical interval.** Keep the contracting part with 0 < t_A < pi in the chosen units. The dashed continuation lies outside the model. Bisection locates a boundary by repeatedly halving an interval that brackets the crossing.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**MATLAB.** MATLAB is a language and environment for numerical arrays. A function is a named calculation. Its filename stem is the name before .m. An argument is the value supplied in parentheses. Here it is the path of the new table. A license enables the installed software.
+
+**Batch mode.** The -batch option runs the function without an interactive desktop and then exits. Single quotes mark the output filename inside the command. The function checks the shape, meaning the number of rows and columns, and rejects nonfinite entries. The outer double quotes let PowerShell substitute the practice folder.
+
 [Printable instructions](instructions.pdf) · [Source](mach_tube.m) · [Full expected CSV](../../results/matlab.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -49,7 +81,7 @@ If MATLAB cannot find mach_tube, check that PowerShell is in the folder holding 
 
 ## Expected output
 
-Set L=1 and s=2. Sample material angles x=k pi/64. Apply the open time window 0 < time < pi before interpreting the metric.
+Set L_dust=1 and s_dust=2. Sample material angles chi=k pi/64. Apply the open time window 0 < time < pi before interpreting the metric.
 
 Differentiate the crossing time with respect to shell angle. Compare its squared slope with the squared radial scale to determine the causal character.
 
@@ -68,7 +100,7 @@ The table has 33 rows without a header. Column 1 is 9, the example ID. Column 2 
 
 | Column | Quantity | k = 26 | k = 28 | Meaning |
 |---|---|---:|---:|---|
-| 3 | Angle x | 1.27627202 | 1.37444679 | Material angle from center toward equator, in radians. |
+| 3 | Angle | 1.27627202 | 1.37444679 | Material angle from center toward equator, in radians. |
 | 4 | Time | 3.24095351 | 2.26712506 | Formal time when the outgoing expansion vanishes. |
 | 5 | Slope | -9.09966878 | -10.6569319 | Derivative of crossing time with respect to angle. |
 | 6 | Radial scale | 13.1661448 | 13.621269 | Proper radial length per angular step at the crossing. |

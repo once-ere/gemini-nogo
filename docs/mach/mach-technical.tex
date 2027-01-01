@@ -1,7 +1,7 @@
 
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\usepackage{lmodern,amsmath,amssymb,array,tikz,graphicx}
 \IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
 \usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
 \definecolor{Ink}{HTML}{162F43}
@@ -38,6 +38,13 @@
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
 \makeatother
 \newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
+% Measure long displays after adding descriptive subscripts. Preserve the
+% original font size whenever the equation fits the available line.
+\newsavebox{\equationbox}
+\newcommand{\fitdisplay}[1]{\sbox{\equationbox}{$\displaystyle #1$}%
+\ifdim\wd\equationbox>\linewidth
+\resizebox{\linewidth}{!}{\usebox{\equationbox}}%
+\else\usebox{\equationbox}\fi}
 \newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
 {\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
 \newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
@@ -51,6 +58,178 @@
 \begin{document}
 \color{Ink}\maintext
 
+
+\pdfbookmark[0]{Definitions and notation}{terms}\pagenumbering{roman}\begingroup\raggedright\setlength{\parskip}{10pt}
+
+\thispagestyle{empty}\pdfbookmark[1]{Reading the notation}{terms1}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 01\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Reading the notation\par}
+
+{\bfseries\color{Ink}Coordinates and units.} An event has a place and a time. In \(3+1\) dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
+
+{\bfseries\color{Ink}Names and indices.} A subscript is part of the name. For example, \(A_{\rm dust}\) describes matter and \(A_{\rm pulse}\) is the height of a pulse. Plain text writes these as A\_dust and A\_pulse. A numbered subscript picks a component or sample. Table index \(k\) counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+
+{\bfseries\color{Ink}Arithmetic.} Adjacent factors multiply. \(x^2\) squares a number, \(\sqrt{x}\) takes its nonnegative square root and \(x^{-1}\) gives its reciprocal for nonzero \(x\). \(|x|\) denotes magnitude. \(\pm\) gives both signs. \(\approx\) means approximately equal and \(\ne\) unequal. \(<\) and \(>\) mean smaller and larger. Adding a bar as in \(\leq\) permits equality. A fraction represents division.
+
+{\bfseries\color{Ink}Angles and changes.} A full turn has \(2\pi\) radians. \(\pi\) is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+
+{\bfseries\color{Ink}Accuracy.} \(\exp(x)=e^x\) with \(e\) about 2.71828. The natural logarithm \(\ln\) reverses this operation. \(10^{-n}\) divides one by ten \(n\) times for a positive integer \(n\). A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Gravity, geometry and clocks}{terms2}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 02\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Gravity, geometry and clocks\par}
+
+{\bfseries\color{Ink}Geometry.} A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric \(g\) assigns squared intervals \(ds^2\) to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
+
+{\bfseries\color{Ink}Time.} Proper time \(t\) is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+
+{\bfseries\color{Ink}Free fall.} An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
+
+{\bfseries\color{Ink}Matter.} \(G\) is Newton's gravitational constant. Density is amount per volume. Pressure is force per area. The stress-energy tensor records energy density, momentum flow and stresses. Einstein's equation relates them to curvature. A cosmological constant \(\Lambda\) contributes a uniform term. Back reaction means including a field's effect on the geometry it travels through. A probe neglects this effect.
+
+{\bfseries\color{Ink}Units.} \(c\) is light speed. \(\hbar\) is Planck's constant divided by \(2\pi\). Setting them to one expresses time as length and energy as inverse length. A singular limit is an endpoint where the assumed smooth description fails.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Waves, particles and measurements}{terms3}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 03\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Waves, particles and measurements\par}
+
+{\bfseries\color{Ink}State and amplitude.} A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. \(i^2=-1\). A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+
+{\bfseries\color{Ink}Interference.} A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility \(V\) is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
+
+{\bfseries\color{Ink}Evolution.} An operator acts on vectors. An eigenstate is multiplied by a number called an eigenvalue. An observable represents a measurable quantity. The Hamiltonian \(H_{\rm energy}\) represents energy and generates time evolution. Unitary evolution preserves overlaps and can be reversed. An expectation value is the predicted mean over many equal preparations.
+
+{\bfseries\color{Ink}Fields and particles.} A field assigns physical quantities throughout spacetime. A mode is one independent wave pattern. First quantization describes a wave state for a given particle or fixed system. Second quantization uses operators that add or remove excitations of field modes. The vacuum contains no particles relative to a chosen particle definition. Fermions permit zero or one particle per complete single-particle state. A bosonic mode permits many.
+
+{\bfseries\color{Ink}Spin.} Spin is intrinsic angular momentum. A spinor is a set of amplitudes mixed by rotations that reverse sign after a full turn for spin one half. A Dirac field is a relativistic spinor field governed by a first-order wave equation. Mass sets an energy scale even at zero spatial momentum.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Calculus, matrices and tensors}{terms4}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 04\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Calculus, matrices and tensors\par}
+
+{\bfseries\color{Ink}Sets and maps.} \(\mathbb R,\mathbb C,\mathbb Z\) denote real numbers, complex numbers and integers. \(\in\) denotes membership. An open interval excludes its ends. \(\times\) forms pairs, \(\oplus\) joins independent spaces, \(\otimes\) combines systems, and \(\mapsto\) specifies an image. \(\simeq\) denotes structural equivalence or a stated approximation. \(\Rightarrow\) means implies. \(\neg\) negates a statement.
+
+{\bfseries\color{Ink}Calculus.} \(d\) takes a differential, \(\partial\) a derivative holding the other coordinates fixed and \(\nabla\) includes transport of the basis. A dot takes a time derivative. A prime on a function means differentiation unless it labels a second input. \(\Delta\) is a finite difference. \(\delta\) in a variation means first-order change. \(\sum\) adds indexed terms. \(\int\) takes a continuous sum. \(O(x^n)\) limits magnitude by a constant times \(|x|^n\) near the specified limit. \(\sim\) between estimates means ratio tending to one.
+
+{\bfseries\color{Ink}Matrices.} \(I\) leaves inputs unchanged. The superscript \(\mathsf T\) transposes. A dagger takes the complex conjugate transpose or operator adjoint. \(\operatorname{tr}\) sums diagonal entries. \(\det\) is signed volume scaling. \(\operatorname{diag}\) lists diagonal entries. For matrices \([A,B]=AB-BA\) is a commutator and \(\{A,B\}=AB+BA\) an anticommutator. \(\delta_{ij}\) is one for equal indices and zero otherwise. \(\varepsilon_{ijk}\) is the permutation sign for distinct indices and zero otherwise.
+
+{\bfseries\color{Ink}Tensors.} A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. \(g^{ab}\) is the inverse metric. \(dV\) is physical volume.
+
+{\bfseries\color{Ink}Curvature.} The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature \(R_{ab}\). Tracing again gives scalar curvature \(R_{\rm scalar}\). \(G_{ab}\) is Ricci minus half that scalar times the metric. \(T_{ab}\) is stress and energy. An isometry preserves metric distances.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Quantum operators and domains}{terms5}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 05\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Quantum operators and domains\par}
+
+{\bfseries\color{Ink}State space.} A Hilbert space is complete in the norm given by its inner product. \(|\psi\rangle\) is a vector and \(\langle\psi|\) its adjoint. \(\langle f|g\rangle\) is their complex overlap. \(\|f\|\) is vector length. An overbar on a number means conjugation. \(\operatorname{Re}\) takes the real part. A density operator \(\rho_{\rm state}\) is positive with trace one. A mean is the trace of its product with the observable.
+
+{\bfseries\color{Ink}Spectrum.} The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a specified range of values. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
+
+{\bfseries\color{Ink}Function spaces.} \(L^2\) means square integrable for the stated measure. \(H^1\) requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+
+{\bfseries\color{Ink}Spin algebra.} The Pauli matrices \(X,Y,Z\) or \(\sigma_1,\sigma_2,\sigma_3\) send \((v_1,v_2)\) respectively to \((v_2,v_1)\), \((-iv_2,iv_1)\) and \((v_1,-v_2)\). Gamma matrices implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+
+{\bfseries\color{Ink}Fields.} Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{From geometry to a Dirac field}{terms6}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 06\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont From geometry to a Dirac field\par}
+
+{\bfseries\color{Ink}Metric and volume.} \(M\) is spacetime, \(\Sigma\) a spatial slice and \(h\) its positive spatial metric. \(d\Omega^2\) is the unit two-sphere metric. A tetrad gives four orthonormal axes \(e_a\) at each point. The dual coframe consists of one-forms returning the components along these axes. \(n_a\) is a unit normal covector. \(dV_h\) is volume computed with \(h\).
+
+{\bfseries\color{Ink}Derivative.} The Levi-Civita connection preserves the metric and has zero torsion. \(\omega_{\mu ab}\) records rotation of local axes along coordinate direction \(\mu\). The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint \(\bar\psi\) multiplies the conjugate transpose of \(\psi\) by the time gamma matrix.
+
+{\bfseries\color{Ink}Field algebra.} A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. \(a(f)\) removes a fermion in a test state \(f\) in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For independent modes it vanishes. Chirality is the sign of the handedness matrix \(\gamma_5\) in four dimensions.
+
+{\bfseries\color{Ink}Symmetry and locality.} A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
+
+{\bfseries\color{Ink}Input and evidence.} A postulate is an assumption. A deduction is a consequence established under the stated assumptions. A numerical check tests a finite list of evaluations. It cannot establish an assertion over every possible state or spacetime.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Matter, inertia and symmetry}{terms7}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 07\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Matter, inertia and symmetry\par}
+
+{\bfseries\color{Ink}Mach's principle.} The weak question is whether matter influences inertial axes. The strong test here asks whether the specified matter data and laws determine inertial geometry uniquely, up to changes of description. The matter data, allowed geometries and equivalence rule are parts of the test. Requiring matter to exist is weaker than proving uniqueness.
+
+{\bfseries\color{Ink}Allowed transformations.} A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
+
+{\bfseries\color{Ink}Topology.} \(S^n\) is a sphere of dimension \(n\). A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space \(\mathbb{RP}^3\) pairs opposite points of \(S^3\). A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+
+{\bfseries\color{Ink}Rotations.} \(SO(3)\) is the group of proper rotations in three dimensions. \(SU(2)\) is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples \(\epsilon_{\rm spin}=\pm1\) relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
+
+{\bfseries\color{Ink}Matter model.} Dust is freely falling matter with negligible pressure. A comoving coordinate stays fixed on a matter trajectory. Homogeneity makes all places equivalent under spatial symmetries. Isotropy makes all directions about a point equivalent. The scale factor \(a\) converts fixed spatial coordinates to physical lengths. \(H=\dot a/a\) measures fractional expansion per unit proper time.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{What the five theorems test}{terms8}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 08\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont What the five theorems test\par}
+
+{\bfseries\color{Ink}Logical scope.} A no-go theorem excludes a possibility under stated assumptions. In \(H_{\rm premise}\Rightarrow C_{\rm claim}\) the first symbol collects assumptions and the second is the resulting statement. If one assumption fails, this proof cannot decide that case. Refutation would require all assumptions and a false conclusion.
+
+{\bfseries\color{Ink}Coleman and Mandula.} The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
+
+{\bfseries\color{Ink}Haag, Lopuszanski and Sohnius.} A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. \(P_\mu\) generates translations. \(Q_\alpha\) is a spinor generator and its bar denotes conjugation. Central charges \(Z^{IJ}\) commute with the generators.
+
+{\bfseries\color{Ink}Weinberg and Witten.} Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
+
+{\bfseries\color{Ink}Nielsen and Ninomiya.} A lattice replaces continuous positions by sites. A regulator controls short distances. Locality, translation symmetry, the relevant reality and chiral conditions and the desired continuum limit constrain how many species occur. Doubling means extra patterns behaving like particles near zeros of the lattice operator.
+
+{\bfseries\color{Ink}Haag.} A unitary identification at a fixed time relates fields by the same reversible change of basis. With the required vacuum, covariance and other field assumptions it can force an apparently interacting field to be free. Finite volume alone guarantees no such identification.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Matter labels and distances}{terms9}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 09\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Matter labels and distances\par}
+
+{\bfseries\color{Ink}Tagged dust.} The particles carry two conserved labels. Their relative abundance marks spherical layers without a ruler. \(u_{\rm dust}=\sin^2\chi\) is the fraction of one label at material angle \(\chi\). The center has angle zero and the equator has angle \(\pi/2\). A cap is this center-to-equator region. Its other half is supplied by reflection or a specified identification.
+
+{\bfseries\color{Ink}Counting matter.} \(N\) measures cumulative rest mass. The amount per angular step times Newton's constant is \(w_{\rm dust}=G\,dN/d\chi\). Enclosed gravitational mass in length units \(m_{\rm enc}\) integrates this weight times \(\cos\chi\). Rest mass and gravitational mass thus have different weights. \(S=m_{\rm enc}/\sin^3\chi\) is continued to the center by a limit.
+
+{\bfseries\color{Ink}Scale and profile.} The central value \(L_{\rm dust}\) of \(S\) fixes length. \(s_{\rm dust}\) measures how rapidly the example profile \(S=L_{\rm dust}(1+s_{\rm dust}u_{\rm dust})\) changes with composition. \(S_u\) denotes the derivative with respect to composition. \(N_{\rm cap}\) is rest mass in one cap. The dimensionless ratio \(a_{\rm rescale}\) multiplies all lengths in a scaling test.
+
+{\bfseries\color{Ink}Size and distance.} An area \(A_{\rm area}=4\pi R^2\) defines areal radius \(R\). \(X_{\rm rad}\) converts a change of angle into radial distance. A zero subscript marks maximum size. Two added rules require \(2m_{\rm enc}/R_0=u_{\rm dust}\) away from the center and simultaneous rest at \(t=0\). They restrict the allowed solutions. They do not follow just from counting matter.
+
+{\bfseries\color{Ink}Motion.} \(\eta_{\rm shell}\) is the shell's phase of expansion or contraction. \(F_{\rm shell}=1+\cos\eta_{\rm shell}\) and \(H_{\rm shell}=\eta_{\rm shell}+\sin\eta_{\rm shell}\) set size and time. The interval \(I_{\rm time}\) runs strictly between \(-\pi L_{\rm dust}\) and \(\pi L_{\rm dust}\).
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Attraction and trapping}{terms10}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 10\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Attraction and trapping\par}
+
+{\bfseries\color{Ink}Local tides.} \(b_{\rm tide}=m_{\rm enc}/R^3\) measures curvature. \(K_\perp\) and \(K_r\) are accelerations per unit separation tangent to a sphere and along a radius. Negative squeezes and positive stretches. Adding the three directions gives \(-4\pi G\rho\) for mass density \(\rho\). The Weyl tensor \(C_{abcd}\) measures the part of curvature distinct from Ricci curvature. Here its squared contraction measures unequal tides.
+
+{\bfseries\color{Ink}Expansion of matter.} \(U\) is the dust velocity. \(h_r,h_\perp\) are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion \(\Theta\). \(V_{\rm volume}\) denotes the small material volume. A dot differentiates at fixed shell with respect to proper time and a prime differentiates at fixed time with respect to \(\chi\).
+
+{\bfseries\color{Ink}Light fronts.} The future null directions \(k_+,k_-\) follow light away from and toward the center. \(\theta_\pm\) are their fractional area rates in the stated normalization. A future trapped sphere has both negative. A marginal one here has zero outward rate and negative inward rate. \(R=2m_{\rm enc}\) is the equality to test on contraction. Locating a global event horizon would need additional information about the future.
+
+{\bfseries\color{Ink}Boundary.} A tube is the family of marginal spheres as the layer changes. \(t_A\) is the formal crossing time, \(f_{\rm cross}\) its angular factor, \(\eta_A\) its shell phase and \(X_A\) the radial scale there. \(X_A^2-(t_A')^2>0\) means a spacelike tube. Only crossings inside the allowed time interval count.
+
+{\bfseries\color{Ink}Graph.} An edge joins two points by a spatial geodesic of length \(d_{\rm edge}\). The Wilson coefficient \(r_W\) adds a scalar term that breaks ordinary chiral symmetry. The Frobenius norm is the square root of the sum of squared entry magnitudes. The measured anticommutator norm is \(2|r_W|/d_{\rm edge}\) for this link.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Dust geometry and the spinor test}{terms11}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 11\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Dust geometry and the spinor test\par}
+
+{\bfseries\color{Ink}Spherical solutions.} Lemaître-Tolman dust describes spherically symmetric, pressureless matter. \(E_{\rm shell}\) here denotes shell energy per mass in the radial equation. Setting \(2E_{\rm shell}=-u_{\rm dust}\) is the model's choice. \(\ell\) is proper radial distance. \(\rho_0\) is density at rest and \(\bar\rho\) is the density inferred by dividing the gravitational mass by a Euclidean ball volume. These can differ.
+
+{\bfseries\color{Ink}Regularity.} Shell crossing would bring distinct material layers into contact at finite radius. Positivity of the radial scale in the stated interval prevents the corresponding degeneration here. A removable coordinate zero at the equator is handled by a limit. \(\lambda\) in the light-ray equation is an affine parameter, chosen so the tangent transports itself along the ray. The Raychaudhuri equation gives the change of expansion along the rays.
+
+{\bfseries\color{Ink}Symmetry.} \({\Phi_{\rm iso}}\) is a candidate isometry and \(C_{\rm shift}\) a possible additive shift of time. The Ricci eigenvector specifies the matter direction. A rotational orbit is the sphere reached by acting on a point with all rotations. \(h_{\rm spin}\) measures helicity and \(N_{\rm modes}\) counts retained fermion modes. Angular coordinates are \(\theta,\phi\). The unit vector \(\mathbf n\) gives a point on a unit two-sphere.
+
+{\bfseries\color{Ink}Spinor.} \(\mu_{\rm probe}\) is the mass of a test Dirac field with no assumed effect on this dust solution. The antipodal map acts on the covering sphere. Equivariance requires transformed spinor values to agree with the chosen lift. \(dV_t\) is the volume measure on the time slice.
+
+{\bfseries\color{Ink}Discrete operator.} \(i,j\) index vertices, \(n_{ij}\) is a unit edge tangent and \(U_{ij}\) transports spinor components between frames. \(D_{\rm edge}\) is a block of the proposed graph operator. \(j_{\rm edge}\) numbers the sampled lengths. The ordinary chiral defect is the size of the anticommutator with \(\gamma_5\). A nonzero value establishes the failure of that premise. It supplies no continuum limit.
+
+\clearpage
+
+\thispagestyle{empty}\pdfbookmark[1]{Further notation for the derivations}{terms12}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 12\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont Further notation for the derivations\par}
+
+{\bfseries\color{Ink}Geometry and spin.} \(q\) is a point of the unit three-sphere written as a unit quaternion, a real number and three imaginary components of total squared length one. \(q\) and \(-q\) represent the same place. \(\phi\) is the azimuthal angle. \(\psi'\) denotes a second spinor in the conserved inner product. \(S^2\) is a unit two-sphere and \(S\) without an exponent is the length profile of the matter shells.
+
+{\bfseries\color{Ink}Kinematics.} \(p,p'\) denote two momenta in the flat-space theorem. Null momentum has zero squared spacetime length. A boost relates frames moving uniformly relative to one another. Dotted and undotted Greek indices in the supercharge equation identify the two conjugate types of spinor component. A hat on a component labels a unit frame direction.
+
+{\bfseries\color{Ink}Calculus.} \(\arcsin\) gives the inverse sine between \(-\pi/2\) and \(\pi/2\). A circle between maps denotes composition, with the right map applied first. A double dot denotes two derivatives in proper time. A dagger is the adjoint. \(\propto\) means proportional to, and \(\log\) denotes the natural logarithm. \(\partial_a R\) is the derivative of the area radius with respect to coordinate number \(a\).
+
+{\bfseries\color{Ink}Symmetry.} A Lie algebra is a vector space of infinitesimal transformations with a bracket recording their failure to commute. An isometry preserves the metric. The map \(\Phi_{\rm iso}\) is tested against this condition. A nontrivial continuous time translation would send every material clock to a reading shifted by the same nonzero amount.
+
+\clearpage
+
+\endgroup\pagenumbering{arabic}
 
 \pdfbookmark[0]{Can dust determine spacetime?}{start}\opening{Can dust determine spacetime?}
 
@@ -79,79 +258,79 @@ The earlier projective cosmology \citecode{P1}{https://github.com/once-ere/gemin
 
 \subhead{What can an observer supply?}
 
-Two distinguishable types of equal rest mass move together. Their number currents are separately conserved. In the continuum limit \(u\) is the local number fraction of type one. It labels spherical layers monotonically from 0 to 1 on a cap. Write \(u=\sin^2\chi\) with \(0\leq\chi\leq\pi/2\). This is a change of labels. No distance has been measured. Let \(N\) be accumulated rest mass counted by particles on the cap. Supply \(w(\chi)=G\,dN/d\chi\) and the following discrete matter information.
+Two distinguishable types of equal rest mass move together. Their number currents are separately conserved. In the continuum limit \({u_{\mathrm{dust}}}\) is the local number fraction of type one. It labels spherical layers monotonically from 0 to 1 on a cap. Write \({u_{\mathrm{dust}}}=\sin^2\chi\) with \(0\leq\chi\leq\pi/2\). This is a change of labels. No distance has been measured. Let \(N\) be accumulated rest mass counted by particles on the cap. Supply \({w_{\mathrm{dust}}}(\chi)=G\,dN/d\chi\) and the following discrete matter information.
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{139pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{324pt}@{}}
 \leavevmode\bfseries\color{Sea} Material record & \leavevmode\bfseries\color{Sea} Rule for occupied layers\\[3pt]
 \hline\noalign{\vskip4pt}
-\leavevmode\bfseries\color{Sea} One population & Each \(0<u<1\) occurs once. The level \(u=0\) is a single regular center.\\[3pt]
-\leavevmode\bfseries\color{Sea} Two populations & A polarity tag distinguishes two copies with identical counts. They meet smoothly at \(u=1\). Each has its own center. One can use signed \(\cos\chi\) on the double.\\[3pt]
+\leavevmode\bfseries\color{Sea} One population & Each \(0<{u_{\mathrm{dust}}}<1\) occurs once. The level \({u_{\mathrm{dust}}}=0\) is a single regular center.\\[3pt]
+\leavevmode\bfseries\color{Sea} Two populations & A polarity tag distinguishes two copies with identical counts. They meet smoothly at \({u_{\mathrm{dust}}}=1\). Each has its own center. One can use signed \(\cos\chi\) on the double.\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
-{\bfseries\color{Ink}Global laws.} Require connected compact smooth orientable slices without boundary, ordinary interior orbits \(S^2\) of a spherical action, no further sheets and a regular quadratic turn of \(u\) at 1. With two caps the result is \(S^3\). With one cap a regular seam pairs boundary points without fixed points. The only nonidentity map commuting with every rotation of the sphere is the antipodal map. Indeed, the stabilizer of a pole fixes just the two poles. Equivariance then fixes the map everywhere. The ball with this identification is \(\mathbb{RP}^3\).
+{\bfseries\color{Ink}Global laws.} Require connected compact smooth orientable slices without boundary, ordinary interior orbits \(S^2\) of a spherical action, no further sheets and a regular quadratic turn of \({u_{\mathrm{dust}}}\) at 1. With two caps the result is \(S^3\). With one cap a regular seam pairs boundary points without fixed points. The only nonidentity map commuting with every rotation of the sphere is the antipodal map. Indeed, the stabilizer of a pole fixes just the two poles. Equivariance then fixes the map everywhere. The ball with this identification is \(\mathbb{RP}^3\).
 
 \note{The matter census chooses between two topologies under explicit global laws. The list of allowed orbit types and the rule against extra copies are substantive assumptions. A stress tensor observed in a small laboratory cannot provide this census.}
 
 \clearpage\sectionhead{3}{From counts to the Einstein equations}
 
-Use hypersurface-orthogonal geodesic dust \(U=\partial_t\), \(T_{ab}=\rho U_a U_b\) and comoving proper time. The two additional laws are {\bfseries\color{Ink}binding by composition}, \(2E=-u\), and {\bfseries\color{Ink}synchronous rest}, \(\dot R(0,\chi)=0\) for every shell at a single dust time. The first fixes the Lemaître--Tolman energy function in a physically labeled coordinate. The second fixes the relative phases of all shells.
+Use hypersurface-orthogonal geodesic dust \(U=\partial_t\), \(T_{ab}=\rho U_a U_b\) and comoving proper time. The two additional laws are {\bfseries\color{Ink}binding by composition}, \(2{E_{\mathrm{shell}}}=-{u_{\mathrm{dust}}}\), and {\bfseries\color{Ink}synchronous rest}, \(\dot R(0,\chi)=0\) for every shell at a single dust time. The first fixes the Lemaître--Tolman energy function in a physically labeled coordinate. The second fixes the relative phases of all shells.
 
 \subhead{Constraint and evolution}
 
 For the unit two-sphere line element \(d\Omega^2\), the spherical dust equations \citecode{L1}{https://arxiv.org/abs/gr-qc/0106096} on the open cap read
 
-\[
+\[\fitdisplay{
 \begin{aligned}
-ds^2&=dt^2-X^2 d\chi^2-R^2d\Omega^2,\qquad X=R'/\sqrt{1+2E}=R'/\cos\chi,\\
-\dot R^2&=2m/R-u,\qquad \ddot R=-m/R^2,\qquad \dot m=0,\\
-m'&=4\pi G\rho R^2R',\qquad w=4\pi G\rho R^2 X .
+ds^2&=dt^2-{X_{\mathrm{rad}}}^2 d\chi^2-R^2d\Omega^2,\qquad {X_{\mathrm{rad}}}=R'/\sqrt{1+2{E_{\mathrm{shell}}}}=R'/\cos\chi,\\
+\dot R^2&=2{m_{\mathrm{enc}}}/R-{u_{\mathrm{dust}}},\qquad \ddot R=-{m_{\mathrm{enc}}}/R^2,\qquad \dot {m_{\mathrm{enc}}}=0,\\
+{m_{\mathrm{enc}}}'&=4\pi G\rho R^2R',\qquad {w_{\mathrm{dust}}}=4\pi G\rho R^2 {X_{\mathrm{rad}}} .
 \end{aligned}
-\]
+}\]
 
-The mixed equation gives \(\partial_t(R'/X)=0\). The last equality for \(w\) follows by integrating density over a proper shell. Conservation gives \(\partial_t(\rho X R^2)=0\) and \(U(u)=0\), so each species is conserved. The invariant mass in length units satisfies \(2m/R=1+g^{ab}\partial_aR\partial_bR\). A regular center imposes \(m(0)=0\) in the radial variable.
+The mixed equation gives \(\partial_t(R'/{X_{\mathrm{rad}}})=0\). The last equality for \({w_{\mathrm{dust}}}\) follows by integrating density over a proper shell. Conservation gives \(\partial_t(\rho {X_{\mathrm{rad}}} R^2)=0\) and \(U({u_{\mathrm{dust}}})=0\), so each species is conserved. The invariant mass in length units satisfies \(2{m_{\mathrm{enc}}}/R=1+g^{ab}\partial_aR\partial_bR\). A regular center imposes \({m_{\mathrm{enc}}}(0)=0\) in the radial variable.
 
-\[
-m(\chi)=\int_0^\chi w(x)\cos x\,dx,\qquad S(u)=\frac{m(\chi)}{\sin^3\chi},\qquad R_0=2S\sin\chi .
-\]
+\[\fitdisplay{
+{m_{\mathrm{enc}}}(\chi)=\int_0^\chi {w_{\mathrm{dust}}}(x)\cos x\,dx,\qquad S({u_{\mathrm{dust}}})=\frac{{m_{\mathrm{enc}}}(\chi)}{\sin^3\chi},\qquad R_0=2S\sin\chi .
+}\]
 
-{\bfseries\color{Ink}Admissibility test.} Require the recovered \(S\) to extend smoothly to \([0,1]\) with \(L=S(0)>0\) and \(S_u=dS/du\geq0\). Equivalently \(w=u(3S+2uS_u)\) for such an \(S\). Then \(X_0=2(S+2uS_u)\) and the initial extrinsic curvature vanishes. The acceleration equation applies at rest by the spatial Einstein equation. The squared constraint alone would allow spurious waiting solutions.
+{\bfseries\color{Ink}Admissibility test.} Require the recovered \(S\) to extend smoothly to \([0,1]\) with \({L_{\mathrm{dust}}}=S(0)>0\) and \(S_u=dS/d{u_{\mathrm{dust}}}\geq0\). Equivalently \({w_{\mathrm{dust}}}={u_{\mathrm{dust}}}(3S+2{u_{\mathrm{dust}}}S_u)\) for such an \(S\). Then \({X_{\mathrm{rad}}}_0=2(S+2{u_{\mathrm{dust}}}S_u)\) and the initial extrinsic curvature vanishes. The acceleration equation applies at rest by the spatial Einstein equation. The squared constraint alone would allow spurious waiting solutions.
 
-{\bfseries\color{Ink}Constraint check.} At rest let \(d\ell=X_0\,d\chi\). Then \(R_{0,\ell}=\cos\chi\). The scalar curvature of \(d\ell^2+R_0^2d\Omega^2\) is \(-4R_{0,\ell\ell}/R_0+2(1-R_{0,\ell}^2)/R_0^2\). Substitution gives \(4\sin\chi/(X_0R_0)+2u/R_0^2=16\pi G\rho_0\), using \(2m=uR_0\). The momentum constraint vanishes since the extrinsic curvature and comoving momentum density both vanish.
+{\bfseries\color{Ink}Constraint check.} At rest let \(d\ell={X_{\mathrm{rad}}}_0\,d\chi\). Then \(R_{0,\ell}=\cos\chi\). The scalar curvature of \(d\ell^2+R_0^2d\Omega^2\) is \(-4R_{0,\ell\ell}/R_0+2(1-R_{0,\ell}^2)/R_0^2\). Substitution gives \(4\sin\chi/({X_{\mathrm{rad}}}_0R_0)+2{u_{\mathrm{dust}}}/R_0^2=16\pi G\rho_0\), using \(2{m_{\mathrm{enc}}}={u_{\mathrm{dust}}}R_0\). The momentum constraint vanishes since the extrinsic curvature and comoving momentum density both vanish.
 
 \clearpage\sectionhead{4}{A regular spacetime on the common interval}
 
-Introduce the shell-dependent parameter \(\eta\) by the strictly increasing function \(H\). In this edition \(\eta\) is generally not a global conformal time. Take
+Introduce the shell-dependent parameter \({\eta_{\mathrm{shell}}}\) by the strictly increasing function \({H_{\mathrm{shell}}}\). In this edition \({\eta_{\mathrm{shell}}}\) is generally not a global conformal time. Take
 
-\[
-F=1+\cos\eta,\quad H=\eta+\sin\eta,\quad t=S H,\quad
-R=S\sin\chi\,F,\qquad -\pi<\eta<\pi .
-\]
+\[\fitdisplay{
+{F_{\mathrm{shell}}}=1+\cos{\eta_{\mathrm{shell}}},\quad {H_{\mathrm{shell}}}={\eta_{\mathrm{shell}}}+\sin{\eta_{\mathrm{shell}}},\quad t=S {H_{\mathrm{shell}}},\quad
+R=S\sin\chi\,{F_{\mathrm{shell}}},\qquad -\pi<{\eta_{\mathrm{shell}}}<\pi .
+}\]
 
-Since \(dH/d\eta=F\), \(\dot R=-\sin\chi\tan(\eta/2)\) and \(\ddot R=-\sin\chi/(S F^2)\). These solve both radial equations even at \(\eta=0\). Differentiation at fixed \(t\) gives \(\partial_u\eta=-S_u H/(S F)\), hence
+Since \(d{H_{\mathrm{shell}}}/d{\eta_{\mathrm{shell}}}={F_{\mathrm{shell}}}\), \(\dot R=-\sin\chi\tan({\eta_{\mathrm{shell}}}/2)\) and \(\ddot R=-\sin\chi/(S {F_{\mathrm{shell}}}^2)\). These solve both radial equations even at \({\eta_{\mathrm{shell}}}=0\). Differentiation at fixed \(t\) gives \(\partial_u{\eta_{\mathrm{shell}}}=-S_u {H_{\mathrm{shell}}}/(S {F_{\mathrm{shell}}})\), hence
 
-\[
-X=S F+2uS_u\left(F+H\tan(\eta/2)\right).
-\]
+\[\fitdisplay{
+{X_{\mathrm{rad}}}=S {F_{\mathrm{shell}}}+2{u_{\mathrm{dust}}}S_u\left({F_{\mathrm{shell}}}+{H_{\mathrm{shell}}}\tan({\eta_{\mathrm{shell}}}/2)\right).
+}\]
 
-{\bfseries\color{Ink}Regularity.} Both \(F>0\) and \(H\tan(\eta/2)\geq0\). Thus \(X>0\) and distinct layers on a cap cannot cross. At a center, \(R=\chi X(t,0)+O(\chi^3)\) with \(X\) smooth and even. At the turn, \(R'=m'=0\) together. The displayed formula for \(X\) gives a finite positive limit, avoiding a fictitious shell singularity \citecode{L2}{https://arxiv.org/abs/1804.06944}. Reflection across the turn and the free antipodal quotient preserve the metric and density. In particular
+{\bfseries\color{Ink}Regularity.} Both \({F_{\mathrm{shell}}}>0\) and \({H_{\mathrm{shell}}}\tan({\eta_{\mathrm{shell}}}/2)\geq0\). Thus \({X_{\mathrm{rad}}}>0\) and distinct layers on a cap cannot cross. At a center, \(R=\chi {X_{\mathrm{rad}}}(t,0)+O(\chi^3)\) with \({X_{\mathrm{rad}}}\) smooth and even. At the turn, \(R'={m_{\mathrm{enc}}}'=0\) together. The displayed formula for \({X_{\mathrm{rad}}}\) gives a finite positive limit, avoiding a fictitious shell singularity \citecode{L2}{https://arxiv.org/abs/1804.06944}. Reflection across the turn and the free antipodal quotient preserve the metric and density. In particular
 
-\[
-4\pi G\rho=\frac{3S+2uS_u}{S^2 F^2 X}>0 .
-\]
+\[\fitdisplay{
+4\pi G\rho=\frac{3S+2{u_{\mathrm{dust}}}S_u}{S^2 {F_{\mathrm{shell}}}^2 {X_{\mathrm{rad}}}}>0 .
+}\]
 
 \subhead{Which spacetime is selected?}
 
-Use the largest open interval containing zero on which {\bfseries\color{Ink}every} dust worldline remains regular, \(I=(-\pi L,\pi L)\). The model has \(M=I\times\Sigma\) with the selected slice \(\Sigma\). Each shell has formal lifespan \(2\pi S\). At a center \(4\pi G\rho=3/(L^2F^3)\) diverges at both ends of \(I\). Outer regions may admit extensions. The common-interval rule is part of the theory.
+Use the largest open interval containing zero on which {\bfseries\color{Ink}every} dust worldline remains regular, \({I_{\mathrm{time}}}=(-\pi {L_{\mathrm{dust}}},\pi {L_{\mathrm{dust}}})\). The model has \(M={I_{\mathrm{time}}}\times\Sigma\) with the selected slice \(\Sigma\). Each shell has formal lifespan \(2\pi S\). At a center \(4\pi G\rho=3/({L_{\mathrm{dust}}}^2{F_{\mathrm{shell}}}^3)\) diverges at both ends of \({I_{\mathrm{time}}}\). Outer regions may admit extensions. The common-interval rule is part of the theory.
 
-On each closed subinterval of \(I\) the spatial metric dominates a positive multiple of any fixed smooth reference metric on compact \(\Sigma\). A future causal curve parameterized by \(t\) therefore has bounded spatial speed there. An interior endpoint in time gives a spatial limit and a continuation. Every inextendible causal curve meets each slice exactly once, proving global hyperbolicity.
+On each closed subinterval of \({I_{\mathrm{time}}}\) the spatial metric dominates a positive multiple of any fixed smooth reference metric on compact \(\Sigma\). A future causal curve parameterized by \(t\) therefore has bounded spatial speed there. An interior endpoint in time gives a spatial limit and a continuation. Every inextendible causal curve meets each slice exactly once, proving global hyperbolicity.
 
-{\bfseries\color{Ink}A singularity test independent of trapping.} The center follows a timelike geodesic of finite proper duration \(2\pi L\) with unbounded Ricci curvature. This suffices for timelike incompleteness. Compact Cauchy surfaces do not furnish the noncompactness hypothesis of the usual trapped-surface singularity argument.
+{\bfseries\color{Ink}A singularity test independent of trapping.} The center follows a timelike geodesic of finite proper duration \(2\pi {L_{\mathrm{dust}}}\) with unbounded Ricci curvature. This suffices for timelike incompleteness. Compact Cauchy surfaces do not furnish the noncompactness hypothesis of the usual trapped-surface singularity argument.
 
 \clearpage\sectionhead{5}{The strong test and its price}
 
 {\bfseries\color{Ink}Proposition.} For every census satisfying sections 02--03 there exists precisely one solution of these laws up to diffeomorphism and origin of the dust clocks. Its Levi-Civita connection fixes parallel transport, inertial axes up to initial orientation, and unparametrized free fall. This is a statement about a complete restricted theory of classical sources.
 
-{\bfseries\color{Ink}Proof.} The orbit rule fixes the spatial manifold. Section 03 determines \(m\) by quadrature with no central mass constant. Composition then fixes \(R_0\), \(X_0\) and synchronous rest fixes their velocities. For each noncentral shell the smooth second-order radial equation is locally unique wherever \(R>0\). Section 04 constructs that solution on the entire common interval. Limits fix the center and seam. The domain rule disallows arbitrary truncations. With \(w=0\), regularity gives \(m=0\). The equation \(\dot R^2=-u\) forbids every layer with \(u>0\). With no occupied layers there is no admissible slice. No nonsingular vacuum branch survives.
+{\bfseries\color{Ink}Proof.} The orbit rule fixes the spatial manifold. Section 03 determines \({m_{\mathrm{enc}}}\) by quadrature with no central mass constant. Composition then fixes \(R_0\), \({X_{\mathrm{rad}}}_0\) and synchronous rest fixes their velocities. For each noncentral shell the smooth second-order radial equation is locally unique wherever \(R>0\). Section 04 constructs that solution on the entire common interval. Limits fix the center and seam. The domain rule disallows arbitrary truncations. With \({w_{\mathrm{dust}}}=0\), regularity gives \({m_{\mathrm{enc}}}=0\). The equation \(\dot R^2=-{u_{\mathrm{dust}}}\) forbids every layer with \({u_{\mathrm{dust}}}>0\). With no occupied layers there is no admissible slice. No nonsingular vacuum branch survives.
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -190,48 +369,48 @@ On each closed subinterval of \(I\) the spatial metric dominates a positive mult
 %
 }
 
-\captionline{Figure 1. Example 06. For \(S=L(1+s u)\), the count is \(w=L u(3+5s u)\). Both panels use \(u\) horizontally and lengths in units of \(L\), with \(s=2\). The solid right curve is \(R_0\) and the dashed one is \(X_0\).}
+\captionline{Figure 1. Example 06. For \(S={L_{\mathrm{dust}}}(1+{s_{\mathrm{dust}}} {u_{\mathrm{dust}}})\), the count is \({w_{\mathrm{dust}}}={L_{\mathrm{dust}}} {u_{\mathrm{dust}}}(3+5{s_{\mathrm{dust}}} {u_{\mathrm{dust}}})\). Both panels use \({u_{\mathrm{dust}}}\) horizontally and lengths in units of \({L_{\mathrm{dust}}}\), with \({s_{\mathrm{dust}}}=2\). The solid right curve is \(R_0\) and the dashed one is \({X_{\mathrm{rad}}}_0\).}
 
-The integrated rest mass per cap is \(GN_{\rm cap}=3\pi L(1+5s/4)/4\), whereas \(m(\pi/2)=L(1+s)\). Rescaling counts by \(a>0\) scales every length and lifetime by \(a\) and density at corresponding phases by \(a^{-2}\).
+The integrated rest mass per cap is \(GN_{\rm cap}=3\pi {L_{\mathrm{dust}}}(1+5{s_{\mathrm{dust}}}/4)/4\), whereas \({m_{\mathrm{enc}}}(\pi/2)={L_{\mathrm{dust}}}(1+{s_{\mathrm{dust}}})\). Rescaling counts by \({a_{\mathrm{rescale}}}>0\) scales every length and lifetime by \({a_{\mathrm{rescale}}}\) and density at corresponding phases by \({a_{\mathrm{rescale}}}^{-2}\).
 
-\note{{\bfseries\color{Ink}Cost.} The laws exclude rotation, gravitational radiation and free relative bang times. Einstein gravity alone permits varying the turnaround time with radius while keeping \(m\) and \(E\) fixed. Smooth small changes supported away from the ends give different local histories with the same counts. The additional laws carry real physical content.}
+\note{{\bfseries\color{Ink}Cost.} The laws exclude rotation, gravitational radiation and free relative bang times. Einstein gravity alone permits varying the turnaround time with radius while keeping \({m_{\mathrm{enc}}}\) and \({E_{\mathrm{shell}}}\) fixed. Smooth small changes supported away from the ends give different local histories with the same counts. The additional laws carry real physical content.}
 
 \clearpage\sectionhead{6}{What an accelerometer can measure}
 
-Dust is in free fall, \(\nabla_U U=0\). A single ideal accelerometer reads zero. Neighboring freely falling clocks can nevertheless detect curvature. Use the orthonormal spatial triad \(X^{-1}\partial_\chi\), \(R^{-1}\partial_\theta\), \((R\sin\theta)^{-1}\partial_\phi\) away from coordinate singularities. It is parallel along \(U\). The physical Jacobi lengths of infinitesimally separated comoving particles are proportional to \(X,R,R\).
+Dust is in free fall, \(\nabla_U U=0\). A single ideal accelerometer reads zero. Neighboring freely falling clocks can nevertheless detect curvature. Use the orthonormal spatial triad \({X_{\mathrm{rad}}}^{-1}\partial_\chi\), \(R^{-1}\partial_\theta\), \((R\sin\theta)^{-1}\partial_\phi\) away from coordinate singularities. It is parallel along \(U\). The physical Jacobi lengths of infinitesimally separated comoving particles are proportional to \({X_{\mathrm{rad}}},R,R\).
 
 \subhead{Two attractions and one possible stretch}
 
-Define \(K_i\) as relative acceleration per unit separation. A positive value accelerates the two particles apart. With \(b=m/R^3>0\) the principal values are
+Define \(K_i\) as relative acceleration per unit separation. A positive value accelerates the two particles apart. With \({b_{\mathrm{tide}}}={m_{\mathrm{enc}}}/R^3>0\) the principal values are
 
-\[
-K_\perp=\frac{\ddot R}{R}=-b,\qquad
-K_r=\frac{\ddot X}{X}=\frac{(-m/R^2)'}{R'}=2b-4\pi G\rho .
-\]
+\[\fitdisplay{
+K_\perp=\frac{\ddot R}{R}=-{b_{\mathrm{tide}}},\qquad
+K_r=\frac{\ddot {X_{\mathrm{rad}}}}{{X_{\mathrm{rad}}}}=\frac{(-{m_{\mathrm{enc}}}/R^2)'}{R'}=2{b_{\mathrm{tide}}}-4\pi G\rho .
+}\]
 
-The last ratio is evaluated by continuity at the turn. The trace is \(-4\pi G\rho\), strictly negative. A radially stretching cloud can still focus. In terms of the mean density defined by gravitational mass, \(\bar\rho=3m/(4\pi GR^3)\), radial stretching occurs exactly where \(\rho<2\bar\rho/3\).
+The last ratio is evaluated by continuity at the turn. The trace is \(-4\pi G\rho\), strictly negative. A radially stretching cloud can still focus. In terms of the mean density defined by gravitational mass, \(\bar\rho=3{m_{\mathrm{enc}}}/(4\pi GR^3)\), radial stretching occurs exactly where \(\rho<2\bar\rho/3\).
 
-Let \(h_r=\dot X/X\), \(h_\perp=\dot R/R\) and \(\Theta=h_r+2h_\perp\). Differentiating the logarithmic rates gives the irrotational Raychaudhuri identity directly,
+Let \(h_r=\dot {X_{\mathrm{rad}}}/{X_{\mathrm{rad}}}\), \(h_\perp=\dot R/R\) and \(\Theta=h_r+2h_\perp\). Differentiating the logarithmic rates gives the irrotational Raychaudhuri identity directly,
 
-\[
+\[\fitdisplay{
 \dot\Theta=-\frac{\Theta^2}{3}-\frac{2}{3}(h_r-h_\perp)^2-4\pi G\rho .
-\]
+}\]
 
-For a material volume \(V\propto XR^2\), \(\dot V/V=\Theta\). At rest \(\ddot V/V=-4\pi G\rho\). Since \(\Theta(0)=0\), the cloud shrinks for every \(t>0\) in the model. A negative \(\dot\Theta\) alone would not fix the sign of \(\ddot V\) at later times.
+For a material volume \({V_{\mathrm{volume}}}\propto {X_{\mathrm{rad}}}R^2\), \(\dot {V_{\mathrm{volume}}}/{V_{\mathrm{volume}}}=\Theta\). At rest \(\ddot {V_{\mathrm{volume}}}/{V_{\mathrm{volume}}}=-4\pi G\rho\). Since \(\Theta(0)=0\), the cloud shrinks for every \(t>0\) in the model. A negative \(\dot\Theta\) alone would not fix the sign of \(\ddot {V_{\mathrm{volume}}}\) at later times.
 
 {\bfseries\color{Ink}Light also focuses.} Einstein's equation gives \(R_{ab}k^ak^b=8\pi G\rho(U\cdot k)^2>0\) for every nonzero null \(k\). For affine radial rays the shear of a round front vanishes by symmetry. Its area expansion obeys \(d\theta/d\lambda=-\theta^2/2-8\pi G\rho(U\cdot k)^2\) up to a caustic.
 
 \clearpage\sectionhead{7}{Changing the sign of a tide}
 
-At synchronous rest take \(S=L(1+s u)\) with \(s\geq0\). The length and density formulas give
+At synchronous rest take \(S={L_{\mathrm{dust}}}(1+{s_{\mathrm{dust}}} {u_{\mathrm{dust}}})\) with \({s_{\mathrm{dust}}}\geq0\). The length and density formulas give
 
-\[
-b_0=\frac{1}{8S^2},\qquad
-\frac{4\pi G\rho_0}{b_0}=\frac{3+5s u}{1+3s u},\qquad
-\frac{K_r}{b_0}=\frac{s u-1}{1+3s u}.
-\]
+\[\fitdisplay{
+{b_{\mathrm{tide}}}_0=\frac{1}{8S^2},\qquad
+\frac{4\pi G\rho_0}{{b_{\mathrm{tide}}}_0}=\frac{3+5{s_{\mathrm{dust}}} {u_{\mathrm{dust}}}}{1+3{s_{\mathrm{dust}}} {u_{\mathrm{dust}}}},\qquad
+\frac{K_r}{{b_{\mathrm{tide}}}_0}=\frac{{s_{\mathrm{dust}}} {u_{\mathrm{dust}}}-1}{1+3{s_{\mathrm{dust}}} {u_{\mathrm{dust}}}}.
+}\]
 
-At \(s=0\) this is the homogeneous dust limit. All three rates of relative acceleration coincide. Holding \(GN_{\rm cap}\) fixed while increasing \(s\) from 0 to 2 rescales \(L\) by \(2/7\). It reverses the sign of the radial tide at each \(u>1/2\) even though the total amount of rest mass stays the same.
+At \({s_{\mathrm{dust}}}=0\) this is the homogeneous dust limit. All three rates of relative acceleration coincide. Holding \(GN_{\rm cap}\) fixed while increasing \({s_{\mathrm{dust}}}\) from 0 to 2 rescales \({L_{\mathrm{dust}}}\) by \(2/7\). It reverses the sign of the radial tide at each \({u_{\mathrm{dust}}}>1/2\) even though the total amount of rest mass stays the same.
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -263,32 +442,32 @@ At \(s=0\) this is the homogeneous dust limit. All three rates of relative accel
 %
 }
 
-\captionline{Figure 2. Example 07. Each acceleration per separation is divided by the local positive \(b_0\). The dashed curve represents both tangential directions. The sampled model uses \(s=2\).}
+\captionline{Figure 2. Example 07. Each acceleration per separation is divided by the local positive \({b_{\mathrm{tide}}}_0\). The dashed curve represents both tangential directions. The sampled model uses \({s_{\mathrm{dust}}}=2\).}
 
 \subhead{A local invariant checks the interpretation}
 
-For \(L=1\), \(s=2\), \(u=1\) the radial value is \(1/504\), each angular value is \(-1/72\) and \(4\pi G\rho_0=13/504\). These are eigenvalues and a density in inverse length squared. The trace is \(-13/504\). On the quotient the radial line at the seam has no preferred sign, but the corresponding eigenvalue is well defined.
+For \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\), \({u_{\mathrm{dust}}}=1\) the radial value is \(1/504\), each angular value is \(-1/72\) and \(4\pi G\rho_0=13/504\). These are eigenvalues and a density in inverse length squared. The trace is \(-13/504\). On the quotient the radial line at the seam has no preferred sign, but the corresponding eigenvalue is well defined.
 
 Spherical reflection symmetry kills the magnetic Weyl tensor. Removing the isotropic Ricci part of the tidal matrix leaves trace-free eigenvalues proportional to \((2,-1,-1)\) with factor \((K_r-K_\perp)/3\) up to curvature sign. Taking eight times their squared sum gives
 
-\[
+\[\fitdisplay{
 C_{abcd}C^{abcd}=\frac{16}{3}(K_r-K_\perp)^2
-=48\left(b-\frac{4\pi G\rho}{3}\right)^2 .
-\]
+=48\left({b_{\mathrm{tide}}}-\frac{4\pi G\rho}{3}\right)^2 .
+}\]
 
 The value changes from zero at the center to approximately \(0.001344\) at the seam. A coordinate transformation of the homogeneous model cannot produce this signal.
 
 \clearpage\sectionhead{8}{Two light fronts decide trapping}
 
-Take a genuine round two-sphere with \(0<\chi<\pi/2\). Choose the outward direction away from the selected center. Normalize the future null normals by \(k_+\cdot k_-=2\). Their area expansions follow from \(A=4\pi R^2\),
+Take a genuine round two-sphere with \(0<\chi<\pi/2\). Choose the outward direction away from the selected center. Normalize the future null normals by \(k_+\cdot k_-=2\). Their area expansions follow from \({A_{\mathrm{area}}}=4\pi R^2\),
 
-\[
-k_\pm=\partial_t\pm X^{-1}\partial_\chi,\qquad
-\theta_\pm=\frac{k_\pm A}{A}=\frac{2}{R}(\dot R\pm\cos\chi),\qquad
-\theta_+\theta_-=\frac{4}{R^2}\left(\frac{2m}{R}-1\right).
-\]
+\[\fitdisplay{
+k_\pm=\partial_t\pm {X_{\mathrm{rad}}}^{-1}\partial_\chi,\qquad
+\theta_\pm=\frac{k_\pm {A_{\mathrm{area}}}}{{A_{\mathrm{area}}}}=\frac{2}{R}(\dot R\pm\cos\chi),\qquad
+\theta_+\theta_-=\frac{4}{R^2}\left(\frac{2{m_{\mathrm{enc}}}}{R}-1\right).
+}\]
 
-These normalizations need not be affine. Positive rescaling preserves the signs. When \(R<2m\), both expansions are negative on collapse and positive on expansion. When \(R>2m\), they have opposite signs \citecode{L3}{https://arxiv.org/abs/gr-qc/9408002}. In particular inward acceleration can coexist with an outward front gaining area.
+These normalizations need not be affine. Positive rescaling preserves the signs. When \(R<2{m_{\mathrm{enc}}}\), both expansions are negative on collapse and positive on expansion. When \(R>2{m_{\mathrm{enc}}}\), they have opposite signs \citecode{L3}{https://arxiv.org/abs/gr-qc/9408002}. In particular inward acceleration can coexist with an outward front gaining area.
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -322,7 +501,7 @@ These normalizations need not be affine. Positive rescaling preserves the signs.
 %
 }
 
-\captionline{Figure 3. Example 08. Set \(L=1\), \(s=2\) and \(\cos\chi=1/5\). Shading marks the past and future trapped ranges in the plot. Rates are inverse lengths. Their signs change at opposite times.}
+\captionline{Figure 3. Example 08. Set \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\) and \(\cos\chi=1/5\). Shading marks the past and future trapped ranges in the plot. Rates are inverse lengths. Their signs change at opposite times.}
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
 \leavevmode\bfseries\color{Sea} Dust time & \leavevmode\bfseries\color{Sea} Outward expansion & \leavevmode\bfseries\color{Sea} Inward expansion\\[3pt]
@@ -332,19 +511,19 @@ These normalizations need not be affine. Positive rescaling preserves the signs.
 \leavevmode\bfseries\color{Sea} 2.545153 & \(-0.007580\) & \(-0.154480\)\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
-At the crossing \(R=2m\simeq5.493128\) and \(\dot R=-1/5\). The normal still travels locally at the speed of light. Area stops increasing because the geometry contracts. Time reflection sends \(\theta_+(t)\) to \(-\theta_-(-t)\).
+At the crossing \(R=2{m_{\mathrm{enc}}}\simeq5.493128\) and \(\dot R=-1/5\). The normal still travels locally at the speed of light. Area stops increasing because the geometry contracts. Time reflection sends \(\theta_+(t)\) to \(-\theta_-(-t)\).
 
 \note{At \(t=0\) the extrinsic curvature of the whole slice vanishes. The null expansions of any two-sided surface contained in it are opposite mean curvatures. Even a distorted surface in that slice cannot be strictly trapped.}
 
 \clearpage\sectionhead{9}{A moving boundary of round spheres}
 
-For \(L=1\), \(s=2\) on collapse, \(\theta_+=0\) gives \(\eta_A=\pi-2\chi\). Put \(f=\pi-2\chi+\sin 2\chi\). The marginal time and slope are
+For \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\) on collapse, \(\theta_+=0\) gives \({\eta_{\mathrm{shell}}}_A=\pi-2\chi\). Put \({f_{\mathrm{cross}}}=\pi-2\chi+\sin 2\chi\). The marginal time and slope are
 
-\[
-t_A=(1+2u)f,\qquad t_A'=4\sin\chi\cos\chi\,f-4u(1+2u).
-\]
+\[\fitdisplay{
+t_A=(1+2{u_{\mathrm{dust}}}){f_{\mathrm{cross}}},\qquad t_A'=4\sin\chi\cos\chi\,{f_{\mathrm{cross}}}-4{u_{\mathrm{dust}}}(1+2{u_{\mathrm{dust}}}).
+}\]
 
-The sign of \(t_A'\) in the interior is that of \(f-(1+2u)\tan\chi\), strictly decreasing from positive to negative. Since \(t_A(0)=\pi\), \(t_A(\pi/4)=\pi+2\) and \(t_A(\pi/2)=0\), each \(0<t<\pi\) has one marginal sphere per cap. Its larger-\(\chi\) neighbors are future trapped.
+The sign of \(t_A'\) in the interior is that of \({f_{\mathrm{cross}}}-(1+2{u_{\mathrm{dust}}})\tan\chi\), strictly decreasing from positive to negative. Since \(t_A(0)=\pi\), \(t_A(\pi/4)=\pi+2\) and \(t_A(\pi/2)=0\), each \(0<t<\pi\) has one marginal sphere per cap. Its larger-\(\chi\) neighbors are future trapped.
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -380,14 +559,14 @@ The sign of \(t_A'\) in the interior is that of \(f-(1+2u)\tan\chi\), strictly d
 
 \subhead{Signature and orientation}
 
-On the tube \(X_A=2u(1+6u)+4\sin\chi\cos\chi\, f\). Direct subtraction and addition give
+On the tube \({X_{\mathrm{rad}}}_A=2{u_{\mathrm{dust}}}(1+6{u_{\mathrm{dust}}})+4\sin\chi\cos\chi\, {f_{\mathrm{cross}}}\). Direct subtraction and addition give
 
-\[
-X_A-t_A'=2u(3+10u),\qquad
-X_A+t_A'=8\sin\chi\cos\chi\, f+2u(2u-1).
-\]
+\[\fitdisplay{
+{X_{\mathrm{rad}}}_A-t_A'=2{u_{\mathrm{dust}}}(3+10{u_{\mathrm{dust}}}),\qquad
+{X_{\mathrm{rad}}}_A+t_A'=8\sin\chi\cos\chi\, {f_{\mathrm{cross}}}+2{u_{\mathrm{dust}}}(2{u_{\mathrm{dust}}}-1).
+}\]
 
-Both are positive since the branch has \(u>1/2\). Thus \(t_A'^2-X_A^2<0\) and the tube is spacelike. On it \(\partial_t\theta_+=-2m/R^3<0\), \(\theta_-<0\) and \(k_-\theta_+=(1+t_A'/X_A)\partial_t\theta_+<0\). This is future outer in the indicated convention.
+Both are positive since the branch has \({u_{\mathrm{dust}}}>1/2\). Thus \(t_A'^2-{X_{\mathrm{rad}}}_A^2<0\) and the tube is spacelike. On it \(\partial_t\theta_+=-2{m_{\mathrm{enc}}}/R^3<0\), \(\theta_-<0\) and \(k_-\theta_+=(1+t_A'/{X_{\mathrm{rad}}}_A)\partial_t\theta_+<0\). This is future outer in the indicated convention.
 
 On \(S^3\) the equator is itself a sphere, doubly marginal at rest. On \(\mathbb{RP}^3\) it is a one-sided projective plane. The two normal directions interchange around a loop there. The center has zero area. Neither quotient endpoint counts as a two-sided sphere. This calculation does not locate an event horizon, classify all tilted surfaces or assume asymptotically flat infinity.
 
@@ -399,14 +578,14 @@ The spatial double can be written as unit quaternions \(q=(\cos\chi,\sin\chi\,\m
 
 \subhead{Cauchy data and quantization}
 
-For a real constant mass \(\mu\geq0\) use the spin connection of the recovered metric and gamma matrices satisfying \(\{\gamma^a,\gamma^b\}=2g^{ab}I\). Write \(\bar\psi=\psi^\dagger\gamma^{\hat 0}\) in the adapted frame. The equation and conserved inner product are
+For a real constant mass \({\mu_{\mathrm{probe}}}\geq0\) use the spin connection of the recovered metric and gamma matrices satisfying \(\{\gamma^a,\gamma^b\}=2g^{ab}I\). Write \(\bar\psi=\psi^\dagger\gamma^{\hat 0}\) in the adapted frame. The equation and conserved inner product are
 
-\[
-(i\gamma^a\nabla_a-\mu)\psi=0,\qquad
-(\psi,\phi)_t=\int_{\Sigma_t}\bar\psi\gamma^a U_a\phi\,dV_t .
-\]
+\[\fitdisplay{
+(i\gamma^a\nabla_a-{\mu_{\mathrm{probe}}})\psi=0,\qquad
+(\psi,\psi')_t=\int_{\Sigma_t}\bar\psi\gamma^a U_a\psi'\,dV_t .
+}\]
 
-The adjoint equation gives \(\nabla_a(\bar\psi\gamma^a\phi)=0\). The integrand for \(\phi=\psi\) is \(\psi^\dagger\psi\). Compact slices have no flux boundary. The well-posed Dirac evolution therefore extends to unitary maps between the completed Cauchy spaces. These are two-time maps in a varying geometry.
+The adjoint equation gives \(\nabla_a(\bar\psi\gamma^a\psi')=0\). The integrand for \(\psi'=\psi\) is \(\psi^\dagger\psi\). Compact slices have no flux boundary. The well-posed Dirac evolution therefore extends to unitary maps between the completed Cauchy spaces. These are two-time maps in a varying geometry.
 
 Take the canonical anticommutation relation algebra on the solution Hilbert space. With annihilation antilinear, \(\{a(f),a(g)^*\}=(f,g)I\) and \(\{a(f),a(g)\}=0\). The causal Dirac propagator gives the local field construction \citecode{G3}{https://arxiv.org/abs/1505.04298}. Global hyperbolicity and spin permit Hadamard states \citecode{D1}{https://arxiv.org/abs/2004.03300}, whose short-distance singularities have the required local form.
 
@@ -418,20 +597,20 @@ A local spin frame permits Lorentz rotations. A global isometry moving every eve
 
 \subhead{A clock recovered from curvature}
 
-Einstein's equation gives \(R^a{}_b=8\pi G\rho(U^aU_b-\delta^a{}_b/2)\). Since \(\rho>0\), the unique future unit timelike eigenvector is \(U\). Each time-orientation preserving isometry \(\Phi\) preserves \(U\) and its dual \(dt\). Hence \(t\circ\Phi=t+C\) by connectedness. A translation maps the bounded range \(I\) onto itself only when \(C=0\).
+Einstein's equation gives \(R^a{}_b=8\pi G\rho(U^aU_b-\delta^a{}_b/2)\). Since \(\rho>0\), the unique future unit timelike eigenvector is \(U\). Each time-orientation preserving isometry \({\Phi_{\rm iso}}\) preserves \(U\) and its dual \(dt\). Hence \(t\circ{\Phi_{\rm iso}}=t+{C_{\mathrm{shift}}}\) by connectedness. A translation maps the bounded range \({I_{\mathrm{time}}}\) onto itself only when \({C_{\mathrm{shift}}}=0\).
 
-Thus connected global isometries preserve each slice. Commutation with \(U\) makes the spatial map independent of \(t\). At rest with \(s=2\) the invariant density is strictly decreasing with \(u\). Indeed,
+Thus connected global isometries preserve each slice. Commutation with \(U\) makes the spatial map independent of \(t\). At rest with \({s_{\mathrm{dust}}}=2\) the invariant density is strictly decreasing with \({u_{\mathrm{dust}}}\). Indeed,
 
-\[
-\frac{d}{du}\log\rho_0=
-\frac{10}{3+10u}-\frac{6}{1+6u}-\frac{4}{1+2u}<0 .
-\]
+\[\fitdisplay{
+\frac{d}{d{u_{\mathrm{dust}}}}\log\rho_0=
+\frac{10}{3+10{u_{\mathrm{dust}}}}-\frac{6}{1+6{u_{\mathrm{dust}}}}-\frac{4}{1+2{u_{\mathrm{dust}}}}<0 .
+}\]
 
-The first two terms already have a negative sum. An isometry fixes \(u\), acts by a round-sphere isometry on each orbit and cannot rotate different layers independently without generating radial cross terms. The connected group is therefore \(SO(3)\), on either spatial choice. Discrete symmetries include time reflection.
+The first two terms already have a negative sum. An isometry fixes \({u_{\mathrm{dust}}}\), acts by a round-sphere isometry on each orbit and cannot rotate different layers independently without generating radial cross terms. The connected group is therefore \(SO(3)\), on either spatial choice. Discrete symmetries include time reflection.
 
 \subhead{A specific failure for boosts}
 
-Take radial events separated by a nonzero sufficiently small \(\Delta\chi\) and by \(\Delta t=X_0\Delta\chi/2\) with \(X_0\) evaluated at the first event at rest. They are spacelike separated in a convex normal neighborhood. Every connected isometry keeps their nonzero dust-time difference. In Minkowski space a boost makes such a pair simultaneous.
+Take radial events separated by a nonzero sufficiently small \(\Delta\chi\) and by \(\Delta t={X_{\mathrm{rad}}}_0\Delta\chi/2\) with \({X_{\mathrm{rad}}}_0\) evaluated at the first event at rest. They are spacelike separated in a convex normal neighborhood. Every connected isometry keeps their nonzero dust-time difference. In Minkowski space a boost makes such a pair simultaneous.
 
 \note{There are no geometrical four-translations or boost generators for the background. One may still transport a spinor, rotate a detector, use local momentum coordinates or evolve data between two times. None supplies the missing spacetime group.}
 
@@ -447,15 +626,15 @@ The theorem \citecode{T1}{https://courses.physics.ucsd.edu/2014/Fall/physics215a
 
 The graded extension \citecode{T2}{https://doi.org/10.1016/0550-3213(75)90279-5} allows odd spinorial charges in a relativistic scattering symmetry. One needs the spacetime translation sector of the super-Poincaré setup. In the familiar minimal complex notation its translation bracket is
 
-\[
+\[\fitdisplay{
 \{Q_\alpha,\bar Q_{\dot\beta}\}=2\sigma^a_{\alpha\dot\beta}P_a .
-\]
+}\]
 
 {\bfseries\color{Ink}Explicit failure.} The connected algebra here is \(\mathfrak{so}(3)\). It contains no abelian four-vector ideal. The trace of this bracket in a chosen inertial frame would require a time translation. Dust evolution between slices does not generate that symmetry. This blocks the indicated graded scattering setting. It places no general ban on graded algebras on other backgrounds.
 
 \subhead{3. Weinberg--Witten}
 
-For a Lorentz-covariant conserved current the charged massless bound concerns \(|h|>1/2\). For a Lorentz-covariant conserved stress tensor carrying four-momentum the bound concerns \(|h|>1\) \citecode{T3}{https://doi.org/10.1016/0370-2693(80)90212-9}. The proof compares matrix elements between massless one-particle states at different momenta and takes a forward limit.
+For a Lorentz-covariant conserved current the charged massless bound concerns \(|{h_{\mathrm{spin}}}|>1/2\). For a Lorentz-covariant conserved stress tensor carrying four-momentum the bound concerns \(|{h_{\mathrm{spin}}}|>1\) \citecode{T3}{https://doi.org/10.1016/0370-2693(80)90212-9}. The proof compares matrix elements between massless one-particle states at different momenta and takes a forward limit.
 
 {\bfseries\color{Ink}Explicit failure for both statements.} There is no commuting spacetime translation four-tuple \(P_a\) with a Lorentz orbit of null momentum eigenstates. The comparison of \(p\) and \(p'\) by global boosts fails. Local conservation, including that of the Dirac current, remains meaningful. A massless spinor itself lies below both exclusions. This gives no example of a charged massless spin-three-halves particle or a composite graviton.
 
@@ -465,14 +644,14 @@ For a Lorentz-covariant conserved current the charged massless bound concerns \(
 
 The net-chirality obstruction \citecode{T4}{https://doi.org/10.1016/0550-3213(81)90361-8} and a free Euclidean formulation \citecode{T5}{https://arxiv.org/abs/hep-lat/9802011} use specific hypotheses on a lattice operator. The latter asks for a smooth periodic momentum symbol, suitable continuum behavior, absence of unwanted zeros and ordinary anticommutation with \(\gamma_5\). A manifold alone cannot choose the operator.
 
-On the \(t=0\) slice take a finite irregular graph of short geodesic edges. Use four-component Euclidean Clifford matrices, a unit tangent \(n_{ij}\) at \(i\) pointing to \(j\), length \(d_{ij}\) and spin parallel transport \(U_{ij}\) from \(j\) to \(i\). In parallel frames \(\gamma_5\) is constant and anticommutes with \(\gamma(n)\). Take the following spatial blocks with a Wilson term,
+On the \(t=0\) slice take a finite irregular graph of short geodesic edges. Use four-component Euclidean Clifford matrices, a unit tangent \(n_{ij}\) at \(i\) pointing to \(j\), length \({d_{\mathrm{edge}}}_{ij}\) and spin parallel transport \(U_{ij}\) from \(j\) to \(i\). In parallel frames \(\gamma_5\) is constant and anticommutes with \(\gamma(n)\). Take the following spatial blocks with a Wilson term,
 
-\[
-D_{ij}=\frac{(\gamma(n_{ij})-rI)U_{ij}}{2d_{ij}},\qquad
-D_{ii}=\sum_{j\sim i}\frac{rI}{2d_{ij}} .
-\]
+\[\fitdisplay{
+{D_{\mathrm{edge}}}_{ij}=\frac{(\gamma(n_{ij})-{r_{\mathrm{W}}}I)U_{ij}}{2{d_{\mathrm{edge}}}_{ij}},\qquad
+{D_{\mathrm{edge}}}_{ii}=\sum_{j\sim i}\frac{{r_{\mathrm{W}}}I}{2{d_{\mathrm{edge}}}_{ij}} .
+}\]
 
-Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in counting measure. The Wilson part is a covariant graph Laplacian with positive edge weights for \(r>0\). A centered Euclidean time difference with \(\gamma_4\) can be appended on an auxiliary time grid. It leaves the equal-time spatial blocks unchanged.
+Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in counting measure. The Wilson part is a covariant graph Laplacian with positive edge weights for \({r_{\mathrm{W}}}>0\). A centered Euclidean time difference with \(\gamma_4\) can be appended on an auxiliary time grid. It leaves the equal-time spatial blocks unchanged.
 
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
@@ -525,7 +704,7 @@ Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in
 \fill[Rust] (270.637,39.658) circle (2pt);
 \node[Slate,anchor=center] at (162,10) {Proper edge length};
 \node[Rust,anchor=center] at (376,123) {\textbf{Wilson on}};
-\node[Rust,anchor=center] at (376,103) {$2/d$};
+\node[Rust,anchor=center] at (376,103) {$2/{d_{\mathrm{edge}}}$};
 \node[Sea,anchor=center] at (376,75) {\textbf{Wilson off}};
 \node[Sea,anchor=center] at (376,55) {Zero};
 \node[Slate,anchor=center] at (376,26) {16 radial samples};
@@ -533,9 +712,9 @@ Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in
 %
 }
 
-\captionline{Figure 5. Example 10. A radial edge from the center has \(d=\int_0^\chi X_0\,dx=8\chi-3\sin 2\chi\). Sixteen edge tests compare \(r=1\) with \(r=0\).}
+\captionline{Figure 5. Example 10. A radial edge from the center has \({d_{\mathrm{edge}}}=\int_0^\chi {X_{\mathrm{rad}}}_0\,dx=8\chi-3\sin 2\chi\). Sixteen edge tests compare \({r_{\mathrm{W}}}=1\) with \({r_{\mathrm{W}}}=0\).}
 
-On any edge \(\{\gamma_5,D\}_{ij}=-r\gamma_5 U_{ij}/d_{ij}\). Its Frobenius norm is \(2|r|/d_{ij}\) since the spin matrices are unitary. The first nonzero value is about \(20.2742\). This explicitly breaks exact naive chirality. There is also no periodic four-momentum symbol on this irregular graph. We have proved neither convergence of this discretization nor absence of doublers.
+On any edge \(\{\gamma_5,{D_{\mathrm{edge}}}\}_{ij}=-{r_{\mathrm{W}}}\gamma_5 U_{ij}/{d_{\mathrm{edge}}}_{ij}\). Its Frobenius norm is \(2|{r_{\mathrm{W}}}|/{d_{\mathrm{edge}}}_{ij}\) since the spin matrices are unitary. The first nonzero value is about \(20.2742\). This explicitly breaks exact naive chirality. There is also no periodic four-momentum symbol on this irregular graph. We have proved neither convergence of this discretization nor absence of doublers.
 
 \clearpage\sectionhead{14}{What the five tests establish}
 
@@ -553,26 +732,26 @@ Consider the scalar relativistic comparison motivated by \citecode{T6}{https://c
 \leavevmode\bfseries\color{Sea} Coleman--Mandula & Poincaré scattering symmetry & Possible internal symmetries of an interacting model\\[3pt]
 \leavevmode\bfseries\color{Sea} Graded extension & Four-vector translations in the scattering algebra & Other graded symmetries\\[3pt]
 \leavevmode\bfseries\color{Sea} Weinberg--Witten & Global massless momentum orbit and forward comparison & Higher-spin dynamics\\[3pt]
-\leavevmode\bfseries\color{Sea} Nielsen--Ninomiya & Exact naive chirality for \(r=1\) and periodic symbol & Spectrum and continuum limit\\[3pt]
+\leavevmode\bfseries\color{Sea} Nielsen--Ninomiya & Exact naive chirality for \({r_{\mathrm{W}}}=1\) and periodic symbol & Spectrum and continuum limit\\[3pt]
 \leavevmode\bfseries\color{Sea} Haag comparison & Spatial translations, boosts and spectral argument & Unitary implementation in a chosen representation\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
-{\bfseries\color{Ink}Why a blanket exemption fails.} Even at finite volume the continuum Cauchy space has infinitely many orthogonal spinor modes, for instance smooth data supported in disjoint small balls. A finite-dimensional Hilbert space cannot represent all their CAR faithfully. Indeed \(n\) modes generate the full \(2^n\) by \(2^n\) matrix algebra, so every nonzero unital representation needs dimension at least \(2^n\) for every \(n\). This obstruction uses none of the failed assumptions. Curved-spacetime spin and statistics results also exist under additional axioms \citecode{G7}{https://arxiv.org/abs/math-ph/0102035}.
+{\bfseries\color{Ink}Why a blanket exemption fails.} Even at finite volume the continuum Cauchy space has infinitely many orthogonal spinor modes, for instance smooth data supported in disjoint small balls. A finite-dimensional Hilbert space cannot represent all their CAR faithfully. Indeed \({N_{\mathrm{modes}}}\) modes generate the full \(2^{N_{\mathrm{modes}}}\) by \(2^{N_{\mathrm{modes}}}\) matrix algebra, so every nonzero unital representation needs dimension at least \(2^{N_{\mathrm{modes}}}\) for every \({N_{\mathrm{modes}}}\). This obstruction uses none of the failed assumptions. Curved-spacetime spin and statistics results also exist under additional axioms \citecode{G7}{https://arxiv.org/abs/math-ph/0102035}.
 
 \note{A missing premise removes a particular implication as a proof tool. A counterexample would have to meet every premise and violate the conclusion.}
 
 \clearpage\sectionhead{15}{How to reproduce or challenge the result}
 
-{\bfseries\color{Ink}Units and sampling.} All five programs in each language use \(L=1\), \(s=2\). The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
+{\bfseries\color{Ink}Units and sampling.} All five programs in each language use \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\). The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
 \leavevmode\bfseries\color{Sea} Example & \leavevmode\bfseries\color{Sea} Sample rule & \leavevmode\bfseries\color{Sea} Independent check\\[3pt]
 \hline\noalign{\vskip4pt}
-\leavevmode\bfseries\color{Sea} 06. Census & \(u=k/16\), 17 rows & Integrate \(w\cos\chi\) and differentiate the radius.\\[3pt]
+\leavevmode\bfseries\color{Sea} 06. Census & \({u_{\mathrm{dust}}}=k/16\), 17 rows & Integrate \({w_{\mathrm{dust}}}\cos\chi\) and differentiate the radius.\\[3pt]
 \leavevmode\bfseries\color{Sea} 07. Tides & Same 17 fractions & Differentiate the acceleration and take the tidal trace.\\[3pt]
-\leavevmode\bfseries\color{Sea} 08. Light & \(\eta=(k-13)\arcsin(1/5)/5\), 27 rows & Differentiate the parametric radius and verify compactness.\\[3pt]
+\leavevmode\bfseries\color{Sea} 08. Light & \({\eta_{\mathrm{shell}}}=(k-13)\arcsin(1/5)/5\), 27 rows & Differentiate the parametric radius and verify compactness.\\[3pt]
 \leavevmode\bfseries\color{Sea} 09. Tube & \(\chi=k\pi/64\), 33 rows & Differentiate \(t_A\) and use the mass derivative on the tube.\\[3pt]
-\leavevmode\bfseries\color{Sea} 10. Spin & Two values of \(r\) for \(\chi=j\pi/64\), \(j=1,\ldots,16\) & Integrate distance and form the full matrix anticommutator.\\[3pt]
+\leavevmode\bfseries\color{Sea} 10. Spin & Two values of \({r_{\mathrm{W}}}\) for \(\chi={j_{\mathrm{edge}}}\pi/64\), \({j_{\mathrm{edge}}}=1,\ldots,16\) & Integrate distance and form the full matrix anticommutator.\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
 {\bfseries\color{Ink}Evidence.} The 30 local programs use Python, Cargo Rust, Clang C17 under Ubuntu on WSL2, WolframScript, Maple and MATLAB. Both Maple interfaces gave identical bytes. A separate Python calculation with 60 decimal digits checked 756 rows and 3,780 scalar values. Maximum absolute discrepancy was below \(1.09\times10^{-13}\) against a \(10^{-10}\) tolerance. Example 09 includes the formal outside branch and endpoint limits for plotting. Only rows 27--31 lie on the open physical tube.

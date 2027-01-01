@@ -50,7 +50,7 @@
 \fill[Rust] (281.000,134.222) circle (2.7pt);
 \node[Slate,anchor=center] at (158,11) {Mode index};
 \node[Ink,anchor=center] at (374,118) {\textbf{Two spin choices}};
-\node[Sea,anchor=center] at (374,94) {$\epsilon=+1$};
-\node[Rust,anchor=center] at (374,70) {$\epsilon=-1$};
+\node[Sea,anchor=center] at (374,94) {${\epsilon_{\mathrm{spin}}}=+1$};
+\node[Rust,anchor=center] at (374,70) {${\epsilon_{\mathrm{spin}}}=-1$};
 \node[Slate,anchor=center] at (374,41) {Same energy scale};
 \end{tikzpicture}

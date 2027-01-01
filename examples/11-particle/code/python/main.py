@@ -1,12 +1,43 @@
+# Definitions and notation for example 11
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Two alternatives. A flavor is an internal label of a particle. Call the two
+# possibilities A and B. A wave packet is a localized combination of waves. The
+# basis moves with the packet to remove its common free evolution.
+# Scalar clock. A scalar assigns one real value to each spacetime event. Its
+# change u_clock acts as elapsed time. gamma_loss is the loss rate per unit
+# clock reading. Dephasing means loss of a stable relative wave angle, without
+# changing the two flavor probabilities here.
+# Analyzer. The analyzer compares two waves at relative angle delta = 2 pi
+# u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock) is the
+# fringe visibility, the difference between maximum and minimum click
+# probabilities divided by their sum. A click has probability (1 + V
+# cos(delta))/2.
+# State and purity. A density matrix stores probabilities on its diagonal and
+# interference amplitudes elsewhere. Its eigenvalues are the probabilities in
+# axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is
+# their squared sum (1 + V^2)/2. A pure state has purity one.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 """E11. One fermion and a phase scan. Emit 41 CSV rows."""
 # How does lost contrast affect a detector click?
 from math import cos, exp, pi
 
 
-# Scan the clock interval u=k/20. The analyzer turns through angle 2 pi u while the
+# Scan the clock interval u_clock=k/20. The analyzer turns through angle 2 pi u_clock while the
 # initial equal flavor weights stay fixed.
 def sample(k):
-    # The off-diagonal coherence is multiplied by exp(-2u). Project onto the rotating
+    # The off-diagonal coherence is multiplied by exp(-2 u_clock). Project onto the rotating
     # analyzer to turn this contrast into a click probability.
     tau = k/20
     v = exp(-2*tau)

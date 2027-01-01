@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Components and modes.} A spinor is a wave with components mixed by spin rotations. The two entries here are coefficients in a chosen pair of basis states. n labels a wave pattern. epsilon\_spin is the sign relating spinors at opposite representatives of one place. The signed spatial frequency is lambda\_n = epsilon\_spin (-1)\textasciicircum{}n (n + 3/2).\par
+\textbf{Evolution.} mu\_mass is mass times the scale factor. The Hamiltonian is the matrix that generates time evolution. Its diagonal is (mu\_mass, -mu\_mass) and both other entries equal lambda\_n. Its positive energy E\_n is the square root of lambda\_n\textasciicircum{}2 + mu\_mass\textasciicircum{}2.\par
+\textbf{Return.} One circuit lasts pi in conformal time, the time light measures on the unit map. U is the matrix that propagates the two coefficients. U11 and U21 give the first and second final coefficients for input (1,0). With i\textasciicircum{}2 = -1 they equal cos(pi E\_n) \ensuremath{-} i mu\_mass sin(pi E\_n)/E\_n and -i lambda\_n sin(pi E\_n)/E\_n.\par
+\textbf{Transfer weight.} For a complex amplitude x + i y, squared magnitude is x\textasciicircum{}2 + y\textasciicircum{}2. The two weights sum to one. The second weight depends on the choice of basis. It does not count newly created particles.\par
+\endgroup\clearpage
 \centering
 \input{transfer.tikz}
 \end{document}

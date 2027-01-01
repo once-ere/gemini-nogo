@@ -1,3 +1,36 @@
+# Definitions and notation for example 22
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Cutoff. Lambda_cut is the maximum angular frequency included. A point
+# quadrupole idealizes a directional mass moment with no spatial extent. Its
+# coupling weight per frequency here is J_spec(omega) = omega^5/pi below the
+# cutoff. The positive frequency argument of the response on the imaginary axis
+# is set to one.
+# Response. Integrate omega^6/(1 + omega^2) from zero to Lambda_cut. The raw
+# column uses this normalization. Subtract Lambda_cut^5/5 - Lambda_cut^3/3 +
+# Lambda_cut. These local terms correspond to responses involving only the
+# current value and derivatives of the applied force. The remaining value is
+# -atan(Lambda_cut), the negative inverse tangent.
+# Switching. An abrupt rectangular force has sharp ends. A Gaussian has a smooth
+# bell shape exp(-t^2/2) in these units. For abrupt switching take the long-time
+# limit before increasing the cutoff. The abrupt loss exponent is
+# Lambda_cut^4/(4 pi).
+# Visibility. A loss exponent chi_loss leaves a fraction exp(-chi_loss) of the
+# original interference. The smooth exponent tends to one, while the abrupt one
+# grows as the fourth power of cutoff. Removing terms from the response does not
+# remove this physical loss of contrast.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E22 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +68,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{604197}
-\definecolor{Rust}{HTML}{00705F}
-\definecolor{Pale}{HTML}{EEEAF9}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

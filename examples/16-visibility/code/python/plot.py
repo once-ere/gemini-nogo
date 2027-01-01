@@ -1,3 +1,35 @@
+# Definitions and notation for example 16
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Scale and time. a is size relative to the start. z_inv = 1/a is the inverse
+# scale. The plotted horizontal coordinate is 1 - z_inv. A scalar clock is a
+# physical field whose value labels time. Its reading changes more slowly per
+# unit proper time as the universe expands.
+# Expansion law. s_clock controls the clock energy, r_rad gives radiation
+# strength and alpha_trace weights the quantum correction to the stress tensor
+# trace. The dimensionless expansion rate h_rate is the smaller positive
+# solution of h_rate^2 = s_clock^2/a^6 + r_rad/a^4 + alpha_trace h_rate^4.
+# Elapsed clock reading. u_clock is the integral of s_clock/(a^4 h_rate) from
+# size one to the final size. Equivalently integrate s_clock z_inv^2/h_rate from
+# the final inverse scale to one. For positive radiation the latter integrand
+# tends to s_clock/sqrt(r_rad) at zero. This limit explains why the reading can
+# stay finite.
+# Visibility. V = exp(-gamma_loss u_clock) is the remaining fraction of
+# interference contrast. gamma_loss is the rate of phase loss. The three columns
+# use different radiation strengths. Infinite proper time is represented only by
+# a limiting row.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E16 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +67,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

@@ -1,3 +1,35 @@
+# Definitions and notation for example 20
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Matter and field. The excited matter state lies 1.2 energy units above its
+# ground state. A quantum is one excitation of the wave oscillator. Vacuum means
+# zero quanta. t_mode measures time in inverse angular frequency units. A
+# transition exchanges energy between matter, field and coupling.
+# Interaction. X swaps the two matter levels. b lowers oscillator occupation,
+# and its adjoint b dagger raises it. The term 0.2 X (b + b dagger) links
+# neighboring occupation numbers with opposite matter states. The interaction
+# column is its mean energy.
+# Truncation. Parity here fixes the matter level from whether occupation is even
+# or odd. The calculation keeps 32 states numbered 0 through 31. Diagonalizing a
+# matrix means finding independent patterns with definite energy. Repeating with
+# 40 states checks sensitivity to the cutoff.
+# Rotating-wave approximation. Keep only transitions that conserve the number of
+# matter plus field excitations. Starting excited in vacuum leaves two states.
+# The full model also allows both systems to gain or lose a quantum together.
+# The ground-state probability times 1.2 must equal field plus interaction
+# energy for this initial state.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 # E20. A noncommuting matter interaction. Maple 2025.
 # Where does the energy released by the source go?
 # The batch worksheet sets destination before reading this file. A standalone run writes

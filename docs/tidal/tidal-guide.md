@@ -1,5 +1,83 @@
 # Can gravity carry a message?
 
+## Definitions and notation
+
+### Reading the notation
+
+**Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
+
+**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+
+**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+
+### Gravity, geometry and clocks
+
+**Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
+
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+
+**Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
+
+**Matter.** $G$ is Newton's gravitational constant. Density is amount per volume. Pressure is force per area. The stress-energy tensor records energy density, momentum flow and stresses. Einstein's equation relates them to curvature. A cosmological constant $\Lambda$ contributes a uniform term. Back reaction means including a field's effect on the geometry it travels through. A probe neglects this effect.
+
+**Units.** $c$ is light speed. $\hbar$ is Planck's constant divided by $2\pi$. Setting them to one expresses time as length and energy as inverse length. A singular limit is an endpoint where the assumed smooth description fails.
+
+### Waves, particles and measurements
+
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+
+**Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
+
+**Evolution.** An operator acts on vectors. An eigenstate is multiplied by a number called an eigenvalue. An observable represents a measurable quantity. The Hamiltonian $H_{\rm energy}$ represents energy and generates time evolution. Unitary evolution preserves overlaps and can be reversed. An expectation value is the predicted mean over many equal preparations.
+
+**Fields and particles.** A field assigns physical quantities throughout spacetime. A mode is one independent wave pattern. First quantization describes a wave state for a given particle or fixed system. Second quantization uses operators that add or remove excitations of field modes. The vacuum contains no particles relative to a chosen particle definition. Fermions permit zero or one particle per complete single-particle state. A bosonic mode permits many.
+
+**Spin.** Spin is intrinsic angular momentum. A spinor is a set of amplitudes mixed by rotations that reverse sign after a full turn for spin one half. A Dirac field is a relativistic spinor field governed by a first-order wave equation. Mass sets an energy scale even at zero spatial momentum.
+
+### Predictions, readings and records
+
+**Source, pointer and memory.** A source is the system being measured. A pointer is a second system whose readable value becomes correlated with it. A record is a physical memory state that can later be distinguished from other such states. A branch is a component of the joint state associated with a specified alternative.
+
+**Born rule.** A label $s$ names a possible reading. A positive operator $E_s$ describes its test and the sum of all tests equals the identity. With state $\rho_{\rm state}$ the probability is $p_s=\operatorname{tr}(\rho_{\rm state}E_s)$. For a pure state in a measurement basis this is the squared magnitude of the corresponding amplitude. A trace adds the diagonal entries of a matrix.
+
+**Instrument and conditioning.** A measurement instrument gives an unnormalized output state for each reading. Its trace is the probability. Divide by that probability when positive to predict what happens next among trials with that reading. Summing the unnormalized outputs predicts a trial when the result is ignored. A projective measurement uses mutually perpendicular projections.
+
+**Outcome selection.** This phrase asks what accounts for a single recorded alternative in an individual trial when several have positive probability. Assigning probabilities and conditioning on a known result leave this question open. An 80 percent probability predicts a long-run fraction under independent repetition. It does not identify the next reading.
+
+**Decoherence and collapse.** Losing access to phase information can suppress observable interference. This is decoherence. A collapse postulate goes further and randomly retains one component. Undoing the dynamics of every system that stored a copy could distinguish ideal reversible storage from an actual loss of components under the proposed rule.
+
+**Scope of the theory.** Nonlinear means adding two solutions need not yield a solution. A universal nonlinear theory here would include gravity's own effects on geometry and its interactions with matter beyond weak waves and special symmetries. A fundamental derivation would obtain a law of records from underlying dynamics without assuming that same law.
+
+### A wave as a measuring device
+
+**Gravitational tide.** A wave changes the separation of nearby falling objects. A quadrupole records how mass is spread differently along different axes after the direction-independent part is removed. A polarization is one independent pattern of wave distortion. Transverse means perpendicular to motion. Traceless means its diagonal changes sum to zero. TT combines both requirements.
+
+**Oscillator.** A single mode of angular frequency $\omega_0$ behaves as an oscillator. $t_{\rm mode}$ is elapsed time times that frequency. One quantum has energy $\hbar\omega_0$. Occupation counts these excitations. Displacement shifts the center of an oscillator state in its position and momentum plane. A closed path can restore the wave and still leave a phase on the devices.
+
+**Signs.** Source A and pointer B each have two possible signs. The matrices $X,Y,Z$ are three spin measurements with outcomes $+1,-1$. $Z$ distinguishes the two reference states. $X$ compares equal sums and differences. $Y$ tests a relative quarter-turn. A negative sign in front of $Y$ exchanges those two outcome labels. Subscripts A and B specify the system.
+
+**Coupling.** $g_A,g_B$ measure interaction strengths. A full circuit generates a two-body phase with angle $\theta=4\pi g_Ag_B$. $m_{\rm read}=\sin(2\theta)$ measures the difference between plus-reading probabilities for two definite inputs. $v_{\rm keep}$ measures how much of the input interference remains after ignoring the reading. For the ideal one-mode apparatus their squared values sum to one.
+
+**Reversal.** $r_{\rm keep}$ is the probability that no random projection of the memory occurs. If the two ideal reading weights are 0.8 and 0.2, a certain projection followed by perfect reversal gives return probability $0.8^2+0.2^2=0.68$. This calculation distinguishes loss of phase from merely leaving a copy somewhere.
+
+### Energy, distance and frequency
+
+**Exchange.** The gap is the energy difference between two matter levels. The full coupling allows both matter and wave excitation numbers to change together. The rotating-wave approximation keeps only processes conserving their sum. Truncation keeps finitely many oscillator states. Comparing larger truncations tests convergence. The interaction energy is the part of the total stored in the coupling.
+
+**Spectrum.** The spectral density $J_{\rm spec}(\omega)$ weights squared coupling per interval of angular frequency $\omega$. A cutoff $\Lambda_{\rm cut}$ limits the frequencies included. A form factor suppresses response to wavelengths shorter than the size of the object. A continuum has a continuous range of frequencies. The loss exponent $\chi_{\rm loss}$ leaves visibility $\exp(-\chi_{\rm loss})$. A falling exponent allows interference to recover.
+
+**Distance.** $d_{\rm sep}$ is separation. $x_{\rm sep}=\omega d_{\rm sep}$ measures separation as a phase in units with light speed one. $\mu_{\rm dir}$ is the cosine of the angle between wave direction and separation. $B_{\rm corr}$ is the normalized angular average describing how similarly the devices respond. A negative value can protect matching changes better than opposite ones.
+
+**Pulse.** A Gaussian is a smooth bell shape. $T_{\rm pulse}$ is its width and $A_{\rm pulse}$ its peak. With a fixed target phase, calibration adjusts the peak for each width. The displacement parameter $d_{\rm noise}$ measures residual information in the wave. Here the wrong-label probability is $(1-\exp(-4d_{\rm noise}))/2$. Infinite tails mean the mathematical pulse is never exactly zero at finite time.
+
+**Scaling.** The large-width error decreases as the inverse fifth power of width in the specified calibration. The radiated energy decreases as the inverse sixth power. These are limiting laws. A logarithmic axis gives equal distances to equal ratios. Work measures energy exchanged with the external controller.
+
+<!-- End definitions -->
+
 Imagine two tiny devices floating side by side in a laboratory. One holds an answer, either plus or minus. The other starts out blank. Between them is a gravitational wave that can vibrate like a very delicate spring.
 
 The devices interact with the wave. By the time the experiment ends, the wave is back where it started. Could the second device still remember the answer?
@@ -77,10 +155,10 @@ We can tune how strongly the pointer responds to the vibration. A weak setting t
 
 ### Try a familiar piece of geometry
 
-Call the strength of the reading $m$ and the retained fraction $v$. For this device they obey the rule for two sides of a right triangle whose longest side has length one,
+Call the strength of the reading ${m_{\mathrm{read}}}$ and the retained fraction ${v_{\mathrm{keep}}}$. For this device they obey the rule for two sides of a right triangle whose longest side has length one,
 
 $$
-m^2+v^2=1 .
+{m_{\mathrm{read}}}^2+{v_{\mathrm{keep}}}^2=1 .
 $$
 
 If the two numbers are equal, each is about 0.707. On the graph this happens at the midpoint of the horizontal axis. If we turn the strength all the way up to one, no contrast remains in the source alone.
@@ -198,10 +276,10 @@ At width 8 the predicted chance of a wrong reading is about 0.0061 percent. Thes
 
 ## 10  How much does patience buy us?
 
-The numbers in the last table drop especially quickly near the bottom. We can work out a rule for the trend. Call the width $T$. For very wide pulses, the chance of a mistake approaches a simple formula in the sense that the ratio of the two tends to one,
+The numbers in the last table drop especially quickly near the bottom. We can work out a rule for the trend. Call the width ${T_{\mathrm{pulse}}}$. For very wide pulses, the chance of a mistake approaches a simple formula in the sense that the ratio of the two tends to one,
 
 $$
-\text{chance of a mistake}\ \approx\ \frac{2\pi}{3T^5}.
+\text{chance of a mistake}\ \approx\ \frac{2\pi}{3{T_{\mathrm{pulse}}}^5}.
 $$
 
 ### Check before trusting the shortcut

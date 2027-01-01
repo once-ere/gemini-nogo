@@ -20,7 +20,7 @@ ED = {"technical": ("GRADUATE EDITION", "Physics and applied mathematics", 11, 1
 PRE = r"""
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,array,tikz}
+\usepackage{lmodern,amsmath,amssymb,array,tikz,graphicx}
 \IfFileExists{microtype.sty}{\usepackage[protrusion=true,expansion=false]{microtype}}{}
 \usepackage[colorlinks=true,unicode,bookmarksopen=true]{hyperref}
 \definecolor{Ink}{HTML}{162F43}
@@ -57,6 +57,13 @@ PRE = r"""
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
 \makeatother
 \newcommand{\maintext}{\fontsize{@@SIZE@@}{@@LEAD@@}\selectfont}
+% Measure long displays after adding descriptive subscripts. Preserve the
+% original font size whenever the equation fits the available line.
+\newsavebox{\equationbox}
+\newcommand{\fitdisplay}[1]{\sbox{\equationbox}{$\displaystyle #1$}%
+\ifdim\wd\equationbox>\linewidth
+\resizebox{\linewidth}{!}{\usebox{\equationbox}}%
+\else\usebox{\equationbox}\fi}
 \newcommand{\sectionhead}[2]{\pdfbookmark[0]{#2}{ch#1}%
 {\sffamily\bfseries\fontsize{22}{25}\selectfont\color{Ink}#2\par}\vspace{2pt}}
 \newcommand{\opening}[1]{{\sffamily\bfseries\fontsize{30}{33}\selectfont\color{Ink}#1\par}\vspace{2pt}}
@@ -142,19 +149,79 @@ def example_art(first, last, render):
     return sources
 
 
-# Each numbered heading starts a physical page. Compare that count with the finished PDF below.
+# The original six plots have no numbered example folder. Their standalone
+# editions still need enough information to read the axes independently.
+PLOT_KEYS = {
+    "bounce": r"$x_{\rm rate}$ is the expansion rate squared divided by its upper scale. "
+              r"$y_{\rm density}$ is the positive matter term divided by the same scale. "
+              r"The curve gives their product rule. A horizontal line at 0.16 meets it twice. "
+              r"At the peak 0.25 the two roots coincide. A zero rate requires zero source in this equation.",
+    "clocks": r"$T_{\rm lap}$ is the elapsed time for one circuit. On a time circle an event "
+              r"can repeat. On a line, times zero, one period and two periods are distinct.",
+    "doubling": r"$u_{\rm grid}$ is the wave momentum times the grid spacing. Sine is the vertical "
+                r"coordinate on a unit circle. Its zeros at the origin and at the joined ends "
+                r"have opposite slopes. The ends at plus and minus $\pi$ represent one point.",
+    "modes": "The endpoints represent the same point of a loop. One wavelength is the distance "
+             "between consecutive peaks. A mode with a whole number of waves fits smoothly. "
+             "The loop length fixes a longest nonconstant wavelength but permits arbitrarily short ones.",
+    "signs": "The horizontal coordinate covers one trip around the loop. A periodic amplitude "
+             "returns to its starting value. An antiperiodic amplitude returns with opposite sign. "
+             "A full cosine cycle gives the former and a half cycle gives the latter.",
+    "turn": r"$u_{\rm bounce}$ measures time from the minimum in units fixed by the density there. "
+            r"Relative size is size divided by minimum size. The scaled expansion rate is "
+            r"$u_{\rm bounce}/(1+u_{\rm bounce}^2)$. Its sign switches from contraction to growth.",
+}
+
+
+def publish_plot(stem, pre, art):
+    """Save the annotated PDF separately from the tightly cropped Markdown image."""
+    source = FIGURE_SOURCES[stem]
+    wrapper = source.with_name("draw.tex")
+    if wrapper.is_file():
+        opening = wrapper.read_text(encoding="utf8").split(r"\centering", 1)[0]
+    else:
+        opening = (pre + r"\pagestyle{empty}\raggedright\subhead{Definitions and notation}" +
+                   inline(PLOT_KEYS[stem], {}) + r"\par\vspace{15pt}")
+    sheet = TMP / (stem+"-explained.tex")
+    sheet.write_text(opening+"\n"+r"\centering"+"\n"+art+"\n"+r"\end{document}", encoding="utf8")
+    shutil.copyfile(compile_tex(sheet, 1), source.with_suffix(".pdf"))
+
+
+def definition_pages(text, refs):
+    """Typeset the local definitions before page 01, preserving existing page references."""
+    pages = []
+    for chapter in text.split("\n### ")[1:]:
+        heading, prose = chapter.strip().split("\n", 1)
+        top = (r"\thispagestyle{empty}\pdfbookmark[1]{" + plain(heading) + "}{terms" +
+               str(len(pages)+1) + r"}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION"
+               r"\hfill " + f"{len(pages)+1:02}" + r"\par}\vspace{5pt}\hrule\vspace{10pt}" +
+               r"{\sffamily\bfseries\fontsize{20}{23}\selectfont " + plain(heading) + r"\par}")
+        entries = [inline(block, refs) for block in prose.strip().split("\n\n")]
+        pages.append("\n\n".join([top, *entries, r"\clearpage"]))
+    if not pages:
+        raise ValueError("Missing definitions")
+    return [r"\pdfbookmark[0]{Definitions and notation}{terms}\pagenumbering{roman}"
+            r"\begingroup\raggedright\setlength{\parskip}{10pt}", *pages,
+            r"\endgroup\pagenumbering{arabic}"], len(pages)
+
+
+# Count the unnumbered front matter separately from the established section numbers.
 def build(name,args):
     ed,level,size,lead=ED[name]
     data=(DOC/(name+".md")).read_text(encoding="utf-8").strip()
     refs={k:v.replace("%",r"\%") for k,v in re.findall(r"^\[([A-Z]\d+)\]: (\S+)$",data,re.M)}
     data=re.sub(r"^\[[A-Z]\d+\]: \S+$","",data,flags=re.M).strip()
+    before,rest=data.split("## Definitions and notation",1)
+    definitions,body=rest.split("<!-- End definitions -->",1)
+    intro,extra=definition_pages(definitions,refs)
+    data=before.rstrip()+"\n\n"+body.lstrip()
     blocks=re.split(r"\n\s*\n",data)
     title=blocks[0][2:]
     total=1+len(re.findall("^## ",data,re.M))
     pre=PRE
     for key,val in dict(ED=ed,LEVEL=level,SIZE=size,LEAD=lead,TITLE=plain(title),COUNT=f"{total:02}").items():
         pre=pre.replace("@@"+key+"@@",str(val))
-    out=[pre]
+    out=[pre,*intro]
     page=1
     for b in blocks:
         if b.startswith("# "):
@@ -168,7 +235,7 @@ def build(name,args):
             out.append(r"\subhead{"+inline(b[4:],refs)+"}")
         elif b.startswith("$$"):
             assert b.endswith("$$")
-            out.append("\\[\n"+b[2:-2].strip()+"\n\\]")
+            out.append("\\[\\fitdisplay{\n"+b[2:-2].strip()+"\n}\\]")
         elif b.startswith("> "):
             out.append(r"\note{"+inline(b[2:],refs)+"}")
         elif b.startswith("|"):
@@ -187,7 +254,7 @@ def build(name,args):
 \hoffset=-1in\voffset=-1in\shipout\box\artwork
 \end{document}""",encoding="utf-8")
                 pdf=compile_tex(fig,1)
-                shutil.copyfile(pdf, FIGURE_SOURCES[stem].with_suffix(".pdf"))
+                publish_plot(stem, pre, art)
                 subprocess.run(["pdftoppm","-singlefile","-png","-r","195",str(pdf),str(DOC/"figures"/stem)],check=True)
         elif b.startswith("*Figure"):
             out.append(r"\captionline{"+inline(b[1:-1],refs)+"}")
@@ -205,11 +272,11 @@ def build(name,args):
             raise RuntimeError(f"{tex.name} is stale. Regenerate both guides.")
     else:
         tex.write_text(rendered,encoding="utf-8")
-    print(tex.name,total,"planned pages")
+    print(tex.name,total+extra,"planned pages including",extra,"definition pages")
     if args.pdf:
         pdf=compile_tex(tex)
         summary=subprocess.check_output(["pdfinfo",str(pdf)]).decode("utf-8","replace")
-        if int(re.search(r"^Pages:\s+(\d+)",summary,re.M)[1]) != total:
+        if int(re.search(r"^Pages:\s+(\d+)",summary,re.M)[1]) != total+extra:
             raise RuntimeError("Unexpected page count. Check the chapter breaks.")
         shutil.copyfile(pdf,OUT/pdf.name)
         shutil.copyfile(pdf,tex.with_suffix(".pdf"))

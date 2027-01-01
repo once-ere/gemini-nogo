@@ -1,5 +1,37 @@
 # 14 / Rust / Which part of the distribution sources expansion?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Fermions.** A fermion mode is a single available wave state, occupied zero or one times. Its mean occupation is the probability of finding it filled. Flavor labels A and B distinguish two internal states of equal mass.
+
+**Momentum scale.** x_mom is momentum divided by the warmer temperature expressed in energy units. k is the row number. n_plus = 1/(exp(x_mom) + 1) and n_minus = 1/(exp(2 x_mom) + 1) are thermal occupations of the sum and difference of the flavors at temperatures in the ratio two to one.
+
+**Radiation source.** The radiation column is x_mom^3 (n_plus + n_minus). Integrating over all nonnegative momenta gives the weight used for the dimensionless radiation coefficient r_rad. The tail is the contribution beyond the last tabulated momentum. At zero momentum the cubic factor vanishes.
+
+**Coherence.** An off-diagonal entry of a density matrix gives an interference amplitude between different states. Visibility V measures the remaining contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy depends on the sum, so it cannot determine this difference.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Rust and Cargo.** Rust is a compiled programming language. Cargo manages a package of Rust code called a crate. The manifest Cargo.toml names the program and its dependencies. Cargo.lock records exact package versions. rustfmt checks layout with cargo fmt --check.
+
+**Build options.** A test checks a stated property. The --locked option forbids changing the lock file and --offline avoids network access. A release build optimizes the compiled executable. The target directory holds generated files. CARGO_TARGET_DIR can override its location. Set-Content writes text and ASCII is a basic character encoding.
+
 [Printable instructions](instructions.pdf) · [Source](src/main.rs) · [Full expected CSV](../../results/rust.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -60,7 +92,7 @@ If the binary is missing, check the build exit code and CARGO_TARGET_DIR. The pa
 
 ## Expected output
 
-Sample dimensionless momentum x=k/4. Compare two fermion populations whose temperatures differ by a factor of two.
+Sample dimensionless momentum x_mom=k/4. Compare two fermion populations whose temperatures differ by a factor of two.
 
 The energy density uses the sum of occupations weighted by momentum cubed. Coherence uses their difference, so the two observables need separate columns.
 
@@ -82,7 +114,7 @@ The table has 49 rows without a header. Column 1 is 14, the example ID. Column 2
 | 3 | Momentum | 0 | 1 | Momentum divided by the warmer temperature scale. |
 | 4 | Warmer | 0.5 | 0.268941421 | Occupation of the warmer fermion mode. |
 | 5 | Cooler | 0.5 | 0.119202922 | Occupation at half the warmer temperature. |
-| 6 | Radiation | 0 | 0.041146037 | Contribution per unit x before integration. |
+| 6 | Radiation | 0 | 0.041146037 | Contribution per unit x_mom before integration. |
 | 7 | Coherence | 0 | 0.0374346248 | Remaining off-diagonal element, one quarter of the difference. |
 
 Values in the reading key are rounded to nine significant digits. The letter e denotes a power of ten. Compare the full CSVs for pass or fail.

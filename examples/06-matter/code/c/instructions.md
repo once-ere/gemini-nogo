@@ -1,5 +1,37 @@
 # 06 / C17 / Can matter labels determine distances in this model?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Material labels.** Dust means freely falling matter with negligible pressure. A shell collects particles with the same composition. The blue fraction u_dust is the share carrying one of two conserved tags. The angle chi runs from the center to the equator, with u_dust = sin(chi)^2.
+
+**Mass and distance.** Use light speed one. G is Newton's gravitational constant. L_dust is the central length and s_dust controls the density profile. S = L_dust (1 + s_dust u_dust). w_dust is G times the rest mass per unit chi. It equals L_dust u_dust (3 + 5 s_dust u_dust).
+
+**Enclosed mass.** m_enc is gravitational mass expressed as a length. Integrate w_dust cos(chi) over chi from the center to obtain S sin(chi)^3. The cosine distinguishes this mass from the sum of rest masses.
+
+**Geometry at rest.** A sphere of areal radius R has area 4 pi R^2. At maximum size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its continuous limit at the equator.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Windows and Linux.** C17 is the 2017 revision of the C language. WSL2 runs a Linux kernel on Windows. Ubuntu is the Linux distribution used here. Bash is its command shell. pwd prints the current folder. PATH lists places to look for programs. A variable such as cc stores a name and $cc retrieves it. An executable file passes the -x test.
+
+**Compiler and tests.** Clang translates C to machine instructions using LLVM compiler tools. LD_LIBRARY_PATH locates shared code. CMake reads CMakeLists.txt, takes sources from -S and creates build files under -B. A -D argument sets an option. Release enables optimization. CTest runs the registered test. The > sign writes output to a file. sed prints the requested lines, counting from one.
+
 [Printable instructions](instructions.pdf) · [Source](main.c) · [Full expected CSV](../../results/c.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -73,7 +105,7 @@ If Clang is missing, install clang, cmake and build-essential in Ubuntu. If the 
 
 ## Expected output
 
-Sample the blue fraction u=k/16. Use central length L=1 and profile parameter s=2 on the slice of maximum size.
+Sample the blue fraction u_dust=k/16. Use central length L_dust=1 and profile parameter s_dust=2 on the slice of maximum size.
 
 The tag count fixes the mass profile. The radial scale measures distance per angular step and stays finite even where the areal radius stops increasing.
 
@@ -92,9 +124,9 @@ The table has 17 rows without a header. Column 1 is 6, the example ID. Column 2 
 
 | Column | Quantity | k = 8 | k = 16 | Meaning |
 |---|---|---:|---:|---|
-| 3 | Fraction u | 0.5 | 1 | Share of the first dust tag, from center to equator. |
-| 4 | Count w | 4 | 13 | Dimensionless tag profile u times (3+10u). |
-| 5 | Mass m | 0.707106781 | 3 | Enclosed mass in the model's geometric units. |
+| 3 | Tag fraction | 0.5 | 1 | Share of the first dust tag, from center to equator. |
+| 4 | Mass profile | 4 | 13 | Dimensionless tag profile u_dust times (3+10 u_dust). |
+| 5 | Enclosed mass | 0.707106781 | 3 | Enclosed mass in the model's geometric units. |
 | 6 | Radius | 2.82842712 | 6 | Radius inferred from sphere area at maximum size. |
 | 7 | Radial scale | 8 | 14 | Proper length per unit material angle at maximum size. |
 

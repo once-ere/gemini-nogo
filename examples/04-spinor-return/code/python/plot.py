@@ -1,3 +1,35 @@
+# Definitions and notation for example 4
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Components and modes. A spinor is a wave with components mixed by spin
+# rotations. The two entries here are coefficients in a chosen pair of basis
+# states. n labels a wave pattern. epsilon_spin is the sign relating spinors at
+# opposite representatives of one place. The signed spatial frequency is
+# lambda_n = epsilon_spin (-1)^n (n + 3/2).
+# Evolution. mu_mass is mass times the scale factor. The Hamiltonian is the
+# matrix that generates time evolution. Its diagonal is (mu_mass, -mu_mass) and
+# both other entries equal lambda_n. Its positive energy E_n is the square root
+# of lambda_n^2 + mu_mass^2.
+# Return. One circuit lasts pi in conformal time, the time light measures on the
+# unit map. U is the matrix that propagates the two coefficients. U11 and U21
+# give the first and second final coefficients for input (1,0). With i^2 = -1
+# they equal cos(pi E_n) - i mu_mass sin(pi E_n)/E_n and -i lambda_n sin(pi
+# E_n)/E_n.
+# Transfer weight. For a complex amplitude x + i y, squared magnitude is x^2 +
+# y^2. The two weights sum to one. The second weight depends on the choice of
+# basis. It does not count newly created particles.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E4 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -62,8 +94,8 @@ def transfer():
         dot(x,37+100*rows[i][4],"Sea")
     label(158,11,"Mode index","Slate")
     label(374,124,r"\textbf{Mass parameter}")
-    label(374,101,r"$\mu=0$  (dots)","Sea")
-    label(374,80,r"$\mu=2$  (bars)","Rust")
+    label(374,101,r"${\mu_{\mathrm{mass}}}=0$  (dots)","Sea")
+    label(374,80,r"${\mu_{\mathrm{mass}}}=2$  (bars)","Rust")
     label(374,43,"First bar is 0.36","Slate")
     save("transfer")
 

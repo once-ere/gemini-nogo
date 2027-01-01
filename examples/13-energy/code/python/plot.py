@@ -1,3 +1,33 @@
+# Definitions and notation for example 13
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Operators. I leaves the two components unchanged. Pauli matrix X swaps them
+# and Z reverses the sign of the second. q_flavor = Z/2 assigns the two phase
+# charges. An eigenstate returns a factor times itself under a matrix. The
+# initial positive X eigenstate is an equal sum of both components.
+# Energy. The Hamiltonian H_energy generates time evolution and represents
+# energy. H_energy = 2 I is the control. Adding X/4 mixes the two flavors. The
+# mean energy is the average predicted over repeated preparations.
+# Phase loss. u_clock is elapsed scalar time. gamma_loss is the dephasing rate.
+# X polarization, the mean sign of an X reading, decays as V = exp(-gamma_loss
+# u_clock). The density matrix stores the state. It commutes with the
+# Hamiltonian here, meaning either order of multiplication gives the same
+# result.
+# Deficit. The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and
+# the deficit is (1 - V)/4. Energy conservation would require another system to
+# gain this amount. The unchanged clock supplies no such term.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E13 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +65,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

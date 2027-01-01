@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Continuum and spectrum.} A continuum has a continuous range of angular frequencies omega. The spectral density J\_spec weights the squared coupling per frequency interval. In cutoff units it is (ln(2)/6) omega\textasciicircum{}5 exp(-omega). The cutoff sets the scale above which the exponential suppresses faster modes.\par
+\textbf{Loss exponent.} x\_time is time times the cutoff frequency. For a difference of one between the two forces, chi\_loss = ln(2) times [1 \ensuremath{-} Re((1 \ensuremath{-} i x\_time)\textasciicircum{}(-4))]. Here i\textasciicircum{}2 = -1 and Re takes the real part of a complex number. ln is the natural logarithm.\par
+\textbf{Visibility.} V = exp(-chi\_loss) is interference contrast divided by its initial value. Its rate of change equals minus V times the slope of chi\_loss. A negative slope raises contrast while a nonnegative exponent keeps contrast at most one.\par
+\textbf{Memory.} Earlier forces affect later motion of the same field modes. Partial recovery of contrast can occur as their phases realign. The comparison model forgets a fixed fraction in each equal time step and gives 2\textasciicircum{}(-x\_time).\par
+\endgroup\clearpage
 \centering
 \input{memory.tikz}
 \end{document}

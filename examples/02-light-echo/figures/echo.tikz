@@ -30,5 +30,5 @@
 \fill[Ink] (358.000,126.577) circle (2.7pt);
 \node[Sea,anchor=center] at (70,10) {Send};
 \node[Rust,anchor=center] at (152,10) {Return};
-\node[Slate,anchor=center] at (357,10) {Emission offset $d$};
+\node[Slate,anchor=center] at (357,10) {Emission offset ${d_{\mathrm{echo}}}$};
 \end{tikzpicture}

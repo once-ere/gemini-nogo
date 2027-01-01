@@ -1,5 +1,37 @@
 # 11 / Python / How does lost contrast affect a detector click?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Two alternatives.** A flavor is an internal label of a particle. Call the two possibilities A and B. A wave packet is a localized combination of waves. The basis moves with the packet to remove its common free evolution.
+
+**Scalar clock.** A scalar assigns one real value to each spacetime event. Its change u_clock acts as elapsed time. gamma_loss is the loss rate per unit clock reading. Dephasing means loss of a stable relative wave angle, without changing the two flavor probabilities here.
+
+**Analyzer.** The analyzer compares two waves at relative angle delta = 2 pi u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock) is the fringe visibility, the difference between maximum and minimum click probabilities divided by their sum. A click has probability (1 + V cos(delta))/2.
+
+**State and purity.** A density matrix stores probabilities on its diagonal and interference amplitudes elsewhere. Its eigenvalues are the probabilities in axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is their squared sum (1 + V^2)/2. A pure state has purity one.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Python and its tools.** CPython is the standard interpreter for Python code. The -m option runs a module, a named unit of code. py_compile translates source to bytecode, instructions for the interpreter. An assertion stops a failed check. The -O option can disable it. Set-Content writes plain text and ASCII specifies a basic character encoding.
+
+**Figures.** TeX typesets formulas. LaTeX is a collection of TeX commands. TikZ draws from coordinates. pdfLaTeX produces a PDF. Disabling shell escape prevents the drawing from running external commands. Resolve-Path finds a full path. Push-Location saves the old folder and Pop-Location restores it. finally runs even after an error. mpmath computes with adjustable precision.
+
 [Printable instructions](instructions.pdf) · [Source](main.py) · [Full expected CSV](../../results/python.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -49,9 +81,9 @@ If python is missing, try py -3 in its place. Run without -O so that numerical a
 
 ## Expected output
 
-Scan the clock interval u=k/20. The analyzer turns through angle 2 pi u while the initial equal flavor weights stay fixed.
+Scan the clock interval u_clock=k/20. The analyzer turns through angle 2 pi u_clock while the initial equal flavor weights stay fixed.
 
-The off-diagonal coherence is multiplied by exp(-2u). Project onto the rotating analyzer to turn this contrast into a click probability.
+The off-diagonal coherence is multiplied by exp(-2 u_clock). Project onto the rotating analyzer to turn this contrast into a click probability.
 
 Display the two cases explained below in Powershell.
 
@@ -68,7 +100,7 @@ The table has 41 rows without a header. Column 1 is 11, the example ID. Column 2
 
 | Column | Quantity | k = 0 | k = 10 | Meaning |
 |---|---|---:|---:|---|
-| 3 | Interval | 0 | 0.5 | Elapsed scalar clock reading u. |
+| 3 | Interval | 0 | 0.5 | Elapsed scalar clock reading u_clock. |
 | 4 | Visibility | 1 | 0.367879441 | Fraction of original interference contrast remaining. |
 | 5 | Click chance | 1 | 0.316060279 | Probability of a positive analyzer reading. |
 | 6 | Purity | 1 | 0.567667642 | Trace of the squared state, from one half to one. |

@@ -1,3 +1,33 @@
+# Definitions and notation for example 2
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Spatial identification. On the unit three-sphere, opposite points q and -q
+# represent the same physical place. They are two lifts, or representatives, of
+# that place. Light travels half a great circle, angle pi, between them. Each
+# ray returns at a later time.
+# Time and size. a is the scale converting map lengths to physical lengths.
+# Conformal time eta counts light travel on the unit map. Proper time t is
+# wristwatch time, with dt = a d(eta). A_dust and B_rad are lengths set by
+# pressureless matter and radiation. The size is A_dust (1 - cos(eta)) + B_rad
+# sin(eta).
+# Emission phase. phi_echo = atan(A_dust/B_rad) is the principal inverse tangent
+# of the ratio. The offset d_echo equals the launch value of eta minus phi_echo.
+# Add pi to launch time in conformal units to get return time.
+# Redshift and delay. z_red = a_return/a_launch - 1 is the fractional change in
+# wavelength. Positive means stretching. The delay is the integral of a over the
+# light trip in conformal time. Its value alone need not fix the redshift.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 """E2. The returning light pulse. Emits 31 CSV rows."""
 # Can a returning light pulse change color?
 from math import atan2, cos, sin, pi
@@ -6,7 +36,7 @@ A, B = 3., 4.
 phi = atan2(A, B)
 
 
-# Use A=3, B=4 and phi=atan(3/4). Launch at (k+1) phi/16 and receive pi conformal time
+# Use A_dust=3, B_rad=4 and phi_echo=atan(3/4). Launch at (k+1) phi_echo/16 and receive pi conformal time
 # units later.
 def scale(t):
     return 2*A*sin(t/2)**2 + B*sin(t)

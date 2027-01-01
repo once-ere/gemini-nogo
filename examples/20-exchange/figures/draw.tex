@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Matter and field.} The excited matter state lies 1.2 energy units above its ground state. A quantum is one excitation of the wave oscillator. Vacuum means zero quanta. t\_mode measures time in inverse angular frequency units. A transition exchanges energy between matter, field and coupling.\par
+\textbf{Interaction.} X swaps the two matter levels. b lowers oscillator occupation, and its adjoint b dagger raises it. The term 0.2 X (b + b dagger) links neighboring occupation numbers with opposite matter states. The interaction column is its mean energy.\par
+\textbf{Truncation.} Parity here fixes the matter level from whether occupation is even or odd. The calculation keeps 32 states numbered 0 through 31. Diagonalizing a matrix means finding independent patterns with definite energy. Repeating with 40 states checks sensitivity to the cutoff.\par
+\textbf{Rotating-wave approximation.} Keep only transitions that conserve the number of matter plus field excitations. Starting excited in vacuum leaves two states. The full model also allows both systems to gain or lose a quantum together. The ground-state probability times 1.2 must equal field plus interaction energy for this initial state.\par
+\endgroup\clearpage
 \centering
 \input{exchange.tikz}
 \end{document}

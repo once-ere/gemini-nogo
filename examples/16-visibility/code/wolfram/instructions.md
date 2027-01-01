@@ -1,5 +1,37 @@
 # 16 / WolframScript / How much interference survives unlimited expansion?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Scale and time.** a is size relative to the start. z_inv = 1/a is the inverse scale. The plotted horizontal coordinate is 1 - z_inv. A scalar clock is a physical field whose value labels time. Its reading changes more slowly per unit proper time as the universe expands.
+
+**Expansion law.** s_clock controls the clock energy, r_rad gives radiation strength and alpha_trace weights the quantum correction to the stress tensor trace. The dimensionless expansion rate h_rate is the smaller positive solution of h_rate^2 = s_clock^2/a^6 + r_rad/a^4 + alpha_trace h_rate^4.
+
+**Elapsed clock reading.** u_clock is the integral of s_clock/(a^4 h_rate) from size one to the final size. Equivalently integrate s_clock z_inv^2/h_rate from the final inverse scale to one. For positive radiation the latter integrand tends to s_clock/sqrt(r_rad) at zero. This limit explains why the reading can stay finite.
+
+**Visibility.** V = exp(-gamma_loss u_clock) is the remaining fraction of interference contrast. gamma_loss is the rate of phase loss. The three columns use different radiation strengths. Infinite proper time is represented only by a limiting row.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Wolfram Language.** WolframScript is a command-line program. Its kernel evaluates formulas in the script named after -file. Global symbols are names assigned in that session. Starting a separate process isolates those names. A license enables the installed kernel.
+
+**Locations and errors.** Resolve-Path gives the complete location of the source. Push-Location saves the current folder and changes to the output folder. Pop-Location restores it. A finally block runs even after failure. $LASTEXITCODE stores the last program's status. The -ne comparison means unequal, and throw stops on a reported error.
+
 [Printable instructions](instructions.pdf) · [Source](main.wls) · [Full expected CSV](../../results/wolfram.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -54,9 +86,9 @@ If the kernel does not start, check the executable path and license. Keep the ab
 
 ## Expected output
 
-Step through inverse scale z=1-k/32 with clock parameter 0.6. Repeat the integral for radiation strengths 0.16, 0.64 and 2.56.
+Step through inverse scale z_inv=1-k/32 with clock parameter 0.6. Repeat the integral for radiation strengths 0.16, 0.64 and 2.56.
 
-Integrate from z to one so the infinite future becomes a regular endpoint at zero. Exponentiating minus twice the clock interval gives the remaining contrast.
+Integrate from z_inv to one so the infinite future becomes a regular endpoint at zero. Exponentiating minus twice the clock interval gives the remaining contrast.
 
 Display the two cases explained below in Powershell.
 

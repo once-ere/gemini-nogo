@@ -1,3 +1,34 @@
+// Definitions and notation for example 21
+// Notation and units. k counts rows from zero. An underscore attaches a
+// descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+// mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+// multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+// root.
+// Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+// angle subtending one radius of arc. cos and sin give horizontal and vertical
+// coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+// change and an integral adds contributions over an interval. exp uses base e,
+// about 2.71828. ln reverses exp.
+// Geometry. A quadrupole describes the directional part of the second moment of
+// mass after removing its direction-independent part. Parallel devices have
+// aligned axes. d_sep is separation and omega is angular frequency. With light
+// speed one, x_sep = omega d_sep is the phase across that separation.
+// Projection. Retain the part perpendicular to the wave direction and subtract
+// its average diagonal component in that plane. This is the transverse traceless
+// projection. For direction cosine mu_dir relative to the separation axis its
+// averaged weight is (1 + 6 mu_dir^2 + mu_dir^4)/8.
+// Correlation. B_corr is the weighted average of cos(x_sep mu_dir), divided by
+// the same integral with cosine replaced by one. The two normalized collective
+// responses have eigenvalues 1 + B_corr and 1 - B_corr. Their smaller value is 1
+// - abs(B_corr), where abs means absolute value.
+// Contrast. Matching means the two changes have the same sign. Opposite means
+// reversed signs. Remaining interference fractions are 2^(-2(1 + B_corr)) and
+// 2^(-2(1 - B_corr)), respectively. The one least affected depends on the sign
+// of the correlation.
+// CSV means comma-separated values. Read each row as example number, index k and
+// five measured or calculated values. The names in the equations above identify
+// physical quantities. The source below uses local variable names for
+// intermediate calculations.
 /* E21. How separation spoils a shared phase. */
 // Does separation reverse which pair is protected?
 #include <math.h>
@@ -13,11 +44,11 @@ static void row(int k, double a, double b, double c, double d, double e) {
 // the result to one at zero distance before computing the two visibilities.
 int main(void) {
     // Use parallel quadrupoles separated along the third axis. Sample separation in phase
-    // units x=k pi/8 for one narrow band.
+    // units x_sep=k pi/8 for one narrow band.
     for(int k=0;k<33;k++) {
         long double x=k*acosl(-1.L)/8, b=1;
-        // Integrate by parts to form the second and fourth cosine moments from sin(x)/x.
-        // At x=0 use the exact limit instead.
+        // Integrate by parts to form the second and fourth cosine moments from sin(x_sep)/x_sep.
+        // At x_sep=0 use the exact limit instead.
         if(k) {
             long double a=sinl(x)/x, c=cosl(x), d=x*x;
             long double m2=a+(2*c-2*a)/d;

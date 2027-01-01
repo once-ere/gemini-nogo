@@ -1,3 +1,33 @@
+# Definitions and notation for example 1
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Dust and radiation. Dust means freely falling matter with negligible pressure.
+# Radiation has pressure equal to one third of its energy density. A_dust and
+# B_rad are positive lengths fixed by the conserved amount of dust and
+# radiation. B_rad squared is proportional to radiation density times the fourth
+# power of size.
+# Clocks and size. a is the scale factor, the length of one unit on the spatial
+# map. A comoving observer stays at fixed map coordinates. Proper time t is that
+# observer's clock reading. Conformal time eta obeys dt = a d(eta) when light
+# speed is one. A prime on a means derivative with respect to eta.
+# Expansion and recollapse. a = A_dust (1 - cos(eta)) + B_rad sin(eta). Positive
+# slope means growth. The slope changes from positive to negative at maximum
+# size. atan is inverse tangent on the interval from minus pi/2 to pi/2.
+# Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
+# gravity equation sets it to zero. A small computed value measures rounding
+# error. The two a = 0 rows are limiting values, outside the spacetime.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E1 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path

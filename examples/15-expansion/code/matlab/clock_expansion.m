@@ -1,4 +1,35 @@
 function clock_expansion(filename)
+% Definitions and notation for example 15
+% Notation and units. k counts rows from zero. An underscore attaches a
+% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+% root.
+% Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+% angle subtending one radius of arc. cos and sin give horizontal and vertical
+% coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+% change and an integral adds contributions over an interval. exp uses base e,
+% about 2.71828. ln reverses exp.
+% Scale and rate. a is the ratio of present to initial size. H is its fractional
+% change per unit proper time t. L_clock is the reference length, also a time
+% when light speed is one. h_rate = L_clock H is dimensionless. The derivative
+% column uses time t/L_clock.
+% Classical sources. The scalar clock is a field whose changing value measures
+% time. Its strength s_clock and the radiation weight r_rad give D_source =
+% s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 =
+% sqrt(D_source), the positive square root.
+% Trace anomaly. A classical massless field has zero stress tensor trace, a
+% signed sum of energy density and pressures. The quantum average can have a
+% curvature contribution. In this model its coefficient alpha_trace gives
+% h_rate^2 = D_source + alpha_trace h_rate^4.
+% Physical solution. Choose the root continuous at zero correction. Fixed-point
+% iteration repeatedly substitutes the previous estimate. The spatial Einstein
+% equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_0
+% - 1) in parts per million, abbreviated ppm.
+% CSV means comma-separated values. Read each row as example number, index k and
+% five measured or calculated values. The names in the equations above identify
+% physical quantities. The source below uses local variable names for
+% intermediate calculations.
 % E15. Einstein evolution with the trace anomaly.
 % How large is the trace anomaly correction?
 % Call with a CSV path to choose the output file. Without an argument the file is
@@ -7,8 +38,8 @@ arguments
     filename (1,:) char = 'matlab.csv'
 end
 % Take scale a=1+k/8. The clock contributes 0.36/a^6 and radiation contributes 0.64/a^4.
-% Set alpha=11/(48000 pi^2).
-% Choose the solution that approaches the classical rate when alpha tends to zero. The
+% Set alpha_trace=11/(48000 pi^2).
+% Choose the solution that approaches the classical rate when alpha_trace tends to zero. The
 % small relative correction is easier to read in parts per million.
 k=(0:32)';
 a=1+k/8;
@@ -19,7 +50,7 @@ d=st+rad;
 x=2*d./(1+sqrt(1-4*alpha*d));
 slope=-(3*st+2*rad)./(1-2*alpha*x);
 ppm=1e6*alpha*x.^2./(d+sqrt(d.*x));
-% For x = H squared, solve x = d + alpha*x*x on the branch near d. Differentiate before
+% Solve for h_rate squared on the branch near D_source. Differentiate before
 % converting the small relative shift to ppm.
 values=[a sqrt(x) slope sqrt(d) ppm];
 rows=[15+0*k k values];

@@ -1,3 +1,34 @@
+# Definitions and notation for example 23
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Pulse and spectrum. T_pulse is the Gaussian width in inverse frequency units.
+# The controlled force is A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is its peak
+# amplitude. J_spec(omega) = omega^5 exp(-omega^2) weights coupling per angular
+# frequency. The exponential accounts for finite spatial extent of the devices.
+# Calibration. The source and pointer share a response profile. A two-body phase
+# is a wave angle multiplying the product of their two signs. Set it to pi/4 by
+# adjusting the peak, assuming no extra direct interaction. Calibration means
+# choosing that peak separately for each width.
+# Displacement and error. d_noise = pi A_pulse^2 T_pulse^2/(1 + T_pulse^2)^3
+# measures how much information remains in the final field. A source eigenstate
+# has a definite input sign. Its error probability is (1 - exp(-4 d_noise))/2,
+# the chance of reading the other sign.
+# Energy and scale. The mean radiated energy is 15 sqrt(pi) d_noise divided by 4
+# sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is
+# logarithmic, so equal steps multiply values by the same factor. Infinite
+# Gaussian tails mean the pulse never stops exactly.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E23 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from math import log10
@@ -36,24 +67,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{604197}
-\definecolor{Rust}{HTML}{00705F}
-\definecolor{Pale}{HTML}{EEEAF9}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

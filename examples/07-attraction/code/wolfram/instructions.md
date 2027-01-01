@@ -1,5 +1,37 @@
 # 07 / WolframScript / Can matter stretch radially while its volume shrinks?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Shell and scales.** A spherical layer of pressureless matter is labeled by blue fraction u_dust = sin(chi)^2, where chi is its angle from the center. S = L_dust (1 + s_dust u_dust) is a length. L_dust sets the central length. s_dust controls how the profile changes with composition.
+
+**Tidal acceleration.** A tide is relative acceleration per unit separation of neighboring freely falling particles. Positive stretches, negative squeezes. At maximum size b_tide = 1/(8 S^2). Each of two tangential rates K_perp equals -b_tide. The radial rate K_r equals b_tide (s_dust u_dust - 1)/(1 + 3 s_dust u_dust).
+
+**Focusing.** G is Newton's constant and rho is rest mass per proper volume. K_r + 2 K_perp = -4 pi G rho. At rest this is the volume acceleration divided by volume. The graph divides rates by b_tide, while the table gives the rates themselves.
+
+**Weyl curvature.** This part of spacetime curvature describes unequal distortions beyond the local density contribution. In C_abcd C^abcd, C is the Weyl tensor. Raise all four indices with the inverse metric and sum each repeated index over four coordinates. This gives (16/3)(K_r - K_perp)^2, in inverse fourth powers of length.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Wolfram Language.** WolframScript is a command-line program. Its kernel evaluates formulas in the script named after -file. Global symbols are names assigned in that session. Starting a separate process isolates those names. A license enables the installed kernel.
+
+**Locations and errors.** Resolve-Path gives the complete location of the source. Push-Location saves the current folder and changes to the output folder. Pop-Location restores it. A finally block runs even after failure. $LASTEXITCODE stores the last program's status. The -ne comparison means unequal, and throw stops on a reported error.
+
 [Printable instructions](instructions.pdf) · [Source](main.wls) · [Full expected CSV](../../results/wolfram.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -54,7 +86,7 @@ If the kernel does not start, check the executable path and license. Keep the ab
 
 ## Expected output
 
-Use the maximum-size slice with L=1, s=2 and blue fraction u=k/16. Measure the response per unit separation.
+Use the maximum-size slice with L_dust=1, s_dust=2 and blue fraction u_dust=k/16. Measure the response per unit separation.
 
 The two angular directions have equal negative tides. Their sum with the radial tide must equal minus the scaled density.
 
@@ -73,11 +105,11 @@ The table has 17 rows without a header. Column 1 is 7, the example ID. Column 2 
 
 | Column | Quantity | k = 8 | k = 16 | Meaning |
 |---|---|---:|---:|---|
-| 3 | Fraction u | 0.5 | 1 | Dust tag fraction used to locate the shell. |
+| 3 | Tag fraction | 0.5 | 1 | Dust tag fraction used to locate the shell. |
 | 4 | Angular tide | -0.03125 | -0.0138888889 | Relative acceleration along either tangent direction. |
 | 5 | Radial tide | 0 | 0.00198412698 | Relative acceleration along a radius. Positive means stretching. |
 | 6 | Scaled density | 0.0625 | 0.0257936508 | Local density multiplied by 4 pi G. |
-| 7 | Weyl square | 0.00520833333 | 0.00134374738 | Squared Weyl curvature in inverse fourth powers of L. |
+| 7 | Weyl square | 0.00520833333 | 0.00134374738 | Squared Weyl curvature in inverse fourth powers of L_dust. |
 
 Values in the reading key are rounded to nine significant digits. The letter e denotes a power of ten. Compare the full CSVs for pass or fail.
 

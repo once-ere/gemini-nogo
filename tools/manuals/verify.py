@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 
 from pypdf import PdfReader
 from recipes import ROOT, Guide, LANGUAGES, examples
+from definitions import science, computing
 
 sys.path.insert(0, str(ROOT / "tools"))
 from compare import compare, compare_tables
@@ -99,24 +100,38 @@ def main():
     negative_tests()
     links(ROOT / "instructions.md")
     master = PdfReader(ROOT / "instructions.pdf")
-    require(len(master.pages) == 277, "Master size")
+    require(len(master.pages) == 306, "Master size")
     entries = master.pages[0]["/Annots"]
-    require(len(entries) == 138, "Master index")
+    require(len(entries) == 167, "Master index")
+    for j in range(6):
+        require(destination(entries[j]) == master.pages[24+j].indirect_reference.idnum,
+                "Missing command definitions link")
     row_count = 0
     for i, ex in enumerate(examples()):
         links(ex.folder / "instructions.md")
         links(ex.folder / "README.md")
         volume = PdfReader(ex.folder / "instructions.pdf")
-        require(len(volume.pages) == 12, "Collection size")
+        require(len(volume.pages) == 19, "Collection size")
+        require(destination(entries[6+i*7]) == master.pages[1+i].indirect_reference.idnum,
+                "Missing science definitions link")
         require(sorted(x.name for x in (ex.folder/"code").iterdir()) == sorted(LANGUAGES),
                 f"Unexpected language layout in {ex.folder}")
         for j, language in enumerate(LANGUAGES):
             g = Guide(ex, language)
             body = links(g.path / "instructions.md")
             pdf = PdfReader(g.path / "instructions.pdf")
-            require(len(pdf.pages) == 2, g.relative)
+            require(len(pdf.pages) == 4, g.relative)
+            for side, rows, combined, full in (
+                (0, science(ex.key), 0, 1+i), (1, computing(language), 1+j, 24+j)
+            ):
+                definitions = content(pdf.pages[side])
+                require(definitions == content(volume.pages[combined]) == content(master.pages[full]),
+                        g.relative+" definitions differ across editions")
+                for term, meaning in rows:
+                    require(meaning in body and "".join((term+meaning).split()) in definitions,
+                            g.relative+" missing definition for "+term)
             # Read each guide's actual PDF text, including both columns of numerical samples.
-            a, b = [content(page) for page in pdf.pages]
+            a, b = [content(page) for page in pdf.pages[2:]]
             for _, _, _, commands in g.steps:
                 require(commands in body and "".join(commands.split()) in a, g.relative+" commands")
             require("".join(g.passed.split()) in a, g.relative+" expected check")
@@ -125,14 +140,14 @@ def main():
             for _, field, x, y, _ in g.sample_table():
                 require("".join(field.split()) in b and x in b and y in b, g.relative+" table")
             idx = i*6+j
-            page = 2*idx+1
-            require(destination(entries[idx]) == master.pages[page].indirect_reference.idnum,
+            page = 2*idx+30
+            require(destination(entries[7+i*7+j]) == master.pages[page].indirect_reference.idnum,
                     g.relative+" index link")
             for side, local in enumerate([a, b]):
                 big = master.pages[page+side]
                 require(destination(big["/Annots"][0]) == master.pages[0].indirect_reference.idnum,
                         "Broken return link")
-                require(local == content(big) == content(volume.pages[2*j+side]),
+                require(local == content(big) == content(volume.pages[7+2*j+side]),
                         g.relative+" inconsistent combined edition")
             if args.practice:
                 results.append(check_run(g, practice=True))

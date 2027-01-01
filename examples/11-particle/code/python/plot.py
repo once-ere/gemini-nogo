@@ -1,3 +1,34 @@
+# Definitions and notation for example 11
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Two alternatives. A flavor is an internal label of a particle. Call the two
+# possibilities A and B. A wave packet is a localized combination of waves. The
+# basis moves with the packet to remove its common free evolution.
+# Scalar clock. A scalar assigns one real value to each spacetime event. Its
+# change u_clock acts as elapsed time. gamma_loss is the loss rate per unit
+# clock reading. Dephasing means loss of a stable relative wave angle, without
+# changing the two flavor probabilities here.
+# Analyzer. The analyzer compares two waves at relative angle delta = 2 pi
+# u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock) is the
+# fringe visibility, the difference between maximum and minimum click
+# probabilities divided by their sum. A click has probability (1 + V
+# cos(delta))/2.
+# State and purity. A density matrix stores probabilities on its diagonal and
+# interference amplitudes elsewhere. Its eigenvalues are the probabilities in
+# axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is
+# their squared sum (1 + V^2)/2. A pure state has purity one.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E11 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +66,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
@@ -82,7 +96,7 @@ def particle():
     label(395,108,"Solid line")
     label(395,78,r"\textbf{Envelope}","Rust")
     label(395,60,"Dashed limits")
-    label(395,30,r"$V=\exp(-2u)$","Slate")
+    label(395,30,r"$V=\exp(-2{u_{\mathrm{clock}}})$","Slate")
     save("particle")
 
 

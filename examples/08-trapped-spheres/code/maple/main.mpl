@@ -1,3 +1,34 @@
+# Definitions and notation for example 8
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Shell clock. Dust is freely falling pressureless matter. Its composition
+# fraction u_dust = sin(chi)^2 labels a shell at angle chi. L_dust sets the
+# length unit and s_dust sets the profile. S = L_dust (1 + s_dust u_dust). asin
+# gives the principal inverse sine.
+# Areal radius. eta_shell is the phase relative to maximum size. Dust clock time
+# is t = S (eta_shell + sin(eta_shell)). A sphere of area 4 pi R^2 has R = S
+# sin(chi) (1 + cos(eta_shell)). The shell speed is dR/dt = -sin(chi)
+# tan(eta_shell/2).
+# Null expansions. Null means moving at light speed. Each expansion is
+# fractional area change per unit advance of a light front, normalized to unit
+# dust time at emission. theta_plus and theta_minus equal 2 (dR/dt plus or minus
+# cos(chi))/R. Plus goes away from the center, minus toward it.
+# Trapped or marginal. A future trapped sphere has both expansions negative. If
+# the outward one is zero and the inward one negative, the sphere is marginal.
+# Tiny computed values near zero require a mathematical sign check. This local
+# test alone does not locate a global event horizon.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 # E8. Both light fronts on a sphere. Execute in Maple 2025.
 # When are both future light fronts shrinking?
 # The batch worksheet sets destination before reading this file. A standalone run writes
@@ -10,7 +41,7 @@ emit := proc(k,values)
   global fd;
   fprintf(fd,"8,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n",k,op(evalf(values)));
 end proc:
-# On the shell u=0.96, use L=1 and s=2. The phase is (k-13) asin(0.2)/5, centered on the
+# On the shell u_dust=0.96, use L_dust=1 and s_dust=2. The phase is (k-13) asin(0.2)/5, centered on the
 # moment of rest.
 # The null expansions compare the shell speed with opposite light directions. Classify a
 # future trapped sphere only when both rates are negative.
@@ -18,7 +49,7 @@ for k from 0 to 26 do
     e := (k-13)*arcsin(1/5)/5: a := sqrt(24/25):
     age := 73*(e+sin(e))/25: radius := 73*a*(1+cos(e))/25:
     vel := -a*tan(e/2):
-    # The term 0.2 is sqrt(1-u). It enters the two expansions with opposite signs. At k=23
+    # The term 0.2 is sqrt(1-u_dust). It enters the two expansions with opposite signs. At k=23
     # it cancels the inward motion.
     emit(k,[e,age,radius,2*(vel+1/5)/radius,2*(vel-1/5)/radius])
 end do:

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "provenance/manifest.json"
 CHECKS = "provenance/checks.txt"
 ARCHIVE = ROOT / "output/twisted-universe.zip"
-EDITIONS = {"technical": 27, "guide": 15}
+EDITIONS = {"technical": 41, "guide": 21}
 ART = ("clocks", "doubling", "modes", "bounce", "signs", "turn")
 SOURCES = {
     "P2": ("create a new spacetime*.pdf", 77,

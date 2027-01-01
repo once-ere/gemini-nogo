@@ -13,7 +13,7 @@ from run import TASKS, ROOT
 DOC=ROOT/"docs/echo"
 MANIFEST=DOC/"manifest.json"
 ZIP=ROOT/"output/projective-echo.zip"
-PAGES={"echo-guide":10,"echo-technical":15}
+PAGES={"echo-guide":17,"echo-technical":27}
 FIGURES=("history","echo","identification","levels","transfer","corners")
 LANGUAGES=("python","c","rust","wolfram","maple","matlab")
 

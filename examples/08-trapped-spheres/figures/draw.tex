@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Shell clock.} Dust is freely falling pressureless matter. Its composition fraction u\_dust = sin(chi)\textasciicircum{}2 labels a shell at angle chi. L\_dust sets the length unit and s\_dust sets the profile. S = L\_dust (1 + s\_dust u\_dust). asin gives the principal inverse sine.\par
+\textbf{Areal radius.} eta\_shell is the phase relative to maximum size. Dust clock time is t = S (eta\_shell + sin(eta\_shell)). A sphere of area 4 pi R\textasciicircum{}2 has R = S sin(chi) (1 + cos(eta\_shell)). The shell speed is dR/dt = -sin(chi) tan(eta\_shell/2).\par
+\textbf{Null expansions.} Null means moving at light speed. Each expansion is fractional area change per unit advance of a light front, normalized to unit dust time at emission. theta\_plus and theta\_minus equal 2 (dR/dt plus or minus cos(chi))/R. Plus goes away from the center, minus toward it.\par
+\textbf{Trapped or marginal.} A future trapped sphere has both expansions negative. If the outward one is zero and the inward one negative, the sphere is marginal. Tiny computed values near zero require a mathematical sign check. This local test alone does not locate a global event horizon.\par
+\endgroup\clearpage
 \centering
 \input{trapped.tikz}
 \end{document}

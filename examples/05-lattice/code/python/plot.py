@@ -1,3 +1,35 @@
+# Definitions and notation for example 5
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Grid and momenta. A lattice is a regular grid. Here four Euclidean directions
+# have positive squared lengths. Momentum angles u_grid run around a circle in
+# each direction. A binary digit of k selects 0 or pi. The count h_corner is the
+# number of pi choices.
+# Kinetic term. A centered difference estimates a derivative from its two
+# neighbors. On a wave it supplies a factor proportional to sin(u_grid). The
+# table calls the sum of the four squared sines the kinetic norm. It is a
+# squared length. It vanishes at all 16 corners.
+# Zeros and doubling. A zero mode is a nonzero wave on which the massless
+# operator gives zero. Extra low-energy patterns near distinct zeros are called
+# doublers. The orientation (-1)^h_corner is the sign of the product of the four
+# slopes of sine. It counts reversed directions.
+# Wilson term. W is a momentum-dependent mass, the sum of 1 - cos(u_grid). At a
+# corner W = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid
+# equals the kinetic column plus W^2, with the sum multiplying the identity
+# matrix. Dagger means transpose and complex conjugation. Only the origin keeps
+# zero mass.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E5 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path

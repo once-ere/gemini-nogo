@@ -1,3 +1,33 @@
+# Definitions and notation for example 1
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Dust and radiation. Dust means freely falling matter with negligible pressure.
+# Radiation has pressure equal to one third of its energy density. A_dust and
+# B_rad are positive lengths fixed by the conserved amount of dust and
+# radiation. B_rad squared is proportional to radiation density times the fourth
+# power of size.
+# Clocks and size. a is the scale factor, the length of one unit on the spatial
+# map. A comoving observer stays at fixed map coordinates. Proper time t is that
+# observer's clock reading. Conformal time eta obeys dt = a d(eta) when light
+# speed is one. A prime on a means derivative with respect to eta.
+# Expansion and recollapse. a = A_dust (1 - cos(eta)) + B_rad sin(eta). Positive
+# slope means growth. The slope changes from positive to negative at maximum
+# size. atan is inverse tangent on the interval from minus pi/2 to pi/2.
+# Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
+# gravity equation sets it to zero. A small computed value measures rounding
+# error. The two a = 0 rows are limiting values, outside the spacetime.
+# CSV means comma-separated values. Read each row as example number, index k and
+# five measured or calculated values. The names in the equations above identify
+# physical quantities. The source below uses local variable names for
+# intermediate calculations.
 """E1. Expansion and recollapse. Emits 65 CSV rows."""
 # When does the universe stop growing?
 from math import atan2, cos, sin, pi
@@ -7,7 +37,7 @@ phi = atan2(A, B)
 end = pi + 2*phi
 
 
-# A=3 and B=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
+# A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
 # 64 steps, including both limiting endpoints.
 def scale(t):
     return 2*A*sin(t/2)**2 + B*sin(t)
@@ -24,7 +54,7 @@ def history():
         t = end*k/64
         a = scale(t)
         p = A*sin(t)+B*cos(t)
-        # Write a = A + 5 sin(eta-phi). At the midpoint the cosine vanishes, so the
+        # Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the
         # derivative must be zero.
         yield 1, k, t, a, p, proper(t), p*p+a*a-2*A*a-B*B
 

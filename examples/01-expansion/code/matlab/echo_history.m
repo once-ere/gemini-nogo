@@ -1,4 +1,34 @@
 function echo_history(filename)
+% Definitions and notation for example 1
+% Notation and units. k counts rows from zero. An underscore attaches a
+% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+% root.
+% Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+% angle subtending one radius of arc. cos and sin give horizontal and vertical
+% coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+% change and an integral adds contributions over an interval. exp uses base e,
+% about 2.71828. ln reverses exp.
+% Dust and radiation. Dust means freely falling matter with negligible pressure.
+% Radiation has pressure equal to one third of its energy density. A_dust and
+% B_rad are positive lengths fixed by the conserved amount of dust and
+% radiation. B_rad squared is proportional to radiation density times the fourth
+% power of size.
+% Clocks and size. a is the scale factor, the length of one unit on the spatial
+% map. A comoving observer stays at fixed map coordinates. Proper time t is that
+% observer's clock reading. Conformal time eta obeys dt = a d(eta) when light
+% speed is one. A prime on a means derivative with respect to eta.
+% Expansion and recollapse. a = A_dust (1 - cos(eta)) + B_rad sin(eta). Positive
+% slope means growth. The slope changes from positive to negative at maximum
+% size. atan is inverse tangent on the interval from minus pi/2 to pi/2.
+% Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
+% gravity equation sets it to zero. A small computed value measures rounding
+% error. The two a = 0 rows are limiting values, outside the spacetime.
+% CSV means comma-separated values. Read each row as example number, index k and
+% five measured or calculated values. The names in the equations above identify
+% physical quantities. The source below uses local variable names for
+% intermediate calculations.
 % MATLAB R2025b. E1. Expansion and recollapse.
 % When does the universe stop growing?
 % Call with a CSV path to choose the output file. Without an argument the file is
@@ -20,7 +50,7 @@ fprintf('MATLAB %s | %d cases passed\n',version,size(rows,1))
 end
 
 function r=history(A,B,phi)
-% A=3 and B=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
+% A_dust=3 and B_rad=4 set the matter content. Divide the conformal lifetime pi + 2 atan(3/4) into
 % 64 steps, including both limiting endpoints.
 % The scale factor converts conformal intervals to proper time. Its integral gives the age
 % and its derivative changes sign at maximum size.
@@ -31,7 +61,7 @@ p=hypot(A,B)*cos(eta-phi);
 age=A*eta+B-hypot(A,B)*cos(eta-phi);
 res=p.^2+a.^2-2*A*a-B^2;
 assert(norm(res,inf)<1e-11)
-% Write a = A + 5 sin(eta-phi). At the midpoint the cosine vanishes, so the derivative
+% Write a = A_dust + 5 sin(eta-atan(3/4)). At the midpoint the cosine vanishes, so the derivative
 % must be zero.
 r=[ones(65,1) k eta a p age res];
 end

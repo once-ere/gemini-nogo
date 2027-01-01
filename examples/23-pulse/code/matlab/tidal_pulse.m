@@ -1,4 +1,35 @@
 function tidal_pulse(filename)
+% Definitions and notation for example 23
+% Notation and units. k counts rows from zero. An underscore attaches a
+% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+% root.
+% Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+% angle subtending one radius of arc. cos and sin give horizontal and vertical
+% coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+% change and an integral adds contributions over an interval. exp uses base e,
+% about 2.71828. ln reverses exp.
+% Pulse and spectrum. T_pulse is the Gaussian width in inverse frequency units.
+% The controlled force is A_pulse exp(-t^2/(2 T_pulse^2)). A_pulse is its peak
+% amplitude. J_spec(omega) = omega^5 exp(-omega^2) weights coupling per angular
+% frequency. The exponential accounts for finite spatial extent of the devices.
+% Calibration. The source and pointer share a response profile. A two-body phase
+% is a wave angle multiplying the product of their two signs. Set it to pi/4 by
+% adjusting the peak, assuming no extra direct interaction. Calibration means
+% choosing that peak separately for each width.
+% Displacement and error. d_noise = pi A_pulse^2 T_pulse^2/(1 + T_pulse^2)^3
+% measures how much information remains in the final field. A source eigenstate
+% has a definite input sign. Its error probability is (1 - exp(-4 d_noise))/2,
+% the chance of reading the other sign.
+% Energy and scale. The mean radiated energy is 15 sqrt(pi) d_noise divided by 4
+% sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is
+% logarithmic, so equal steps multiply values by the same factor. Infinite
+% Gaussian tails mean the pulse never stops exactly.
+% CSV means comma-separated values. Read each row as example number, index k and
+% five measured or calculated values. The names in the equations above identify
+% physical quantities. The source below uses local variable names for
+% intermediate calculations.
 % E23. An increasingly accurate continuum detector.
 % Can slower pulses reduce both errors and radiation?
 % Call with a CSV path to choose the output file. Without an argument the file is
@@ -6,7 +37,7 @@ function tidal_pulse(filename)
 arguments
     filename (1,:) char = 'matlab.csv'
 end
-% Set width T=0.5+k/4. Use coincident detector profiles, a Gaussian envelope, unit
+% Set width T_pulse=0.5+k/4. Use coincident detector profiles, a Gaussian envelope, unit
 % spectral strength and zero residual direct phase.
 % Adjust the amplitude at each width to keep the two-body angle at pi/4. The remaining
 % field displacement sets both the readout error and radiated energy.
@@ -15,11 +46,11 @@ t=.5+k/4;
 p=t.^2./(1+t.^2);
 amplitude=1./sqrt(t.*p.*(8*p.^2-20*p+15));
 d=pi*(amplitude.*t).^2./(1+t.^2).^3;
-% Writing p = T^2/(1+T^2) keeps the phase polynomial bounded. Fix the phase before
+% Writing p_width = T_pulse^2/(1+T_pulse^2) keeps the phase polynomial bounded. Fix the phase before
 % evaluating the error, otherwise weaker readings can look cheaper.
 values=[t amplitude d -expm1(-4*d)/2 15*sqrt(pi)*d./(4*sqrt(1+t.^2))];
 rows=[23+0*k k values];
-% CSV order after example and k: Width T, Amplitude, Noise d, Error chance, Energy.
+% CSV order after example and k: Width T_pulse, Amplitude, Noise d_noise, Error chance, Energy.
 assert(isequal(size(rows),[31 7]) && all(isfinite(rows),'all'))
 file=fopen(filename,'wt');
 assert(file>=0)

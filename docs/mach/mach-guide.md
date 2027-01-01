@@ -1,5 +1,95 @@
 # Can gravity trap light?
 
+## Definitions and notation
+
+### Reading the notation
+
+**Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
+
+**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+
+**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+
+### Gravity, geometry and clocks
+
+**Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
+
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+
+**Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
+
+**Matter.** $G$ is Newton's gravitational constant. Density is amount per volume. Pressure is force per area. The stress-energy tensor records energy density, momentum flow and stresses. Einstein's equation relates them to curvature. A cosmological constant $\Lambda$ contributes a uniform term. Back reaction means including a field's effect on the geometry it travels through. A probe neglects this effect.
+
+**Units.** $c$ is light speed. $\hbar$ is Planck's constant divided by $2\pi$. Setting them to one expresses time as length and energy as inverse length. A singular limit is an endpoint where the assumed smooth description fails.
+
+### Waves, particles and measurements
+
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+
+**Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
+
+**Evolution.** An operator acts on vectors. An eigenstate is multiplied by a number called an eigenvalue. An observable represents a measurable quantity. The Hamiltonian $H_{\rm energy}$ represents energy and generates time evolution. Unitary evolution preserves overlaps and can be reversed. An expectation value is the predicted mean over many equal preparations.
+
+**Fields and particles.** A field assigns physical quantities throughout spacetime. A mode is one independent wave pattern. First quantization describes a wave state for a given particle or fixed system. Second quantization uses operators that add or remove excitations of field modes. The vacuum contains no particles relative to a chosen particle definition. Fermions permit zero or one particle per complete single-particle state. A bosonic mode permits many.
+
+**Spin.** Spin is intrinsic angular momentum. A spinor is a set of amplitudes mixed by rotations that reverse sign after a full turn for spin one half. A Dirac field is a relativistic spinor field governed by a first-order wave equation. Mass sets an energy scale even at zero spatial momentum.
+
+### Matter, inertia and symmetry
+
+**Mach's principle.** The weak question is whether matter influences inertial axes. The strong test here asks whether the specified matter data and laws determine inertial geometry uniquely, up to changes of description. The matter data, allowed geometries and equivalence rule are parts of the test. Requiring matter to exist is weaker than proving uniqueness.
+
+**Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
+
+**Topology.** $S^n$ is a sphere of dimension $n$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+
+**Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
+
+**Matter model.** Dust is freely falling matter with negligible pressure. A comoving coordinate stays fixed on a matter trajectory. Homogeneity makes all places equivalent under spatial symmetries. Isotropy makes all directions about a point equivalent. The scale factor $a$ converts fixed spatial coordinates to physical lengths. $H=\dot a/a$ measures fractional expansion per unit proper time.
+
+### What the five theorems test
+
+**Logical scope.** A no-go theorem excludes a possibility under stated assumptions. In $H_{\rm premise}\Rightarrow C_{\rm claim}$ the first symbol collects assumptions and the second is the resulting statement. If one assumption fails, this proof cannot decide that case. Refutation would require all assumptions and a false conclusion.
+
+**Coleman and Mandula.** The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
+
+**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. Central charges $Z^{IJ}$ commute with the generators.
+
+**Weinberg and Witten.** Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
+
+**Nielsen and Ninomiya.** A lattice replaces continuous positions by sites. A regulator controls short distances. Locality, translation symmetry, the relevant reality and chiral conditions and the desired continuum limit constrain how many species occur. Doubling means extra patterns behaving like particles near zeros of the lattice operator.
+
+**Haag.** A unitary identification at a fixed time relates fields by the same reversible change of basis. With the required vacuum, covariance and other field assumptions it can force an apparently interacting field to be free. Finite volume alone guarantees no such identification.
+
+### Matter labels and distances
+
+**Tagged dust.** The particles carry two conserved labels. Their relative abundance marks spherical layers without a ruler. $u_{\rm dust}=\sin^2\chi$ is the fraction of one label at material angle $\chi$. The center has angle zero and the equator has angle $\pi/2$. A cap is this center-to-equator region. Its other half is supplied by reflection or a specified identification.
+
+**Counting matter.** $N$ measures cumulative rest mass. The amount per angular step times Newton's constant is $w_{\rm dust}=G\,dN/d\chi$. Enclosed gravitational mass in length units $m_{\rm enc}$ integrates this weight times $\cos\chi$. Rest mass and gravitational mass thus have different weights. $S=m_{\rm enc}/\sin^3\chi$ is continued to the center by a limit.
+
+**Scale and profile.** The central value $L_{\rm dust}$ of $S$ fixes length. $s_{\rm dust}$ measures how rapidly the example profile $S=L_{\rm dust}(1+s_{\rm dust}u_{\rm dust})$ changes with composition. $S_u$ denotes the derivative with respect to composition. $N_{\rm cap}$ is rest mass in one cap. The dimensionless ratio $a_{\rm rescale}$ multiplies all lengths in a scaling test.
+
+**Size and distance.** An area $A_{\rm area}=4\pi R^2$ defines areal radius $R$. $X_{\rm rad}$ converts a change of angle into radial distance. A zero subscript marks maximum size. Two added rules require $2m_{\rm enc}/R_0=u_{\rm dust}$ away from the center and simultaneous rest at $t=0$. They restrict the allowed solutions. They do not follow just from counting matter.
+
+**Motion.** $\eta_{\rm shell}$ is the shell's phase of expansion or contraction. $F_{\rm shell}=1+\cos\eta_{\rm shell}$ and $H_{\rm shell}=\eta_{\rm shell}+\sin\eta_{\rm shell}$ set size and time. The interval $I_{\rm time}$ runs strictly between $-\pi L_{\rm dust}$ and $\pi L_{\rm dust}$.
+
+### Attraction and trapping
+
+**Local tides.** $b_{\rm tide}=m_{\rm enc}/R^3$ measures curvature. $K_\perp$ and $K_r$ are accelerations per unit separation tangent to a sphere and along a radius. Negative squeezes and positive stretches. Adding the three directions gives $-4\pi G\rho$ for mass density $\rho$. The Weyl tensor $C_{abcd}$ measures the part of curvature distinct from Ricci curvature. Here its squared contraction measures unequal tides.
+
+**Expansion of matter.** $U$ is the dust velocity. $h_r,h_\perp$ are fractional rates of change of radial and angular lengths. Their sum with two angular terms is the volume expansion $\Theta$. $V_{\rm volume}$ denotes the small material volume. A dot differentiates at fixed shell with respect to proper time and a prime differentiates at fixed time with respect to $\chi$.
+
+**Light fronts.** The future null directions $k_+,k_-$ follow light away from and toward the center. $\theta_\pm$ are their fractional area rates in the stated normalization. A future trapped sphere has both negative. A marginal one here has zero outward rate and negative inward rate. $R=2m_{\rm enc}$ is the equality to test on contraction. Locating a global event horizon would need additional information about the future.
+
+**Boundary.** A tube is the family of marginal spheres as the layer changes. $t_A$ is the formal crossing time, $f_{\rm cross}$ its angular factor, $\eta_A$ its shell phase and $X_A$ the radial scale there. $X_A^2-(t_A')^2>0$ means a spacelike tube. Only crossings inside the allowed time interval count.
+
+**Graph.** An edge joins two points by a spatial geodesic of length $d_{\rm edge}$. The Wilson coefficient $r_W$ adds a scalar term that breaks ordinary chiral symmetry. The Frobenius norm is the square root of the sum of squared entry magnitudes. The measured anticommutator norm is $2|r_W|/d_{\rm edge}$ for this link.
+
+<!-- End definitions -->
+
 Imagine a hollow sphere of tiny lamps. At the same instant every lamp flashes twice, once toward the center and once away. A moment later you measure the area covered by each flash.
 
 In flat, empty space the inner front shrinks and the outer one grows. In the universe we are about to build, there is a time when **both areas shrink**. Every nearby observer still measures the usual speed of light.
@@ -26,7 +116,7 @@ This universe has the same number of directions as ours. You can move in three i
 
 Picture a crowd of particles that coast freely and exert no pressure. Physicists call such matter **dust**. Put a blue tag or a white tag on each particle. The tags weigh the same. Imagine so many particles that the proportion of blue ones changes smoothly from layer to layer.
 
-At the center every tag is white. As you move through the spherical layers, the blue fraction $u$ increases. A layer with 37 blue tags out of every 100 has $u=0.37$. At the farthest layer all tags are blue. Observers send us two pieces of information about each layer, its blue fraction and how much dust it contains.
+At the center every tag is white. As you move through the spherical layers, the blue fraction ${u_{\mathrm{dust}}}$ increases. A layer with 37 blue tags out of every 100 has ${u_{\mathrm{dust}}}=0.37$. At the farthest layer all tags are blue. Observers send us two pieces of information about each layer, its blue fraction and how much dust it contains.
 
 ### How space closes up
 
@@ -44,10 +134,10 @@ We assume those two ways of closing space are the only possibilities. A census c
 
 ## 03  Two rules make the map possible
 
-**Rule one ties gravity to a tag.** In the chosen units let $m$ measure the gravitational mass inside a layer. Let $R_0$ be its largest radius, measured by finding the area and using the sphere formula $A=4\pi R_0^2$. Require
+**Rule one ties gravity to a tag.** In the chosen units let ${m_{\mathrm{enc}}}$ measure the gravitational mass inside a layer. Let $R_0$ be its largest radius, measured by finding the area and using the sphere formula ${A_{\mathrm{area}}}=4\pi R_0^2$. Require
 
 $$
-\frac{2m}{R_0}=u .
+\frac{2{m_{\mathrm{enc}}}}{R_0}={u_{\mathrm{dust}}} .
 $$
 
 The quantity on the left measures how much mass is packed into a given radius. We deliberately link it to the fraction of blue tags. The rule applies away from the center. The center follows by taking a limit.
@@ -60,7 +150,7 @@ The quantity on the left measures how much mass is packed into a given radius. W
 
 ### Try the half-blue layer
 
-To find $m$, weight each tiny contribution of rest mass, in gravity units, by $\sqrt{1-u}$ at its own layer and add from the center outward. The weight comes from Einstein's equations together with rule one. In this example the sum at $u=1/2$ is about $0.7071$. Divide twice that number by $0.5$ and you get $R_0\approx2.8284$.
+To find ${m_{\mathrm{enc}}}$, weight each tiny contribution of rest mass, in gravity units, by $\sqrt{1-{u_{\mathrm{dust}}}}$ at its own layer and add from the center outward. The weight comes from Einstein's equations together with rule one. In this example the sum at ${u_{\mathrm{dust}}}=1/2$ is about $0.7071$. Divide twice that number by $0.5$ and you get $R_0\approx2.8284$.
 
 The census fixes the mass sum, rule one fixes the radius and rule two fixes the starting motion. The equations then predict the history. With zero mass, rule one cannot give a positive radius for a layer containing blue tags. There is no separate empty solution.
 
@@ -110,7 +200,7 @@ How can light add only 0.2? The radius inferred from area is a different measure
 
 ## 06  Where are all the trapped spheres?
 
-The number 2.32033 belongs to one layer. A layer nearer the all-blue seam reaches the same condition earlier. To compare the layers, give each one an angle $\chi$ such that $u=\sin^2\chi$. The angle runs from zero at the center to $\pi/2$, a quarter turn, at the seam.
+The number 2.32033 belongs to one layer. A layer nearer the all-blue seam reaches the same condition earlier. To compare the layers, give each one an angle $\chi$ such that ${u_{\mathrm{dust}}}=\sin^2\chi$. The angle runs from zero at the center to $\pi/2$, a quarter turn, at the seam.
 
 ![A wedge above the descending curve contains trapped spheres before the central clock runs out](figures/tube.png)
 
@@ -186,7 +276,7 @@ One property is a precise symmetry between parts of a spinor called left and rig
 
 The symmetry test combines two operations in both orders and adds the answers. Exact symmetry requires zero. To measure the size of a nonzero answer we square the entries of a real number table, add the squares and take a square root.
 
-With the correction on, the score is $2/d$, where $d$ is the link length. Our shortest link has $d\approx0.09865$. Dividing gives about $20.27$. Doubling a link length would halve the score.
+With the correction on, the score is $2/{d_{\mathrm{edge}}}$, where ${d_{\mathrm{edge}}}$ is the link length. Our shortest link has ${d_{\mathrm{edge}}}\approx0.09865$. Dividing gives about $20.27$. Doubling a link length would halve the score.
 
 > Here we deliberately give up exact symmetry. The spacetime did not force this choice. We would need further work to say how many copies of each particle the entire grid describes.
 
@@ -194,9 +284,9 @@ With the correction on, the score is $2/d$, where $d$ is the link length. Our sh
 
 ### A. A layer with twice the mass
 
-Suppose we double the amount of dust in every layer and keep all the fractions the same. What happens to the largest radius of the half-blue layer? Use $2m/R_0=u$. Then predict the new crossing time for the 96 percent blue layer.
+Suppose we double the amount of dust in every layer and keep all the fractions the same. What happens to the largest radius of the half-blue layer? Use $2{m_{\mathrm{enc}}}/R_0={u_{\mathrm{dust}}}$. Then predict the new crossing time for the 96 percent blue layer.
 
-**Check.** The weighted sum $m$ doubles. To keep the ratio constant we must double $R_0$ to about 5.657. All clock intervals stretch in the same proportion in this solution. The flash crossing moves from about 2.32033 to about 4.64066.
+**Check.** The weighted sum ${m_{\mathrm{enc}}}$ doubles. To keep the ratio constant we must double $R_0$ to about 5.657. All clock intervals stretch in the same proportion in this solution. The flash crossing moves from about 2.32033 to about 4.64066.
 
 ### B. Which way does the outer flash go?
 

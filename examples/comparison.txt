@@ -1,3 +1,127 @@
+Definitions and notation
+========================
+
+The letter E followed by a number identifies an example. Each row has a key
+(example number, row number k starting at zero) and five calculated numbers.
+Dimensions means the row and column counts. An implementation is one of six
+programs solving the same problem. The reference uses 60 decimal digits of
+working precision. This counts digits used in arithmetic, not guaranteed
+digits of accuracy. For each example and program the table gives the largest
+absolute difference from the reference, ignoring the sign of the difference.
+In 1e-10, e-10 means multiply by ten to the power minus ten. The symbol <=
+allows equality with the tolerance. PASS means the listed finite tests met
+their criteria. It makes no assertion about untested inputs.
+
+Projective means opposite points represent one place. Inverting an echo
+means using a measured delay and color change to infer model parameters.
+Unitarity means preserving inner products, hence total probability.
+
+E1
+Notation and units. k counts rows from zero. An underscore attaches a
+descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+root.
+Angles and rates. pi is the ratio of circumference to diameter. A radian is
+an angle subtending one radius of arc. cos and sin give horizontal and
+vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
+local rate of change and an integral adds contributions over an interval.
+exp uses base e, about 2.71828. ln reverses exp.
+Dust and radiation. Dust means freely falling matter with negligible
+pressure. Radiation has pressure equal to one third of its energy density.
+A_dust and B_rad are positive lengths fixed by the conserved amount of dust
+and radiation. B_rad squared is proportional to radiation density times the
+fourth power of size.
+Clocks and size. a is the scale factor, the length of one unit on the
+spatial map. A comoving observer stays at fixed map coordinates. Proper time
+t is that observer's clock reading. Conformal time eta obeys dt = a d(eta)
+when light speed is one. A prime on a means derivative with respect to eta.
+Expansion and recollapse. a = A_dust (1 - cos(eta)) + B_rad sin(eta).
+Positive slope means growth. The slope changes from positive to negative at
+maximum size. atan is inverse tangent on the interval from minus pi/2 to
+pi/2.
+Friedmann constraint. The residual is a'^2 + a^2 - 2 A_dust a - B_rad^2. The
+gravity equation sets it to zero. A small computed value measures rounding
+error. The two a = 0 rows are limiting values, outside the spacetime.
+
+E2
+Spatial identification. On the unit three-sphere, opposite points q and -q
+represent the same physical place. They are two lifts, or representatives,
+of that place. Light travels half a great circle, angle pi, between them.
+Each ray returns at a later time.
+Time and size. a is the scale converting map lengths to physical lengths.
+Conformal time eta counts light travel on the unit map. Proper time t is
+wristwatch time, with dt = a d(eta). A_dust and B_rad are lengths set by
+pressureless matter and radiation. The size is A_dust (1 - cos(eta)) + B_rad
+sin(eta).
+Emission phase. phi_echo = atan(A_dust/B_rad) is the principal inverse
+tangent of the ratio. The offset d_echo equals the launch value of eta minus
+phi_echo. Add pi to launch time in conformal units to get return time.
+Redshift and delay. z_red = a_return/a_launch - 1 is the fractional change
+in wavelength. Positive means stretching. The delay is the integral of a
+over the light trip in conformal time. Its value alone need not fix the
+redshift.
+
+E3
+Spinor and identification. A spinor is a wave with components that transform
+together under rotations. A full rotation reverses its sign. Represent each
+place by two opposite points of a unit three-sphere. The sign epsilon_spin
+tells how to identify the spinor values there in the chosen frame.
+Frame and sign convention. Transport a basis by left multiplication on the
+sphere viewed as the group of unit quaternions. In this frame the spatial
+Dirac operator, the first derivative operator for spinors, acts on constant
+spinors as +3/2. Its derivative matrices are i times the three Pauli spin
+matrices, with i^2 = -1.
+Modes and spectrum. n = floor(k/2) labels a wave pattern. floor rounds down.
+Even k uses epsilon_spin = +1, odd k uses -1. An eigenvalue is the factor
+multiplying a pattern under the operator. Here lambda_n = epsilon_spin
+(-1)^n (n + 3/2). Its multiplicity (n + 1)(n + 2) counts independent
+patterns with this value.
+Energy. mu_mass is mass times the scale factor. Energy in conformal units is
+the positive square root of lambda_n^2 + mu_mass^2. Dividing by the scale
+factor gives the corresponding local energy. Squaring discards the sign.
+
+E4
+Components and modes. A spinor is a wave with components mixed by spin
+rotations. The two entries here are coefficients in a chosen pair of basis
+states. n labels a wave pattern. epsilon_spin is the sign relating spinors
+at opposite representatives of one place. The signed spatial frequency is
+lambda_n = epsilon_spin (-1)^n (n + 3/2).
+Evolution. mu_mass is mass times the scale factor. The Hamiltonian is the
+matrix that generates time evolution. Its diagonal is (mu_mass, -mu_mass)
+and both other entries equal lambda_n. Its positive energy E_n is the square
+root of lambda_n^2 + mu_mass^2.
+Return. One circuit lasts pi in conformal time, the time light measures on
+the unit map. U is the matrix that propagates the two coefficients. U11 and
+U21 give the first and second final coefficients for input (1,0). With i^2 =
+-1 they equal cos(pi E_n) - i mu_mass sin(pi E_n)/E_n and -i lambda_n sin(pi
+E_n)/E_n.
+Transfer weight. For a complex amplitude x + i y, squared magnitude is x^2 +
+y^2. The two weights sum to one. The second weight depends on the choice of
+basis. It does not count newly created particles.
+
+E5
+Grid and momenta. A lattice is a regular grid. Here four Euclidean
+directions have positive squared lengths. Momentum angles u_grid run around
+a circle in each direction. A binary digit of k selects 0 or pi. The count
+h_corner is the number of pi choices.
+Kinetic term. A centered difference estimates a derivative from its two
+neighbors. On a wave it supplies a factor proportional to sin(u_grid). The
+table calls the sum of the four squared sines the kinetic norm. It is a
+squared length. It vanishes at all 16 corners.
+Zeros and doubling. A zero mode is a nonzero wave on which the massless
+operator gives zero. Extra low-energy patterns near distinct zeros are
+called doublers. The orientation (-1)^h_corner is the sign of the product of
+the four slopes of sine. It counts reversed directions.
+Wilson term. W is a momentum-dependent mass, the sum of 1 - cos(u_grid). At
+a corner W = 2 h_corner. For Dirac matrix D_grid, D_grid dagger times D_grid
+equals the kinetic column plus W^2, with the sum multiplying the identity
+matrix. Dagger means transpose and complex conjugation. Only the origin
+keeps zero mass.
+
+Measured errors
+---------------
+
 Projective echo | five examples | 60 decimal digits in the reference
 Tolerance: absolute error <= 1e-10 for each of 800 values per implementation.
 Rows: E1=65, E2=31, E3=16, E4=32, E5=16. Keys and dimensions checked.

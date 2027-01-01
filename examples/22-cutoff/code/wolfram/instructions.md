@@ -1,5 +1,37 @@
 # 22 / WolframScript / What changes when we include faster waves?
 
+## Definitions and notation
+
+### Reading the calculation
+
+**Notation and units.** k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square root.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.
+
+**Cutoff.** Lambda_cut is the maximum angular frequency included. A point quadrupole idealizes a directional mass moment with no spatial extent. Its coupling weight per frequency here is J_spec(omega) = omega^5/pi below the cutoff. The positive frequency argument of the response on the imaginary axis is set to one.
+
+**Response.** Integrate omega^6/(1 + omega^2) from zero to Lambda_cut. The raw column uses this normalization. Subtract Lambda_cut^5/5 - Lambda_cut^3/3 + Lambda_cut. These local terms correspond to responses involving only the current value and derivatives of the applied force. The remaining value is -atan(Lambda_cut), the negative inverse tangent.
+
+**Switching.** An abrupt rectangular force has sharp ends. A Gaussian has a smooth bell shape exp(-t^2/2) in these units. For abrupt switching take the long-time limit before increasing the cutoff. The abrupt loss exponent is Lambda_cut^4/(4 pi).
+
+**Visibility.** A loss exponent chi_loss leaves a fraction exp(-chi_loss) of the original interference. The smooth exponent tends to one, while the abrupt one grows as the fourth power of cutoff. Removing terms from the response does not remove this physical loss of contrast.
+
+### Reading the commands
+
+**Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
+
+**Tables and tests.** CSV means comma-separated values. A headerless file starts with data. Column 1 identifies the example. Column 2 is k, its row number starting at zero. Together these keys identify one case. Columns 3 through 7 are numbers. The reference is the saved calculation. A comparison checks a separate new run.
+
+**Precision.** The grid is the list of inputs. Finite numbers exclude infinity and undefined results. The absolute error is the magnitude of the difference. A tolerance is the largest accepted error. In a number, e-10 means multiply by 10^(-10). Rounding can leave a tiny nonzero residual where a formula gives zero.
+
+**PowerShell.** A shell runs typed commands. Set-Location changes the current folder. A name starting with $ holds a value. $out is the practice folder and $PWD is the current location. A pipe sends results to another command. Quotes group text. New-Item creates a directory and Out-Null hides routine output. The ampersand runs a named program.
+
+**Reading results.** Get-Content reads lines. Select-Object -Index picks lines by zero-based number. Python is the language used to compare files. PASS means the specified comparison succeeded. A PDF is a fixed-layout document. The example label E followed by digits is its number.
+
+**Wolfram Language.** WolframScript is a command-line program. Its kernel evaluates formulas in the script named after -file. Global symbols are names assigned in that session. Starting a separate process isolates those names. A license enables the installed kernel.
+
+**Locations and errors.** Resolve-Path gives the complete location of the source. Push-Location saves the current folder and changes to the output folder. Pop-Location restores it. A finally block runs even after failure. $LASTEXITCODE stores the last program's status. The -ne comparison means unequal, and throw stops on a reported error.
+
 [Printable instructions](instructions.pdf) · [Source](main.wls) · [Full expected CSV](../../results/wolfram.csv) · [Example notes](../../README.md)
 
 ## Start here
@@ -54,7 +86,7 @@ If the kernel does not start, check the executable path and license. Keep the ab
 
 ## Expected output
 
-Set cutoff y=k/4, spectral strength 1/pi, Gaussian width one and response frequency one. Take the long-duration limit for sudden switching.
+Set cutoff Lambda_cut=k/4, spectral strength 1/pi, Gaussian width one and response frequency one. Take the long-duration limit for sudden switching.
 
 The raw response includes powers five, three and one of the cutoff. Removing those terms isolates a finite remainder. Loss of visibility is a separate calculation.
 
@@ -75,7 +107,7 @@ The table has 33 rows without a header. Column 1 is 22, the example ID. Column 2
 |---|---|---:|---:|---|
 | 3 | Cutoff | 4 | 8 | Maximum included frequency in model units. |
 | 4 | Raw response | 186.140849 | 6389.48689 | Response before subtraction, divided by twice the spectral strength. |
-| 5 | Remainder | -1.32581766 | -1.44644133 | Response after removing three local terms, equal to -atan(y). |
+| 5 | Remainder | -1.32581766 | -1.44644133 | Response after removing three local terms, equal to -atan(Lambda_cut). |
 | 6 | Sudden loss | 20.3718327 | 325.949323 | Visibility exponent for abrupt switching. |
 | 7 | Smooth loss | 0.999983682 | 1 | Visibility exponent for a Gaussian pulse. |
 

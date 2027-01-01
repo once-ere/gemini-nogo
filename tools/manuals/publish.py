@@ -16,6 +16,7 @@ from reportlab.lib.utils import ImageReader
 from pypdf import PdfReader
 
 from recipes import ROOT, LANGUAGES, Guide, examples
+from definitions import local, science, computing, section, entries, COMMON, LANGUAGE
 
 # One palette for six languages. Page headings distinguish scientific examples
 # while the horizontal tab and footer keep the runtime visible on both pages.
@@ -43,6 +44,7 @@ def markdown(g):
     i, j = e.indices
     shell, inspect = g.inspect_rows()
     out = [f"# {e.key} / {g.title} / {e.question}",
+           local(e.key, g.lang),
            f"[Printable instructions](instructions.pdf) · [Source]({g.source}) · [Full expected CSV]({g.ref}) · [Example notes](../../README.md)",
            "## Start here", g.setup,
            "Open PowerShell at the repository root or at the root of an extracted study. "
@@ -253,11 +255,34 @@ class Book:
         self.paragraph("The figure uses verified Python data for the same calculation. The two samples above use the selected language.", 9.5, SLATE)
         self.end(g, 2)
 
+    def definitions(self, title, rows):
+        """Put all definitions before the exercises, with an outline entry for each topic."""
+        self.page += 1
+        anchor = "definitions-" + str(self.page)
+        self.pdf.bookmarkPage(anchor)
+        self.pdf.addOutlineEntry(title, anchor, level=0)
+        self.box(0, 0, W, 48, NAVY)
+        self.text(LEFT, 31, "DEFINITIONS AND NOTATION", BOLD, 11, MINT)
+        self.text(LEFT, 87, title, BOLD, 21, NAVY, width=SPAN)
+        self.y = 116
+        for term, meaning in rows:
+            self.heading(term)
+            self.paragraph(meaning, 11.2)
+            self.y += 13
+        if self.y > H-40:
+            raise ValueError(f"Definitions exceed one page for {title} at {self.y}")
+        self.box(LEFT, H-40, SPAN, .7, RULE)
+        self.text(LEFT, H-23, "Return to index" if self.master else "GEMINI-NOGO   /   BUILD GUIDES", BOLD, 9, TEAL)
+        if self.master:
+            self.pdf.linkRect("", "index", (LEFT, 15, LEFT+95, 37), relative=0, thickness=0)
+        self.text(RIGHT, H-23, str(self.page), BODY, 9, SLATE, "right")
+        self.pdf.showPage()
+
     def pair(self, g):
         # Two PDF destinations make the master searchable by example and language.
         anchor = g.ex.key+"-"+g.lang
         self.pdf.bookmarkPage(anchor)
-        if self.page <= 1 or g.lang == "python":
+        if self.page <= 2 or g.lang == "python":
             self.pdf.bookmarkPage("example-"+g.ex.key)
             self.pdf.addOutlineEntry(g.ex.key+"   "+g.ex.caption, "example-"+g.ex.key, level=0)
         self.pdf.addOutlineEntry(g.title, anchor, level=1)
@@ -272,20 +297,22 @@ class Book:
         self.text(LEFT, 32, "GEMINI-NOGO     /     COMPUTATIONAL PHYSICS", BOLD, 10, MINT)
         self.text(LEFT, 72, "Build and check the examples", BOLD, 26, WHITE)
         self.y = 125
-        self.paragraph("Choose an example and select the page number under your language. Each pair of pages gives the commands, a test against recorded data and a guide to the physical meaning of the results.", 11)
-        self.paragraph("Run from the project root or follow the same instructions beside any program. The comparison uses Python 3. The simulations use the tools listed on their own pages.", 11)
+        self.paragraph("Definitions come first. Select an example name for its physical quantities and symbols on pages 2 to 24. The six column headings name programming languages or applications. Select a heading for its commands on pages 25 to 30.", 11)
+        self.paragraph("Select a page number to open the build instructions and expected results.", 11)
         top = 199
         self.box(LEFT, top, SPAN, 23, NAVY)
         self.text(LEFT+8, top+15, "Example", BOLD, 10, WHITE)
         centers = [LEFT+183+58*i for i in range(6)]
         for x, label in zip(centers, ["Python","Rust","C17","Wolfram","Maple","MATLAB"]):
             self.text(x, top+15, label, BOLD, 9.5, WHITE, "center")
+            self.pdf.linkRect("", "definitions-"+str(25+centers.index(x)), (x-25,H-top-23,x+25,H-top), relative=0, thickness=0)
         for i, e in enumerate(cases):
             top += 23
             self.box(LEFT, top, SPAN, 23, PALE if i%2 == 0 else "#F8FBFC")
             self.text(LEFT+8, top+15, e.key+"   "+e.caption, BOLD, 9.8, INK, width=146)
+            self.pdf.linkRect("", "definitions-"+str(i+2), (LEFT,H-top-23,LEFT+151,H-top), relative=0, thickness=0)
             for j, (lang, x) in enumerate(zip(LANGUAGES, centers)):
-                self.text(x, top+15, str(2+i*12+j*2), BOLD, 10.2, TEAL, "center")
+                self.text(x, top+15, str(31+i*12+j*2), BOLD, 10.2, TEAL, "center")
                 self.pdf.linkRect("", e.key+"-"+lang, (x-25, H-top-23, x+25, H-top), relative=0, thickness=0)
         self.text(LEFT, H-53, "01-05   Projective space      06-10   Tagged dust      11-16   Quantum clock      17-23   Quantum tides", BOLD, 10, TEAL)
         self.text(LEFT, H-26, "23 EXAMPLES     /     6 LANGUAGES     /     138 PROGRAMS", BOLD, 9, SLATE)
@@ -311,6 +338,10 @@ def index_md(groups):
              "After running the guides, [audit these files together](tools/manuals/README.md#check-the-individual-runs).", "",
              "| Example | "+" | ".join(LANGUAGES.values())+" | All six |",
              "|---|"+"---|"*7]
+    terms = [section("Using the index", entries(COMMON))]
+    terms.extend(section(LANGUAGES[lang], entries(text)) for lang, text in LANGUAGE.items())
+    terms.extend(section(g[0].ex.key+" / "+g[0].ex.caption, science(g[0].ex.key)) for g in groups)
+    lines[2:2] = ["## Definitions and notation", "", "\n\n".join(terms), "", "## Choose an example", ""]
     for group in groups:
         e = group[0].ex
         cells = [f"[{e.key} {e.caption}](examples/{e.folder.name}/README.md)"]
@@ -330,15 +361,24 @@ def main():
     groups = [[Guide(e, lang) for lang in LANGUAGES] for e in cases]
     master = Book("Build and check the examples", True)
     master.index(cases)
+    for e in cases:
+        master.definitions(e.key+" / "+e.caption, science(e.key))
+    for lang in LANGUAGES:
+        master.definitions("Commands / "+LANGUAGES[lang], computing(lang))
     for group in groups:
         e = group[0].ex
         volume = Book(e.key+" / "+e.question)
-        listing = [f"# {e.key} / {e.question}", "[All six guides in one PDF](instructions.pdf) · [Scientific notes](README.md)",
+        volume.definitions(e.key+" / "+e.caption, science(e.key))
+        for lang in LANGUAGES:
+            volume.definitions("Commands / "+LANGUAGES[lang], computing(lang))
+        listing = [f"# {e.key} / {e.question}", local(e.key), "## Calculation", "[All six guides in one PDF](instructions.pdf) · [Scientific notes](README.md)",
                    e.grid, e.method, "## Choose a program",
                    "Each guide starts at the project root. If your terminal is already beside the program, skip the first change of directory. "
                    "Run only the steps for your chosen language. Each one independently produces the same physical quantities."]
         for g in group:
             leaf = Book(e.key+" / "+g.title+" / "+e.question)
+            leaf.definitions(e.key+" / "+e.caption, science(e.key))
+            leaf.definitions("Commands / "+g.title, computing(g.lang))
             for book in (leaf, volume, master):
                 book.pair(g)
             leaf.finish(g.path / "instructions.pdf", check)

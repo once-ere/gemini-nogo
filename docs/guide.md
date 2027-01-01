@@ -1,5 +1,83 @@
 # The rules of a twisted universe
 
+## Definitions and notation
+
+### Reading the notation
+
+**Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
+
+**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+
+**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+
+### Gravity, geometry and clocks
+
+**Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
+
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+
+**Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
+
+**Matter.** $G$ is Newton's gravitational constant. Density is amount per volume. Pressure is force per area. The stress-energy tensor records energy density, momentum flow and stresses. Einstein's equation relates them to curvature. A cosmological constant $\Lambda$ contributes a uniform term. Back reaction means including a field's effect on the geometry it travels through. A probe neglects this effect.
+
+**Units.** $c$ is light speed. $\hbar$ is Planck's constant divided by $2\pi$. Setting them to one expresses time as length and energy as inverse length. A singular limit is an endpoint where the assumed smooth description fails.
+
+### Waves, particles and measurements
+
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+
+**Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
+
+**Evolution.** An operator acts on vectors. An eigenstate is multiplied by a number called an eigenvalue. An observable represents a measurable quantity. The Hamiltonian $H_{\rm energy}$ represents energy and generates time evolution. Unitary evolution preserves overlaps and can be reversed. An expectation value is the predicted mean over many equal preparations.
+
+**Fields and particles.** A field assigns physical quantities throughout spacetime. A mode is one independent wave pattern. First quantization describes a wave state for a given particle or fixed system. Second quantization uses operators that add or remove excitations of field modes. The vacuum contains no particles relative to a chosen particle definition. Fermions permit zero or one particle per complete single-particle state. A bosonic mode permits many.
+
+**Spin.** Spin is intrinsic angular momentum. A spinor is a set of amplitudes mixed by rotations that reverse sign after a full turn for spin one half. A Dirac field is a relativistic spinor field governed by a first-order wave equation. Mass sets an energy scale even at zero spatial momentum.
+
+### Matter, inertia and symmetry
+
+**Mach's principle.** The weak question is whether matter influences inertial axes. The strong test here asks whether the specified matter data and laws determine inertial geometry uniquely, up to changes of description. The matter data, allowed geometries and equivalence rule are parts of the test. Requiring matter to exist is weaker than proving uniqueness.
+
+**Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
+
+**Topology.** $S^n$ is a sphere of dimension $n$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+
+**Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
+
+**Matter model.** Dust is freely falling matter with negligible pressure. A comoving coordinate stays fixed on a matter trajectory. Homogeneity makes all places equivalent under spatial symmetries. Isotropy makes all directions about a point equivalent. The scale factor $a$ converts fixed spatial coordinates to physical lengths. $H=\dot a/a$ measures fractional expansion per unit proper time.
+
+### What the five theorems test
+
+**Logical scope.** A no-go theorem excludes a possibility under stated assumptions. In $H_{\rm premise}\Rightarrow C_{\rm claim}$ the first symbol collects assumptions and the second is the resulting statement. If one assumption fails, this proof cannot decide that case. Refutation would require all assumptions and a false conclusion.
+
+**Coleman and Mandula.** The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
+
+**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. Central charges $Z^{IJ}$ commute with the generators.
+
+**Weinberg and Witten.** Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
+
+**Nielsen and Ninomiya.** A lattice replaces continuous positions by sites. A regulator controls short distances. Locality, translation symmetry, the relevant reality and chiral conditions and the desired continuum limit constrain how many species occur. Doubling means extra patterns behaving like particles near zeros of the lattice operator.
+
+**Haag.** A unitary identification at a fixed time relates fields by the same reversible change of basis. With the required vacuum, covariance and other field assumptions it can force an apparently interacting field to be free. Finite volume alone guarantees no such identification.
+
+### Two proposals and their tests
+
+**Names in the original answers.** The phrase Machian Spin-Torsion Solvmanifold is the proposal's name for a space built by twisting a compact spatial geometry after a time period. A solvmanifold is a quotient of a solvable Lie group by a discrete subgroup. Solvable means repeated formation of commutator algebras eventually gives zero. Neither the name nor solvability establishes a link between matter and inertia.
+
+**Twist and closure.** Monodromy is the transformation made on going once around the time circle. The return time $T_{\rm lap}$ identifies a later event with a transformed earlier event. A fixed point of the spatial transformation stays put. A circle repeats points, whereas the unwrapped line distinguishes all elapsed periods.
+
+**Second proposal.** Teleparallel means using a flat connection that can have torsion. Torsion is the antisymmetric part of the connection in coordinate directions. A noncommutative product is one whose result may depend on order. A proposed clock by itself measures only time. A spatial ruler must also distinguish different points on one time slice.
+
+**Waves and signs.** A periodic wave has the same value after a circuit. An antiperiodic one reverses sign. For $n$ whole waves on a loop of length one, wavelength is $1/n$. A lattice takes samples at separate points. A central difference estimates slope from two neighbors. Different waves can agree on all those samples.
+
+**Bounce test.** A bounce is a positive minimum of the scale factor with contraction followed by expansion. $x_{\rm rate}$ is a squared rate divided by its bound and $y_{\rm density}$ is the matter term divided by that bound. $f_{\rm density}$ is density divided by bounce density in the separate radiation example. A zero rate also needs the correct change of sign.
+
+<!-- End definitions -->
+
 A physicist draws a universe where space wraps around itself. A clock can go all the way around time, too. Could the shape of this universe explain why a spinning gyroscope holds its direction? Could it allow particles that seem impossible here?
 
 > **The short answer.** If we let time run on a line, we can make predictions for an electron-like field on this twisted space. The shape alone cannot explain inertia. Gemini's proposal gives no counterexample to any of the five theorems.
@@ -207,10 +285,10 @@ The printed answer says that spreading matter evenly would give ordinary flat sp
 
 The saved answer imagines a universe that shrinks, stops and then grows again. That is a **bounce**. The change must be smooth. At the smallest size, the rate of expansion must pass through zero, just as a tossed ball has zero upward speed at its highest point.
 
-Here is the whole test from printout pages 35 and 46, with the units taken out. Call the squared expansion rate divided by a positive scale $x$. Call the positive contribution from matter and radiation in the same units $y$. The printed rule says
+Here is the whole test from printout pages 35 and 46, with the units taken out. Call the squared expansion rate divided by a positive scale ${x_{\mathrm{rate}}}$. Call the positive contribution from matter and radiation in the same units ${y_{\mathrm{density}}}$. The printed rule says
 
 $$
-x(1-x)=y .
+{x_{\mathrm{rate}}}(1-{x_{\mathrm{rate}}})={y_{\mathrm{density}}} .
 $$
 
 ![Graph of x times one minus x. The maximum is one quarter at x equal to one half.](figures/bounce.png)
@@ -219,9 +297,9 @@ $$
 
 ### Two ways to catch the error
 
-**Set the speed to zero.** At a bounce $x=0$. The left side is then zero. The right side is positive. Those numbers cannot agree under the conditions in the printout.
+**Set the speed to zero.** At a bounce ${x_{\mathrm{rate}}}=0$. The left side is then zero. The right side is positive. Those numbers cannot agree under the conditions in the printout.
 
-**Find where the answers meet.** The branches join at $x=0.5$. The universe is still changing size there. The printout goes even further, to a size where the horizontal line sits above the peak. There is no real answer at that size.
+**Find where the answers meet.** The branches join at ${x_{\mathrm{rate}}}=0.5$. The universe is still changing size there. The printout goes even further, to a size where the horizontal line sits above the peak. There is no real answer at that size.
 
 > **What this proves.** The proposed smooth bounce cannot happen under the printed rule with a positive matter contribution. Page 15 shows a different rule that passes the same test.
 
@@ -329,10 +407,10 @@ The wave has a sign rule at the join. Page 3 called the full choice of these rul
 
 On page 10 we tested whether a shrinking universe could slow down, stop, then grow. Could our test ever say yes? Try a different rule that some physicists have studied [S6]. Imagine a model filled with radiation. As the universe shrinks, the radiation gets denser.
 
-Use a scale where the highest density is one. Call the fraction of that density $f$. Choose units so the new rule reads
+Use a scale where the highest density is one. Call the fraction of that density ${f_{\mathrm{density}}}$. Choose units so the new rule reads
 
 $$
-(\text{expansion rate})^2=f(1-f).
+(\text{expansion rate})^2={f_{\mathrm{density}}}(1-{f_{\mathrm{density}}}).
 $$
 
 This time the density is inside the parentheses. At the highest density we get $1(1-1)=0$. The universe can stop changing size even though it contains radiation.

@@ -1,4 +1,34 @@
 function clock_energy(filename)
+% Definitions and notation for example 13
+% Notation and units. k counts rows from zero. An underscore attaches a
+% descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+% mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+% multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+% root.
+% Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+% angle subtending one radius of arc. cos and sin give horizontal and vertical
+% coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+% change and an integral adds contributions over an interval. exp uses base e,
+% about 2.71828. ln reverses exp.
+% Operators. I leaves the two components unchanged. Pauli matrix X swaps them
+% and Z reverses the sign of the second. q_flavor = Z/2 assigns the two phase
+% charges. An eigenstate returns a factor times itself under a matrix. The
+% initial positive X eigenstate is an equal sum of both components.
+% Energy. The Hamiltonian H_energy generates time evolution and represents
+% energy. H_energy = 2 I is the control. Adding X/4 mixes the two flavors. The
+% mean energy is the average predicted over repeated preparations.
+% Phase loss. u_clock is elapsed scalar time. gamma_loss is the dephasing rate.
+% X polarization, the mean sign of an X reading, decays as V = exp(-gamma_loss
+% u_clock). The density matrix stores the state. It commutes with the
+% Hamiltonian here, meaning either order of multiplication gives the same
+% result.
+% Deficit. The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and
+% the deficit is (1 - V)/4. Energy conservation would require another system to
+% gain this amount. The unchanged clock supplies no such term.
+% CSV means comma-separated values. Read each row as example number, index k and
+% five measured or calculated values. The names in the equations above identify
+% physical quantities. The source below uses local variable names for
+% intermediate calculations.
 % E13. A control that violates energy conservation.
 % Where does the energy balance fail?
 % Call with a CSV path to choose the output file. Without an argument the file is

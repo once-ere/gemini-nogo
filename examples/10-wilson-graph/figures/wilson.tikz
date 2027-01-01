@@ -48,7 +48,7 @@
 \fill[Rust] (270.637,39.658) circle (2pt);
 \node[Slate,anchor=center] at (162,10) {Proper edge length};
 \node[Rust,anchor=center] at (376,123) {\textbf{Wilson on}};
-\node[Rust,anchor=center] at (376,103) {$2/d$};
+\node[Rust,anchor=center] at (376,103) {$2/{d_{\mathrm{edge}}}$};
 \node[Sea,anchor=center] at (376,75) {\textbf{Wilson off}};
 \node[Sea,anchor=center] at (376,55) {Zero};
 \node[Slate,anchor=center] at (376,26) {16 radial samples};

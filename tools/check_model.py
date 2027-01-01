@@ -31,6 +31,65 @@ for i, k in it.product(ix, repeat=2):
     for d in ix:
         B[i, k, d] = sp.simplify(coeff[d].subs(c, a*b*q))
         assert B[i, k, d] == (q*sp.LeviCivita(i, k, 2) if d == 2 else 0)
+print("""Definitions and notation
+========================
+
+The leading numbers refer to the numbered sections of the study. A check
+compares the expressions indicated below. It can test an identity or a
+finite sample. Passing a sample does not establish convergence.
+
+A lattice identifies points under discrete translations. A coframe assigns
+components to a displacement. Its determinant gives the volume factor.
+Lie brackets compare differentiations in opposite orders. q_twist is the
+vertical length scale divided by the product of the two horizontal scales.
+In the curvature list, ** raises a quantity to a power and * multiplies.
+Sectional curvature measures bending in a plane. Scalar curvature in three
+dimensions is twice the sum over the three orthogonal coordinate planes.
+
+Clifford contraction combines spin matrices according to the metric.
+A zero mode has eigenvalue zero with the twist shift included.
+Vacuum here means zero matter density. Longitudinal data are generated
+by a vector derivative. Transverse data have vanishing divergence. A
+central difference subtracts opposite neighbors. Its orientation sign
+is the product of the four signs of the slopes at a momentum corner.
+
+The squared Hilbert-Schmidt norm sums squared matrix entries in an
+orthonormal basis. The partial sums here compare positive-energy
+projections for masses 1 and 2 on the plus frequency branch. A shell
+groups integer pairs by their largest absolute coordinate. Two dots
+denote an inclusive range. Only finitely many shells are tested.
+
+A temporal projector would retain only a time component. The test finds
+a vanishing spatial block. The Jacobi identity requires the cyclic sum
+of nested brackets to vanish. A counterexample is one case where it
+fails. A Hamiltonian generates time evolution. Its axial term chooses
+a spin direction. A bounce changes contraction to expansion. The
+discriminant tests whether the proposed quadratic has real roots.
+
+The horizon test uses a zero of a static metric coefficient. Its radial
+derivative divided by four times pi gives the signed temperature in
+natural units. Pi is half a turn in radians. The entropy derivative is
+computed with no work term. The inner root is the smaller radius with
+the same metric coefficient. Curvature is checked at the center.
+
+The spatial weight is the square root of the absolute determinant of the
+spatial block. Its vanishing removes that contribution. The trace sums diagonal
+components. H is the derivative of size with respect to proper time
+divided by size. The logarithmic volume rate is three times H. A prime
+on H differentiates in proper time. An antiperiodic wave reverses sign
+on completing one loop. Monodromy is its full return transformation.
+Residues are integer remainders here. Radii are lengths in frequency space.
+
+Radiation has pressure equal to one third of its density. D_b is eight
+times pi times Newton's constant times the critical density divided by
+three. Time zero marks minimum size. A constraint restricts allowed
+values and conservation balances density change against expansion.
+The constant, linear and quartic coefficients multiply powers zero,
+one and four of a small dimensionless change, respectively.
+
+Test results
+------------
+""")
 print("02, 06  Lattice action, coframe volume and Lie brackets passed")
 
 # Koszul matrices: column k is the derivative of E_k in direction E_i.
@@ -44,7 +103,7 @@ for i, k in it.combinations(ix, 2):
 assert planes == [-3*q**2/4, q**2/4, q**2/4]
 scalar = 2*sum(planes)
 assert scalar == -q**2/2
-print("06      Sectional curvatures", planes, "and scalar", scalar)
+print("06      Sectional curvatures", str(planes).replace("q", "q_twist"), "and scalar", str(scalar).replace("q", "q_twist"))
 
 I = sp.I
 sig = [sp.Matrix([[0,1],[1,0]]), sp.Matrix([[0,-I],[I,0]]), sp.diag(1,-1)]
@@ -116,7 +175,7 @@ for N in range(1,129):
         prod = math.sqrt((l2+1)*(l2+4))
         partial += l2/(prod*(prod+l2+2))
     if N in [8,16,32,64,128]:
-        print(f"13      Partial squared HS norm, plus branch, shells 1..{N:3}: {partial:.7f}")
+        print(f"13      Partial squared Hilbert-Schmidt norm, plus branch, shells 1..{N:3}: {partial:.7f}")
 # Tests of the distinct teleparallel construction in the saved Google response.
 tx, ty, rho, coeff = sp.symbols("tx ty rho coeff", real=True)
 xi = sp.symbols("x1:4")

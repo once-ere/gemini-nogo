@@ -1,5 +1,151 @@
 # A light echo in projective space
 
+## Definitions and notation
+
+### Reading the notation
+
+**Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
+
+**Names and indices.** A subscript is part of the name. For example, $A_{\rm dust}$ describes matter and $A_{\rm pulse}$ is the height of a pulse. Plain text writes these as A_dust and A_pulse. A numbered subscript picks a component or sample. Table index $k$ counts rows from zero. E followed by digits identifies an example. In square brackets a letter and number identify a source listed in this book.
+
+**Arithmetic.** Adjacent factors multiply. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality. A fraction represents division.
+
+**Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine and sine give horizontal and vertical positions on the unit circle. Tangent is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
+
+**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$ reverses this operation. $10^{-n}$ divides one by ten $n$ times for a positive integer $n$. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+
+### Gravity, geometry and clocks
+
+**Geometry.** A manifold is a space that looks like an ordinary coordinate region near each point. Topology specifies how these regions connect. A metric $g$ assigns squared intervals $ds^2$ to small displacements. Its signature lists the signs along time and three spatial axes. Reversing all signs is a convention. Light has zero interval. Timelike directions are available to slower travelers. Spacelike directions lie outside the local light cone.
+
+**Time.** Proper time $t$ is what an ideal clock measures along its path. A worldline is the sequence of events along that path. A slice describes space at one time. A Cauchy slice meets every causal path that cannot extend at either end exactly once. Global hyperbolicity means such a slice exists. A closed timelike curve lets a clock revisit a starting event.
+
+**Free fall.** An inertial frame consists of freely falling, nonrotating measuring axes. A geodesic follows the locally straight rule of the geometry. A connection tells how to carry axes along a path. Curvature measures how they change around a small loop. Relative acceleration of neighboring freely falling bodies is a tidal effect. Stretching along one axis can accompany compression along two others.
+
+**Matter.** $G$ is Newton's gravitational constant. Density is amount per volume. Pressure is force per area. The stress-energy tensor records energy density, momentum flow and stresses. Einstein's equation relates them to curvature. A cosmological constant $\Lambda$ contributes a uniform term. Back reaction means including a field's effect on the geometry it travels through. A probe neglects this effect.
+
+**Units.** $c$ is light speed. $\hbar$ is Planck's constant divided by $2\pi$. Setting them to one expresses time as length and energy as inverse length. A singular limit is an endpoint where the assumed smooth description fails.
+
+### Waves, particles and measurements
+
+**State and amplitude.** A state gives probabilities for possible observations. A pure state can be represented by a vector of complex amplitudes. $i^2=-1$. A complex amplitude has magnitude and phase, like length and direction of an arrow. In a basis of distinct perpendicular unit alternatives the squared magnitudes give probabilities. Normalization makes them sum to one.
+
+**Interference.** A superposition adds amplitudes before squaring. A mixture averages probabilities. The difference can produce interference, a pattern that changes with relative phase. Coherence is the ability of alternatives to interfere in a stated basis. Visibility $V$ is the difference of the largest and smallest intensities divided by their sum. For initial unit contrast it is the retained fraction.
+
+**Evolution.** An operator acts on vectors. An eigenstate is multiplied by a number called an eigenvalue. An observable represents a measurable quantity. The Hamiltonian $H_{\rm energy}$ represents energy and generates time evolution. Unitary evolution preserves overlaps and can be reversed. An expectation value is the predicted mean over many equal preparations.
+
+**Fields and particles.** A field assigns physical quantities throughout spacetime. A mode is one independent wave pattern. First quantization describes a wave state for a given particle or fixed system. Second quantization uses operators that add or remove excitations of field modes. The vacuum contains no particles relative to a chosen particle definition. Fermions permit zero or one particle per complete single-particle state. A bosonic mode permits many.
+
+**Spin.** Spin is intrinsic angular momentum. A spinor is a set of amplitudes mixed by rotations that reverse sign after a full turn for spin one half. A Dirac field is a relativistic spinor field governed by a first-order wave equation. Mass sets an energy scale even at zero spatial momentum.
+
+### Calculus, matrices and tensors
+
+**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ denotes structural equivalence or a stated approximation. $\Rightarrow$ means implies. $\neg$ negates a statement.
+
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes a time derivative. A prime on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. $O(x^n)$ limits magnitude by a constant times $|x|^n$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+
+**Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For matrices $[A,B]=AB-BA$ is a commutator and $\{A,B\}=AB+BA$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
+
+**Tensors.** A tensor represents the same geometric object in different coordinates. Lower and upper indices label components in a basis and its dual. Repeated contracted indices are summed. Spacetime indices cover four directions and spatial ones three. $g^{ab}$ is the inverse metric. $dV$ is physical volume.
+
+**Curvature.** The Riemann tensor records how covariant derivatives fail to commute. Contracting it gives Ricci curvature $R_{ab}$. Tracing again gives scalar curvature $R_{\rm scalar}$. $G_{ab}$ is Ricci minus half that scalar times the metric. $T_{ab}$ is stress and energy. An isometry preserves metric distances.
+
+### Quantum operators and domains
+
+**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. $\langle f|g\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
+
+**Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a specified range of values. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
+
+**Function spaces.** $L^2$ means square integrable for the stated measure. $H^1$ requires square integrability of the field and its first weak derivatives, defined by integration by parts against smooth test functions. A dense set approximates any vector. An integral kernel is the function specifying the weights in an integral operator. The null space of a map comprises inputs sent to zero.
+
+**Spin algebra.** The Pauli matrices $X,Y,Z$ or $\sigma_1,\sigma_2,\sigma_3$ send $(v_1,v_2)$ respectively to $(v_2,v_1)$, $(-iv_2,iv_1)$ and $(v_1,-v_2)$. Gamma matrices implement the metric through the Clifford anticommutator. An operator star denotes adjoint. CAR means canonical anticommutation relations for fermions. Fock space collects all particle-number sectors, antisymmetric for fermions and symmetric for bosons.
+
+**Fields.** Smearing means averaging against a smooth test function. A representation realizes algebraic relations by operators. A quasifree state fixes higher correlations by pairings. The Hadamard condition fixes the local singularity structure of a two-point function so geometric subtraction can define finite local averages.
+
+### From geometry to a Dirac field
+
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. $n_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+
+**Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
+
+**Field algebra.** A conserved current has vanishing covariant divergence. Integrating the Dirac current through a Cauchy slice gives a conserved norm. $a(f)$ removes a fermion in a test state $f$ in a particle realization. Its adjoint adds one. Their anticommutator with matching labels is the identity for normalized modes. For independent modes it vanishes. Chirality is the sign of the handedness matrix $\gamma_5$ in four dimensions.
+
+**Symmetry and locality.** A unitary intertwiner carries one representation to another while respecting each operator. A vacuum is invariant under the specified symmetries and has the required energy property where this exists. Local observables commute at spacelike separation. Anticommutation applies to odd fermionic fields. A change of frame must transform all tensor indices consistently for a law to be covariant.
+
+**Input and evidence.** A postulate is an assumption. A deduction is a consequence established under the stated assumptions. A numerical check tests a finite list of evaluations. It cannot establish an assertion over every possible state or spacetime.
+
+### Matter, inertia and symmetry
+
+**Mach's principle.** The weak question is whether matter influences inertial axes. The strong test here asks whether the specified matter data and laws determine inertial geometry uniquely, up to changes of description. The matter data, allowed geometries and equivalence rule are parts of the test. Requiring matter to exist is weaker than proving uniqueness.
+
+**Allowed transformations.** A gauge transformation changes description while preserving physical predictions. A diffeomorphism smoothly relabels points and has a smooth inverse. A Killing vector generates an infinitesimal metric symmetry. A freely falling observer carries nonrotating axes by parallel transport. Frame dragging is an influence of moving matter on these axes.
+
+**Topology.** $S^n$ is a sphere of dimension $n$. A covering space represents each point below by one or more points above. A quotient identifies points by a rule. Projective space $\mathbb{RP}^3$ pairs opposite points of $S^3$. A compact space admits a finite subcover of any open cover. It can support infinitely many wave patterns.
+
+**Rotations.** $SO(3)$ is the group of proper rotations in three dimensions. $SU(2)$ is its double cover, representable by unit quaternions. A spin structure specifies consistent lifts of oriented frames for spinors. In the projective examples $\epsilon_{\rm spin}=\pm1$ relates antipodal representatives in the chosen frame. The metric alone cannot specify that sign.
+
+**Matter model.** Dust is freely falling matter with negligible pressure. A comoving coordinate stays fixed on a matter trajectory. Homogeneity makes all places equivalent under spatial symmetries. Isotropy makes all directions about a point equivalent. The scale factor $a$ converts fixed spatial coordinates to physical lengths. $H=\dot a/a$ measures fractional expansion per unit proper time.
+
+### What the five theorems test
+
+**Logical scope.** A no-go theorem excludes a possibility under stated assumptions. In $H_{\rm premise}\Rightarrow C_{\rm claim}$ the first symbol collects assumptions and the second is the resulting statement. If one assumption fails, this proof cannot decide that case. Refutation would require all assumptions and a false conclusion.
+
+**Coleman and Mandula.** The Poincaré group combines translations, rotations and changes of inertial velocity in flat spacetime. The scattering matrix or S-matrix maps incoming particles to outgoing ones. Subject to spectrum, regularity and nontrivial scattering assumptions, the theorem separates ordinary continuous spacetime symmetries from internal ones changing particle labels.
+
+**Haag, Lopuszanski and Sohnius.** A graded symmetry has even and odd generators and uses an anticommutator for two odd ones. Supersymmetry permits odd generators connecting bosons and fermions. The theorem classifies these extensions under scattering assumptions. $P_\mu$ generates translations. $Q_\alpha$ is a spinor generator and its bar denotes conjugation. Central charges $Z^{IJ}$ commute with the generators.
+
+**Weinberg and Witten.** Helicity is spin along motion. With the required Lorentz transformation laws and matrix elements, a massless particle of absolute helicity above one half cannot carry the corresponding conserved charge. Above one it cannot carry the stipulated four-momentum through a Lorentz-covariant conserved stress tensor. These are separate tests.
+
+**Nielsen and Ninomiya.** A lattice replaces continuous positions by sites. A regulator controls short distances. Locality, translation symmetry, the relevant reality and chiral conditions and the desired continuum limit constrain how many species occur. Doubling means extra patterns behaving like particles near zeros of the lattice operator.
+
+**Haag.** A unitary identification at a fixed time relates fields by the same reversible change of basis. With the required vacuum, covariance and other field assumptions it can force an apparently interacting field to be free. Finite volume alone guarantees no such identification.
+
+### The expanding space and its light signal
+
+**Size and clocks.** A point on the unit three-sphere is $q$. Its opposite $-q$ represents the same place. The unit spatial volume is $V_0=\pi^2$. Conformal time $\eta$ measures how far light travels on that unit map. Wristwatch time satisfies $dt=a\,d\eta$. A prime differentiates with respect to $\eta$. A dot differentiates with respect to $t$. The symbol $U$ in the fluid equations is the velocity of a comoving observer.
+
+**Matter.** $\rho_d,\rho_r$ are matter and radiation energy densities. Their pressures are zero and $\rho_r/3$. $M_{\rm dust}$ is total dust mass. $Q_{\rm rad}$ is radiation energy times size. These conserved quantities fix $A_{\rm dust}=4\pi G M_{\rm dust}/(3V_0)$ and $B_{\rm rad}^2=8\pi G Q_{\rm rad}/(3V_0)$. Both length parameters are positive. $C_{\rm size}$ is the square root of their squared sum.
+
+**Light echo.** An echo is light reaching the emitter again at a later event. $\phi_{\rm echo}$ is the inverse tangent of the dust length divided by the radiation length. $\eta_f$ ends the allowed interval and $\eta_*$ gives maximum size $a_*$. Subscripts $e,r$ mark emission and reception. $d_{\rm echo}$ measures the offset of emission from $\phi_{\rm echo}$.
+
+**Measurements.** $1+z_{\rm red}=a_r/a_e$ compares the wavelengths, and $\Delta t$ measures the travel time. $L_{\rm delay}$ is the delay for zero redshift and $K_{\rm shift}$ is minus the redshift slope against emission time there. A negative redshift means a shorter returning wavelength. A limit at zero size is outside the model.
+
+**Particle energy.** The mass law is a separate physical assumption. $y$ fixes its strength. $\mu_{\rm mass}=a m_{\rm fermion}$ is the particle mass $m_{\rm fermion}$ in conformal units. A wave with conformal energy $E_n$ has local energy $E_n/a$.
+
+### Spin, return and lattice zeros
+
+**Modes.** $n$ counts spatial levels from zero. The spatial Dirac eigenvalue $\lambda_n$ has magnitude $n+3/2$ with sign fixed by $\epsilon_{\rm spin}$ and whether $n$ is even or odd. $d_n=(n+1)(n+2)$ is the number of independent states with that eigenvalue. Energy $E_n$ is the positive square root of $\lambda_n^2+\mu_{\rm mass}^2$. The two signs can give identical energies.
+
+**Return.** $U_n$ advances the pair of amplitudes by the specified interval $s_{\rm interval}$ of conformal time. A circuit takes $\pi$. A lower component of magnitude $0.6$ gives weight $0.36$. $P_n$ is this squared magnitude for initial vector $(1,0)$. It depends on the basis. It does not count creation of particles.
+
+**Grid.** The four angles $u_{\rm grid}$ label momenta in a flat grid comparison. Each can be zero or $\pi$ at a corner. $h_{\rm corner}$ counts the latter choices. Each gives an extra sign reversal to the slope. $W$ is the Wilson mass, twice that count at a corner. It lifts extra zeros of $D_{\rm grid}$ by adding a momentum-dependent scalar to the operator.
+
+**Why the grid is finite.** With $N_{\rm modes}$ independent fermion modes each can be empty or occupied. This gives $2^{N_{\rm modes}}$ configurations. Restricting to a finite set of modes is a separate choice from restricting the spatial volume.
+
+### Spinor calculation and representations
+
+**Spatial frame.** $\bar E_i$ and $E_i$ denote the unit-map and physical orthonormal axes. $\pi_1\Sigma$ records loops up to continuous deformation and $\mathbb Z_2$ is the two-element group of sign choices. A homomorphism preserves group multiplication. The spin bundle $S_\epsilon$ carries spinors with the stated sign and $D_\epsilon$ differentiates them spatially.
+
+**Conformal rescaling.** $\bar g$ removes the factor $a^2$ from the spacetime metric. $\chi_{\rm spinor}=a^{3/2}\psi$ removes the spatial volume weight from the wavefunction. The positive-energy projection selects the vacuum for the generator $H_\mu$ of conformal evolution. $\mathcal K$ contains the square-integrable pairs of spinors. $b(f)$ is the fermion field smeared against $f$.
+
+**Angular momentum.** $X_i$ are left-invariant differentiations. $c_i=i\sigma_i$ are spatial Clifford matrices. $l$ is a nonnegative integer and $j=l/2$ gives orbital angular momentum with generators $J_i$. $\mathbf S$ denotes spin one half. The combined momentum has label $j_{\rm total}=j\pm1/2$ when the indicated representation exists. The alternating symbol fixes orientation. The sign of the central group element restricts parity.
+
+**Mode matrices.** $\tau_1,\tau_3$ act like Pauli matrices on upper and lower components. $H_n$ is the generator restricted to one level. A zero mass gives complete transfer after one circuit. The same calculation for nonzero mass depends on level. Local field algebra distinguishes a region from its causal complement by the propagation of disturbances.
+
+**Finite approximation.** $b_j$ removes one occupied mode and $p_j=b_j^*b_j$ projects onto its occupied state. A finite occupation algebra admits a matrix realization. An infinite set of modes requires a separate test of representation equivalence.
+
+### Further notation for the derivations
+
+**Matter and waves.** $U$ is the fluid four-velocity, the unit tangent to its paths. Differentiating along it gives $\nabla_U$. $\ell$ measures the physical separation of neighboring observers. $p$ is pressure and $p_d,p_r$ separate the pressureless matter and radiation contributions. $\beta$ in a tensor component is a spacetime index.
+
+**Energies and angles.** $U_{\rm evol}$ evolves all spinor modes over an interval. $U_n$ is the restriction to mode $n$. $E$ is a conformal energy and $E_n$ its positive value in one mode. $j_{\rm total}$ labels combined orbital and spin angular momentum. $\mathbf J$ collects its orbital generators $J_i$. $f(q)$ is the value of a spinor test function at a representative $q$.
+
+**Finite sets.** $D_{\rm local}$ is the proposed finite dimension of the space carrying all the fermion operators. Each independent mode admits two occupations, empty and filled. Commuting projections allow simultaneous classification by all these choices. $\nu$ on a lattice momentum labels one of four directions.
+
+**Calculus.** $\arctan$ is the principal inverse tangent with values strictly between $-\pi/2$ and $\pi/2$. A double dot denotes two derivatives in proper time. A dagger is the adjoint, the conjugate transpose for matrices. An infinity sign denotes an unbounded limit.
+
+<!-- End definitions -->
+
 **A 3+1-dimensional construction with matter-determined expansion and a quantized spinor.** Can matter fix the inertial geometry of a universe that supports a Dirac field while familiar particle-physics impossibility proofs lose their premises?
 
 > **Answer.** Yes for a stated cosmological version of Mach's principle and the standard flat-space arguments specified below. The stronger universal demand fails. One of the five results is a question about a regulator, and an elementary impossibility proof still works on this very spacetime.
@@ -30,13 +176,13 @@ Here $h$ is the induced unit round metric. The quotient is smooth, orientable an
 
 ### Time is a real coordinate
 
-For $a>0$, the metric has one positive and three negative directions. Proper time on a comoving worldline obeys $dt=a\,d\eta$, with $u=\partial_t=a^{-1}\partial_\eta$ future unit. Constant-$\eta$ slices have spatial volume $V_0 a^3$. The gradient of $\eta$ is timelike. The coordinate exists globally even though its range is bounded.
+For $a>0$, the metric has one positive and three negative directions. Proper time on a comoving worldline obeys $dt=a\,d\eta$, with $U=\partial_t=a^{-1}\partial_\eta$ future unit. Constant-$\eta$ slices have spatial volume $V_0 a^3$. The gradient of $\eta$ is timelike. The coordinate exists globally even though its range is bounded.
 
 Parametrize a future causal curve by $\eta$. Its $h$-speed is at most one. If its limiting time lay in the open interval, its spatial projection would be Cauchy and have a limit by completeness. Continuing vertically would extend the curve. Thus every inextendible causal curve meets each slice exactly once. This proves global hyperbolicity directly [G1]. There is no identification in time. The singular endpoints found below are excluded.
 
 ### Spin and transport
 
-A left-invariant frame on $SU(2)$ descends and gives a global frame on $\Sigma$. Adding $u$ and scaling the spatial frame by $a^{-1}$ gives a time-oriented tetrad. The tangent bundle is trivial, so spin structures exist. Relative to this frame they differ by $\mathrm{Hom}(\pi_1\Sigma,\mathbb Z_2)=\mathbb Z_2$. We must specify a sign $\epsilon=\pm1$. The classical fluids cannot distinguish these two choices.
+A left-invariant frame on $SU(2)$ descends and gives a global frame on $\Sigma$. Adding $U$ and scaling the spatial frame by $a^{-1}$ gives a time-oriented tetrad. The tangent bundle is trivial, so spin structures exist. Relative to this frame they differ by $\mathrm{Hom}(\pi_1\Sigma,\mathbb Z_2)=\mathbb Z_2$. We must specify a sign ${\epsilon_{\mathrm{spin}}}=\pm1$. The classical fluids cannot distinguish these two choices.
 
 The physical connection is Levi-Civita. The bracket of an invariant frame need not vanish. Its nonzero bracket is compatible with zero torsion. No extra independent connection, torsion source, twisted time or nonlocal product enters the construction.
 
@@ -44,14 +190,14 @@ The physical connection is Levi-Civita. The bracket of an invariant frame need n
 
 **Theory sector.** Require round homogeneous and isotropic slices, a common comoving velocity, no cosmological constant and no sources other than separately conserved noninteracting pressureless dust and radiation. This is a restriction of general relativity. It excludes free gravitational waves before any matter measurements are made. The Dirac probe in section 06 is omitted from the source.
 
-For a perfect fluid $T_{\alpha\beta}=(\rho+p)u_\alpha u_\beta-pg_{\alpha\beta}$, conservation gives $\dot\rho+3H(\rho+p)=0$, where $H=\dot a/a$ and a dot denotes a proper-time derivative. With $p_d=0$ and $p_r=\rho_r/3$ the two constants are
+For a perfect fluid $T_{\alpha\beta}=(\rho+p)U_\alpha U_\beta-pg_{\alpha\beta}$, conservation gives $\dot\rho+3H(\rho+p)=0$, where $H=\dot a/a$ and a dot denotes a proper-time derivative. With $p_d=0$ and $p_r=\rho_r/3$ the two constants are
 
 $$
-M_d=V_0 a^3\rho_d,\qquad Q=V_0 a^4\rho_r,\qquad
-A=\frac{4\pi G M_d}{3V_0},\qquad B^2=\frac{8\pi G Q}{3V_0}.
+M_{\rm dust}=V_0 a^3\rho_d,\qquad {Q_{\mathrm{rad}}}=V_0 a^4\rho_r,\qquad
+{A_{\mathrm{dust}}}=\frac{4\pi G M_{\rm dust}}{3V_0},\qquad {B_{\mathrm{rad}}}^2=\frac{8\pi G {Q_{\mathrm{rad}}}}{3V_0}.
 $$
 
-Take $A,B>0$. Dust rest mass is $M_d$. The radiation's total energy is $Q/a$, so $Q$ is a conserved radiation parameter. Both $A$ and $B$ have dimensions of length. The curvature normalization fixes the meaning of $a$. Time $\eta$ is dimensionless. These integrated data contain information beyond local density measurements at an unspecified time.
+Take ${A_{\mathrm{dust}}},{B_{\mathrm{rad}}}>0$. Dust rest mass is $M_{\rm dust}$. The radiation's total energy is ${Q_{\mathrm{rad}}}/a$, so ${Q_{\mathrm{rad}}}$ is a conserved radiation parameter. Both ${A_{\mathrm{dust}}}$ and ${B_{\mathrm{rad}}}$ have dimensions of length. The curvature normalization fixes the meaning of $a$. Time $\eta$ is dimensionless. These integrated data contain information beyond local density measurements at an unspecified time.
 
 ### Einstein equations and the unique maximal history
 
@@ -59,24 +205,24 @@ With primes for conformal derivatives, the Friedmann and acceleration equations 
 
 $$
 H^2+\frac1{a^2}=\frac{8\pi G}{3}(\rho_d+\rho_r),\quad
-(a')^2+a^2=2Aa+B^2,\quad
-a''+a=A .
+(a')^2+a^2=2{A_{\mathrm{dust}}}a+{B_{\mathrm{rad}}}^2,\quad
+a''+a={A_{\mathrm{dust}}} .
 $$
 
 The last relation follows also at a turning point from $a''=a(\dot a^2+a\ddot a)$ and $\ddot a/a=-4\pi G(\rho_d+2\rho_r)/3$. Dividing a differentiated constraint by $a'$ would lose precisely that point. Compare the two-fluid framework in [C1].
 
-Every oscillator solution has center $A$ and amplitude $C=\sqrt{A^2+B^2}$ by the constraint. Translate the past zero to $\eta=0$. The expanding slope there is $B$. The unique positive arch and its comoving age are
+Every oscillator solution has center ${A_{\mathrm{dust}}}$ and amplitude ${C_{\mathrm{size}}}=\sqrt{{A_{\mathrm{dust}}}^2+{B_{\mathrm{rad}}}^2}$ by the constraint. Translate the past zero to $\eta=0$. The expanding slope there is ${B_{\mathrm{rad}}}$. The unique positive arch and its comoving age are
 
 $$
-a=A(1-\cos\eta)+B\sin\eta,\qquad
-t=A(\eta-\sin\eta)+B(1-\cos\eta).
+a={A_{\mathrm{dust}}}(1-\cos\eta)+{B_{\mathrm{rad}}}\sin\eta,\qquad
+t={A_{\mathrm{dust}}}(\eta-\sin\eta)+{B_{\mathrm{rad}}}(1-\cos\eta).
 $$
 
 The zero is a limiting value of this explicit formula. No regular initial slice at zero size is assumed.
 
 ## 04  What is Machian here?
 
-**Conditional result.** Fix the laws and topology of sections 02–03. For each positive pair $(M_d,Q)$ there is one maximal connected positive scale-factor history up to time origin and spatial isometry. It determines the metric and inertial connection up to diffeomorphism. The proof is the oscillator constraint in section 03. The term “Mach's principle” covers several inequivalent criteria [M1] [M2].
+**Conditional result.** Fix the laws and topology of sections 02–03. For each positive pair $(M_{\rm dust},{Q_{\mathrm{rad}}})$ there is one maximal connected positive scale-factor history up to time origin and spatial isometry. It determines the metric and inertial connection up to diffeomorphism. The proof is the oscillator constraint in section 03. The term “Mach's principle” covers several inequivalent criteria [M1] [M2].
 
 | Question | Result and reason |
 |---|---|
@@ -87,10 +233,10 @@ The zero is a limiting value of this explicit formula. No regular initial slice 
 
 ### A measurable meaning of inertia
 
-The total fluid has $\rho+p>0$. Its future unit timelike eigenvector specifies $u$ uniquely. The flow is geodesic, hypersurface orthogonal and shear-free. In proper time, for any time-independent spatial frame $\bar E_i$ orthonormal for $h$, the Christoffel term is $\nabla_u\bar E_i=H\bar E_i$. Consequently $E_i=a^{-1}\bar E_i$ is parallel along the fluid worldlines. A freely carried gyroscope keeps its components relative to these axes. The relative acceleration of nearby comoving points separated by $\ell=a\,\delta\chi$ is
+The total fluid has $\rho+p>0$. Its future unit timelike eigenvector specifies $U$ uniquely. The flow is geodesic, hypersurface orthogonal and shear-free. In proper time, for any time-independent spatial frame $\bar E_i$ orthonormal for $h$, the Christoffel term is $\nabla_U\bar E_i=H\bar E_i$. Consequently $E_i=a^{-1}\bar E_i$ is parallel along the fluid worldlines. A freely carried gyroscope keeps its components relative to these axes. The relative acceleration of nearby comoving points separated by $\ell=a\,\delta\chi$ is
 
 $$
-\frac{\ddot\ell}{\ell}=-\frac{A}{a^3}-\frac{B^2}{a^4}.
+\frac{\ddot\ell}{\ell}=-\frac{{A_{\mathrm{dust}}}}{a^3}-\frac{{B_{\mathrm{rad}}}^2}{a^4}.
 $$
 
 This is tidal focusing determined by matter. Homogeneity permits no independent rotating current here. It cannot test exact dragging by arbitrarily moving sources.
@@ -99,22 +245,22 @@ This is tidal focusing determined by matter. Homogeneity permits no independent 
 
 ## 05  E1 and E2. A return before recollapse ends
 
-Write $\phi=\arctan(A/B)$, so $0<\phi<\pi/2$ and $a=A+C\sin(\eta-\phi)$. Then $\eta_f=\pi+2\phi$, the peak is at $\eta_*=\eta_f/2$ and $a_*=A+C$. There $\ddot a=-C/a_*^2<0$. This is a maximum. At the two ends the radiation density diverges, proper time is finite and the comoving geodesics are incomplete. The spatial slices have no boundary.
+Write ${\phi_{\mathrm{echo}}}=\arctan({A_{\mathrm{dust}}}/{B_{\mathrm{rad}}})$, so $0<{\phi_{\mathrm{echo}}}<\pi/2$ and $a={A_{\mathrm{dust}}}+{C_{\mathrm{size}}}\sin(\eta-{\phi_{\mathrm{echo}}})$. Then $\eta_f=\pi+2{\phi_{\mathrm{echo}}}$, the peak is at $\eta_*=\eta_f/2$ and $a_*={A_{\mathrm{dust}}}+{C_{\mathrm{size}}}$. There $\ddot a=-{C_{\mathrm{size}}}/a_*^2<0$. This is a maximum. At the two ends the radiation density diverges, proper time is finite and the comoving geodesics are incomplete. The spatial slices have no boundary.
 
 ![The scale factor rises from zero to eight and then falls to zero, with excluded endpoints.](figures/history.png)
 
-*Figure 2. E1 uses $A=3$, $B=4$, hence $C=5$. Proper time is the area under the curve. A zero of the expansion at positive density is possible here because curvature enters the constraint.*
+*Figure 2. E1 uses ${A_{\mathrm{dust}}}=3$, ${B_{\mathrm{rad}}}=4$, hence ${C_{\mathrm{size}}}=5$. Proper time is the area under the curve. A zero of the expansion at positive density is possible here because curvature enters the constraint.*
 
 ### First returning null ray
 
-Changing a metric conformally preserves unparametrized null geodesics. On the cylinder a null ray traverses a unit-speed great circle. Its first return to a comoving emitter occurs at $\eta_r=\eta_e+\pi$, provided $0<\eta_e<2\phi$. There is never time for a second circuit. For pure radiation $A=0$ the available interval is exactly $\pi$ and even the first circuit fails for any interior emission.
+Changing a metric conformally preserves unparametrized null geodesics. On the cylinder a null ray traverses a unit-speed great circle. Its first return to a comoving emitter occurs at $\eta_r=\eta_e+\pi$, provided $0<\eta_e<2{\phi_{\mathrm{echo}}}$. There is never time for a second circuit. For pure radiation ${A_{\mathrm{dust}}}=0$ the available interval is exactly $\pi$ and even the first circuit fails for any interior emission.
 
-Put $d=\eta_e-\phi$. Since $t(\eta)=A\eta+B-a'(\eta)$, light emitted at size $a_e$ and received at $a_r$ satisfies
+Put ${d_{\mathrm{echo}}}=\eta_e-{\phi_{\mathrm{echo}}}$. Since $t(\eta)={A_{\mathrm{dust}}}\eta+{B_{\mathrm{rad}}}-a'(\eta)$, light emitted at size $a_e$ and received at $a_r$ satisfies
 
 $$
-a_e=A+C\sin d,\qquad a_r=A-C\sin d,\qquad
-\Delta t=A\pi+2C\cos d,\qquad
-1+z=\frac{a_r}{a_e}.
+a_e={A_{\mathrm{dust}}}+{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad a_r={A_{\mathrm{dust}}}-{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad
+\Delta t={A_{\mathrm{dust}}}\pi+2{C_{\mathrm{size}}}\cos {d_{\mathrm{echo}}},\qquad
+1+{z_{\mathrm{red}}}=\frac{a_r}{a_e}.
 $$
 
 Successive pulses have $d\eta_r=d\eta_e$, hence $dt_r/dt_e=a_r/a_e$. This proves the redshift formula for identical reference clocks. A detector whose own frequency varies with the spinor mass would need calibration. Section 06 uses this relation to infer the matter content.
@@ -123,48 +269,48 @@ Successive pulses have $d\eta_r=d\eta_e$, hence $dt_r/dt_e=a_r/a_e$. This proves
 
 ![Two scale factors cross at the same emission offset as the maximum of the travel time.](figures/echo.png)
 
-*Figure 3. E2 samples 31 emission offsets $d$ for the same universe as E1. Both horizontal axes use $d$. The return changes from redshift to blueshift at the delay maximum. Outer ticks are rounded.*
+*Figure 3. E2 samples 31 emission offsets ${d_{\mathrm{echo}}}$ for the same universe as E1. Both horizontal axes use ${d_{\mathrm{echo}}}$. The return changes from redshift to blueshift at the delay maximum. Outer ticks are rounded.*
 
 ### A two-parameter inverse problem
 
-Suppose an observer knows the topology and recognizes the first return, with nearby pulses labeled by their emission proper times. The zero of $z$ occurs only at $d=0$. Measure the delay $L$ there and the negative slope $K=-dz/dt_e$ there. Since $dt_e/dd=a_e$,
+Suppose an observer knows the topology and recognizes the first return, with nearby pulses labeled by their emission proper times. The zero of ${z_{\mathrm{red}}}$ occurs only at ${d_{\mathrm{echo}}}=0$. Measure the delay ${L_{\mathrm{delay}}}$ there and the negative slope ${K_{\mathrm{shift}}}=-d{z_{\mathrm{red}}}/dt_e$ there. Since $dt_e/d{d_{\mathrm{echo}}}=a_e$,
 
 $$
-L=\pi A+2C,\quad K=2C/A^2,\qquad
-A=\frac{2L}{\pi+\sqrt{\pi^2+4KL}},\quad C=KA^2/2,\quad B=\sqrt{C^2-A^2}.
+{L_{\mathrm{delay}}}=\pi {A_{\mathrm{dust}}}+2{C_{\mathrm{size}}},\quad {K_{\mathrm{shift}}}=2{C_{\mathrm{size}}}/{A_{\mathrm{dust}}}^2,\qquad
+{A_{\mathrm{dust}}}=\frac{2{L_{\mathrm{delay}}}}{\pi+\sqrt{\pi^2+4{K_{\mathrm{shift}}}{L_{\mathrm{delay}}}}},\quad {C_{\mathrm{size}}}={K_{\mathrm{shift}}}{A_{\mathrm{dust}}}^2/2,\quad {B_{\mathrm{rad}}}=\sqrt{{C_{\mathrm{size}}}^2-{A_{\mathrm{dust}}}^2}.
 $$
 
-The positive root is unique. Require $C>A>0$. Data with $KA\le2$ fail this strictly two-fluid model. E2 gives $L=3\pi+10$, $K=10/9$ and recovers $(3,4)$. The measurement uses a family of pulses, since a single pulse supplies no derivative. It measures parameters conditional on the laws and the path identification. No claim about detecting cosmic topology in our sky is implied.
+The positive root is unique. Require ${C_{\mathrm{size}}}>{A_{\mathrm{dust}}}>0$. Data with ${K_{\mathrm{shift}}}{A_{\mathrm{dust}}}\le2$ fail this strictly two-fluid model. E2 gives ${L_{\mathrm{delay}}}=3\pi+10$, ${K_{\mathrm{shift}}}=10/9$ and recovers $(3,4)$. The measurement uses a family of pulses, since a single pulse supplies no derivative. It measures parameters conditional on the laws and the path identification. No claim about detecting cosmic topology in our sky is implied.
 
 ### A radiation-dependent test fermion
 
 Introduce an external scalar mass with dimensionless coupling $y\ge0$,
 
 $$
-m(\eta)=y\,\rho_r^{1/4}=\mu/a,\qquad \mu=y(Q/V_0)^{1/4}.
+{m_{\mathrm{fermion}}}(\eta)=y\,\rho_r^{1/4}={\mu_{\mathrm{mass}}}/a,\qquad {\mu_{\mathrm{mass}}}=y({Q_{\mathrm{rad}}}/V_0)^{1/4}.
 $$
 
-This is a phenomenological choice motivated by the radiation energy scale. It makes $am$ constant without a preferred coordinate in the mass prescription. It does not derive the electron mass or the value of $y$. For $\mu=2$ at the E1 peak the physical mass is $1/4$ in inverse length units. A varying external mass allows energy exchange. A self-consistent source would require the fluid response and a renormalized stress tensor.
+This is a phenomenological choice motivated by the radiation energy scale. It makes $a{m_{\mathrm{fermion}}}$ constant without a preferred coordinate in the mass prescription. It does not derive the electron mass or the value of $y$. For ${\mu_{\mathrm{mass}}}=2$ at the E1 peak the physical mass is $1/4$ in inverse length units. A varying external mass allows energy exchange. A self-consistent source would require the fluid response and a renormalized stress tensor.
 
 ## 07  An exact free Dirac quantum theory
 
 Write $\bar g=d\eta^2-h$ and distinguish the Dirac operator of each metric by a subscript. Use gamma matrices satisfying $\{\gamma^a,\gamma^b\}=2\,\mathrm{diag}(1,-1,-1,-1)^{ab}I$. With spin frames identified by conformal rescaling, the four-dimensional transformation law [G4] gives
 
 $$
-(i\not{\nabla}_g-m)\psi
-=a^{-5/2}(i\not{\nabla}_{\bar g}-\mu)\chi,\qquad
-\chi=a^{3/2}\psi .
+(i\not{\nabla}_g-{m_{\mathrm{fermion}}})\psi
+=a^{-5/2}(i\not{\nabla}_{\bar g}-{\mu_{\mathrm{mass}}}){\chi_{\rm spinor}},\qquad
+{\chi_{\rm spinor}}=a^{3/2}\psi .
 $$
 
 The time derivative before rescaling contains $3a'/(2a)$. The factor $a^{3/2}$ removes it and preserves the positive Dirac norm since $dV_{a^2h}=a^3dV_h$. On the two copies of the rank-two spatial spin bundle $S_\epsilon$, in a constant choice of spin basis,
 
 $$
-i\partial_\eta\chi=H_\mu\chi,\quad
-H_\mu=\begin{pmatrix}\mu&D_\epsilon\\D_\epsilon&-\mu\end{pmatrix},
-\quad H_\mu^2=(D_\epsilon^2+\mu^2)I_2.
+i\partial_\eta{\chi_{\rm spinor}}=H_\mu{\chi_{\rm spinor}},\quad
+H_\mu=\begin{pmatrix}{\mu_{\mathrm{mass}}}&D_\epsilon\\D_\epsilon&-{\mu_{\mathrm{mass}}}\end{pmatrix},
+\quad H_\mu^2=(D_\epsilon^2+{\mu_{\mathrm{mass}}}^2)I_2.
 $$
 
-The spatial operator is self-adjoint on $H^1$ by ellipticity on a closed spin manifold. The evolution $U(s)=\exp(-isH_\mu)$ is unitary on $\mathcal K=L^2(\Sigma,S_\epsilon\oplus S_\epsilon;dV_h)$. Its physical-time generator for rescaled data is $H_\mu/a$. The conformal energy $E$ labels a mode. Its proper-time phase rate is $E/a$.
+The spatial operator is self-adjoint on $H^1$ by ellipticity on a closed spin manifold. The evolution $U_{\rm evol}({s_{\mathrm{interval}}})=\exp(-i{s_{\mathrm{interval}}}H_\mu)$ is unitary on $\mathcal K=L^2(\Sigma,S_\epsilon\oplus S_\epsilon;dV_h)$. Its physical-time generator for rescaled data is $H_\mu/a$. The conformal energy $E$ labels a mode. Its proper-time phase rate is $E/a$.
 
 ### Algebra, state and causality
 
@@ -181,48 +327,48 @@ Green hyperbolicity and causal propagation [G3] give graded locality for the spa
 
 ## 08  E3. Spectrum of the two spin structures
 
-Work in the descended left frame. Let $X_i$ be left-invariant fields generated by $-i\sigma_i$ on $SU(2)$, where $\sigma_i$ are Pauli matrices. Then $[X_i,X_j]=2\epsilon_{ijk}X_k$ and $\nabla_{X_i}X_j=\epsilon_{ijk}X_k$ for the bi-invariant unit metric. With $c_i=i\sigma_i$, the oriented Clifford product $c_1c_2c_3=I$ gives
+Work in the descended left frame. Let $X_i$ be left-invariant fields generated by $-i\sigma_i$ on $SU(2)$, where $\sigma_i$ are Pauli matrices. Then $[X_i,X_j]=2\varepsilon_{ijk}X_k$ and $\nabla_{X_i}X_j=\varepsilon_{ijk}X_k$ for the bi-invariant unit metric. With $c_i=i\sigma_i$, the oriented Clifford product $c_1c_2c_3=I$ gives
 
 $$
-D_\epsilon=\sum_i c_i X_i+\tfrac14\sum_{ijk}\epsilon_{ijk}c_ic_jc_k
-=\sum_i i\sigma_i X_i+\tfrac32 I,\qquad f(-q)=\epsilon f(q).
+D_\epsilon=\sum_i c_i X_i+\tfrac14\sum_{ijk}\varepsilon_{ijk}c_ic_jc_k
+=\sum_i i\sigma_i X_i+\tfrac32 I,\qquad f(-q)={\epsilon_{\mathrm{spin}}} f(q).
 $$
 
-Here the three-index symbol is the alternating tensor. The scalar sign $\epsilon$ labels the gluing in this frame. Reversing Clifford conventions can reverse the spectral signs. Compare the general lens-space multiplicity problem in [C2].
+Here the three-index symbol is the alternating tensor. The scalar sign ${\epsilon_{\mathrm{spin}}}$ labels the gluing in this frame. Reversing Clifford conventions can reverse the spectral signs. Compare the general lens-space multiplicity problem in [C2].
 
 ### Count before taking the quotient
 
-By the Peter–Weyl decomposition, matrix coefficients of spin $j=l/2$ for integer $l\ge0$ have a spectator multiplicity $l+1$. Differentiating right multiplication acts on the other factor by $-2iJ_i$. The differential term becomes $4\mathbf S\cdot\mathbf J$ with $\mathbf S=\boldsymbol\sigma/2$. On total spin $f=j\pm1/2$ it contributes $2[f(f+1)-j(j+1)-3/4]$.
+By the Peter–Weyl decomposition, matrix coefficients of spin $j=l/2$ for integer $l\ge0$ have a spectator multiplicity $l+1$. Differentiating right multiplication acts on the other factor by $-2iJ_i$. The differential term becomes $4\mathbf S\cdot\mathbf J$ with $\mathbf S=\boldsymbol\sigma/2$. On total spin $j_{\rm total}=j\pm1/2$ it contributes $2[j_{\rm total}(j_{\rm total}+1)-j(j+1)-3/4]$.
 
 | Branch | Eigenvalue and multiplicity on the cover |
 |---|---|
 | Upper, all $l$ | $l+3/2$ with multiplicity $(l+1)(l+2)$ |
 | Lower, $l\ge1$ | $-(l+1/2)$ with multiplicity $(l+1)l$ |
 
-The central element acts by $(-1)^l$. Keep only $(-1)^l=\epsilon$. For fixed magnitude $n+3/2$, the upper candidate has $l=n$ and the lower has $l=n+1$. Exactly one survives. The entire quotient spectrum is therefore
+The central element acts by $(-1)^l$. Keep only $(-1)^l={\epsilon_{\mathrm{spin}}}$. For fixed magnitude $n+3/2$, the upper candidate has $l=n$ and the lower has $l=n+1$. Exactly one survives. The entire quotient spectrum is therefore
 
 $$
-\lambda_n=\epsilon(-1)^n(n+3/2),\qquad
+\lambda_n={\epsilon_{\mathrm{spin}}}(-1)^n(n+3/2),\qquad
 d_n=(n+1)(n+2),\qquad n=0,1,\ldots .
 $$
 
-For each spatial eigenvector the four-component evolution has two energies $\pm E_n$, $E_n=\sqrt{\mu^2+\lambda_n^2}$. Both signs have multiplicity $d_n$. The spin choice changes the signed spatial operator. An energy measurement alone cannot tell the two choices apart.
+For each spatial eigenvector the four-component evolution has two energies $\pm E_n$, $E_n=\sqrt{{\mu_{\mathrm{mass}}}^2+\lambda_n^2}$. Both signs have multiplicity $d_n$. The spin choice changes the signed spatial operator. An energy measurement alone cannot tell the two choices apart.
 
 ## 09  E4. The spinor returns with a phase
 
 Consider a conformal interval of length $\pi$ entirely inside the history. Let $\tau_i$ denote the Pauli matrices acting on the two copies of $S_\epsilon$. In the mode of index $n$,
 
 $$
-U_n(s)=\cos(E_ns)I-i\frac{\sin(E_ns)}{E_n}
-(\lambda_n\tau_1+\mu\tau_3).
+U_n({s_{\mathrm{interval}}})=\cos(E_n{s_{\mathrm{interval}}})I-i\frac{\sin(E_n{s_{\mathrm{interval}}})}{E_n}
+(\lambda_n\tau_1+{\mu_{\mathrm{mass}}}\tau_3).
 $$
 
-The exact formula follows from $H_n^2=E_n^2I$. For $\mu=0$, $\cos(\pi E_n)=0$ and $\sin(\pi E_n)=(-1)^{n+1}$. The signs in section 08 cancel the alternation. Completeness gives an identity on the entire rescaled Cauchy space,
+The exact formula follows from $H_n^2=E_n^2I$. For ${\mu_{\mathrm{mass}}}=0$, $\cos(\pi E_n)=0$ and $\sin(\pi E_n)=(-1)^{n+1}$. The signs in section 08 cancel the alternation. Completeness gives an identity on the entire rescaled Cauchy space,
 
 $$
-U(\pi)=i\epsilon\tau_1,\qquad
+U_{\rm evol}(\pi)=i{\epsilon_{\mathrm{spin}}}\tau_1,\qquad
 \psi(\eta+\pi)=\left(\frac{a(\eta)}{a(\eta+\pi)}\right)^{3/2}
-i\epsilon\tau_1\psi(\eta) .
+i{\epsilon_{\mathrm{spin}}}\tau_1\psi(\eta) .
 $$
 
 The equality uses comoving frame identification. The volume change cancels the real prefactor in the norm. There is no requirement that the data equal themselves after a spatial circuit. The two times are different.
@@ -233,11 +379,11 @@ The equality uses comoving frame identification. The volume change cancels the r
 
 ### What the numbers measure
 
-For initial column $(1,0)$, the squared second component is $P_n=\lambda_n^2\sin^2(\pi E_n)/E_n^2$. With $\mu=2$, $E_0=5/2$ and $P_0=9/25$. The next weight is approximately $0.213516$. The uniform exchange is lost. This is a basis-specific test of the propagator. It is independent of $\epsilon$ and does not measure pair production. In fact $U$ commutes with the positive-energy projection of section 07. A claim to observe the overall spin sign would need a specified interference experiment.
+For initial column $(1,0)$, the squared second component is $P_n=\lambda_n^2\sin^2(\pi E_n)/E_n^2$. With ${\mu_{\mathrm{mass}}}=2$, $E_0=5/2$ and $P_0=9/25$. The next weight is approximately $0.213516$. The uniform exchange is lost. This is a basis-specific test of the propagator. It is independent of ${\epsilon_{\mathrm{spin}}}$ and does not measure pair production. In fact $U_{\rm evol}$ commutes with the positive-energy projection of section 07. A claim to observe the overall spin sign would need a specified interference experiment.
 
 ## 10  What happens to scattering symmetries?
 
-**Logical test.** A theorem proves $H\Rightarrow C$. If this universe lacks a premise, that argument supplies no inference to $C$ for the model. It also supplies no inference to $\neg C$. One must identify the physical object an alleged exception would realize. There are five different questions.
+**Logical test.** A theorem proves ${H_{\mathrm{premise}}}\Rightarrow {C_{\mathrm{claim}}}$. If this universe lacks a premise, that argument supplies no inference to ${C_{\mathrm{claim}}}$ for the model. It also supplies no inference to $\neg {C_{\mathrm{claim}}}$. One must identify the physical object an alleged exception would realize. There are five different questions.
 
 ### 1. Coleman–Mandula
 
@@ -271,7 +417,7 @@ The spatial quotient is continuous. It defines neither a mesh nor a lattice Dira
 
 *Figure 5. E5 is a separate flat Euclidean regulator test. Each dot is one corner, with counts 1, 4, 6, 4, 1. This graph uses four momentum coordinates and makes no causal claim about a discrete time.*
 
-Take dimensionless momentum $u_\nu$ modulo $2\pi$. The central-difference symbol $i\sum\gamma_\nu\sin u_\nu$ vanishes at all sixteen corners. With $h$ entries equal to $\pi$, orientation is $(-1)^h$. Adding a scalar Wilson term $W=\sum(1-\cos u_\nu)$ gives $D^\dagger D=(\sum\sin^2u_\nu+W^2)I$ and removes all zeros except the origin. It changes the chiral anticommutator to $2W\gamma_5$. No chiral lattice realization on the curved manifold has been established.
+Take dimensionless momentum ${u_{\mathrm{grid}}}_\nu$ modulo $2\pi$. The central-difference symbol $i\sum\gamma_\nu\sin {u_{\mathrm{grid}}}_\nu$ vanishes at all sixteen corners. With ${h_{\mathrm{corner}}}$ entries equal to $\pi$, orientation is $(-1)^{h_{\mathrm{corner}}}$. Adding a scalar Wilson term $W=\sum(1-\cos {u_{\mathrm{grid}}}_\nu)$ gives ${D_{\mathrm{grid}}}^\dagger {D_{\mathrm{grid}}}=(\sum\sin^2{u_{\mathrm{grid}}}_\nu+W^2)I$ and removes all zeros except the origin. It changes the chiral anticommutator to $2W\gamma_5$. No chiral lattice realization on the curved manifold has been established.
 
 ## 12  Interacting fields and a surviving no-go proof
 
@@ -285,9 +431,9 @@ In this universe there are Cauchy slices. What fails is the global boost argumen
 
 ### Proposition. No exact finite-dimensional representation
 
-Suppose the unital CAR algebra of section 07 acted on a nonzero finite-dimensional Hilbert space of dimension $D$. Choose any $N$ orthonormal modes and set $b_j=b(f_j)$. The projections $p_j=b_j^* b_j$ commute. Simultaneous diagonalization decomposes the space into the $2^N$ possible occupation sectors.
+Suppose the unital CAR algebra of section 07 acted on a nonzero finite-dimensional Hilbert space of dimension ${D_{\mathrm{local}}}$. Choose any ${N_{\mathrm{modes}}}$ orthonormal modes and set $b_j=b(f_j)$. The projections $p_j=b_j^* b_j$ commute. Simultaneous diagonalization decomposes the space into the $2^{N_{\mathrm{modes}}}$ possible occupation sectors.
 
-The self-adjoint operator $b_j+b_j^*$ squares to the identity. It interchanges occupations zero and one for mode $j$ and commutes with every other occupation projection. It gives an isomorphism between any two sectors differing at that bit. Thus all sectors have the same positive dimension and $2^N$ divides $D$. Since $N$ is arbitrary, this is impossible.
+The self-adjoint operator $b_j+b_j^*$ squares to the identity. It interchanges occupations zero and one for mode $j$ and commutes with every other occupation projection. It gives an isomorphism between any two sectors differing at that bit. Thus all sectors have the same positive dimension and $2^{N_{\mathrm{modes}}}$ divides ${D_{\mathrm{local}}}$. Since ${N_{\mathrm{modes}}}$ is arbitrary, this is impossible.
 
 > **Why the universal request fails.** This elementary no-go statement holds on the proposed spacetime itself and, more broadly, for continuum fields with arbitrarily many orthogonal CAR modes. It is independent of the five named theorems. A finite numerical cutoff can approximate a limited set of observables, at the cost of changing the algebra.
 
@@ -299,14 +445,14 @@ The self-adjoint operator $b_j+b_j^*$ squares to the identity. It interchanges o
 
 ### Five independent experiments in six languages
 
-All samples use the units of section 01. E1–E2 take $A=3$, $B=4$. In E3–E4 the massive case fixes $y$ so $\mu=2$. E5 uses lattice spacing one. Each row carries a case key and five numerical fields. In the project, open the folder for that example in [P2], then its code folder and the desired language.
+All samples use the units of section 01. E1–E2 take ${A_{\mathrm{dust}}}=3$, ${B_{\mathrm{rad}}}=4$. In E3–E4 the massive case fixes $y$ so ${\mu_{\mathrm{mass}}}=2$. E5 uses lattice spacing one. Each row carries a case key and five numerical fields. In the project, open the folder for that example in [P2], then its code folder and the desired language.
 
 | Test | Reproducible check |
 |---|---|
-| E1. History, 65 rows | The clock runs for $3(\pi+2\phi)+8=21.2857846$ units. The conformal constraint residual vanishes analytically. |
-| E2. Echo, 31 rows | For $d=\pm\phi/2$, both delays are $18.911611$. The two redshifts are about $-0.690282$ and $2.228744$, respectively. |
+| E1. History, 65 rows | The clock runs for $3(\pi+2{\phi_{\mathrm{echo}}})+8=21.2857846$ units. The conformal constraint residual vanishes analytically. |
+| E2. Echo, 31 rows | For ${d_{\mathrm{echo}}}=\pm{\phi_{\mathrm{echo}}}/2$, both delays are $18.911611$. The two redshifts are about $-0.690282$ and $2.228744$, respectively. |
 | E3. Levels, 16 rows | The first two multiplicities are 2 and 6. The corresponding massive energies are $5/2$ and $\sqrt{41}/2$. |
-| E4. Return, 32 rows | For $n=0$, $\epsilon=+1$, $\mu=2$ the first column is $(-4i/5,-3i/5)$ at one circuit. |
+| E4. Return, 32 rows | For $n=0$, ${\epsilon_{\mathrm{spin}}}=+1$, ${\mu_{\mathrm{mass}}}=2$ the first column is $(-4i/5,-3i/5)$ at one circuit. |
 | E5. Corners, 16 rows | The Wilson mass takes values $0,2,4,6,8$. Only one corner retains zero norm. |
 
 **Verification.** Python, Rust, C, Wolfram Language, Maple and MATLAB agreed with a 60-digit calculation to absolute error below $2.4\times10^{-14}$ across 4,800 fields. The reference uses quadrature, a weight count from angular momentum addition and a matrix exponential. It also checks the echo inversion. The tolerance was $10^{-10}$. The sources and repository record how to repeat the tests. Agreement cannot prove a global theorem or validate the model against nature.

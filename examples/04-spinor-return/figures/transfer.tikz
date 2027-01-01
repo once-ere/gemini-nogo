@@ -34,7 +34,7 @@
 \fill[Sea] (281.000,137.000) circle (2.7pt);
 \node[Slate,anchor=center] at (158,11) {Mode index};
 \node[Ink,anchor=center] at (374,124) {\textbf{Mass parameter}};
-\node[Sea,anchor=center] at (374,101) {$\mu=0$  (dots)};
-\node[Rust,anchor=center] at (374,80) {$\mu=2$  (bars)};
+\node[Sea,anchor=center] at (374,101) {${\mu_{\mathrm{mass}}}=0$  (dots)};
+\node[Rust,anchor=center] at (374,80) {${\mu_{\mathrm{mass}}}=2$  (bars)};
 \node[Slate,anchor=center] at (374,43) {First bar is 0.36};
 \end{tikzpicture}

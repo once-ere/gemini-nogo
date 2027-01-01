@@ -9,8 +9,8 @@
 \node[below left,Ink] at (37,70) {$-\pi$};
 \node[below right,Ink] at (279,70) {$\pi$};
 \node[below right,Ink] at (158,70) {$0$};
-\node[above right,Slate] at (158,119) {$\sin u$};
-\node[Slate] at (288,84) {$u$};
+\node[above right,Slate] at (158,119) {$\sin {u_{\mathrm{grid}}}$};
+\node[Slate] at (282,84) {${u_{\mathrm{grid}}}$};
 \node[Sea,anchor=west,font=\sffamily\bfseries] at (312,116) {One rising zero};
 \node[Ink,anchor=west] at (312,96) {near the center};
 \node[Rust,anchor=west,font=\sffamily\bfseries] at (312,61) {One falling zero};

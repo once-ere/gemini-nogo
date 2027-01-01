@@ -1,3 +1,33 @@
+# Definitions and notation for example 19
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Continuum and spectrum. A continuum has a continuous range of angular
+# frequencies omega. The spectral density J_spec weights the squared coupling
+# per frequency interval. In cutoff units it is (ln(2)/6) omega^5 exp(-omega).
+# The cutoff sets the scale above which the exponential suppresses faster modes.
+# Loss exponent. x_time is time times the cutoff frequency. For a difference of
+# one between the two forces, chi_loss = ln(2) times [1 - Re((1 - i
+# x_time)^(-4))]. Here i^2 = -1 and Re takes the real part of a complex number.
+# ln is the natural logarithm.
+# Visibility. V = exp(-chi_loss) is interference contrast divided by its initial
+# value. Its rate of change equals minus V times the slope of chi_loss. A
+# negative slope raises contrast while a nonnegative exponent keeps contrast at
+# most one.
+# Memory. Earlier forces affect later motion of the same field modes. Partial
+# recovery of contrast can occur as their phases realign. The comparison model
+# forgets a fixed fraction in each equal time step and gives 2^(-x_time).
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E19 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +65,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{604197}
-\definecolor{Rust}{HTML}{00705F}
-\definecolor{Pale}{HTML}{EEEAF9}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

@@ -1,3 +1,36 @@
+# Definitions and notation for example 7
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Shell and scales. A spherical layer of pressureless matter is labeled by blue
+# fraction u_dust = sin(chi)^2, where chi is its angle from the center. S =
+# L_dust (1 + s_dust u_dust) is a length. L_dust sets the central length. s_dust
+# controls how the profile changes with composition.
+# Tidal acceleration. A tide is relative acceleration per unit separation of
+# neighboring freely falling particles. Positive stretches, negative squeezes.
+# At maximum size b_tide = 1/(8 S^2). Each of two tangential rates K_perp equals
+# -b_tide. The radial rate K_r equals b_tide (s_dust u_dust - 1)/(1 + 3 s_dust
+# u_dust).
+# Focusing. G is Newton's constant and rho is rest mass per proper volume. K_r +
+# 2 K_perp = -4 pi G rho. At rest this is the volume acceleration divided by
+# volume. The graph divides rates by b_tide, while the table gives the rates
+# themselves.
+# Weyl curvature. This part of spacetime curvature describes unequal distortions
+# beyond the local density contribution. In C_abcd C^abcd, C is the Weyl tensor.
+# Raise all four indices with the inverse metric and sum each repeated index
+# over four coordinates. This gives (16/3)(K_r - K_perp)^2, in inverse fourth
+# powers of length.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E7 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path

@@ -1,3 +1,33 @@
+# Definitions and notation for example 6
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Material labels. Dust means freely falling matter with negligible pressure. A
+# shell collects particles with the same composition. The blue fraction u_dust
+# is the share carrying one of two conserved tags. The angle chi runs from the
+# center to the equator, with u_dust = sin(chi)^2.
+# Mass and distance. Use light speed one. G is Newton's gravitational constant.
+# L_dust is the central length and s_dust controls the density profile. S =
+# L_dust (1 + s_dust u_dust). w_dust is G times the rest mass per unit chi. It
+# equals L_dust u_dust (3 + 5 s_dust u_dust).
+# Enclosed mass. m_enc is gravitational mass expressed as a length. Integrate
+# w_dust cos(chi) over chi from the center to obtain S sin(chi)^3. The cosine
+# distinguishes this mass from the sum of rest masses.
+# Geometry at rest. A sphere of areal radius R has area 4 pi R^2. At maximum
+# size R_0 = 2 S sin(chi). X_rad times a small change in chi gives proper radial
+# distance. X_rad = 2 L_dust (1 + 3 s_dust u_dust) there, including its
+# continuous limit at the equator.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E6 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -5,7 +35,7 @@ from math import pi, sin
 
 HERE = Path(__file__).resolve().parents[2]
 # Drop the two integer keys before plotting. The remaining zero-based indices are
-# 0 = Fraction u, 1 = Count w, 2 = Mass m, 3 = Radius, 4 = Radial scale.
+# 0 = Fraction u, 1 = Count w_dust, 2 = Mass m, 3 = Radius, 4 = Radial scale.
 with (HERE/"results/python.csv").open() as stream:
     rows = [list(map(float,fields[2:])) for fields in csv.reader(stream)]
 canvas = []

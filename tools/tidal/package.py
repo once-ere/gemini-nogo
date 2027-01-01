@@ -13,7 +13,7 @@ from run import TASKS, ROOT
 DOC=ROOT/"docs/tidal"
 MANIFEST=DOC/"manifest.json"
 ZIP=ROOT/"output/tidal-measurement.zip"
-PAGES={"tidal-guide":14,"tidal-technical":22}
+PAGES={"tidal-guide":20,"tidal-technical":35}
 FIGURES=tuple(TASKS.values())
 LANGUAGES=("python","c","rust","wolfram","maple","matlab")
 

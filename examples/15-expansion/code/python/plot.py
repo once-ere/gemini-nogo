@@ -1,3 +1,34 @@
+# Definitions and notation for example 15
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Scale and rate. a is the ratio of present to initial size. H is its fractional
+# change per unit proper time t. L_clock is the reference length, also a time
+# when light speed is one. h_rate = L_clock H is dimensionless. The derivative
+# column uses time t/L_clock.
+# Classical sources. The scalar clock is a field whose changing value measures
+# time. Its strength s_clock and the radiation weight r_rad give D_source =
+# s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 =
+# sqrt(D_source), the positive square root.
+# Trace anomaly. A classical massless field has zero stress tensor trace, a
+# signed sum of energy density and pressures. The quantum average can have a
+# curvature contribution. In this model its coefficient alpha_trace gives
+# h_rate^2 = D_source + alpha_trace h_rate^4.
+# Physical solution. Choose the root continuous at zero correction. Fixed-point
+# iteration repeatedly substitutes the previous estimate. The spatial Einstein
+# equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_0
+# - 1) in parts per million, abbreviated ppm.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E15 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +66,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{244D97}
-\definecolor{Rust}{HTML}{AD411A}
-\definecolor{Pale}{HTML}{E7F4F1}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.
@@ -82,8 +96,8 @@ def expansion():
         line(pts,color+",very thick")
         for x,y in pts[::4]:
             dot(x,y,color,2.2)
-    label(130,114,r"$h=LH$","Sea")
-    label(382,111,r"$10^6(h/h_0-1)$","Rust")
+    label(130,114,r"${h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H$","Sea")
+    label(382,111,r"$10^6({h_{\mathrm{rate}}}/{h_{\mathrm{rate}}}_0-1)$","Rust")
     label(235,10,r"Scale factor $a$","Slate")
     save("expansion")
 

@@ -144,7 +144,156 @@ def gather(fresh):
 # Compare by integer keys before checking values. Absolute error also works for quantities whose theoretical value is zero.
 def verify(source):
     expected = dict(reference())
-    report = ["Scalar clock | six examples | 60 decimal digits in the reference",
+    # The report travels with the tables, including in the standalone archive.
+    report = ["""Definitions and notation
+========================
+
+The letter E followed by a number identifies an example. Each row has a key
+(example number, row number k starting at zero) and five calculated numbers.
+Dimensions means the row and column counts. An implementation is one of six
+programs solving the same problem. The reference uses 60 decimal digits of
+working precision. This counts digits used in arithmetic, not guaranteed
+digits of accuracy. For each example and program the table gives the largest
+absolute difference from the reference, ignoring the sign of the difference.
+In 1e-10, e-10 means multiply by ten to the power minus ten. The symbol <=
+allows equality with the tolerance. PASS means the listed finite tests met
+their criteria. It makes no assertion about untested inputs.
+
+A scalar clock uses one field value to label time. CAR means canonical
+anticommutation relations. For fermion modes, exchanging two removal
+operators changes the sign of their product. A removal and an insertion add
+in the two orders to the identity for the same mode and to zero for
+different orthogonal modes. A Gaussian moment averages a power with a normal
+probability density. A channel maps a quantum state to the state after a
+process. A positive matrix has nonnegative expectation on every vector. The
+trace sums diagonal entries. Preserving it keeps total probability fixed.
+The one-particle restriction uses only states with one particle.
+
+E11
+Notation and units. k counts rows from zero. An underscore attaches a
+descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+root.
+Angles and rates. pi is the ratio of circumference to diameter. A radian is
+an angle subtending one radius of arc. cos and sin give horizontal and
+vertical coordinates on a unit circle. tan = sin/cos. A derivative is a
+local rate of change and an integral adds contributions over an interval.
+exp uses base e, about 2.71828. ln reverses exp.
+Two alternatives. A flavor is an internal label of a particle. Call the two
+possibilities A and B. A wave packet is a localized combination of waves.
+The basis moves with the packet to remove its common free evolution.
+Scalar clock. A scalar assigns one real value to each spacetime event. Its
+change u_clock acts as elapsed time. gamma_loss is the loss rate per unit
+clock reading. Dephasing means loss of a stable relative wave angle, without
+changing the two flavor probabilities here.
+Analyzer. The analyzer compares two waves at relative angle delta = 2 pi
+u_clock. A click means a positive reading. V = exp(-gamma_loss u_clock) is
+the fringe visibility, the difference between maximum and minimum click
+probabilities divided by their sum. A click has probability (1 + V
+cos(delta))/2.
+State and purity. A density matrix stores probabilities on its diagonal and
+interference amplitudes elsewhere. Its eigenvalues are the probabilities in
+axes where the matrix is diagonal, here (1 + V)/2 and (1 - V)/2. Purity is
+their squared sum (1 + V^2)/2. A pure state has purity one.
+
+E12
+Two packets. A fermion is a particle for which exchanging two identical
+particles reverses the wave amplitude's sign. Each of two localized packets
+holds one fermion. Its two possible internal labels A and B carry numerical
+charges +1/2 and -1/2 that control how phases rotate.
+Paired alternatives. Write the left label first. Matching compares AA with
+BB, whose charges sum to +1 and -1. Opposite compares AB with BA, each of
+total charge zero. The plus sign between alternatives means coherent
+addition of amplitudes, each weighted by 1/sqrt(2) for a normalized equal
+pair.
+Contrast. u_clock is elapsed scalar clock reading. gamma_loss sets the
+dephasing rate. One shared random phase multiplies interference by
+exp(-gamma_loss u_clock times the squared total charge difference).
+Independent phases instead add the two squared local differences. Visibility
+V is the remaining fraction of initial contrast.
+Negativity. Each occupied packet acts as a qubit, a two-state system.
+Transpose the density matrix in just the right label. The sum of absolute
+values of its negative eigenvalues measures entanglement. For the matching
+state this equals half its visibility. Sixteen occupations count all empty
+or filled choices for four single-particle states.
+
+E13
+Operators. I leaves the two components unchanged. Pauli matrix X swaps them
+and Z reverses the sign of the second. q_flavor = Z/2 assigns the two phase
+charges. An eigenstate returns a factor times itself under a matrix. The
+initial positive X eigenstate is an equal sum of both components.
+Energy. The Hamiltonian H_energy generates time evolution and represents
+energy. H_energy = 2 I is the control. Adding X/4 mixes the two flavors. The
+mean energy is the average predicted over repeated preparations.
+Phase loss. u_clock is elapsed scalar time. gamma_loss is the dephasing
+rate. X polarization, the mean sign of an X reading, decays as V =
+exp(-gamma_loss u_clock). The density matrix stores the state. It commutes
+with the Hamiltonian here, meaning either order of multiplication gives the
+same result.
+Deficit. The mixed mean energy is 2 + V/4. Its slope is -gamma_loss V/4 and
+the deficit is (1 - V)/4. Energy conservation would require another system
+to gain this amount. The unchanged clock supplies no such term.
+
+E14
+Fermions. A fermion mode is a single available wave state, occupied zero or
+one times. Its mean occupation is the probability of finding it filled.
+Flavor labels A and B distinguish two internal states of equal mass.
+Momentum scale. x_mom is momentum divided by the warmer temperature
+expressed in energy units. k is the row number. n_plus = 1/(exp(x_mom) + 1)
+and n_minus = 1/(exp(2 x_mom) + 1) are thermal occupations of the sum and
+difference of the flavors at temperatures in the ratio two to one.
+Radiation source. The radiation column is x_mom^3 (n_plus + n_minus).
+Integrating over all nonnegative momenta gives the weight used for the
+dimensionless radiation coefficient r_rad. The tail is the contribution
+beyond the last tabulated momentum. At zero momentum the cubic factor
+vanishes.
+Coherence. An off-diagonal entry of a density matrix gives an interference
+amplitude between different states. Visibility V measures the remaining
+contrast. Here V = 1/2 and coherence is V (n_plus - n_minus)/2. The energy
+depends on the sum, so it cannot determine this difference.
+
+E15
+Scale and rate. a is the ratio of present to initial size. H is its
+fractional change per unit proper time t. L_clock is the reference length,
+also a time when light speed is one. h_rate = L_clock H is dimensionless.
+The derivative column uses time t/L_clock.
+Classical sources. The scalar clock is a field whose changing value measures
+time. Its strength s_clock and the radiation weight r_rad give D_source =
+s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_0 =
+sqrt(D_source), the positive square root.
+Trace anomaly. A classical massless field has zero stress tensor trace, a
+signed sum of energy density and pressures. The quantum average can have a
+curvature contribution. In this model its coefficient alpha_trace gives
+h_rate^2 = D_source + alpha_trace h_rate^4.
+Physical solution. Choose the root continuous at zero correction. Fixed-
+point iteration repeatedly substitutes the previous estimate. The spatial
+Einstein equation relates acceleration to pressure. The last column is 10^6
+(h_rate/h_0 - 1) in parts per million, abbreviated ppm.
+
+E16
+Scale and time. a is size relative to the start. z_inv = 1/a is the inverse
+scale. The plotted horizontal coordinate is 1 - z_inv. A scalar clock is a
+physical field whose value labels time. Its reading changes more slowly per
+unit proper time as the universe expands.
+Expansion law. s_clock controls the clock energy, r_rad gives radiation
+strength and alpha_trace weights the quantum correction to the stress tensor
+trace. The dimensionless expansion rate h_rate is the smaller positive
+solution of h_rate^2 = s_clock^2/a^6 + r_rad/a^4 + alpha_trace h_rate^4.
+Elapsed clock reading. u_clock is the integral of s_clock/(a^4 h_rate) from
+size one to the final size. Equivalently integrate s_clock z_inv^2/h_rate
+from the final inverse scale to one. For positive radiation the latter
+integrand tends to s_clock/sqrt(r_rad) at zero. This limit explains why the
+reading can stay finite.
+Visibility. V = exp(-gamma_loss u_clock) is the remaining fraction of
+interference contrast. gamma_loss is the rate of phase loss. The three
+columns use different radiation strengths. Infinite proper time is
+represented only by a limiting row.
+
+Measured errors
+---------------
+""",
+              "Scalar clock | six examples | 60 decimal digits in the reference",
               "Tolerance: absolute error <= 1e-10 for each of 1070 values per implementation.",
               "Rows: E11=41, E12=33, E13=25, E14=49, E15=33, E16=33. Keys and dimensions checked.",
               "Maximum absolute errors by example", "language     E11         E12         E13         E14         E15         E16"]

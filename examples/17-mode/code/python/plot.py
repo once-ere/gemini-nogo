@@ -1,3 +1,36 @@
+# Definitions and notation for example 17
+# Notation and units. k counts rows from zero. An underscore attaches a
+# descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega,
+# mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors
+# multiply, / divides, ^ raises to a power and sqrt takes a nonnegative square
+# root.
+# Angles and rates. pi is the ratio of circumference to diameter. A radian is an
+# angle subtending one radius of arc. cos and sin give horizontal and vertical
+# coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of
+# change and an integral adds contributions over an interval. exp uses base e,
+# about 2.71828. ln reverses exp.
+# Mode and vacuum. A mode is one independent wave pattern, modeled as an
+# oscillator. Its vacuum is the lowest energy state with zero excitations.
+# Occupation is the mean excitation count. One energy unit equals the energy of
+# one excitation. t_mode is physical time times the mode's angular frequency.
+# Source and pointer. The source is the system being measured. The pointer
+# stores the response. Each has two states. Pauli matrices X, Y and Z measure
+# signs along three axes. X swaps the states, Z changes the second sign, and Y
+# swaps the two amplitudes and multiplies the new first by -i and second by i,
+# where i^2 = -1. A positive X pointer has equal amplitudes in the Z basis.
+# Displacement. A branch means one source and pointer sign combination. One
+# branch drives the field while the other stays in vacuum. The complex
+# displacement is a coordinate of the driven wave in the plane of two oscillator
+# components. Its squared magnitude gives that branch's occupation.
+# Reading. The overlap is the absolute inner product of the two possible field
+# states. It equals one when they coincide. The signal is the mean negative Y
+# reading of the pointer. A relative phase, or difference of wave angles, can
+# survive a return to vacuum. Interaction energy is stored in the coupling
+# between systems.
+# CSV means comma-separated values. A table row starts with the example number
+# and the row index. The drawing maps the calculated columns to positions
+# measured in printer points. TikZ is the drawing language used by the TeX
+# typesetting program.
 """Draw E17 using its recorded Python values. All coordinates are TeX points."""
 import csv
 from pathlib import Path
@@ -35,24 +68,7 @@ def save(name):
     folder=HERE/"figures"
     folder.mkdir(exist_ok=True)
     (folder/(name+".tikz")).write_text("\n".join(canvas+["\\end{tikzpicture}",""]),encoding="utf8")
-    (folder/"draw.tex").write_text(r"""\documentclass[11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,tikz}
-\definecolor{Ink}{HTML}{162F43}
-\definecolor{Sea}{HTML}{604197}
-\definecolor{Rust}{HTML}{00705F}
-\definecolor{Pale}{HTML}{EEEAF9}
-\definecolor{Mist}{HTML}{EBF1F6}
-\definecolor{Rule}{HTML}{B5C9D0}
-\definecolor{Slate}{HTML}{435F72}
-\setlength{\textwidth}{476pt}
-\setlength{\oddsidemargin}{-3pt}
-\pagestyle{empty}
-\begin{document}
-\centering
-\input{NAME.tikz}
-\end{document}
-""".replace("NAME",name),encoding="utf8")
+    # draw.tex contains the definitions and reads this TikZ file directly.
 
 
 # Each tick is a pair of a normalized position and a printed label. TikZ measures y upward.

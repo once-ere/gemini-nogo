@@ -21,5 +21,5 @@
 \node[Ink,anchor=center] at (395,108) {Solid line};
 \node[Rust,anchor=center] at (395,78) {\textbf{Envelope}};
 \node[Ink,anchor=center] at (395,60) {Dashed limits};
-\node[Slate,anchor=center] at (395,30) {$V=\exp(-2u)$};
+\node[Slate,anchor=center] at (395,30) {$V=\exp(-2{u_{\mathrm{clock}}})$};
 \end{tikzpicture}

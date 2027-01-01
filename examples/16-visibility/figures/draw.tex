@@ -12,6 +12,15 @@
 \setlength{\oddsidemargin}{-3pt}
 \pagestyle{empty}
 \begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a descriptive subscript. In printed math eta, chi, phi, gamma, lambda, omega, mu, theta, alpha, epsilon and delta appear as Greek letters. Neighbors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes a nonnegative square root.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp.\par
+\textbf{Scale and time.} a is size relative to the start. z\_inv = 1/a is the inverse scale. The plotted horizontal coordinate is 1 \ensuremath{-} z\_inv. A scalar clock is a physical field whose value labels time. Its reading changes more slowly per unit proper time as the universe expands.\par
+\textbf{Expansion law.} s\_clock controls the clock energy, r\_rad gives radiation strength and alpha\_trace weights the quantum correction to the stress tensor trace. The dimensionless expansion rate h\_rate is the smaller positive solution of h\_rate\textasciicircum{}2 = s\_clock\textasciicircum{}2/a\textasciicircum{}6 + r\_rad/a\textasciicircum{}4 + alpha\_trace h\_rate\textasciicircum{}4.\par
+\textbf{Elapsed clock reading.} u\_clock is the integral of s\_clock/(a\textasciicircum{}4 h\_rate) from size one to the final size. Equivalently integrate s\_clock z\_inv\textasciicircum{}2/h\_rate from the final inverse scale to one. For positive radiation the latter integrand tends to s\_clock/sqrt(r\_rad) at zero. This limit explains why the reading can stay finite.\par
+\textbf{Visibility.} V = exp(-gamma\_loss u\_clock) is the remaining fraction of interference contrast. gamma\_loss is the rate of phase loss. The three columns use different radiation strengths. Infinite proper time is represented only by a limiting row.\par
+\endgroup\clearpage
 \centering
 \input{visibility.tikz}
 \end{document}
