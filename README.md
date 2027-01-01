@@ -2,6 +2,16 @@
 
 ## Definitions and notation
 
+### I1 — the question guiding this project
+
+Here **3+1** means three spatial dimensions and one time dimension. **Strong Mach’s principle** means that for fixed laws, the complete matter record determines the geometry of free fall uniquely up to a change of coordinates, with no independent gravitational data and no empty spacetime. A **no-go theorem** rules out a conclusion under stated assumptions, called hypotheses. A **future trapped surface** is a closed two-dimensional surface for which both future families of perpendicular light rays initially lose area. We test **attraction** by measuring changes in the separation and volume of freely falling particles.
+
+> Now strengthen your 3+1 model to satisfy the strong version of Mach's principle and explicitly violate the hypotheses of each of the five no-go theorems. Keep the same documentation, verification and folder structure. analyze trapped surfaces and gravitational attraction on your new manifold.
+
+**What the construction establishes.** The spherical dust model meets that particular test of Mach’s principle within its restricted laws. It requires a count of matter on every layer, a law relating layer composition to binding energy, simultaneous rest and rules for joining the layers. The quantum field is a probe whose energy does not change that geometry. The other studies test ingredients and limits of this proposal. They do not jointly establish a general theory of quantum gravity.
+
+[Why each example matters for I1](#why-each-example-matters-for-i1) · [Dust study for students](https://github.com/once-ere/gemini-nogo/blob/main/docs/mach/mach-guide.pdf) · [Derivations and hypotheses](https://github.com/once-ere/gemini-nogo/blob/main/docs/mach/mach-technical.pdf)
+
 ### Reading the notation
 
 **Coordinates and units.** An event has a place and a time. In $3+1$ dimensions three coordinates locate the place and one gives the time. Spacetime combines these events with rules for measuring elapsed time and distance. A unit sets a comparison scale. A dimensionless number is a ratio in which units cancel.
@@ -413,6 +423,110 @@
 **Batch mode.** The -batch option runs the function without an interactive desktop and then exits. Single quotes mark the output filename inside the command. The function checks the shape, meaning the number of rows and columns, and rejects nonfinite entries. The outer double quotes let PowerShell substitute the practice folder.
 
 ## Main text
+
+## Why each example matters for I1
+
+The five results concern different assumptions. The nonuniform dust geometry has rotations about its center. It lacks the full set of global boosts and spacetime translations of flat spacetime. This obstructs the standard particle scattering assumptions of Coleman–Mandula and Haag–Łopuszański–Sohnius, the momentum comparison in Weinberg–Witten and the equal-time argument using boosts in Haag’s theorem. Nielsen–Ninomiya concerns the discrete description of fermions. Its assumptions must be checked on the actual grid or graph. A failed assumption limits the reach of a particular proof. It does not contradict the theorem or rule out a different proof.
+
+### Closed space and quantum propagation
+
+**[01 / When does the universe stop growing?](https://github.com/once-ere/gemini-nogo/tree/main/examples/01-expansion)**
+
+Follow expansion from one zero of the scale factor to the next. A finite lifetime gives a concrete reason to question scattering arguments that require freely moving particles in the remote past and future.
+
+**[02 / Can a returning light pulse change color?](https://github.com/once-ere/gemini-nogo/tree/main/examples/02-light-echo)**
+
+Send a light pulse around a closed spatial path. Its return time and wavelength test how global identifications affect observations even when local light propagation is ordinary.
+
+**[03 / Which wave patterns survive the spatial identification?](https://github.com/once-ere/gemini-nogo/tree/main/examples/03-spin-spectrum)**
+
+Compare the two possible spinor signs on identified points. Identical distances can allow different quantum spectra. A rule fixing the geometry still needs a prescription for the spinor sign.
+
+**[04 / How much of the spinor moves into its second component?](https://github.com/once-ere/gemini-nogo/tree/main/examples/04-spinor-return)**
+
+Advance a spinor through one circuit and measure transfer between its components. This checks that a finite observation can be predicted without an infinite-time scattering experiment.
+
+**[05 / Why does a lattice give extra zero modes?](https://github.com/once-ere/gemini-nogo/tree/main/examples/05-lattice)**
+
+Count the extra low-energy states of a regular grid and add a momentum-dependent mass. This isolates the price in chiral symmetry paid to remove extra species in the Nielsen–Ninomiya test.
+
+### Testing matter, attraction and trapping directly
+
+**[06 / Can matter labels determine distances in this model?](https://github.com/once-ere/gemini-nogo/tree/main/examples/06-matter)**
+
+Reconstruct mass and two lengths from the number of particles on each shell. This is the first direct check of what the specified matter record determines once the binding and rest laws are fixed.
+
+**[07 / Can matter stretch radially while its volume shrinks?](https://github.com/once-ere/gemini-nogo/tree/main/examples/07-attraction)**
+
+Compare changes of radial and angular separations. A small cloud can lose volume even as neighboring particles move farther apart radially. This specifies which sense of attraction the model predicts.
+
+**[08 / When are both future light fronts shrinking?](https://github.com/once-ere/gemini-nogo/tree/main/examples/08-trapped-spheres)**
+
+Follow the areas of both future light fronts. The outward front must shrink too before a collapsing sphere counts as future trapped. Inward acceleration alone cannot decide this.
+
+**[09 / Which points lie on the physical trapping boundary?](https://github.com/once-ere/gemini-nogo/tree/main/examples/09-trapping-tube)**
+
+Compare the motion of the surface where one light front stops growing with the local speed of light. This tests whether that surface can be treated as a one-way boundary and which crossings occur during the common history.
+
+**[10 / Does a Wilson link preserve ordinary chirality?](https://github.com/once-ere/gemini-nogo/tree/main/examples/10-wilson-graph)**
+
+Compare a graph with and without the Wilson term. Its failure to preserve the chosen chiral symmetry identifies a missing premise. It leaves open the particle content of a continuum limit.
+
+### What a clock and an energy density can determine
+
+**[11 / How does lost contrast affect a detector click?](https://github.com/once-ere/gemini-nogo/tree/main/examples/11-particle)**
+
+Compare the interference contrast with the probability of one specific detector result. A material clock labels the elapsed time, while the detector orientation also affects the reading.
+
+**[12 / Which pair of fermions keeps its interference?](https://github.com/once-ere/gemini-nogo/tree/main/examples/12-pairs)**
+
+Give two particles the same random phase or independent phases. Their correlations distinguish shared fluctuations from two separate ones. A shared fluctuation alone cannot identify gravity as its cause.
+
+**[13 / Where does the energy balance fail?](https://github.com/once-ere/gemini-nogo/tree/main/examples/13-energy)**
+
+Let the phase rotations fail to conserve the chosen energy. The resulting energy change tests whether a proposed matter source could satisfy the conservation law required by Einstein’s equation.
+
+**[14 / Which part of the distribution sources expansion?](https://github.com/once-ere/gemini-nogo/tree/main/examples/14-radiation)**
+
+Compare thermal populations with their interference. The radiation energy depends on their sum and loses the information in their difference. A density record alone need not determine a quantum state.
+
+**[15 / How large is the trace anomaly correction?](https://github.com/once-ere/gemini-nogo/tree/main/examples/15-expansion)**
+
+Compare two expansion rates for the same matter prescription, with and without the stated quantum correction. This tests how the gravitational law enters any claim of reconstruction from matter.
+
+**[16 / How much interference survives unlimited expansion?](https://github.com/once-ere/gemini-nogo/tree/main/examples/16-visibility)**
+
+Change the radiation content and follow the maximum elapsed scalar time. This tests whether a clock constructed from matter can predict how much interference remains in an expanding universe.
+
+### What a gravitational measurement can establish
+
+**[17 / What information remains after the wave returns?](https://github.com/once-ere/gemini-nogo/tree/main/examples/17-mode)**
+
+Couple two devices to one oscillating gravitational mode. Tracking the field’s return and the energy balance checks a reversible mechanism by which relative acceleration could carry information.
+
+**[18 / What does a sharper reading cost the source?](https://github.com/once-ere/gemini-nogo/tree/main/examples/18-instrument)**
+
+Read out a pointer after the interaction. Comparing the chance of a reading with the source state conditioned on it prevents a detector probability from being mistaken for a property of the original source.
+
+**[19 / Can an interference pattern partly return?](https://github.com/once-ere/gemini-nogo/tree/main/examples/19-memory)**
+
+Compare the time-dependent loss of interference with a constant-rate prediction. A recovery of contrast tests the assumption that earlier field motion can be discarded.
+
+**[20 / Where does the energy released by the source go?](https://github.com/once-ere/gemini-nogo/tree/main/examples/20-exchange)**
+
+Allow matter and the field to exchange energy. Compare the full retained basis with a two-state approximation to see when the simplified gravitational response ceases to be reliable.
+
+**[21 / Does separation reverse which pair is protected?](https://github.com/once-ere/gemini-nogo/tree/main/examples/21-distance)**
+
+Vary the distance between two devices. Correlated and opposite responses measure how a shared wave field differs from independent local disturbances.
+
+**[22 / What changes when we include faster waves?](https://github.com/once-ere/gemini-nogo/tree/main/examples/22-cutoff)**
+
+Raise the largest frequency included in the calculation. Comparing sudden and smooth switching distinguishes sensitivity to the measuring procedure from a claim about high-frequency gravity.
+
+**[23 / Can slower pulses reduce both errors and radiation?](https://github.com/once-ere/gemini-nogo/tree/main/examples/23-pulse)**
+
+Lengthen the driving pulse at fixed target phase. The remaining field displacement and error probability quantify the cost of a finite-time measurement. They leave the choice of a single observed result unexplained.
 
 ## How to interpret this edition
 
