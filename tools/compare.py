@@ -31,8 +31,8 @@ def table(path):
         yield int(row[0]), numbers
 
 
-def compare(reference, actual):
-    """Report the first mismatch using the same column numbers as the manuals."""
+def compare_tables(reference, actual):
+    """Return example ID, row count and maximum error, or raise on the first mismatch."""
     ref, run = list(table(reference)), list(table(actual))
     if len(ref) != len(run):
         raise ValueError(f"Expected {len(ref)} rows, received {len(run)}")
@@ -45,7 +45,13 @@ def compare(reference, actual):
             if delta > LIMIT:
                 raise ValueError(f"k={k}, column {col}: expected {expected}, received {seen}")
             worst = max(worst, delta)
-    return f"PASS E{ref[0][0]:02d} | {len(ref)} rows | {len(ref)*5} values | max difference {worst}"
+    return ref[0][0], len(ref), worst
+
+
+def compare(reference, actual):
+    """Keep the printable line in the guides separate from the numeric report."""
+    number, count, worst = compare_tables(reference, actual)
+    return f"PASS E{number:02d} | {count} rows | {count*5} values | max difference {worst}"
 
 
 if __name__ == "__main__":

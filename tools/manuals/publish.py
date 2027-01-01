@@ -12,6 +12,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.pdfbase.pdfmetrics import stringWidth
+from reportlab.lib.utils import ImageReader
 from pypdf import PdfReader
 
 from recipes import ROOT, LANGUAGES, Guide, examples
@@ -244,7 +245,10 @@ class Book:
         self.heading("What the numbers tell you")
         self.paragraph(e.insight)
         self.y += 3
-        self.pdf.drawImage(str(e.figure), LEFT, H-self.y-182, SPAN, 182, preserveAspectRatio=True)
+        # ReportLab hashes a filename when given a path. Supplying image data
+        # instead keeps PDF object names identical in different checkouts.
+        figure = ImageReader(io.BytesIO(e.figure.read_bytes()))
+        self.pdf.drawImage(figure, LEFT, H-self.y-182, SPAN, 182, preserveAspectRatio=True)
         self.y += 196
         self.paragraph("The figure uses verified Python data for the same calculation. The two samples above use the selected language.", 9.5, SLATE)
         self.end(g, 2)
@@ -303,7 +307,8 @@ def index_md(groups):
              "Choose a row and language. Each link opens the instructions beside that program. "
              "The first command assumes PowerShell at the project root. Skip it if your terminal is already in the language folder.", "",
              "The C guides switch to Ubuntu in WSL2. Maple uses a new desktop worksheet. "
-             "Each guide writes a fresh table under the ignored build directory and compares it with the saved output.", "",
+             "Each guide writes a fresh table under build/practice and compares it with the saved output. "
+             "After running the guides, [audit these files together](tools/manuals/README.md#check-the-individual-runs).", "",
              "| Example | "+" | ".join(LANGUAGES.values())+" | All six |",
              "|---|"+"---|"*7]
     for group in groups:

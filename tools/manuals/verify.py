@@ -1,5 +1,7 @@
-"""Audit local manuals and their navigation. --fresh also needs the build outputs."""
+"""Audit the guides and optionally compare individual or batch runs with the saved CSVs."""
 import argparse
+import csv
+from hashlib import sha256
 import re
 from pathlib import Path
 import sys
@@ -9,7 +11,7 @@ from pypdf import PdfReader
 from recipes import ROOT, Guide, LANGUAGES, examples
 
 sys.path.insert(0, str(ROOT / "tools"))
-from compare import compare
+from compare import compare, compare_tables
 
 
 def require(ok, detail):
@@ -39,21 +41,33 @@ def content(page):
     return "".join(text.split())
 
 
-def check_run(g):
-    # Only compare files from the documented output tree. The sample rows in the
-    # instructions are deliberately rounded, and must never serve as references.
-    n = int(g.ex.key)
-    study = "projective" if n < 6 else "mach" if n < 11 else "clock" if n < 17 else "tidal"
-    folder = ROOT / "build" / study / g.ex.folder.name
+def check_run(g, practice):
+    # Individual commands and study drivers intentionally use separate trees.
+    # Never fill a missing practice result with a batch file or a saved CSV.
+    if practice:
+        folder = (g.path / g.work).resolve()
+    else:
+        n = int(g.ex.key)
+        study = "projective" if n < 6 else "mach" if n < 11 else "clock" if n < 17 else "tidal"
+        folder = ROOT / "build" / study / g.ex.folder.name
     actual = folder / (g.lang + ".csv")
+    require(actual.is_file(), f"Missing {actual}. See {g.relative}/instructions.md")
+    require(not actual.samefile(g.path/g.ref), f"Result points to its own reference: {actual}")
     require(actual.stat().st_mtime_ns >= (g.path/g.source).stat().st_mtime_ns,
             f"Output older than the source: {actual}")
-    if g.lang == "maple":
+    if g.lang == "maple" and not practice:
         desktop = folder / "maplew.csv"
         require(desktop.stat().st_mtime_ns >= (g.path/g.source).stat().st_mtime_ns,
                 "Desktop results need to be rebuilt")
         require(desktop.read_bytes() == actual.read_bytes(), f"Maple interfaces differ in {folder}")
-    require(compare(g.path/g.ref, actual).startswith(g.passed), str(actual))
+    number, count, worst = compare_tables(g.path/g.ref, actual)
+    require(number == int(g.ex.key) and count == len(g.rows), str(actual))
+    # The comparator checks numeric values. A second check records whether the
+    # actual decimal strings match too, ignoring only Windows vs Unix line endings.
+    data = actual.read_bytes().replace(b"\r\n", b"\n")
+    reference = (g.path/g.ref).read_bytes().replace(b"\r\n", b"\n")
+    return (g.ex.folder.name, g.lang, count, 5 * count, worst,
+            data == reference, sha256(data).hexdigest())
 
 
 def negative_tests():
@@ -75,8 +89,13 @@ def negative_tests():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--practice", action="store_true", help="Check all 138 individual guide results in build/practice.")
+    ap.add_argument("--fresh", action="store_true", help="Check the study drivers and both Maple interfaces.")
+    ap.add_argument("--report", action="store_true", help="With --practice, write build/manuals/clean-build.csv.")
     args = ap.parse_args()
+    if args.report and not args.practice:
+        ap.error("--report requires --practice")
+    results = []
     negative_tests()
     links(ROOT / "instructions.md")
     master = PdfReader(ROOT / "instructions.pdf")
@@ -115,12 +134,26 @@ def main():
                         "Broken return link")
                 require(local == content(big) == content(volume.pages[2*j+side]),
                         g.relative+" inconsistent combined edition")
+            if args.practice:
+                results.append(check_run(g, practice=True))
             if args.fresh:
-                check_run(g)
+                check_run(g, practice=False)
             row_count += len(g.rows)
         print(f"E{ex.key}: six manuals, expected records and destinations verified")
     require(row_count == 4374, "Unexpected row total")
+    # Publish a report only after the entire guide collection has passed.
+    if args.report:
+        report = ROOT / "build/manuals/clean-build.csv"
+        report.parent.mkdir(parents=True, exist_ok=True)
+        with report.open("w", encoding="ascii", newline="") as stream:
+            writer = csv.writer(stream, lineterminator="\n")
+            writer.writerow(("example", "language", "rows", "values", "max_abs_difference",
+                             "matches_reference_text", "sha256_lf"))
+            writer.writerows(results)
+        print(f"Wrote {len(results)} comparisons to {report.relative_to(ROOT)}")
     print(f"PASS: 138 guides, 23 collections and master. {row_count} rows, {5*row_count} numeric fields.")
+    if args.practice:
+        print("PASS: 138 individual guide outputs in build/practice match their reference tables.")
     if args.fresh:
         print("PASS: all six fresh outputs per example, desktop Maple and command-line Maple.")
 

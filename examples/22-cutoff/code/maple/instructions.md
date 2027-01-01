@@ -16,20 +16,20 @@ The entry point is `main.mpl`. The grid is built in. Run the following steps in 
 
 ## 1. Prepare a folder and launch Maple
 
-Keep this PowerShell session open for the comparison.
+Keep PowerShell open. It prints a currentdir line for your copy of the example.
 
 ```powershell
 $out = "../../../../build/practice/22/maple"
 New-Item -ItemType Directory -Force $out | Out-Null
+'currentdir("{0}"):' -f $PWD.Path.Replace('\','/')
 & "C:\Program Files\Maple 2025\bin.X86_64_WINDOWS\maplew.exe"
 ```
 
 ## 2. Run in a new worksheet
 
-Use Maple Input in a fresh worksheet. Adjust the checkout path if needed. Execute the group and wait for the kernel to finish.
+In Maple Input, paste the currentdir line printed by PowerShell first. Add both lines below to the same group and execute it.
 
 ```maple
-currentdir("D:/Developer/github/gemini-nogo/examples/22-cutoff/code/maple"):
 destination := "../../../../build/practice/22/maple/maple.csv":
 read "main.mpl":
 ```

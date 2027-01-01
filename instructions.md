@@ -4,7 +4,7 @@
 
 Choose a row and language. Each link opens the instructions beside that program. The first command assumes PowerShell at the project root. Skip it if your terminal is already in the language folder.
 
-The C guides switch to Ubuntu in WSL2. Maple uses a new desktop worksheet. Each guide writes a fresh table under the ignored build directory and compares it with the saved output.
+The C guides switch to Ubuntu in WSL2. Maple uses a new desktop worksheet. Each guide writes a fresh table under build/practice and compares it with the saved output. After running the guides, [audit these files together](tools/manuals/README.md#check-the-individual-runs).
 
 | Example | Python | Rust | C17 | WolframScript | Maple | MATLAB | All six |
 |---|---|---|---|---|---|---|---|

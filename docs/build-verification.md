@@ -2,7 +2,19 @@
 
 **31 December 2026, local workstation date** · [Build instructions](../instructions.md) · [All programs in one PDF](../instructions.pdf) · [Reproduction steps](../tools/manuals/README.md)
 
-This revision adds user-facing comments, run instructions and checks to the 23 numbered examples in the [preceding revision](https://github.com/once-ere/gemini-nogo/tree/09ca0039e3acb59b08e9783afbe0dfd97d61b8bb). OpenAI Codex prepared the revisions. The numerical algorithms, grids and original reference values were retained. The new local runs reproduced every recorded CSV after normalizing text line endings. All programs use the same model assumptions. Their agreement can reveal coding errors but cannot verify those physical assumptions experimentally.
+**All 138 programs passed in a fresh clone.** The [per-program record](clean-build.csv) lists each example, language, count of rows and numerical values, largest difference from the saved table, exact text comparison and file checksum. After converting Windows line endings to Unix line endings, all 138 outputs matched their corresponding saved tables exactly. Every one of the 276 sample records printed by the guides matched as well.
+
+## What was tested
+
+OpenAI Codex cloned [the published revision](https://github.com/once-ere/gemini-nogo/tree/e3ce6c00215c5430f69c05dc3cbb260f3bcb8940) from GitHub into a new Windows directory. The first run used the command blocks in the individual guides. Each language wrote a new file in `build/practice`. WSL2 ran the Bash steps in each C source directory. The 23 Maple groups ran in a new desktop worksheet, each with cleared symbols. The path printed by each corrected PowerShell setup was checked against the corresponding worksheet input. No prior calculation outputs were used as new results.
+
+The second run used the four study drivers with a separate output directory per study. The 23 command-line Maple results, the study worksheet results and the practice worksheet results agreed byte for byte. The compiler came from cached Ubuntu Clang 20 packages extracted under the new clone's `build/llvm` directory. All CMake build trees were new. The Python packages for the manual audit were installed into the new checkout.
+
+The guides had embedded the original Maple checkout path, and the PDF generator used absolute image paths to identify embedded graphics. The revised guides print the current folder in Maple syntax and the publisher identifies images by content. The [audit](../tools/manuals/README.md#check-the-individual-runs) can now check individual practice files directly. The model formulas, sample grids and archived numerical results are unchanged.
+
+## Interpreting the two error measures
+
+`max_abs_difference` in the CSV compares each new file with that language's archived results. It is zero in every row. The `sha256_lf` column identifies the exact output bytes after line-ending normalization. To reproduce it, replace each CRLF pair with LF before computing SHA-256. The largest errors in the table below instead compare program outputs with separate high-precision evaluations of the formulas. This numerical agreement tests the calculations. Experimental validation of the underlying physical assumptions is a separate question.
 
 ## Results from this computer
 
@@ -27,7 +39,7 @@ Two integer keys precede five numerical fields. The independent mpmath calculati
 
 ## How to interpret the checks
 
-The language folders contain commented sources and self-contained instructions. The [quick comparison](../tools/compare.py) checks a single fresh file against the distribution. The [manual audit](../tools/manuals/verify.py) checks the instructions and can check the local outputs with --fresh. Neither comparison substitutes for the independent scientific tests linked above.
+The [quick comparison](../tools/compare.py) checks one fresh file against the distribution. The [manual audit](../tools/manuals/verify.py) checks the instructions, individual guide results with `--practice` and study results with `--fresh`. The totals above count each example and language once.
 
 The Python plot programs read the archived Python CSVs. The figure source was regenerated and each draw.tex was compiled locally with shell escape disabled. Existing vector art and the scientific books were preserved. The guides use those reviewed illustrations next to samples drawn from each language. A small value near zero in a raw table can retain a floating-point residual.
 

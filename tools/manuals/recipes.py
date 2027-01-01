@@ -137,11 +137,14 @@ try {
             helptext = "If the kernel does not start, check the executable path and license. Keep the absolute source path when changing into the output folder."
         elif lang == "maple":
             setup = "Windows PowerShell and an activated Maple 2025 desktop application. Tested in Maple 2025.1, build 1932578. Maple evaluates the source directly."
-            steps.append(("Prepare a folder and launch Maple", "Keep this PowerShell session open for the comparison.", "powershell",
-                          make+'\n'+r'''& "C:\Program Files\Maple 2025\bin.X86_64_WINDOWS\maplew.exe"'''))
-            location = f"D:/Developer/github/gemini-nogo/{self.relative}"
-            steps.append(("Run in a new worksheet", "Use Maple Input in a fresh worksheet. Adjust the checkout path if needed. Execute the group and wait for the kernel to finish.", "maple",
-                          f'currentdir("{location}"):\ndestination := "{self.work}/maple.csv":\nread "main.mpl":'))
+            # Print the actual checkout path in Maple syntax. Forward slashes work
+            # in Windows Maple and prevent backslashes from becoming escape sequences.
+            directory = r"""'currentdir("{0}"):' -f $PWD.Path.Replace('\','/')"""
+            launch = r'& "C:\Program Files\Maple 2025\bin.X86_64_WINDOWS\maplew.exe"'
+            steps.append(("Prepare a folder and launch Maple", "Keep PowerShell open. It prints a currentdir line for your copy of the example.", "powershell",
+                          "\n".join([make, directory, launch])))
+            steps.append(("Run in a new worksheet", "In Maple Input, paste the currentdir line printed by PowerShell first. Add both lines below to the same group and execute it.", "maple",
+                          f'destination := "{self.work}/maple.csv":\nread "main.mpl":'))
             expect = f"The worksheet reports the Maple version and {count} cases. The last command closes maple.csv before printing the count."
             helptext = "If Maple cannot open a file, check currentdir() and the output directory. Start a fresh worksheet to avoid assigned symbols affecting differentiation."
         else:
