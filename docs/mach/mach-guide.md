@@ -88,6 +88,18 @@
 
 **Graph.** An edge joins two points by a spatial geodesic of length $d_{\rm edge}$. The Wilson coefficient $r_W$ adds a scalar term that breaks ordinary chiral symmetry. The Frobenius norm is the square root of the sum of squared entry magnitudes. The measured anticommutator norm is $2|r_W|/d_{\rm edge}$ for this link.
 
+### What the two additional tests measure
+
+**I1.** The guiding question asks whether the matter record uniquely determines free fall under fixed laws, whether five particular proofs have the assumptions they require, and how gravity changes falling clouds and light fronts. Examples 24 and 25 isolate the first and last issues. Neither calculates a scattering amplitude.
+
+**Time of maximum size.** A shell is a spherical layer of freely falling matter. Its label $u_{\rm dust}=\sin^2\chi$ is a composition fraction, with material angle $\chi$. Its cycle angle $\eta_{\rm shell}$ is zero at maximum size. $B_{\rm turn}$ is the signed time between the central and outermost turns. In example 24 a shell turns at $B_{\rm turn} u_{\rm dust}$. The center turns at proper time $t=0$. With simultaneous rest $B_{\rm turn}=0$.
+
+**Motion.** Set the central length and light speed to one. The area $4\pi R^2$ defines radius $R$. A dot denotes change per unit proper time at fixed layer. $X_{\rm rad}$ converts a small material angle difference into proper radial separation at the same time. The constant length profile $S=1$ gives the same weighted rest count per unit angle $w_{\rm dust}=3u_{\rm dust}$ in every comparison in example 24.
+
+**Time remaining.** In example 25 the slope $s_{\rm dust}$ gives $S=1+s_{\rm dust}u_{\rm dust}$. The trial time $t_A$ is when a collapsing layer's outward light front would stop growing. The common history ends before or at the central singularity, where density diverges. The endpoint $t=\pi$ is excluded. $\Delta_{\rm window}=\pi-t_A$ is the signed time remaining. A crossing on the positive time branch must have $\Delta_{\rm window}>0$.
+
+**Tides.** $K_r$ is the relative acceleration per unit separation of neighboring layers. $b_{\rm tide}$ is the positive magnitude of the corresponding angular rate of acceleration. Their ratio at rest is positive for an initial radial stretch. It does not measure the rate of change of area along a light front.
+
 <!-- End definitions -->
 
 Imagine a hollow sphere of tiny lamps. At the same instant every lamp flashes twice, once toward the center and once away. A moment later you measure the area covered by each flash.
@@ -302,7 +314,7 @@ Imagine someone keeps the same layers but lets the outer ones stop expanding lat
 
 ### The numerical record
 
-We ran five examples in six programming languages [P2]. In all, 3,780 numbers were checked against a calculation using 60 decimal digits. The largest difference was about one ten-trillionth in the chosen units. You can compare the tables yourself.
+We ran seven examples in six programming languages [P2]. In all, 4,800 numbers were checked against a calculation using 60 decimal digits. The largest difference was about one ten-trillionth in the chosen units. You can compare the tables yourself.
 
 > Agreement between programs checks the arithmetic. It cannot tell us whether dust in the real universe follows our two proposed rules. That would require evidence from observations.
 
@@ -335,6 +347,43 @@ We ran five examples in six programming languages [P2]. In all, 3,780 numbers we
 **[T4] Nielsen and Ninomiya.** Extra particles on a lattice. Lüscher [T5] lists the precise grid conditions tested in the companion.
 
 **[T6] Haag.** The problem of matching free and interacting quantum fields. Hall and Wightman [T7] explain the role of symmetry and analytic functions.
+
+## 12  Same particles, different motions
+
+**Example 24.** Picture many nested shells of falling particles. Every shell first grows and then shrinks. A census tells us how many particles belong to each layer. Does it tell us when each layer turns around?
+
+Keep every count fixed. Start all comparisons at the instant the center turns. In one history all other layers turn at that same instant. In the other histories the farther layers turn slightly earlier or later. The horizontal coordinate tells us how far one selected layer has progressed past its turn. A negative angle means it is still growing.
+
+![The two ends show opposite speeds with equal radial distances](figures/turns.png)
+
+*Example 24. Each dot represents one possible history. The left panel shows the speed of the radius. The right panel measures the distance between close layers per unit of angle.*
+
+| Row | Radius | Speed | What is happening? |
+|---|---|---|---|
+| 0 | 1.408696 | +0.044252 | The layer still grows. |
+| 8 | 1.414214 | 0 | Every layer turns together. |
+| 16 | 1.408696 | -0.044252 | The layer shrinks. |
+
+**What I1 requires.** Moving the zero mark on all the clocks together cannot make unequal turn times coincide. The model needs its rule of simultaneous rest. Rows 0 and 16 explain what would be left undecided if we removed it. They are local comparisons near the central turn.
+
+## 13  When a predicted event comes too late
+
+**Example 25.** Shine light outward and inward from a collapsing sphere. At first the outward light covers more area. Later the sphere may contract so quickly that even the outward light covers less area. Once both fronts lose area the sphere is future trapped.
+
+Here the center becomes singular after about 3.141593 time units. That instant ends the history shared by all layers. We keep watching the layer with composition fraction 24/25 in different universes, changing how quickly the length profile rises towards the outside.
+
+![Two example profiles both stretch radially but only one has time left](figures/window.png)
+
+*The two dots in each panel compare the same two universes. Above zero on the left means time remains. Above zero on the right means an initial stretch between layers.*
+
+| Profile slope | Trial time | Time left | Does this layer cross? |
+|---|---|---|---|
+| 3 | 3.083181 | +0.058412 | Yes |
+| 3.25 | 3.273893 | -0.132300 | No |
+
+**What I1 requires.** The second answer is a warning about using a formula beyond its range. The central clock never reaches that reading. Both universes initially stretch neighboring layers apart at this location, yet they give different answers about trapping. Measuring attraction in one direction cannot replace following both light fronts.
+
+These calculations come from the dust equations in this study. Other layers can still become trapped. Neither example determines whether any signal can reach a distant observer forever.
 
 [G3]: https://arxiv.org/abs/1505.04298
 [M1]: https://arxiv.org/abs/0803.4106

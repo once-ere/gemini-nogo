@@ -7,7 +7,7 @@ from xml.sax.saxutils import escape
 
 ROOT=Path(__file__).resolve().parents[2]
 BUILD=ROOT/"build/mach"
-TASKS={"06-matter":"matter","07-attraction":"tides","08-trapped-spheres":"trapped","09-trapping-tube":"tube","10-wilson-graph":"wilson"}
+TASKS={"06-matter":"matter","07-attraction":"tides","08-trapped-spheres":"trapped","09-trapping-tube":"tube","10-wilson-graph":"wilson","24-turn-times":"turns","25-time-limit":"window"}
 MAPLE=Path(r"C:\Program Files\Maple 2025\bin.X86_64_WINDOWS")
 WL=r"C:\Program Files\Wolfram Research\WolframScript\wolframscript.exe"
 MATLAB=r"D:\Program Files\MATLAB\R2025b\bin\matlab.exe"
@@ -32,8 +32,8 @@ def worksheet():
 <Worksheet>
 <Version major="2025" minor="0"></Version>
 <Styles><Font name="Maple Input" executable="true" family="Courier New" size="12" foreground="[160,40,24]"/></Styles>
-<Text-field style="Title" layout="Title">Five dust and spinor examples</Text-field>
-<Text-field style="Normal" layout="Normal">Execute the worksheet to read each separate Maple file and write five distinct CSV files under build/mach.</Text-field>
+<Text-field style="Title" layout="Title">Seven dust and spinor examples</Text-field>
+<Text-field style="Normal" layout="Normal">Execute the worksheet to read each separate Maple file and write seven distinct CSV files under build/mach.</Text-field>
 <Group labelreference="L1" drawlabel="true"><Input>
 <Text-field prompt="&gt; " style="Maple Input" layout="Normal">{expr}</Text-field>
 </Input></Group>

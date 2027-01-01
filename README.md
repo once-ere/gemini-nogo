@@ -472,6 +472,14 @@ Compare the motion of the surface where one light front stops growing with the l
 
 Compare a graph with and without the Wilson term. Its failure to preserve the chosen chiral symmetry identifies a missing premise. It leaves open the particle content of a continuum limit.
 
+**[24 / Can the same matter counts give different motions?](https://github.com/once-ere/gemini-nogo/tree/main/examples/24-turn-times)**
+
+Hold the census fixed and relax only the common time of maximum size. Opposite velocities are possible at the same radius. The difference between the turn times of two layers identifies exactly which freedom the simultaneous-rest law removes.
+
+**[25 / Does the light front turn before the spacetime ends?](https://github.com/once-ere/gemini-nogo/tree/main/examples/25-time-limit)**
+
+Keep one layer label and vary the matter profile. Slope 3 permits trapping before the center collapses. At 3.25 the calculated time falls outside the model. Both layers stretch radially at rest. This separates the local attraction test from the existence of a trapped surface.
+
 ### What a clock and an energy density can determine
 
 **[11 / How does lost contrast affect a detector click?](https://github.com/once-ere/gemini-nogo/tree/main/examples/11-particle)**
@@ -540,7 +548,7 @@ The definitions distinguish quantities once given the same letter. For instance 
 
 **[Choose an example and language](https://github.com/once-ere/gemini-nogo/blob/main/instructions.md)** · [Download the indexed PDF](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/instructions.pdf) · [Local build and verification results](https://github.com/once-ere/gemini-nogo/blob/main/docs/build-verification.md)
 
-Each of the 23 examples has six commented programs. Open `instructions.md` or `instructions.pdf` beside the program you want to run. The first page gives the commands and a test against the saved output. The second explains the columns, two sample rows and the graph. Fresh runs go under `build/practice/`.
+Each of the 25 examples has six commented programs. Open `instructions.md` or `instructions.pdf` beside the program you want to run. The first two pages define the physical quantities and commands. The third page gives the commands and a test against the saved output. The fourth explains the columns, two sample rows and the graph. Fresh runs go under `build/practice/`.
 
 For a first run, try [example 20 in Python](https://github.com/once-ere/gemini-nogo/blob/main/examples/20-exchange/code/python/instructions.md). It tracks how energy moves between matter and a field. The same example is available for [Rust, C, WolframScript, Maple and MATLAB](https://github.com/once-ere/gemini-nogo/blob/main/examples/20-exchange/instructions.md).
 
@@ -566,13 +574,13 @@ The general construction is conditional on an ordinary semiclassical solution. W
 
 ## Can dust determine spacetime?
 
-[Graduate PDF, 30 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf) · [High school PDF, 18 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/mach) · [Download both books, programs and results](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/mach-dust.zip)
+[Graduate PDF, 33 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-technical.pdf) · [High school PDF, 21 pages](https://github.com/once-ere/gemini-nogo/blob/main/output/pdf/mach-guide.pdf) · [Markdown and LaTeX](https://github.com/once-ere/gemini-nogo/tree/main/docs/mach) · [Download both books, programs and results](https://github.com/once-ere/gemini-nogo/raw/refs/heads/main/output/mach-dust.zip)
 
 **A stronger 3+1 model.** Given a full census of tagged dust, the proposed laws select the spatial topology, metric and inertial connection. They allow no nondegenerate empty solution. This implements a strong Mach criterion within a restricted theory. The extra laws tie binding energy to composition and synchronize the time of maximum expansion. A free quantum Dirac field probes this background. Its gravitational backreaction is outside the model.
 
 A cloud of freely falling particles can stretch radially while shrinking in volume. On the layer with 96 percent of the first tag, the outward light front stops gaining area at time 2.320331865 in the stated units. The book derives the spacelike boundary of the future trapped round spheres and identifies a failed premise in each of five no-go arguments. The lattice calculation needs an explicit Wilson term. None of these tests disproves a theorem.
 
-[Examples 06–10](https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md) · [Six-language verification](https://github.com/once-ere/gemini-nogo/blob/main/examples/mach-comparison.txt) · [Sources and reproducibility](https://github.com/once-ere/gemini-nogo/blob/main/docs/mach/PROVENANCE.md)
+[Examples 06–10 and 24–25](https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md) · [Six-language verification](https://github.com/once-ere/gemini-nogo/blob/main/examples/mach-comparison.txt) · [Sources and reproducibility](https://github.com/once-ere/gemini-nogo/blob/main/docs/mach/PROVENANCE.md)
 
 ## Previous 3+1 model and five standalone examples
 

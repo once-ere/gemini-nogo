@@ -420,6 +420,10 @@
 
 **31 December 2026, local workstation date** · [Build instructions](../instructions.md) · [All programs in one PDF](../instructions.pdf) · [Reproduction steps](../tools/manuals/README.md)
 
+**Current edition.** Two new dust examples bring the full collection to 25 examples, 150 programs, 4,578 rows and 22,890 numerical fields. Their local runs include Python, Cargo Rust, Clang under Ubuntu on WSL2, WolframScript, Maple in both interfaces and MATLAB. The [dust report](../examples/mach-comparison.txt) covers the seven dust examples. The combined manual now has 332 pages, with 31 pages of definitions following the index. The fresh-clone record below describes the earlier edition.
+
+## Historical fresh-clone results
+
 **All 138 programs passed in a fresh clone.** The [per-program record](clean-build.csv) lists each example, language, count of rows and numerical values, largest difference from the saved table, exact text comparison and file checksum. After converting Windows line endings to Unix line endings, all 138 outputs matched their corresponding saved tables exactly. Every one of the 276 sample records printed by the guides matched as well.
 
 ## What was tested

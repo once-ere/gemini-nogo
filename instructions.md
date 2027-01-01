@@ -372,6 +372,34 @@
 
 **Energy and scale.** The mean radiated energy is 15 sqrt(pi) d_noise divided by 4 sqrt(1 + T_pulse^2). sqrt is the positive square root. The vertical axis is logarithmic, so equal steps multiply values by the same factor. Infinite Gaussian tails mean the pulse never stops exactly.
 
+### 24 / Turn Times
+
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
+
+**Dust and labels.** Dust means freely falling particles with negligible pressure. The composition fraction u_dust labels a layer. Its value is 1/2 at the test layer. Counted rest mass per angular step in gravitational units is w_dust = 3 u_dust. Set light speed and central length to one. Time and length then share a unit.
+
+**Turn time.** A layer turns when it stops expanding. B_turn is the signed time of the outermost turn relative to the center. Each layer turns at t = B_turn u_dust, where t is proper time from the central turn. The angle eta_shell measures progress around the expansion and collapse cycle. Zero is the turn.
+
+**Measured geometry.** R is the radius inferred from surface area 4 pi R^2. Its time derivative is positive on expansion. X_rad converts a small change in the material angle into a proper radial distance at a fixed time. A positive X_rad keeps neighboring layers ordered.
+
+**I1 and the comparison.** I1 asks whether matter alone fixes free fall under fixed laws. Synchronous rest means all layers turn together. Only the middle row obeys that law. Other rows deliberately drop it while keeping the same particle counts and binding law.
+
+### 25 / Time Limit
+
+**Notation and units.** k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.
+
+**Angles and rates.** pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.
+
+**Dust and gravity.** Dust means freely falling particles with negligible pressure. A shell is a spherical layer. Set light speed and central length to one. The fraction u_dust labels the shell and is fixed at 24/25. The nonnegative number s_dust changes the length profile S = 1 + s_dust u_dust.
+
+**Attraction.** The areal radius R gives surface area 4 pi R^2. K_r is radial separation acceleration per unit separation. The positive scale b_tide is the magnitude of the angular acceleration per unit separation. A positive ratio K_r / b_tide means radial stretching at simultaneous rest.
+
+**Trapping.** A future trapped sphere has both future light fronts losing area. At the trial time t_A the outward front first stops growing during collapse. R then equals twice the enclosed gravitational mass in length units. Time t is proper time measured from simultaneous rest.
+
+**I1 and the time limit.** I1 asks for trapping inside the recovered spacetime. Its central worldline ends at t = pi, excluded. Delta_window is pi minus t_A. Only a positive value admits this crossing and a later trapped interval for the chosen layer.
+
 ## Choose an example
 
 [Complete searchable PDF](instructions.pdf) · [Local verification record](docs/build-verification.md) · [Rebuild these guides](tools/manuals/README.md)
@@ -405,3 +433,5 @@ The C guides switch to Ubuntu in WSL2. Maple uses a new desktop worksheet. Each 
 | [21 Distance](examples/21-distance/README.md) | [Python](examples/21-distance/code/python/instructions.md) | [Rust](examples/21-distance/code/rust/instructions.md) | [C17](examples/21-distance/code/c/instructions.md) | [WolframScript](examples/21-distance/code/wolfram/instructions.md) | [Maple](examples/21-distance/code/maple/instructions.md) | [MATLAB](examples/21-distance/code/matlab/instructions.md) | [PDF](examples/21-distance/instructions.pdf) |
 | [22 Cutoff](examples/22-cutoff/README.md) | [Python](examples/22-cutoff/code/python/instructions.md) | [Rust](examples/22-cutoff/code/rust/instructions.md) | [C17](examples/22-cutoff/code/c/instructions.md) | [WolframScript](examples/22-cutoff/code/wolfram/instructions.md) | [Maple](examples/22-cutoff/code/maple/instructions.md) | [MATLAB](examples/22-cutoff/code/matlab/instructions.md) | [PDF](examples/22-cutoff/instructions.pdf) |
 | [23 Pulse](examples/23-pulse/README.md) | [Python](examples/23-pulse/code/python/instructions.md) | [Rust](examples/23-pulse/code/rust/instructions.md) | [C17](examples/23-pulse/code/c/instructions.md) | [WolframScript](examples/23-pulse/code/wolfram/instructions.md) | [Maple](examples/23-pulse/code/maple/instructions.md) | [MATLAB](examples/23-pulse/code/matlab/instructions.md) | [PDF](examples/23-pulse/instructions.pdf) |
+| [24 Turn Times](examples/24-turn-times/README.md) | [Python](examples/24-turn-times/code/python/instructions.md) | [Rust](examples/24-turn-times/code/rust/instructions.md) | [C17](examples/24-turn-times/code/c/instructions.md) | [WolframScript](examples/24-turn-times/code/wolfram/instructions.md) | [Maple](examples/24-turn-times/code/maple/instructions.md) | [MATLAB](examples/24-turn-times/code/matlab/instructions.md) | [PDF](examples/24-turn-times/instructions.pdf) |
+| [25 Time Limit](examples/25-time-limit/README.md) | [Python](examples/25-time-limit/code/python/instructions.md) | [Rust](examples/25-time-limit/code/rust/instructions.md) | [C17](examples/25-time-limit/code/c/instructions.md) | [WolframScript](examples/25-time-limit/code/wolfram/instructions.md) | [Maple](examples/25-time-limit/code/maple/instructions.md) | [MATLAB](examples/25-time-limit/code/matlab/instructions.md) | [PDF](examples/25-time-limit/instructions.pdf) |

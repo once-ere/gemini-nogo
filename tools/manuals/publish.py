@@ -297,25 +297,25 @@ class Book:
         self.text(LEFT, 32, "GEMINI-NOGO     /     COMPUTATIONAL PHYSICS", BOLD, 10, MINT)
         self.text(LEFT, 72, "Build and check the examples", BOLD, 26, WHITE)
         self.y = 125
-        self.paragraph("Definitions come first. Select an example name for its physical quantities and symbols on pages 2 to 24. The six column headings name programming languages or applications. Select a heading for its commands on pages 25 to 30.", 11)
+        self.paragraph("Definitions come first. Select an example name for its physical quantities and symbols on pages 2 to 26. The six column headings name programming languages or applications. Select a heading for its commands on pages 27 to 32.", 11)
         self.paragraph("Select a page number to open the build instructions and expected results.", 11)
         top = 199
-        self.box(LEFT, top, SPAN, 23, NAVY)
+        self.box(LEFT, top, SPAN, 21, NAVY)
         self.text(LEFT+8, top+15, "Example", BOLD, 10, WHITE)
         centers = [LEFT+183+58*i for i in range(6)]
         for x, label in zip(centers, ["Python","Rust","C17","Wolfram","Maple","MATLAB"]):
             self.text(x, top+15, label, BOLD, 9.5, WHITE, "center")
-            self.pdf.linkRect("", "definitions-"+str(25+centers.index(x)), (x-25,H-top-23,x+25,H-top), relative=0, thickness=0)
+            self.pdf.linkRect("", "definitions-"+str(27+centers.index(x)), (x-25,H-top-21,x+25,H-top), relative=0, thickness=0)
         for i, e in enumerate(cases):
-            top += 23
-            self.box(LEFT, top, SPAN, 23, PALE if i%2 == 0 else "#F8FBFC")
+            top += 21
+            self.box(LEFT, top, SPAN, 21, PALE if i%2 == 0 else "#F8FBFC")
             self.text(LEFT+8, top+15, e.key+"   "+e.caption, BOLD, 9.8, INK, width=146)
-            self.pdf.linkRect("", "definitions-"+str(i+2), (LEFT,H-top-23,LEFT+151,H-top), relative=0, thickness=0)
+            self.pdf.linkRect("", "definitions-"+str(i+2), (LEFT,H-top-21,LEFT+151,H-top), relative=0, thickness=0)
             for j, (lang, x) in enumerate(zip(LANGUAGES, centers)):
-                self.text(x, top+15, str(31+i*12+j*2), BOLD, 10.2, TEAL, "center")
-                self.pdf.linkRect("", e.key+"-"+lang, (x-25, H-top-23, x+25, H-top), relative=0, thickness=0)
-        self.text(LEFT, H-53, "01-05   Projective space      06-10   Tagged dust      11-16   Quantum clock      17-23   Quantum tides", BOLD, 10, TEAL)
-        self.text(LEFT, H-26, "23 EXAMPLES     /     6 LANGUAGES     /     138 PROGRAMS", BOLD, 9, SLATE)
+                self.text(x, top+15, str(33+i*12+j*2), BOLD, 10.2, TEAL, "center")
+                self.pdf.linkRect("", e.key+"-"+lang, (x-25, H-top-21, x+25, H-top), relative=0, thickness=0)
+        self.text(LEFT, H-53, "01-05   Closed space      06-10, 24-25   Dust      11-16   Clock      17-23   Quantum tides", BOLD, 10, TEAL)
+        self.text(LEFT, H-26, "25 EXAMPLES     /     6 LANGUAGES     /     150 PROGRAMS", BOLD, 9, SLATE)
         self.pdf.showPage()
 
     def finish(self, path, check):
@@ -356,8 +356,8 @@ def main():
     ap.add_argument("--check", action="store_true", help="Validate existing files without publishing.")
     check = ap.parse_args().check
     cases = list(examples())
-    if len(cases) != 23:
-        raise ValueError("Expected 23 examples")
+    if len(cases) != 25:
+        raise ValueError("Expected 25 examples")
     groups = [[Guide(e, lang) for lang in LANGUAGES] for e in cases]
     master = Book("Build and check the examples", True)
     master.index(cases)
@@ -391,7 +391,7 @@ def main():
         print(e.folder.name, "6 language pairs and combined book", flush=True)
     put(ROOT / "instructions.md", index_md(groups), check)
     master.finish(ROOT / "instructions.pdf", check)
-    print("138 local guides, 23 collections, one master. Both formats checked.")
+    print("150 local guides, 25 collections, one master. Both formats checked.")
 
 
 if __name__ == "__main__":

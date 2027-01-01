@@ -813,8 +813,8 @@
       "sha256": "3ddbe9494a8c54999301c6c983b7328db561156e6b04bbe30c38bcaf42590bfb"
     },
     "tools/edition.py": {
-      "bytes": 15262,
-      "sha256": "382edf0bc7aec85d6ed6a2c73a64217e40c1f57d7bdc162658d064532fa49c33"
+      "bytes": 15367,
+      "sha256": "7f37cd7cc9425d49cf20538a887f83c75c87317808e8541ff05544da0ec8b2f1"
     },
     "tools/projective/.gitattributes": {
       "bytes": 17,

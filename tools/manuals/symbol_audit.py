@@ -114,7 +114,7 @@ def book_errors(text, stem):
 
 
 def check():
-    """Collect diagnostics for all study volumes and the 23 sets of example notes."""
+    """Collect diagnostics for all study volumes and the 25 sets of example notes."""
     symbols = register()
     errors = []
     for name in FORMULAS:
@@ -122,7 +122,7 @@ def check():
             path, = (ROOT / "docs").rglob(stem + ".md")
             text = path.read_text(encoding="utf8")
             errors.extend(f"{path.name} {e}" for e in book_errors(text, stem))
-    for number in range(1, 24):
+    for number in range(1, 26):
         folder, = (ROOT / "examples").glob(f"{number:02d}-*")
         title = (folder / "README.md").read_text(encoding="utf8")
         opening, marker, _ = title.partition("## Main text")
@@ -144,4 +144,4 @@ if __name__ == "__main__":
     diagnostics = check()
     if diagnostics:
         raise SystemExit("\n".join(diagnostics))
-    print(f"PASS. {len(register())} unique names, ten books and 23 example introductions.")
+    print(f"PASS. {len(register())} unique names, ten books and 25 example introductions.")

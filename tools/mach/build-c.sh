@@ -11,7 +11,7 @@ fi
 "$cc" --version
 cmake --version
 # Each pair maps an example folder to its CMake executable. Keep build artifacts outside the source tree.
-for spec in 06-matter:matter 07-attraction:tides 08-trapped-spheres:trapped 09-trapping-tube:tube 10-wilson-graph:wilson; do
+for spec in 06-matter:matter 07-attraction:tides 08-trapped-spheres:trapped 09-trapping-tube:tube 10-wilson-graph:wilson 24-turn-times:turns 25-time-limit:window; do
   name=${spec%:*}
   target=${spec#*:}
   dest="build/mach/$name"

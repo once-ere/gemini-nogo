@@ -1,4 +1,4 @@
-"""Open a new Maple 2025 worksheet for verifying all 23 desktop calculations."""
+"""Open a new Maple 2025 worksheet for verifying all 25 desktop calculations."""
 import argparse
 from pathlib import Path
 import subprocess
@@ -31,7 +31,7 @@ def batch_group(build, cases):
     commands = []
     for case in cases:
         n = int(case.name[:2])
-        edition = "projective" if n <= 5 else "mach" if n <= 10 else "clock" if n <= 16 else "tidal"
+        edition = "projective" if n <= 5 else "mach" if n <= 10 or n >= 24 else "clock" if n <= 16 else "tidal"
         folder = ROOT / "build" / edition / case.name
         folder.mkdir(parents=True, exist_ok=True)
         source = case / "code/maple/main.mpl"
@@ -60,7 +60,7 @@ def main():
     build = ROOT / "build" / "manuals"
     build.mkdir(parents=True, exist_ok=True)
     cases = sorted((ROOT / "examples").glob("[0-9][0-9]-*"))
-    if len(cases) != 23:
+    if len(cases) != 25:
         raise ValueError("Run the combined worksheet from the full repository")
     if args.practice:
         sheet = build / "PracticeExamples.mw"
@@ -74,8 +74,8 @@ def main():
 <Worksheet>
 <Version major="2025" minor="0"></Version>
 <Styles><Font name="Maple Input" executable="true" family="Courier New" size="12" foreground="[160,40,24]"/></Styles>
-<Text-field style="Title" layout="Title">Verify the 23 commented Maple examples</Text-field>
-<Text-field style="Normal" layout="Normal">Choose Execute Worksheet in this new worksheet. Expect 23 completion lines ending with 31 cases. Results go into {location}.</Text-field>
+<Text-field style="Title" layout="Title">Verify the 25 commented Maple examples</Text-field>
+<Text-field style="Normal" layout="Normal">Choose Execute Worksheet in this new worksheet. Expect 25 completion lines ending with 17 cases. Results go into {location}.</Text-field>
 {groups}
 </Worksheet>""", encoding="utf-8")
     subprocess.run([MAPLE, sheet], check=True)

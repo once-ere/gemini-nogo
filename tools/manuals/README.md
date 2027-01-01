@@ -418,7 +418,7 @@
 
 After rebuilding the five archives, run `python tools/manuals/audit_terms.py` at the project root. It needs Python 3.10 or newer, Git and the PDF text extraction program `pdftotext` on the command search path. It reads the files Git includes and writes two local comma-separated tables under `build/terminology`. The file `files.csv` lists text lines, PDF pages and archive members. The file `symbols.csv` lists each descriptive mathematical subscript in a book with its line number and whether it occurs in the definitions or the body. The check flags a missing opening section, a missing descriptive name, or an archive copy that differs from the working file. Review the equations themselves for meaning and scope.
 
-[Browse all 138 guides](../../instructions.md) · [Complete PDF](../../instructions.pdf) · [Recorded builds](../../docs/build-verification.md)
+[Browse all 150 guides](../../instructions.md) · [Complete PDF](../../instructions.pdf) · [Recorded builds](../../docs/build-verification.md)
 
 ## Try one program
 
@@ -463,9 +463,9 @@ python tools/manuals/verify.py
 
 Open the [language guides](../../instructions.md) and start each from the repository root. A successful comparison for example 01 begins with `PASS E01 | 65 rows | 325 values`. Check the two displayed records against the guide. For C, run the commands after the WSL launch in Ubuntu. For Maple, paste the printed `currentdir` line before the other two inputs. It selects the folder in the current checkout.
 
-To run the 23 Maple inputs together, use `python tools/manuals/worksheet.py --practice`. In the new **PracticeExamples.mw** window choose **Execute Worksheet**. Each group starts with a fresh Maple session and writes to its example's practice directory. Wait for the final 31 cases.
+To run the 25 Maple inputs together, use `python tools/manuals/worksheet.py --practice`. In the new **PracticeExamples.mw** window choose **Execute Worksheet**. Each group starts with a fresh Maple session and writes to its example's practice directory. Wait for the final 17 cases.
 
-Once all 138 programs have written their tables, run the following with the Python packages installed above.
+Once all 150 programs have written their tables, run the following with the Python packages installed above.
 
 ```powershell
 python tools/manuals/verify.py --practice --report
@@ -485,7 +485,7 @@ foreach ($study in 'projective','mach','clock','tidal') {
 python tools/manuals/worksheet.py
 ```
 
-In the newly opened **CommentedExamples.mw** worksheet, choose **Execute Worksheet**. Wait for the last message, E23 with 31 cases. The [worksheet builder](worksheet.py) generates a local Maple input file and the worksheet inside build/manuals. It loads the 23 distinct sources, using fresh dummy integration variables for each study. Other open worksheets are unnecessary.
+In the newly opened **CommentedExamples.mw** worksheet, choose **Execute Worksheet**. Wait for the last message, E25 with 17 cases. The [worksheet builder](worksheet.py) generates a local Maple input file and the worksheet inside build/manuals. It loads the 25 distinct sources, using fresh dummy integration variables for each study. Other open worksheets are unnecessary.
 
 ```powershell
 python tools/manuals/verify.py --fresh

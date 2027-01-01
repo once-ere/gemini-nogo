@@ -221,16 +221,16 @@ The inhomogeneous solution uses known spherical dust metrics. The selection by c
 
 ## What was run on this computer
 
-Each [numbered example](../../examples/MACH.md) has its own six source directories inside `code/`. Programs compute their own numbers, without reading the results of another language. The common driver invokes them and the independent checker reads their records. The 30 output tables contain 17 + 17 + 27 + 33 + 32 rows per language. A separately run Maple desktop copy is compared before archiving one Maple table per example.
+Each [numbered example](../../examples/MACH.md) has its own six source directories inside `code/`. Programs compute their own numbers, without reading the results of another language. The common driver invokes them and the independent checker reads their records. The 42 output tables contain 17 + 17 + 27 + 33 + 32 + 17 + 17 rows per language. A separately run Maple desktop copy is compared before archiving one Maple table per example.
 
 | Runtime or tool | Local record |
 |---|---|
 | CPython 3.14.5 on Windows | Standard library for the programs and drawing scripts. The independent verifier uses mpmath 1.3.0. |
-| Rust with Cargo 1.100.1 | Formatting check, locked offline tests and release builds of five independent crates, each with its own Cargo.toml, Cargo.lock and src/main.rs. |
-| C17 under WSL2 | Ubuntu 24.04, CMake 3.28.3 and Clang 20.1.2. Strict warnings and five passing CTest runs. The checker validates every emitted field. |
+| Rust with Cargo 1.100.1 | Formatting check, locked offline tests and release builds of seven independent crates, each with its own Cargo.toml, Cargo.lock and src/main.rs. |
+| C17 under WSL2 | Ubuntu 24.04, CMake 3.28.3 and Clang 20.1.2. Strict warnings and seven passing CTest runs. The checker validates every emitted field. |
 | WolframScript, kernel 15.0.1 | One Wolfram Language source per example with numerical conversion for CSV. |
-| Maple 2025.1, build 1932578 | Both the desktop worksheet with maplew.exe and command-line cmaple.exe ran all five files. The desktop and batch CSVs agreed byte for byte. |
-| MATLAB R2025b, 25.2.0.2998904 | Five functions evaluated with MATLAB batch mode. |
+| Maple 2025.1, build 1932578 | Both the desktop worksheet with maplew.exe and command-line cmaple.exe ran all seven files. The desktop and batch CSVs agreed byte for byte. |
+| MATLAB R2025b, 25.2.0.2998904 | Seven functions evaluated with MATLAB batch mode. |
 | MiKTeX 26.5, pdfTeX 1.40.29, Poppler 26.11.0 | Separate figure builds, two passes on each book, PDF page counts and link checks. All pages were rendered for visual inspection. Shell escape was disabled. |
 
 The C driver uses the previously staged Ubuntu Clang 20 packages under the ignored build directory when present. On a standard Ubuntu installation it uses Clang from the search path or the CC variable. The compiler, libraries, proprietary environments and licenses are external prerequisites. [The earlier environment record](https://github.com/once-ere/gemini-nogo/blob/701cc6ab2fba1896380f711f2c9290f88cb4e5d1/docs/echo/PROVENANCE.md) includes the local Clang setup. The driver records the Windows executable paths used for this edition.
@@ -245,7 +245,9 @@ python tools/mach/check.py
 python tools/mach/package.py --verify
 ```
 
-The [verifier](../../tools/mach/check.py) rejects extra or missing rows, incorrect keys, wrong field counts, nonfinite entries and absolute discrepancies above 1e-10. It compares 3,780 values with 60-digit reference calculations. The largest observed discrepancy was 1.089e-13 in the tube example. Differentiating the radius and acceleration at the seam uses second derivatives to avoid division by zero. Compactness, common time bounds, the physical tube signature and the two spinor matrix norms are checked independently.
+Examples 24 and 25 are comparisons added in response to the project instruction I1. Both follow from the shell equations in this study. Example 24 deliberately drops simultaneous rest and compares local histories near the central turn. Example 25 retains the law and changes the matter distribution. The reference calculation differentiates an implicit solution at fixed time and finds the zero of the outward area change by solving an equation numerically. The programs quote time in units of the central length with light speed one. No new observational data enter.
+
+The [verifier](../../tools/mach/check.py) rejects extra or missing rows, incorrect keys, wrong field counts, nonfinite entries and absolute discrepancies above 1e-10. It compares 4,800 values with 60-digit reference calculations. The largest observed discrepancy was 1.089e-13 in the tube example. Differentiating the radius and acceleration at the seam uses second derivatives to avoid division by zero. Compactness, common time bounds, the physical tube signature and the two spinor matrix norms are checked independently.
 
 A further consistency check solves the implicit phase equation and differentiates both metric coefficients directly at all combinations of blue fraction 0.12, 0.59 and 0.96 and time −2.7, 0, 1.6 and 2.7. It checks the time-time, time-radial, radial and angular Einstein equations and the radial derivative identity. Residuals are below 1e-48 in these units. This finite check complements the analytic reasoning. It cannot establish a global theorem.
 
@@ -258,7 +260,7 @@ python tools/mach/run.py python rust c wolfram maple matlab
 python tools/mach/run.py worksheet
 ```
 
-Run the generated input group in the opened Maple desktop worksheet. It reads the five distinct Maple files and writes five further outputs into build/mach. Then collect the results. Collection compares the fresh desktop and batch outputs and validates every implementation before replacing any published tables.
+Run the generated input group in the opened Maple desktop worksheet. It reads the seven distinct Maple files and writes seven further outputs into build/mach. Then collect the results. Collection compares the fresh desktop and batch outputs and validates every implementation before replacing any published tables.
 
 ```powershell
 python tools/mach/check.py --collect

@@ -1,4 +1,4 @@
-"""Compare five examples in six languages with an independent 60-digit calculation.
+"""Compare seven examples in six languages with an independent 60-digit calculation.
 Default mode needs only Python and mpmath. --collect reads local build outputs.
 """
 import argparse
@@ -79,6 +79,36 @@ def reference():
         yield (10,k),(x,r,d,mp.norm(link),mp.norm(ch*link+link*ch))
 
 
+    # E24. Reconstruct the phase away from the test layer and differentiate
+    # at fixed time. This independently tests the extra radial term.
+    middle = P/4
+    for k in range(17):
+        angle = mp.mpf(k-8)/64
+        offset = -2*(angle+mp.sin(angle))
+        def position(time, x):
+            elapsed = time - offset*mp.sin(x)**2
+            phase = mp.findroot(lambda z: z+mp.sin(z)-elapsed, elapsed/2)
+            return mp.sin(x)*(1+mp.cos(phase))
+        speed = mp.diff(lambda t: position(t,middle), 0)
+        radial = mp.diff(lambda x: position(0,x), middle)/mp.cos(middle)
+        require(radial>0, "singular radial metric")
+        yield (24,k),(angle,offset,position(0,middle),speed,radial)
+
+    # E25. Find the zero of the outgoing expansion numerically, integrate
+    # the proper time element, and recover the radial tide from the density.
+    fraction = mp.mpf(24)/25
+    phase = mp.findroot(lambda x: mp.sqrt(fraction)*mp.tan(x/2)-mp.mpf(1)/5, mp.mpf("0.4"))
+    for k in range(17):
+        profile = mp.mpf(k)/4
+        scale = 1+profile*fraction
+        trial = scale*mp.quad(lambda z: 1+mp.cos(z), [0,phase])
+        radius = scale*mp.sqrt(fraction)*(1+mp.cos(phase))
+        density = (3+5*profile*fraction)/(8*scale**2*(1+3*profile*fraction))
+        radial_ratio = 2-8*scale**2*density
+        require((trial<P)==(k<=12), "incorrect time boundary")
+        yield (25,k),(profile,trial,P-trial,radius,radial_ratio)
+
+
 def gravity_residuals():
     """Check E6–E9 between samples, including away from synchronous rest.
 
@@ -135,7 +165,7 @@ def gather(fresh):
         for lng in NAMES:
             contents=(folder/(lng+".csv")).read_text(encoding="ascii")
             rowset=list(csv.reader(io.StringIO(contents)))
-            require(len(rowset)==[17,17,27,33,32][number-1] and all(int(row[0])==number+5 for row in rowset),f"unexpected rows in {task}/{lng}")
+            require(len(rowset)==[17,17,27,33,32,17,17][number-1] and all(int(row[0])==int(task[:2]) for row in rowset),f"unexpected rows in {task}/{lng}")
             data[task][lng]=contents
     return data
 
@@ -268,25 +298,64 @@ absolute entries. It gives sqrt(1 + r_W^2)/d_edge for the link and 2
 abs(r_W)/d_edge for the anticommutator. sqrt means positive square root and
 abs means absolute value.
 
+
+E24
+Dust and labels. Dust means freely falling particles with negligible
+pressure. The composition fraction u_dust labels a layer. Its value is 1/2
+at the test layer. Counted rest mass per angular step in gravitational units
+is w_dust = 3 u_dust. Set light speed and central length to one. Time and
+length then share a unit.
+Turn time. A layer turns when it stops expanding. B_turn is the signed time
+of the outermost turn relative to the center. Each layer turns at t = B_turn
+u_dust, where t is proper time from the central turn. The angle eta_shell
+measures progress around the expansion and collapse cycle. Zero is the turn.
+Measured geometry. R is the radius inferred from surface area 4 pi R^2. Its
+time derivative is positive on expansion. X_rad converts a small change in
+the material angle into a proper radial distance at a fixed time. A positive
+X_rad keeps neighboring layers ordered.
+I1 and the comparison. I1 asks whether matter alone fixes free fall under
+fixed laws. Synchronous rest means all layers turn together. Only the middle
+row obeys that law. Other rows deliberately drop it while keeping the same
+particle counts and binding law.
+
+E25
+Dust and gravity. Dust means freely falling particles with negligible
+pressure. A shell is a spherical layer. Set light speed and central length
+to one. The fraction u_dust labels the shell and is fixed at 24/25. The
+nonnegative number s_dust changes the length profile S = 1 + s_dust u_dust.
+Attraction. The areal radius R gives surface area 4 pi R^2. K_r is radial
+separation acceleration per unit separation. The positive scale b_tide is
+the magnitude of the angular acceleration per unit separation. A positive
+ratio K_r / b_tide means radial stretching at simultaneous rest.
+Trapping. A future trapped sphere has both future light fronts losing area.
+At the trial time t_A the outward front first stops growing during collapse.
+R then equals twice the enclosed gravitational mass in length units. Time t
+is proper time measured from simultaneous rest.
+I1 and the time limit. I1 asks for trapping inside the recovered spacetime.
+Its central worldline ends at t = pi, excluded. Delta_window is pi minus
+t_A. Only a positive value admits this crossing and a later trapped interval
+for the chosen layer.
+
 Measured errors
 ---------------
 """,
-              "Tagged dust | five examples | 60 decimal digits in the reference",
-              "Tolerance: absolute error <= 1e-10 for each of 630 values per implementation.",
-              "Rows: E6=17, E7=17, E8=27, E9=33, E10=32. Keys and dimensions checked.",
-              "Maximum absolute errors by example", "language      E6          E7          E8          E9         E10"]
+              "Tagged dust | seven examples | 60 decimal digits in the reference",
+              "Tolerance: absolute error <= 1e-10 for each of 800 values per implementation.",
+              "Rows: E6=17, E7=17, E8=27, E9=33, E10=32, E24=17, E25=17. Keys and dimensions checked.",
+              "Maximum absolute errors by example", "language      E6          E7          E8          E9         E10         E24         E25"]
     for name in NAMES:
         rows = list(csv.reader(io.StringIO(source[name])))
-        require(len(rows)==len(expected)==126, f"{name} row count")
-        errors = [mp.mpf(0)]*5
+        require(len(rows)==len(expected)==160, f"{name} row count")
+        errors = [mp.mpf(0)]*len(TASKS)
+        columns = {int(task[:2]):i for i,task in enumerate(TASKS)}
         for row,(key,ref) in zip(rows,expected.items()):
             require(len(row)==7 and tuple(map(int,row[:2]))==key, f"{name} key {key}")
             for j,(x,y) in enumerate(zip(row[2:],ref)):
                 d = abs(mp.mpf(x)-y)
                 require(mp.isfinite(d) and d <= tol, f"{name} {key} column {j+3}: {x} vs {y}")
-                errors[key[0]-6] = max(errors[key[0]-6],d)
+                errors[columns[key[0]]] = max(errors[columns[key[0]]],d)
         report.append(f"{name:10}"+ "".join(f"{float(d):12.3e}" for d in errors))
-    report.append("PASS: 756 rows, 3780 values. Compactness, slab bounds and tube signature passed.")
+    report.append("PASS: 960 rows, 4800 values. Compactness, slab bounds and tube signature passed.")
     report.append(gravity_residuals())
     return "\n".join(report)+"\n"
 

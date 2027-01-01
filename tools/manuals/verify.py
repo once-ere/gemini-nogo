@@ -49,7 +49,7 @@ def check_run(g, practice):
         folder = (g.path / g.work).resolve()
     else:
         n = int(g.ex.key)
-        study = "projective" if n < 6 else "mach" if n < 11 else "clock" if n < 17 else "tidal"
+        study = "projective" if n < 6 else "mach" if n < 11 or n >= 24 else "clock" if n < 17 else "tidal"
         folder = ROOT / "build" / study / g.ex.folder.name
     actual = folder / (g.lang + ".csv")
     require(actual.is_file(), f"Missing {actual}. See {g.relative}/instructions.md")
@@ -90,7 +90,7 @@ def negative_tests():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--practice", action="store_true", help="Check all 138 individual guide results in build/practice.")
+    ap.add_argument("--practice", action="store_true", help="Check all 150 individual guide results in build/practice.")
     ap.add_argument("--fresh", action="store_true", help="Check the study drivers and both Maple interfaces.")
     ap.add_argument("--report", action="store_true", help="With --practice, write build/manuals/clean-build.csv.")
     args = ap.parse_args()
@@ -100,11 +100,11 @@ def main():
     negative_tests()
     links(ROOT / "instructions.md")
     master = PdfReader(ROOT / "instructions.pdf")
-    require(len(master.pages) == 306, "Master size")
+    require(len(master.pages) == 332, "Master size")
     entries = master.pages[0]["/Annots"]
-    require(len(entries) == 167, "Master index")
+    require(len(entries) == 181, "Master index")
     for j in range(6):
-        require(destination(entries[j]) == master.pages[24+j].indirect_reference.idnum,
+        require(destination(entries[j]) == master.pages[26+j].indirect_reference.idnum,
                 "Missing command definitions link")
     row_count = 0
     for i, ex in enumerate(examples()):
@@ -122,7 +122,7 @@ def main():
             pdf = PdfReader(g.path / "instructions.pdf")
             require(len(pdf.pages) == 4, g.relative)
             for side, rows, combined, full in (
-                (0, science(ex.key), 0, 1+i), (1, computing(language), 1+j, 24+j)
+                (0, science(ex.key), 0, 1+i), (1, computing(language), 1+j, 26+j)
             ):
                 definitions = content(pdf.pages[side])
                 require(definitions == content(volume.pages[combined]) == content(master.pages[full]),
@@ -140,7 +140,7 @@ def main():
             for _, field, x, y, _ in g.sample_table():
                 require("".join(field.split()) in b and x in b and y in b, g.relative+" table")
             idx = i*6+j
-            page = 2*idx+30
+            page = 2*idx+32
             require(destination(entries[7+i*7+j]) == master.pages[page].indirect_reference.idnum,
                     g.relative+" index link")
             for side, local in enumerate([a, b]):
@@ -155,7 +155,7 @@ def main():
                 check_run(g, practice=False)
             row_count += len(g.rows)
         print(f"E{ex.key}: six manuals, expected records and destinations verified")
-    require(row_count == 4374, "Unexpected row total")
+    require(row_count == 4578, "Unexpected row total")
     # Publish a report only after the entire guide collection has passed.
     if args.report:
         report = ROOT / "build/manuals/clean-build.csv"
@@ -166,9 +166,9 @@ def main():
                              "matches_reference_text", "sha256_lf"))
             writer.writerows(results)
         print(f"Wrote {len(results)} comparisons to {report.relative_to(ROOT)}")
-    print(f"PASS: 138 guides, 23 collections and master. {row_count} rows, {5*row_count} numeric fields.")
+    print(f"PASS: 150 guides, 25 collections and master. {row_count} rows, {5*row_count} numeric fields.")
     if args.practice:
-        print("PASS: 138 individual guide outputs in build/practice match their reference tables.")
+        print("PASS: 150 individual guide outputs in build/practice match their reference tables.")
     if args.fresh:
         print("PASS: all six fresh outputs per example, desktop Maple and command-line Maple.")
 

@@ -156,6 +156,18 @@
 
 **Discrete spinors.** $\gamma(n_{ij})$ contracts Euclidean gamma matrices with the unit tangent. $U_{{\rm edge},ij}$ carries a spinor from vertex $j$ to vertex $i$. Its inverse transports in the opposite direction. $\gamma_4$ is the extra Euclidean time matrix. Each matrix squares to the identity and distinct orthogonal directions anticommute. The angle brackets in field expectations denote the mean in the specified quantum state.
 
+### What the two additional tests measure
+
+**I1.** The guiding question asks whether the matter record uniquely determines free fall under fixed laws, whether five particular proofs have the assumptions they require, and how gravity changes falling clouds and light fronts. Examples 24 and 25 isolate the first and last issues. Neither calculates a scattering amplitude.
+
+**Time of maximum size.** A shell is a spherical layer of freely falling matter. Its label $u_{\rm dust}=\sin^2\chi$ is a composition fraction, with material angle $\chi$. Its cycle angle $\eta_{\rm shell}$ is zero at maximum size. $B_{\rm turn}$ is the signed time between the central and outermost turns. In example 24 a shell turns at $B_{\rm turn} u_{\rm dust}$. The center turns at proper time $t=0$. With simultaneous rest $B_{\rm turn}=0$.
+
+**Motion.** Set the central length and light speed to one. The area $4\pi R^2$ defines radius $R$. A dot denotes change per unit proper time at fixed layer. $X_{\rm rad}$ converts a small material angle difference into proper radial separation at the same time. The constant length profile $S=1$ gives the same weighted rest count per unit angle $w_{\rm dust}=3u_{\rm dust}$ in every comparison in example 24.
+
+**Time remaining.** In example 25 the slope $s_{\rm dust}$ gives $S=1+s_{\rm dust}u_{\rm dust}$. The trial time $t_A$ is when a collapsing layer's outward light front would stop growing. The common history ends before or at the central singularity, where density diverges. The endpoint $t=\pi$ is excluded. $\Delta_{\rm window}=\pi-t_A$ is the signed time remaining. A crossing on the positive time branch must have $\Delta_{\rm window}>0$.
+
+**Tides.** $K_r$ is the relative acceleration per unit separation of neighboring layers. $b_{\rm tide}$ is the positive magnitude of the corresponding angular rate of acceleration. Their ratio at rest is positive for an initial radial stretch. It does not measure the rate of change of area along a light front.
+
 <!-- End definitions -->
 
 **A 3+1 construction with a free quantum spinor.** Give an observer a census of matter, organized by a measurable composition fraction. With the laws below, that census fixes the topology, line element and freely falling frames up to gauge. Redistributing a fixed total mass among the layers can change a tidal compression into a stretch. The calculation also locates round surfaces on which even the outward flash of light loses area.
@@ -171,7 +183,7 @@ The earlier projective cosmology [P1] fixed the shape of a homogeneous spatial s
 | 02–05 | What fixes inertia? | Integrate a count, recover two lengths and prove uniqueness. |
 | 06–09 | Is gravity attractive? | Diagonalize relative acceleration and track both null expansions. |
 | 10–14 | Which proofs fail? | Identify the actual symmetry group and compute a chiral defect. |
-| 15–17 | Can this be checked? | Reproduce five tests and trace assumptions to their sources. |
+| 15–17 | Can this be checked? | Reproduce seven calculations and trace assumptions to their sources. |
 
 **Conventions.** Signature $(+---)$, $c=\hbar=1$, $G$ explicit, $\Lambda=0$. Proper time and mass multiplied by $G$ have dimensions of length. Dots and primes mean partial derivatives in $t$ and $\chi$ respectively. A round orbit has area $4\pi R^2$. Its areal radius $R$ can differ substantially from proper distance to the center.
 
@@ -481,7 +493,7 @@ Consider the scalar relativistic comparison motivated by [T6], with the analytic
 
 ## 15  How to reproduce or challenge the result
 
-**Units and sampling.** All five programs in each language use ${L_{\mathrm{dust}}}=1$, ${s_{\mathrm{dust}}}=2$. The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
+**Units and sampling.** Examples 06 through 10 use ${L_{\mathrm{dust}}}=1$, ${s_{\mathrm{dust}}}=2$. The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
 
 | Example | Sample rule | Independent check |
 |---|---|---|
@@ -491,7 +503,7 @@ Consider the scalar relativistic comparison motivated by [T6], with the analytic
 | 09. Tube | $\chi=k\pi/64$, 33 rows | Differentiate $t_A$ and use the mass derivative on the tube. |
 | 10. Spin | Two values of ${r_{\mathrm{W}}}$ for $\chi={j_{\mathrm{edge}}}\pi/64$, ${j_{\mathrm{edge}}}=1,\ldots,16$ | Integrate distance and form the full matrix anticommutator. |
 
-**Evidence.** The 30 local programs use Python, Cargo Rust, Clang C17 under Ubuntu on WSL2, WolframScript, Maple and MATLAB. Both Maple interfaces gave identical bytes. A separate Python calculation with 60 decimal digits checked 756 rows and 3,780 scalar values. Maximum absolute discrepancy was below $1.09\times10^{-13}$ against a $10^{-10}$ tolerance. Example 09 includes the formal outside branch and endpoint limits for plotting. Only rows 27–31 lie on the open physical tube.
+**Evidence.** The 42 local programs use Python, Cargo Rust, Clang C17 under Ubuntu on WSL2, WolframScript, Maple and MATLAB. Both Maple interfaces gave identical bytes. A separate Python calculation with 60 decimal digits checked 960 rows and 4,800 scalar values. Maximum absolute discrepancy was below $1.09\times10^{-13}$ against a $10^{-10}$ tolerance. Example 09 includes the formal outside branch and endpoint limits for plotting. Only rows 27–31 lie on the open physical tube.
 
 **Limits of redundancy.** A wrong common formula can pass in six languages. The checks use several independent identities, yet the sign and global uniqueness proofs must still be audited analytically. The source record [P2] gives exact inputs, file names, rebuild commands and hashes. No observational data enter any figure.
 
@@ -544,6 +556,55 @@ Allow a radius-dependent time of rest and the same census loses uniqueness. Turn
 **[T6] R. Haag.** *On quantum field theories*, Matematisk-fysiske Meddelelser 29, no. 12 (1955). The interaction-picture problem.
 
 **[T7] D. Hall and A. S. Wightman.** *A theorem on invariant analytic functions with applications to relativistic quantum field theory*, Matematisk-fysiske Meddelelser 31, no. 5 (1957). Relativistic vacuum functions and analytic continuation. Section 14 states which comparison argument we test.
+
+## 18  Which law removes the freedom in time?
+
+**Example 24.** Remove only synchronous rest from the local reconstruction. Preserve the census, energy law and central turn at zero. Use $S=1$ and let each shell reach maximum radius at $B_{\rm turn}u_{\rm dust}$. The shell solution in section 04 becomes
+
+$$
+t-B_{\rm turn}u_{\rm dust}=\eta_{\rm shell}+\sin\eta_{\rm shell},\qquad
+R=\sin\chi(1+\cos\eta_{\rm shell}).
+$$
+
+At $t=0$ and $u_{\rm dust}=1/2$, each sample fixes $B_{\rm turn}=-2(\eta_{\rm shell}+\sin\eta_{\rm shell})$. Differentiating first at fixed layer and then at fixed time gives, on that layer,
+
+$$
+\dot R=-\tan(\eta_{\rm shell}/2)/\sqrt{2},\qquad
+X_{\rm rad}=1+\cos\eta_{\rm shell}+B_{\rm turn}\tan(\eta_{\rm shell}/2).
+$$
+
+![The signed speed reverses while the radial distance is even in phase](figures/turns.png)
+
+*Figure 6. Example 24. The 17 samples use $\eta_{\rm shell}=(k-8)/64$ for $0\leq k\leq16$. Each point belongs to a different history at the central turn. The middle point obeys simultaneous rest.*
+
+**Regularity and scope.** Every sampled offset has magnitude below $1/2$. On the whole cap at zero time the implicit equation then gives $|\eta_{\rm shell}|<1/2$. The general radial correction $2u_{\rm dust}B_{\rm turn}\tan(\eta_{\rm shell}/2)$ has magnitude below $\tan(1/4)$. Thus $X_{\rm rad}$ stays positive, including its limiting values. Smooth dependence gives a regular interval around zero. The dependence on $\sin^2\chi$ is smooth at the center and even across the seam.
+
+A nonzero difference between turns on the orthogonal proper-time slices survives a common shift in the origin of time. The condition that all turns coincide is invariant even under time reversal. Comparing zero and nonzero offset therefore shows which extra law removes the freedom. The two opposite offsets alone would only exhibit reversal of time. No global existence result for the modified histories is needed.
+
+## 19  Does the crossing occur in time?
+
+**Example 25.** Restore synchronous rest. Fix $u_{\rm dust}=24/25$ and vary the profile slope. At the marginal sphere $R=2m_{\rm enc}$. Combining this with section 04 gives $1+\cos\eta_A=2u_{\rm dust}$, so the first positive angle is $\eta_A=2\arcsin(1/5)$. Direct substitution gives
+
+$$
+t_A=(1+24s_{\rm dust}/25)\left(2\arcsin(1/5)+2\sqrt{24}/25\right).
+$$
+
+Since the common domain ends at $\pi$, this sphere has a future trapped interval precisely when
+
+$$
+0\leq s_{\rm dust}<\frac{25}{24}
+\left(\frac{\pi}{2\arcsin(1/5)+2\sqrt{24}/25}-1\right)\simeq 3.076571 .
+$$
+
+The outer light front has zero expansion at the crossing and negative expansion immediately afterwards. Equality at the upper bound puts the root at the excluded endpoint. The radius printed beyond it is a formal continuation of one shell calculation.
+
+![Time left changes sign after the initial radial tide has become positive](figures/window.png)
+
+*Figure 7. Example 25. The dots mark $s_{\rm dust}=3$ and $3.25$. Both have positive radial tide at rest. Only the first has a crossing in the common history.*
+
+Section 07 gives $K_r/b_{\rm tide}=(24s_{\rm dust}-25)/(25+72s_{\rm dust})$ at rest. Its zero at $25/24$ is distinct from the trapping limit. For any fixed finite slope the crossing time tends to zero towards the seam. Excluding the selected sphere therefore does not exclude nearby trapped spheres closer to the seam.
+
+**Independent calculation.** The verification program differentiates the implicit radius in example 24, finds the zero of the outgoing expansion in example 25, integrates the time element and recovers the radial tide from the density. These tests use the equations of sections 03–09 and introduce no observational data.
 
 [G3]: https://arxiv.org/abs/1505.04298
 [M1]: https://arxiv.org/abs/0803.4106

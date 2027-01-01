@@ -1,0 +1,34 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (131,151) {\textbf{Signed radial speed}};
+\draw[Rule] (41.000,39.000) -- (215.000,39.000);
+\node[Slate,anchor=east] at (38,39) {-0.05};
+\draw[Rule] (41.000,86.000) -- (215.000,86.000);
+\node[Slate,anchor=east] at (38,86.0) {0};
+\draw[Rule] (41.000,133.000) -- (215.000,133.000);
+\node[Slate,anchor=east] at (38,133) {0.05};
+\node[Slate,anchor=center] at (41,27) {-0.125};
+\node[Slate,anchor=center] at (128.0,27) {0};
+\node[Slate,anchor=center] at (215,27) {0.125};
+\draw[Slate] (41.000,133.000) -- (41.000,39.000) -- (215.000,39.000);
+\draw[Slate,dashed] (41.000,86.000) -- (215.000,86.000);
+\draw[Sea,very thick] (41.000,127.597) -- (51.875,122.386) -- (62.750,117.180) -- (73.625,111.977) -- (84.500,106.778) -- (95.375,101.581) -- (106.250,96.386) -- (117.125,91.193) -- (128.000,86.000) -- (138.875,80.807) -- (149.750,75.614) -- (160.625,70.419) -- (171.500,65.222) -- (182.375,60.023) -- (193.250,54.820) -- (204.125,49.614) -- (215.000,44.403);
+\fill[Sea] (41.000,127.597) circle (2.35pt);
+\fill[Sea] (128.000,86.000) circle (2.35pt);
+\fill[Sea] (215.000,44.403) circle (2.35pt);
+\node[Slate,anchor=center] at (128.0,10) {Shell phase in radians};
+\node[Ink,anchor=center] at (365,151) {\textbf{Radial distance per radian}};
+\draw[Rule] (275.000,39.000) -- (449.000,39.000);
+\node[Slate,anchor=east] at (272,39) {1.95};
+\draw[Rule] (275.000,133.000) -- (449.000,133.000);
+\node[Slate,anchor=east] at (272,133) {2};
+\node[Slate,anchor=center] at (275,27) {-0.125};
+\node[Slate,anchor=center] at (362.0,27) {0};
+\node[Slate,anchor=center] at (449,27) {0.125};
+\draw[Slate] (275.000,133.000) -- (275.000,39.000) -- (449.000,39.000);
+\draw[Rust,very thick] (275.000,59.582) -- (285.875,76.786) -- (296.750,91.697) -- (307.625,104.316) -- (318.500,114.642) -- (329.375,122.673) -- (340.250,128.410) -- (351.125,131.853) -- (362.000,133.000) -- (372.875,131.853) -- (383.750,128.410) -- (394.625,122.673) -- (405.500,114.642) -- (416.375,104.316) -- (427.250,91.697) -- (438.125,76.786) -- (449.000,59.582);
+\fill[Rust] (275.000,59.582) circle (2.35pt);
+\fill[Rust] (362.000,133.000) circle (2.35pt);
+\fill[Rust] (449.000,59.582) circle (2.35pt);
+\node[Slate,anchor=center] at (362.0,10) {Shell phase in radians};
+\end{tikzpicture}

@@ -11,6 +11,7 @@ B_max,upper scale for squared expansion
 B_obs,observable in the field algebra
 B_rad,positive radiation length
 B_scalar,scalar fermion bilinear formed with the Dirac adjoint
+B_turn,signed difference between outermost and central turn times when simultaneity is relaxed
 Box,wave operator formed by contraction of two covariant derivatives
 C_abcd,Weyl curvature tensor
 C_bound,positive lower comparison constant for spatial metrics
@@ -34,6 +35,7 @@ D_record,channel retaining diagonal blocks of a record
 D_shape,normalized trace-free detector shape
 D_source,dimensionless sum of clock and radiation sources
 Delta,finite change in the following quantity
+Delta_window,central collapse time minus the formal crossing time of a chosen sphere
 Dom,domain of an operator or quadratic form
 E,conformal energy before division by the scale factor
 E_4,Euler curvature combination in four spacetime dimensions

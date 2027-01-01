@@ -135,3 +135,15 @@ Set width T_pulse=0.5+k/4. Use coincident detector profiles, a Gaussian envelope
 Adjust the amplitude at each width to keep the two-body angle at pi/4. The remaining field displacement sets both the readout error and radiated energy.
 At k=6 the wrong-label chance is about 2.96 percent. At k=30 it is about 0.00607 percent, or 61 per million. This assumes perfect calibration and an ideal Gaussian with infinite tails.
 Pulse width:Pulse width in inverse form-factor frequency units.|Amplitude:Peak control strength needed for the target angle.|Displacement:Displacement parameter controlling coherence loss.|Error chance:Probability of the wrong label for a source eigenstate.|Energy:Mean radiated energy in form-factor units.
+
+24|0 16|Can the same matter counts give different motions?
+Use k = 0 through 16 and eta_shell = (k - 8)/64. Test the layer u_dust = 1/2 at t = 0.
+Set B_turn = -2 (eta_shell + sin(eta_shell)). Add B_turn tan(eta_shell/2) to 1 + cos(eta_shell) for X_rad. This derivative holds time fixed.
+Rows 0 and 16 have the same radius and opposite speeds. Row 8 has simultaneous rest. This tests why a common turn time is needed to recover the geometry from the counts.
+Phase:Signed angle eta_shell in radians.|Turn offset:B_turn in central time units.|Radius:R at the test layer.|Speed:Signed change of R per unit time.|Radial scale:X_rad at fixed time, positive in each test.
+
+25|12 13|Does the light front turn before the spacetime ends?
+Use k = 0 through 16 and s_dust = k/4. The chosen layer has u_dust = 24/25.
+Multiply S by twice asin(1/5) plus 2 sqrt(24)/25 for the trial time. Subtract that time from pi. Evaluate the radial tide separately at rest.
+At k = 12 the crossing still fits. At k = 13 the formula has a root beyond the common lifetime. The radial tide is stretching in both cases.
+Profile:s_dust measures the outward rise of the length profile.|Trial time:t_A from the shell equation.|Time left:Delta_window until the central singularity, signed.|Trial radius:Formal radius 2 S u_dust^(3/2) at the root.|Tide ratio:K_r divided by b_tide at simultaneous rest.

@@ -1,4 +1,4 @@
-# Five experiments with tagged dust
+# Seven experiments with tagged dust
 
 ## Definitions and notation
 
@@ -215,6 +215,8 @@ Every numbered folder is independent. Each contains exactly six language directo
 | 08 | [Send two light fronts](08-trapped-spheres/) | Find when the outward area first stops increasing on a given shell. |
 | 09 | [Trace the family of marginal spheres](09-trapping-tube/) | Identify the physical part of the curve and check its spacelike signature. |
 | 10 | [Switch a Wilson term on and off](10-wilson-graph/) | Measure violation of the ordinary chiral anticommutator on geodesic edges. |
+| 24 | [Vary the time of maximum size](24-turn-times/) | Keep all particle counts fixed and test the need for simultaneous rest. |
+| 25 | [Test the time limit](25-time-limit/) | Separate the local radial tide from the occurrence of trapping before the central singularity. |
 
 ## Verify the archived numbers
 
@@ -225,4 +227,4 @@ python -m pip install -r tools/mach/requirements.txt
 python tools/mach/check.py
 ```
 
-The verifier reconstructs all 630 values per language with 60 decimal digits and checks the row identifiers and dimensions. It also differentiates the metric and checks the Einstein equations at 12 points across the expanding and contracting phases, including the instant of rest. The figures come from each example's recorded Python output. The counts and rates are model predictions. Their numerical agreement tests the implementations and leaves the postulates open to criticism.
+The verifier reconstructs all 800 values per language with 60 decimal digits and checks the row identifiers and dimensions. It also differentiates the metric and checks the Einstein equations at 12 points across the expanding and contracting phases, including the instant of rest. The figures come from each example's recorded Python output. The counts and rates are model predictions. Their numerical agreement tests the implementations and leaves the postulates open to criticism.

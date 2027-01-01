@@ -122,19 +122,57 @@ absolute entries. It gives sqrt(1 + r_W^2)/d_edge for the link and 2
 abs(r_W)/d_edge for the anticommutator. sqrt means positive square root and
 abs means absolute value.
 
+
+E24
+Dust and labels. Dust means freely falling particles with negligible
+pressure. The composition fraction u_dust labels a layer. Its value is 1/2
+at the test layer. Counted rest mass per angular step in gravitational units
+is w_dust = 3 u_dust. Set light speed and central length to one. Time and
+length then share a unit.
+Turn time. A layer turns when it stops expanding. B_turn is the signed time
+of the outermost turn relative to the center. Each layer turns at t = B_turn
+u_dust, where t is proper time from the central turn. The angle eta_shell
+measures progress around the expansion and collapse cycle. Zero is the turn.
+Measured geometry. R is the radius inferred from surface area 4 pi R^2. Its
+time derivative is positive on expansion. X_rad converts a small change in
+the material angle into a proper radial distance at a fixed time. A positive
+X_rad keeps neighboring layers ordered.
+I1 and the comparison. I1 asks whether matter alone fixes free fall under
+fixed laws. Synchronous rest means all layers turn together. Only the middle
+row obeys that law. Other rows deliberately drop it while keeping the same
+particle counts and binding law.
+
+E25
+Dust and gravity. Dust means freely falling particles with negligible
+pressure. A shell is a spherical layer. Set light speed and central length
+to one. The fraction u_dust labels the shell and is fixed at 24/25. The
+nonnegative number s_dust changes the length profile S = 1 + s_dust u_dust.
+Attraction. The areal radius R gives surface area 4 pi R^2. K_r is radial
+separation acceleration per unit separation. The positive scale b_tide is
+the magnitude of the angular acceleration per unit separation. A positive
+ratio K_r / b_tide means radial stretching at simultaneous rest.
+Trapping. A future trapped sphere has both future light fronts losing area.
+At the trial time t_A the outward front first stops growing during collapse.
+R then equals twice the enclosed gravitational mass in length units. Time t
+is proper time measured from simultaneous rest.
+I1 and the time limit. I1 asks for trapping inside the recovered spacetime.
+Its central worldline ends at t = pi, excluded. Delta_window is pi minus
+t_A. Only a positive value admits this crossing and a later trapped interval
+for the chosen layer.
+
 Measured errors
 ---------------
 
-Tagged dust | five examples | 60 decimal digits in the reference
-Tolerance: absolute error <= 1e-10 for each of 630 values per implementation.
-Rows: E6=17, E7=17, E8=27, E9=33, E10=32. Keys and dimensions checked.
+Tagged dust | seven examples | 60 decimal digits in the reference
+Tolerance: absolute error <= 1e-10 for each of 800 values per implementation.
+Rows: E6=17, E7=17, E8=27, E9=33, E10=32, E24=17, E25=17. Keys and dimensions checked.
 Maximum absolute errors by example
-language      E6          E7          E8          E9         E10
-python       9.472e-16   4.847e-17   5.085e-16   1.089e-13   6.758e-15
-rust         6.472e-16   2.429e-17   5.932e-16   7.897e-14   5.020e-15
-c            9.472e-16   4.847e-17   5.085e-16   1.007e-13   6.758e-15
-wolfram      7.724e-16   1.826e-17   5.304e-16   9.993e-15   9.800e-16
-maple        4.627e-16   4.847e-17   4.944e-16   2.620e-14   4.980e-15
-matlab       9.472e-16   4.847e-17   5.085e-16   1.089e-13   5.020e-15
-PASS: 756 rows, 3780 values. Compactness, slab bounds and tube signature passed.
+language      E6          E7          E8          E9         E10         E24         E25
+python       9.472e-16   4.847e-17   5.085e-16   1.089e-13   6.758e-15   6.409e-16   2.198e-15
+rust         6.472e-16   2.429e-17   5.932e-16   7.897e-14   5.020e-15   2.409e-16   2.098e-15
+c            9.472e-16   4.847e-17   5.085e-16   1.007e-13   6.758e-15   6.409e-16   2.198e-15
+wolfram      7.724e-16   1.826e-17   5.304e-16   9.993e-15   9.800e-16   1.093e-16   7.147e-16
+maple        4.627e-16   4.847e-17   4.944e-16   2.620e-14   4.980e-15   4.907e-16   4.888e-16
+matlab       9.472e-16   4.847e-17   5.085e-16   1.089e-13   5.020e-15   6.409e-16   2.198e-15
+PASS: 960 rows, 4800 values. Compactness, slab bounds and tube signature passed.
 PASS: spherical Einstein equations and radial scale at 12 points, residuals < 1e-48.

@@ -51,8 +51,8 @@
       "sha256": "938e0a56a2ac0ca53b08478bd4e291b932c87fd31aec1bcf4d6b5d348543781e"
     },
     "README.md": {
-      "bytes": 92750,
-      "sha256": "a037b2933f30bfc76b4907c4a0d08051c5c403aa168edaf1d08763ed54ad222d"
+      "bytes": 93625,
+      "sha256": "ef7b4636537b809c5447c07c6fb148e61381d78d826b8d42b10c4051705e1997"
     },
     "docs/figures/bounce.png": {
       "bytes": 42005,
@@ -143,8 +143,8 @@
       "sha256": "16b2c20b330755aaf840ba7c3c70634bc56a264622e5d22a779fa223b1968b20"
     },
     "tools/edition.py": {
-      "bytes": 15262,
-      "sha256": "382edf0bc7aec85d6ed6a2c73a64217e40c1f57d7bdc162658d064532fa49c33"
+      "bytes": 15367,
+      "sha256": "7f37cd7cc9425d49cf20538a887f83c75c87317808e8541ff05544da0ec8b2f1"
     },
     "tools/modes.pdf": {
       "bytes": 58309,

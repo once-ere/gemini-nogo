@@ -34,7 +34,7 @@
 \vskip6pt\color{Rule}\hrule height .5pt}}
 \def\@oddfoot{\vbox{\color{Rule}\hrule height .5pt\vskip7pt\hbox to\textwidth{
 \sffamily\fontsize{9.5}{11}\selectfont\color{Slate}Physics and applied mathematics\hfill
-\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 17}}}
+\color{Sea}\bfseries\ifnum\thepage<10 0\fi\thepage\quad{\color{Rule}/}\quad 19}}}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot
 \makeatother
 \newcommand{\maintext}{\fontsize{11}{14.15}\selectfont}
@@ -241,6 +241,20 @@
 
 \clearpage
 
+\thispagestyle{empty}\pdfbookmark[1]{What the two additional tests measure}{terms14}{\sffamily\bfseries\color{Sea}DEFINITIONS AND NOTATION\hfill 14\par}\vspace{5pt}\hrule\vspace{10pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont What the two additional tests measure\par}
+
+{\bfseries\color{Ink}I1.} The guiding question asks whether the matter record uniquely determines free fall under fixed laws, whether five particular proofs have the assumptions they require, and how gravity changes falling clouds and light fronts. Examples 24 and 25 isolate the first and last issues. Neither calculates a scattering amplitude.
+
+{\bfseries\color{Ink}Time of maximum size.} A shell is a spherical layer of freely falling matter. Its label \(u_{\rm dust}=\sin^2\chi\) is a composition fraction, with material angle \(\chi\). Its cycle angle \(\eta_{\rm shell}\) is zero at maximum size. \(B_{\rm turn}\) is the signed time between the central and outermost turns. In example 24 a shell turns at \(B_{\rm turn} u_{\rm dust}\). The center turns at proper time \(t=0\). With simultaneous rest \(B_{\rm turn}=0\).
+
+{\bfseries\color{Ink}Motion.} Set the central length and light speed to one. The area \(4\pi R^2\) defines radius \(R\). A dot denotes change per unit proper time at fixed layer. \(X_{\rm rad}\) converts a small material angle difference into proper radial separation at the same time. The constant length profile \(S=1\) gives the same weighted rest count per unit angle \(w_{\rm dust}=3u_{\rm dust}\) in every comparison in example 24.
+
+{\bfseries\color{Ink}Time remaining.} In example 25 the slope \(s_{\rm dust}\) gives \(S=1+s_{\rm dust}u_{\rm dust}\). The trial time \(t_A\) is when a collapsing layer's outward light front would stop growing. The common history ends before or at the central singularity, where density diverges. The endpoint \(t=\pi\) is excluded. \(\Delta_{\rm window}=\pi-t_A\) is the signed time remaining. A crossing on the positive time branch must have \(\Delta_{\rm window}>0\).
+
+{\bfseries\color{Ink}Tides.} \(K_r\) is the relative acceleration per unit separation of neighboring layers. \(b_{\rm tide}\) is the positive magnitude of the corresponding angular rate of acceleration. Their ratio at rest is positive for an initial radial stretch. It does not measure the rate of change of area along a light front.
+
+\clearpage
+
 \endgroup\pagenumbering{arabic}
 
 \pdfbookmark[0]{Can dust determine spacetime?}{start}\opening{Can dust determine spacetime?}
@@ -259,7 +273,7 @@ The earlier projective cosmology \citecode{P1}{https://github.com/once-ere/gemin
 \leavevmode\bfseries\color{Sea} 02--05 & What fixes inertia? & Integrate a count, recover two lengths and prove uniqueness.\\[3pt]
 \leavevmode\bfseries\color{Sea} 06--09 & Is gravity attractive? & Diagonalize relative acceleration and track both null expansions.\\[3pt]
 \leavevmode\bfseries\color{Sea} 10--14 & Which proofs fail? & Identify the actual symmetry group and compute a chiral defect.\\[3pt]
-\leavevmode\bfseries\color{Sea} 15--17 & Can this be checked? & Reproduce five tests and trace assumptions to their sources.\\[3pt]
+\leavevmode\bfseries\color{Sea} 15--17 & Can this be checked? & Reproduce seven calculations and trace assumptions to their sources.\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
 {\bfseries\color{Ink}Conventions.} Signature \((+---)\), \(c=\hbar=1\), \(G\) explicit, \(\Lambda=0\). Proper time and mass multiplied by \(G\) have dimensions of length. Dots and primes mean partial derivatives in \(t\) and \(\chi\) respectively. A round orbit has area \(4\pi R^2\). Its areal radius \(R\) can differ substantially from proper distance to the center.
@@ -754,7 +768,7 @@ Consider the scalar relativistic comparison motivated by \citecode{T6}{https://c
 
 \clearpage\sectionhead{15}{How to reproduce or challenge the result}
 
-{\bfseries\color{Ink}Units and sampling.} All five programs in each language use \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\). The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
+{\bfseries\color{Ink}Units and sampling.} Examples 06 through 10 use \({L_{\mathrm{dust}}}=1\), \({s_{\mathrm{dust}}}=2\). The same open-cap calculations apply on either topology. Row indices start at zero. Each file gives the example number, the index and five real fields. The figure lines interpolate samples. Formulae for the physical endpoints take precedence over floating-point residue.
 
 \par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{110pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{161pt}@{\hspace{11pt}}>{\raggedright\arraybackslash}p{179pt}@{}}
 \leavevmode\bfseries\color{Sea} Example & \leavevmode\bfseries\color{Sea} Sample rule & \leavevmode\bfseries\color{Sea} Independent check\\[3pt]
@@ -766,7 +780,7 @@ Consider the scalar relativistic comparison motivated by \citecode{T6}{https://c
 \leavevmode\bfseries\color{Sea} 10. Spin & Two values of \({r_{\mathrm{W}}}\) for \(\chi={j_{\mathrm{edge}}}\pi/64\), \({j_{\mathrm{edge}}}=1,\ldots,16\) & Integrate distance and form the full matrix anticommutator.\\[3pt]
 \end{tabular}\par\endgroup\vspace{3pt}
 
-{\bfseries\color{Ink}Evidence.} The 30 local programs use Python, Cargo Rust, Clang C17 under Ubuntu on WSL2, WolframScript, Maple and MATLAB. Both Maple interfaces gave identical bytes. A separate Python calculation with 60 decimal digits checked 756 rows and 3,780 scalar values. Maximum absolute discrepancy was below \(1.09\times10^{-13}\) against a \(10^{-10}\) tolerance. Example 09 includes the formal outside branch and endpoint limits for plotting. Only rows 27--31 lie on the open physical tube.
+{\bfseries\color{Ink}Evidence.} The 42 local programs use Python, Cargo Rust, Clang C17 under Ubuntu on WSL2, WolframScript, Maple and MATLAB. Both Maple interfaces gave identical bytes. A separate Python calculation with 60 decimal digits checked 960 rows and 4,800 scalar values. Maximum absolute discrepancy was below \(1.09\times10^{-13}\) against a \(10^{-10}\) tolerance. Example 09 includes the formal outside branch and endpoint limits for plotting. Only rows 27--31 lie on the open physical tube.
 
 {\bfseries\color{Ink}Limits of redundancy.} A wrong common formula can pass in six languages. The checks use several independent identities, yet the sign and global uniqueness proofs must still be audited analytically. The source record \citecode{P2}{https://github.com/once-ere/gemini-nogo/blob/main/examples/MACH.md} gives exact inputs, file names, rebuild commands and hashes. No observational data enter any figure.
 
@@ -819,5 +833,127 @@ Allow a radius-dependent time of rest and the same census loses uniqueness. Turn
 \source{T6}{https://cds.cern.ch/record/212242/files/p1.pdf}{R. Haag.} \emph{On quantum field theories}, Matematisk-fysiske Meddelelser 29, no. 12 (1955). The interaction-picture problem.
 
 \source{T7}{https://gymarkiv.sdu.dk/MFM/kdvs/mfm\%2030-39/mfm-31-5.pdf}{D. Hall and A. S. Wightman.} \emph{A theorem on invariant analytic functions with applications to relativistic quantum field theory}, Matematisk-fysiske Meddelelser 31, no. 5 (1957). Relativistic vacuum functions and analytic continuation. Section 14 states which comparison argument we test.
+
+\clearpage\sectionhead{18}{Which law removes the freedom in time?}
+
+{\bfseries\color{Ink}Example 24.} Remove only synchronous rest from the local reconstruction. Preserve the census, energy law and central turn at zero. Use \(S=1\) and let each shell reach maximum radius at \(B_{\rm turn}u_{\rm dust}\). The shell solution in section 04 becomes
+
+\[\fitdisplay{
+t-B_{\rm turn}u_{\rm dust}=\eta_{\rm shell}+\sin\eta_{\rm shell},\qquad
+R=\sin\chi(1+\cos\eta_{\rm shell}).
+}\]
+
+At \(t=0\) and \(u_{\rm dust}=1/2\), each sample fixes \(B_{\rm turn}=-2(\eta_{\rm shell}+\sin\eta_{\rm shell})\). Differentiating first at fixed layer and then at fixed time gives, on that layer,
+
+\[\fitdisplay{
+\dot R=-\tan(\eta_{\rm shell}/2)/\sqrt{2},\qquad
+X_{\rm rad}=1+\cos\eta_{\rm shell}+B_{\rm turn}\tan(\eta_{\rm shell}/2).
+}\]
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (131,151) {\textbf{Signed radial speed}};
+\draw[Rule] (41.000,39.000) -- (215.000,39.000);
+\node[Slate,anchor=east] at (38,39) {-0.05};
+\draw[Rule] (41.000,86.000) -- (215.000,86.000);
+\node[Slate,anchor=east] at (38,86.0) {0};
+\draw[Rule] (41.000,133.000) -- (215.000,133.000);
+\node[Slate,anchor=east] at (38,133) {0.05};
+\node[Slate,anchor=center] at (41,27) {-0.125};
+\node[Slate,anchor=center] at (128.0,27) {0};
+\node[Slate,anchor=center] at (215,27) {0.125};
+\draw[Slate] (41.000,133.000) -- (41.000,39.000) -- (215.000,39.000);
+\draw[Slate,dashed] (41.000,86.000) -- (215.000,86.000);
+\draw[Sea,very thick] (41.000,127.597) -- (51.875,122.386) -- (62.750,117.180) -- (73.625,111.977) -- (84.500,106.778) -- (95.375,101.581) -- (106.250,96.386) -- (117.125,91.193) -- (128.000,86.000) -- (138.875,80.807) -- (149.750,75.614) -- (160.625,70.419) -- (171.500,65.222) -- (182.375,60.023) -- (193.250,54.820) -- (204.125,49.614) -- (215.000,44.403);
+\fill[Sea] (41.000,127.597) circle (2.35pt);
+\fill[Sea] (128.000,86.000) circle (2.35pt);
+\fill[Sea] (215.000,44.403) circle (2.35pt);
+\node[Slate,anchor=center] at (128.0,10) {Shell phase in radians};
+\node[Ink,anchor=center] at (365,151) {\textbf{Radial distance per radian}};
+\draw[Rule] (275.000,39.000) -- (449.000,39.000);
+\node[Slate,anchor=east] at (272,39) {1.95};
+\draw[Rule] (275.000,133.000) -- (449.000,133.000);
+\node[Slate,anchor=east] at (272,133) {2};
+\node[Slate,anchor=center] at (275,27) {-0.125};
+\node[Slate,anchor=center] at (362.0,27) {0};
+\node[Slate,anchor=center] at (449,27) {0.125};
+\draw[Slate] (275.000,133.000) -- (275.000,39.000) -- (449.000,39.000);
+\draw[Rust,very thick] (275.000,59.582) -- (285.875,76.786) -- (296.750,91.697) -- (307.625,104.316) -- (318.500,114.642) -- (329.375,122.673) -- (340.250,128.410) -- (351.125,131.853) -- (362.000,133.000) -- (372.875,131.853) -- (383.750,128.410) -- (394.625,122.673) -- (405.500,114.642) -- (416.375,104.316) -- (427.250,91.697) -- (438.125,76.786) -- (449.000,59.582);
+\fill[Rust] (275.000,59.582) circle (2.35pt);
+\fill[Rust] (362.000,133.000) circle (2.35pt);
+\fill[Rust] (449.000,59.582) circle (2.35pt);
+\node[Slate,anchor=center] at (362.0,10) {Shell phase in radians};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 6. Example 24. The 17 samples use \(\eta_{\rm shell}=(k-8)/64\) for \(0\leq k\leq16\). Each point belongs to a different history at the central turn. The middle point obeys simultaneous rest.}
+
+{\bfseries\color{Ink}Regularity and scope.} Every sampled offset has magnitude below \(1/2\). On the whole cap at zero time the implicit equation then gives \(|\eta_{\rm shell}|<1/2\). The general radial correction \(2u_{\rm dust}B_{\rm turn}\tan(\eta_{\rm shell}/2)\) has magnitude below \(\tan(1/4)\). Thus \(X_{\rm rad}\) stays positive, including its limiting values. Smooth dependence gives a regular interval around zero. The dependence on \(\sin^2\chi\) is smooth at the center and even across the seam.
+
+A nonzero difference between turns on the orthogonal proper-time slices survives a common shift in the origin of time. The condition that all turns coincide is invariant even under time reversal. Comparing zero and nonzero offset therefore shows which extra law removes the freedom. The two opposite offsets alone would only exhibit reversal of time. No global existence result for the modified histories is needed.
+
+\clearpage\sectionhead{19}{Does the crossing occur in time?}
+
+{\bfseries\color{Ink}Example 25.} Restore synchronous rest. Fix \(u_{\rm dust}=24/25\) and vary the profile slope. At the marginal sphere \(R=2m_{\rm enc}\). Combining this with section 04 gives \(1+\cos\eta_A=2u_{\rm dust}\), so the first positive angle is \(\eta_A=2\arcsin(1/5)\). Direct substitution gives
+
+\[\fitdisplay{
+t_A=(1+24s_{\rm dust}/25)\left(2\arcsin(1/5)+2\sqrt{24}/25\right).
+}\]
+
+Since the common domain ends at \(\pi\), this sphere has a future trapped interval precisely when
+
+\[\fitdisplay{
+0\leq s_{\rm dust}<\frac{25}{24}
+\left(\frac{\pi}{2\arcsin(1/5)+2\sqrt{24}/25}-1\right)\simeq 3.076571 .
+}\]
+
+The outer light front has zero expansion at the crossing and negative expansion immediately afterwards. Equality at the upper bound puts the root at the excluded endpoint. The radius printed beyond it is a formal continuation of one shell calculation.
+
+\par\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (129,151) {\textbf{Time left at trial crossing}};
+\draw[Rule] (39.000,39.000) -- (213.000,39.000);
+\node[Slate,anchor=east] at (36,39) {-1};
+\draw[Rule] (39.000,65.857) -- (213.000,65.857);
+\node[Slate,anchor=east] at (36,65.85714285714286) {0};
+\draw[Rule] (39.000,133.000) -- (213.000,133.000);
+\node[Slate,anchor=east] at (36,133) {2.5};
+\node[Slate,anchor=center] at (39,27) {0};
+\node[Slate,anchor=center] at (126.0,27) {2};
+\node[Slate,anchor=center] at (213,27) {4};
+\draw[Slate] (39.000,133.000) -- (39.000,39.000) -- (213.000,39.000);
+\draw[Slate,dashed] (39.000,65.857) -- (213.000,65.857);
+\draw[Sea,very thick] (39.000,128.890) -- (49.875,123.768) -- (60.750,118.646) -- (71.625,113.524) -- (82.500,108.402) -- (93.375,103.280) -- (104.250,98.158) -- (115.125,93.036) -- (126.000,87.914) -- (136.875,82.792) -- (147.750,77.670) -- (158.625,72.548) -- (169.500,67.426) -- (180.375,62.304) -- (191.250,57.182) -- (202.125,52.060) -- (213.000,46.938);
+\fill[Sea] (169.500,67.426) circle (2.35pt);
+\fill[Sea] (180.375,62.304) circle (2.35pt);
+\node[Slate,anchor=center] at (126.0,10) {Profile slope};
+\node[Ink,anchor=center] at (364,151) {\textbf{Radial tide ratio at rest}};
+\draw[Rule] (274.000,39.000) -- (448.000,39.000);
+\node[Slate,anchor=east] at (271,39) {-1};
+\draw[Rule] (274.000,111.308) -- (448.000,111.308);
+\node[Slate,anchor=east] at (271,111.3076923076923) {0};
+\draw[Rule] (274.000,133.000) -- (448.000,133.000);
+\node[Slate,anchor=east] at (271,133) {0.3};
+\node[Slate,anchor=center] at (274,27) {0};
+\node[Slate,anchor=center] at (361.0,27) {2};
+\node[Slate,anchor=center] at (448,27) {4};
+\draw[Slate] (274.000,133.000) -- (274.000,39.000) -- (448.000,39.000);
+\draw[Slate,dashed] (274.000,111.308) -- (448.000,111.308);
+\draw[Rust,very thick] (274.000,39.000) -- (284.875,79.358) -- (295.750,95.898) -- (306.625,104.901) -- (317.500,110.562) -- (328.375,114.452) -- (339.250,117.288) -- (350.125,119.448) -- (361.000,121.148) -- (371.875,122.521) -- (382.750,123.653) -- (393.625,124.602) -- (404.500,125.409) -- (415.375,126.104) -- (426.250,126.709) -- (437.125,127.240) -- (448.000,127.710);
+\fill[Rust] (404.500,125.409) circle (2.35pt);
+\fill[Rust] (415.375,126.104) circle (2.35pt);
+\node[Slate,anchor=center] at (361.0,10) {Profile slope};
+\end{tikzpicture}
+%
+}
+
+\captionline{Figure 7. Example 25. The dots mark \(s_{\rm dust}=3\) and \(3.25\). Both have positive radial tide at rest. Only the first has a crossing in the common history.}
+
+Section 07 gives \(K_r/b_{\rm tide}=(24s_{\rm dust}-25)/(25+72s_{\rm dust})\) at rest. Its zero at \(25/24\) is distinct from the trapping limit. For any fixed finite slope the crossing time tends to zero towards the seam. Excluding the selected sphere therefore does not exclude nearby trapped spheres closer to the seam.
+
+{\bfseries\color{Ink}Independent calculation.} The verification program differentiates the implicit radius in example 24, finds the zero of the outgoing expansion in example 25, integrates the time element and recovers the radial tide from the density. These tests use the equations of sections 03--09 and introduce no observational data.
 
 \end{document}

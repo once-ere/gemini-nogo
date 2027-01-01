@@ -1,0 +1,54 @@
+% Definitions and notation
+% Notation and units. k counts rows from zero. An underscore attaches a subscript. The
+% entire name identifies the quantity. Neighboring factors multiply, / divides, ^ raises
+% to a power and sqrt takes the nonnegative square root. An equal sign states equality. A
+% minus sign reverses a sign or subtracts. A unit is the reference used to measure a
+% quantity.
+% Angles and rates. pi is the ratio of circumference to diameter. A radian is an angle
+% subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a
+% unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds
+% contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles
+% use radians. The inverse tangent atan and inverse sine asin give the principal angles. A
+% subscript plus or minus selects the named alternative.
+% Dust and labels. Dust means freely falling particles with negligible pressure. The
+% composition fraction u_dust labels a layer. Its value is 1/2 at the test layer. Counted
+% rest mass per angular step in gravitational units is w_dust = 3 u_dust. Set light speed
+% and central length to one. Time and length then share a unit.
+% Turn time. A layer turns when it stops expanding. B_turn is the signed time of the
+% outermost turn relative to the center. Each layer turns at t = B_turn u_dust, where t is
+% proper time from the central turn. The angle eta_shell measures progress around the
+% expansion and collapse cycle. Zero is the turn.
+% Measured geometry. R is the radius inferred from surface area 4 pi R^2. Its time
+% derivative is positive on expansion. X_rad converts a small change in the material angle
+% into a proper radial distance at a fixed time. A positive X_rad keeps neighboring layers
+% ordered.
+% I1 and the comparison. I1 asks whether matter alone fixes free fall under fixed laws.
+% Synchronous rest means all layers turn together. Only the middle row obeys that law.
+% Other rows deliberately drop it while keeping the same particle counts and binding law.
+% CSV means comma-separated values. Each line starts with the example and row numbers,
+% followed by phase, offset, radius, speed, scale.
+% Differentiate the shell radius at fixed time. Neighboring layers have different turn
+% times, so the derivative includes the offset term.
+function mach_turns(filename)
+arguments
+    filename (1,:) char = 'matlab.csv'
+end
+% Treat each parameter sample as one row and use elementwise operations.
+k=(0:16)';
+phase=(k-8)/64;
+offset=-2*(phase+sin(phase));
+shape=1+cos(phase);
+radius=shape/sqrt(2);
+speed=-tan(phase/2)/sqrt(2);
+scale=shape+offset.*tan(phase/2);
+assert(all(scale>0))
+rows=[24+0*k k phase offset radius speed scale];
+assert(isequal(size(rows),[17 7]) && all(isfinite(rows),'all'))
+file=fopen(filename,'wt');
+assert(file>=0)
+guard=onCleanup(@() fclose(file));
+% fprintf consumes columns. Transpose once so each original row becomes one line of seven
+% fields.
+fprintf(file,'%d,%d,%.16g,%.16g,%.16g,%.16g,%.16g\n',rows.');
+fprintf('MATLAB %s | E24 | %d cases passed\n',version,size(rows,1))
+end

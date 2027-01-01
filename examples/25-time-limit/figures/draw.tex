@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,tikz}
+\definecolor{Ink}{HTML}{162F43}
+\definecolor{Sea}{HTML}{115E70}
+\definecolor{Rust}{HTML}{AD411D}
+\definecolor{Pale}{HTML}{E7F4F1}
+\definecolor{Mist}{HTML}{EBF1F6}
+\definecolor{Rule}{HTML}{B5C9D0}
+\definecolor{Slate}{HTML}{435F72}
+\setlength{\textwidth}{476pt}
+\setlength{\oddsidemargin}{-3pt}
+\pagestyle{empty}
+\begin{document}
+\begingroup\raggedright\parindent=0pt\parskip=6pt\small
+{\Large\sffamily\bfseries\color{Sea} Definitions and notation\par}
+\textbf{Notation and units.} k counts rows from zero. An underscore attaches a subscript. The entire name identifies the quantity. Neighboring factors multiply, / divides, \textasciicircum{} raises to a power and sqrt takes the nonnegative square root. An equal sign states equality. A minus sign reverses a sign or subtracts. A unit is the reference used to measure a quantity.\par
+\textbf{Angles and rates.} pi is the ratio of circumference to diameter. A radian is an angle subtending one radius of arc. cos and sin give horizontal and vertical coordinates on a unit circle. tan = sin/cos. A derivative is a local rate of change and an integral adds contributions over an interval. exp uses base e, about 2.71828. ln reverses exp. Angles use radians. The inverse tangent atan and inverse sine asin give the principal angles. A subscript plus or minus selects the named alternative.\par
+\textbf{Dust and gravity.} Dust means freely falling particles with negligible pressure. A shell is a spherical layer. Set light speed and central length to one. The fraction u\_dust labels the shell and is fixed at 24/25. The nonnegative number s\_dust changes the length profile S = 1 + s\_dust u\_dust.\par
+\textbf{Attraction.} The areal radius R gives surface area 4 pi R\textasciicircum{}2. K\_r is radial separation acceleration per unit separation. The positive scale b\_tide is the magnitude of the angular acceleration per unit separation. A positive ratio K\_r / b\_tide means radial stretching at simultaneous rest.\par
+\textbf{Trapping.} A future trapped sphere has both future light fronts losing area. At the trial time t\_A the outward front first stops growing during collapse. R then equals twice the enclosed gravitational mass in length units. Time t is proper time measured from simultaneous rest.\par
+\textbf{I1 and the time limit.} I1 asks for trapping inside the recovered spacetime. Its central worldline ends at t = pi, excluded. Delta\_window is pi minus t\_A. Only a positive value admits this crossing and a later trapped interval for the chosen layer.\par
+\endgroup\clearpage
+\centering
+\input{window.tikz}
+\end{document}

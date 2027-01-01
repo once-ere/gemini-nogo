@@ -1,4 +1,4 @@
-"""Test physical relations between the five result columns in all 138 tables.
+"""Test physical relations between the five result columns in all 150 tables.
 
 The first two CSV (comma-separated value) fields are the example and row
 numbers. The remaining fields are named in the order printed by that example.
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 LANGUAGES = ("python", "rust", "c", "wolfram", "maple", "matlab")
 # Each entry is the number of rows in one language, starting with example 1.
 LENGTHS = (65, 31, 16, 32, 16, 17, 17, 27, 33, 32, 41, 33, 25, 49,
-           33, 33, 33, 33, 41, 25, 33, 33, 31)
+           33, 33, 33, 33, 41, 25, 33, 33, 31, 17, 17)
 
 
 def residuals(number, values):
@@ -108,6 +108,18 @@ def residuals(number, values):
         # expm1 evaluates exp(x) - 1 accurately for a tiny displacement.
         return [2*error + expm1(-4*displacement),
                 displacement - pi*(amplitude*width)**2/(1 + width**2)**3]
+    if number == 24:
+        phase, offset, radius, speed, scale = values
+        # Eliminate the phase using the energy integral at the half-fraction layer.
+        return [2**0.5*radius - 1 - cos(phase),
+                radius*(speed**2 + 0.5) - 2**-0.5,
+                scale - 2**0.5*(radius - offset*speed)]
+    if number == 25:
+        profile, trial, remaining, radius, tide = values
+        # At a marginal sphere the radius must equal twice the enclosed mass.
+        rise = profile*24/25
+        return [trial + remaining - pi, radius - 2*(1+rise)*(24/25)**1.5,
+                tide*(1+3*rise) - rise + 1]
     raise ValueError(f"No equation for example {number}")
 
 

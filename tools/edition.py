@@ -107,7 +107,8 @@ def inline(s, refs):
 def table(block,refs):
     rows=[line.strip("|").split("|") for line in block.splitlines()]
     n=len(rows[0])
-    widths={2:[139,324],3:[110,161,179]}[n]
+    # Leave room for column padding when showing the four measured fields side by side.
+    widths={2:[139,324],3:[110,161,179],4:[86,95,95,161]}[n]
     spec="@{}"+("@{\\hspace{11pt}}".join(r">{\raggedright\arraybackslash}p{"+str(w)+"pt}" for w in widths))+"@{}"
     tex=[r"\par\begingroup\sffamily\fontsize{10.5}{12.8}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular}{"+spec+"}"]
     for i,row in enumerate(rows):

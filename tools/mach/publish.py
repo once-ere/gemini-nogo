@@ -25,5 +25,6 @@ if not opts.check:
     ed.TMP.mkdir(parents=True,exist_ok=True)
     ed.OUT.mkdir(parents=True,exist_ok=True)
 ed.FIGURE_SOURCES=ed.example_art(6, 10, opts.figures)
+ed.FIGURE_SOURCES.update(ed.example_art(24, 25, opts.figures))
 for name in ([opts.book] if opts.book else ed.ED):
     ed.build(name,opts)

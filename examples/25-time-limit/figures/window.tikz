@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
+\fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
+\node[Ink,anchor=center] at (129,151) {\textbf{Time left at trial crossing}};
+\draw[Rule] (39.000,39.000) -- (213.000,39.000);
+\node[Slate,anchor=east] at (36,39) {-1};
+\draw[Rule] (39.000,65.857) -- (213.000,65.857);
+\node[Slate,anchor=east] at (36,65.85714285714286) {0};
+\draw[Rule] (39.000,133.000) -- (213.000,133.000);
+\node[Slate,anchor=east] at (36,133) {2.5};
+\node[Slate,anchor=center] at (39,27) {0};
+\node[Slate,anchor=center] at (126.0,27) {2};
+\node[Slate,anchor=center] at (213,27) {4};
+\draw[Slate] (39.000,133.000) -- (39.000,39.000) -- (213.000,39.000);
+\draw[Slate,dashed] (39.000,65.857) -- (213.000,65.857);
+\draw[Sea,very thick] (39.000,128.890) -- (49.875,123.768) -- (60.750,118.646) -- (71.625,113.524) -- (82.500,108.402) -- (93.375,103.280) -- (104.250,98.158) -- (115.125,93.036) -- (126.000,87.914) -- (136.875,82.792) -- (147.750,77.670) -- (158.625,72.548) -- (169.500,67.426) -- (180.375,62.304) -- (191.250,57.182) -- (202.125,52.060) -- (213.000,46.938);
+\fill[Sea] (169.500,67.426) circle (2.35pt);
+\fill[Sea] (180.375,62.304) circle (2.35pt);
+\node[Slate,anchor=center] at (126.0,10) {Profile slope};
+\node[Ink,anchor=center] at (364,151) {\textbf{Radial tide ratio at rest}};
+\draw[Rule] (274.000,39.000) -- (448.000,39.000);
+\node[Slate,anchor=east] at (271,39) {-1};
+\draw[Rule] (274.000,111.308) -- (448.000,111.308);
+\node[Slate,anchor=east] at (271,111.3076923076923) {0};
+\draw[Rule] (274.000,133.000) -- (448.000,133.000);
+\node[Slate,anchor=east] at (271,133) {0.3};
+\node[Slate,anchor=center] at (274,27) {0};
+\node[Slate,anchor=center] at (361.0,27) {2};
+\node[Slate,anchor=center] at (448,27) {4};
+\draw[Slate] (274.000,133.000) -- (274.000,39.000) -- (448.000,39.000);
+\draw[Slate,dashed] (274.000,111.308) -- (448.000,111.308);
+\draw[Rust,very thick] (274.000,39.000) -- (284.875,79.358) -- (295.750,95.898) -- (306.625,104.901) -- (317.500,110.562) -- (328.375,114.452) -- (339.250,117.288) -- (350.125,119.448) -- (361.000,121.148) -- (371.875,122.521) -- (382.750,123.653) -- (393.625,124.602) -- (404.500,125.409) -- (415.375,126.104) -- (426.250,126.709) -- (437.125,127.240) -- (448.000,127.710);
+\fill[Rust] (404.500,125.409) circle (2.35pt);
+\fill[Rust] (415.375,126.104) circle (2.35pt);
+\node[Slate,anchor=center] at (361.0,10) {Profile slope};
+\end{tikzpicture}

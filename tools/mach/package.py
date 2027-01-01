@@ -13,7 +13,7 @@ from run import TASKS, ROOT
 DOC=ROOT/"docs/mach"
 MANIFEST=DOC/"manifest.json"
 ZIP=ROOT/"output/mach-dust.zip"
-PAGES={"mach-guide":18,"mach-technical":30}
+PAGES={"mach-guide":21,"mach-technical":33}
 FIGURES=tuple(TASKS.values())
 LANGUAGES=("python","c","rust","wolfram","maple","matlab")
 
