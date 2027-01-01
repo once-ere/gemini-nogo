@@ -89,7 +89,7 @@ def axis(x,y,w,h,xticks,yticks):
 def expansion():
     start()
     label(117,154,r"\textbf{Expansion rate}")
-    label(353,154,r"\textbf{Relative increase in ppm}")
+    label(353,154,r"\textbf{Increase in parts per million}")
     for left,idx,scale in [(36,1,1.01),(270,4,12)]:
         ticks=[(x/scale,str(x)) for x in ([0,0.5,1] if idx==1 else [0,6,12])]
         axis(left,37,174,96,[(i/4,str(i+1)) for i in range(5)],ticks)

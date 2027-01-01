@@ -22,4 +22,5 @@
 \node[Rust,anchor=center] at (380,79) {\textbf{Mixing present}};
 \node[Rust,anchor=center] at (380,60) {Energy falls};
 \node[Sea,anchor=center] at (380,28) {\textbf{No mixing}};
+\node[Slate,anchor=center] at (172,10) {Scalar clock interval};
 \end{tikzpicture}

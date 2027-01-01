@@ -37,6 +37,12 @@ def expressions(path):
         else:
             if tex:
                 raw = raw.replace(r"\(", "$").replace(r"\)", "$")
+            # A display bounded by single dollar signs on separate lines
+            # used to vanish from BOTH sides of the comparison. Reject an
+            # unmatched delimiter even when the same defect occurs twice.
+            residue = INLINE.sub("", raw)
+            if re.search(r"(?<!\\)\$", residue):
+                raise ValueError(f"Unpaired math delimiter at {path}:{number}")
             for match in INLINE.finditer(raw):
                 yield number, match[1], raw
     if not body or display:

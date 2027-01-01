@@ -89,7 +89,7 @@ def axis(x,y,w,h,xticks,yticks):
 def radiation():
     start()
     label(120,154,r"\textbf{Occupation per mode}")
-    label(350,154,r"\textbf{Radiation per momentum step}")
+    label(350,154,r"\textbf{Radiation per unit momentum}")
     xticks=[(i/3,str(4*i)) for i in range(4)]
     axis(36,37,174,96,xticks,[(0,"0"),(.5,"0.25"),(1,"0.5")])
     axis(274,37,174,96,xticks,[(0,"0"),(.5,"0.08"),(1,"0.16")])
@@ -97,6 +97,8 @@ def radiation():
         line([(36+174*r[0]/12,37+192*r[i]) for r in rows],c)
     label(161,113,"Warmer","Sea")
     label(161,94,"Cooler","Rust")
+    # Plot the integrand itself. A bin contribution would also include
+    # the width in dimensionless momentum, here one quarter.
     pts=[(274+174*r[0]/12,37+600*r[3]) for r in rows]
     canvas.append(r"\fill[Sea!12] "+" -- ".join(f"({x:.4f},{y:.4f})" for x,y in pts+[(448,37)])+" -- cycle;")
     line(pts,"Sea,very thick")

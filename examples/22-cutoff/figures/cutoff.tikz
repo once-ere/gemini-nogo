@@ -1,7 +1,7 @@
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
-\node[Ink,anchor=center] at (120,153) {\textbf{Sudden switching}};
-\node[Ink,anchor=center] at (358,153) {\textbf{Smooth switching}};
+\node[Ink,anchor=center] at (120,153) {\textbf{Loss exponent, sudden switch}};
+\node[Ink,anchor=center] at (358,153) {\textbf{Loss exponent, smooth switch}};
 \draw[Rule] (45.000,37.000) -- (215.000,37.000);
 \node[Slate,anchor=east] at (42,37) {0};
 \draw[Rule] (45.000,84.500) -- (215.000,84.500);

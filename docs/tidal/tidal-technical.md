@@ -279,7 +279,7 @@ For $g_{\rm source}=g_{\rm pointer}=1/4$ this gives $\theta=\pi/4$. Any initial 
 
 ![A closed orbit of the mode and the rising signal left on the pointer](figures/mode.png)
 
-*Figure 1. Example 17. A source in $Z_{\rm source}=+1$, pointer in $X_{\rm pointer}=+1$ and field vacuum. Left, the displacement of the ${q_{\rm force}}=1/2$ branch in the complex plane. Right, the dashed mean graviton count returns to zero as the solid pointer signal reaches one.*
+*Figure 1. Example 17. A source in $Z_{\rm source}=+1$, pointer in $X_{\rm pointer}=+1$ and field vacuum. Left, the displacement of the ${q_{\rm force}}=1/2$ branch in the complex plane. Right, the dashed mean occupation, averaged over both branches, returns to zero as the solid pointer signal reaches one.*
 
 The two pointer components experience forces $1/2$ and 0. The first has amplitude ${\alpha_{\rm disp}}=(e^{-\mathrm{i}{t_{\mathrm{mode}}}}-1)/2$. Averaging their occupation gives $\bar n=|{\alpha_{\rm disp}}|^2/2=(1-\cos {t_{\mathrm{mode}}})/4$. Interaction energy is $\operatorname{Re}{\alpha_{\rm disp}}/2=-\bar n$. Their sum stays zero, including at half a period when $\bar n=1/2$.
 
@@ -365,7 +365,7 @@ Discarding the counter-rotating terms leaves only the first two states for this 
 
 ![Transition probability in the full and reduced models, alongside field and interaction energies](figures/exchange.png)
 
-*Figure 4. Example 20. Left, the solid full-chain prediction falls below the dashed two-state calculation. Right, the solid field energy and dashed interaction energy together replace the energy lost by the matter. The latter need not be positive in general.*
+*Figure 4. Example 20. Left, the solid full-chain prediction falls below the dashed two-state calculation. Right, the solid field energy and dashed interaction energy together replace the energy lost by the matter. The interaction energy can have either sign in general.*
 
 At ${t_{\mathrm{mode}}}=6$ the ground probability is 0.700220 versus 0.758720 in the rotating-wave comparison. The matter and oscillator exchange energy. Conservation of the full Hamiltonian gives
 

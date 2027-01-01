@@ -86,6 +86,9 @@ FORMULAS = {
         r"\Delta_{\rm window}", r"\lambda_{\mathrm{spin}}",
     ),
     "clock-technical": (
+        # A lone letter here would reuse the scale factor or the metric.
+        r"\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I",
+        r"\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0",
         r"H_{\rm mix}=2I", r"\alpha_{\rm rot}(\xi_{\rm phase})",
         r"B_{\rm obs}", r"\Pr(E_{\rm effect})", r"\rho_{\rm anomaly}",
         r"E_{\rm Euler}", r"\omega_{\rm average}(u_{\rm clock})",

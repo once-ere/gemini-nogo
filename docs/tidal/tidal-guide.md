@@ -127,7 +127,7 @@ Prepare the source in the plus shape. Let both devices interact with a single vi
 
 ![One loop ends at its starting point while the detector signal rises from zero to one](figures/mode.png)
 
-*Figure 1. Example 17. On the left the green dot is both the start and finish. The two axes describe the size and timing of a wave. On the right the dashed line counts excitations on average. The solid line shows the pointer signal.*
+*Figure 1. Example 17. On the left the green dot is both the start and finish. The horizontal axis gives the real part of the displacement and the vertical axis the imaginary part. Distance from the dot gives its magnitude. On the right the dashed line counts excitations on average. The solid line shows the pointer signal.*
 
 ### Reading the two pictures
 

@@ -106,39 +106,39 @@ docs/clock/clock-guide.md,171,body,docs/clock/clock-guide.md,171,303,1/2,,
 docs/clock/clock-guide.md,171,body,docs/clock/clock-guide.md,171,303,(1/2)^4=1/16,,
 docs/clock/clock-guide.md,171,body,docs/clock/clock-guide.md,171,303,(1/2)^2=1/4,,
 docs/clock/clock-guide.md,186,body,docs/clock/clock-guide.md,186,318,{E_{\mathrm{mean}}}=2+\frac{V}{4}.,E_mean V,67 33
-docs/clock/clock-guide.md,193,body,docs/clock/clock-guide.md,193,352,V=1,V,33
-docs/clock/clock-guide.md,193,body,docs/clock/clock-guide.md,193,352,V=1/2,V,33
-docs/clock/clock-guide.md,203,figure,examples/14-radiation/figures/radiation.tikz,33,395,=0.64,,
-docs/clock/clock-guide.md,203,figure,examples/14-radiation/figures/radiation.tikz,35,397,{x_{\mathrm{mom}}},x_mom,71
-docs/clock/clock-guide.md,213,body,docs/clock/clock-guide.md,213,410,{r_{\mathrm{rad}}},r_rad,75
-docs/clock/clock-guide.md,213,body,docs/clock/clock-guide.md,213,410,{r_{\mathrm{rad}}}=0.64,r_rad,75
-docs/clock/clock-guide.md,219,body,docs/clock/clock-guide.md,219,416,a,a,73
-docs/clock/clock-guide.md,224,body,docs/clock/clock-guide.md,224,421,h_{\rm classical}^2=\frac{0.36}{a^6}+\frac{0.64}{a^4}.,a a h_classical,73 73 75
-docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,49,475,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,73 73 73
-docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,50,476,10^6({h_{\mathrm{rate}}}/{h_{\mathrm{classical}}}-1),h_classical h_rate,75 73
-docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,51,477,a,a,73
-docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,486,a=1,a,73
-docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,486,a=2,a,73
-docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,486,0.36/64=0.005625,,
-docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,486,0.64/16=0.04,,
-docs/clock/clock-guide.md,237,body,docs/clock/clock-guide.md,237,488,a=2,a,73
-docs/clock/clock-guide.md,243,body,docs/clock/clock-guide.md,243,494,{u_{\mathrm{clock}}},u_clock,59
-docs/clock/clock-guide.md,245,body,docs/clock/clock-guide.md,245,496,0.6/a^3,a,73
-docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,26,528,1-1/a,a,73
-docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,29,531, 2.56\quad\to\quad 0.4803,to,79
-docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,30,532, 0.64\quad\to\quad 0.2500,to,79
-docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,31,533, 0.16\quad\to\quad 0.0917,to,79
-docs/clock/clock-guide.md,268,body,docs/clock/clock-guide.md,268,555,\frac12+\frac14+\frac18+\frac1{16}=\frac{15}{16}.,,
-docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,577,\ln 2,ln,15
-docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,577,\ln 2,ln,15
-docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,577,e^{\ln 2}=2,e ln,15 15
-docs/clock/clock-guide.md,291,body,docs/clock/clock-guide.md,291,580,e^{-2\ln 2}=\frac{1}{2^2}=\frac14 .,e ln,15 15
-docs/clock/clock-guide.md,326,body,docs/clock/clock-guide.md,326,615,0.82-0.18=0.64,,
-docs/clock/clock-guide.md,330,body,docs/clock/clock-guide.md,330,619,V=0.2,V,33
-docs/clock/clock-guide.md,332,body,docs/clock/clock-guide.md,332,621,2+0.2/4=2.05,,
-docs/clock/clock-guide.md,336,body,docs/clock/clock-guide.md,336,625,1-1/a,a,73
-docs/clock/clock-guide.md,338,body,docs/clock/clock-guide.md,338,627,1/a=0.25,a,73
-docs/clock/clock-guide.md,338,body,docs/clock/clock-guide.md,338,627,a=4,a,73
+docs/clock/clock-guide.md,193,body,docs/clock/clock-guide.md,193,353,V=1,V,33
+docs/clock/clock-guide.md,193,body,docs/clock/clock-guide.md,193,353,V=1/2,V,33
+docs/clock/clock-guide.md,203,figure,examples/14-radiation/figures/radiation.tikz,33,396,=0.64,,
+docs/clock/clock-guide.md,203,figure,examples/14-radiation/figures/radiation.tikz,35,398,{x_{\mathrm{mom}}},x_mom,71
+docs/clock/clock-guide.md,213,body,docs/clock/clock-guide.md,213,411,{r_{\mathrm{rad}}},r_rad,75
+docs/clock/clock-guide.md,213,body,docs/clock/clock-guide.md,213,411,{r_{\mathrm{rad}}}=0.64,r_rad,75
+docs/clock/clock-guide.md,219,body,docs/clock/clock-guide.md,219,417,a,a,73
+docs/clock/clock-guide.md,224,body,docs/clock/clock-guide.md,224,422,h_{\rm classical}^2=\frac{0.36}{a^6}+\frac{0.64}{a^4}.,a a h_classical,73 73 75
+docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,49,476,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,73 73 73
+docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,50,477,10^6({h_{\mathrm{rate}}}/{h_{\mathrm{classical}}}-1),h_classical h_rate,75 73
+docs/clock/clock-guide.md,229,figure,examples/15-expansion/figures/expansion.tikz,51,478,a,a,73
+docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,487,a=1,a,73
+docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,487,a=2,a,73
+docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,487,0.36/64=0.005625,,
+docs/clock/clock-guide.md,235,body,docs/clock/clock-guide.md,235,487,0.64/16=0.04,,
+docs/clock/clock-guide.md,237,body,docs/clock/clock-guide.md,237,489,a=2,a,73
+docs/clock/clock-guide.md,243,body,docs/clock/clock-guide.md,243,495,{u_{\mathrm{clock}}},u_clock,59
+docs/clock/clock-guide.md,245,body,docs/clock/clock-guide.md,245,497,0.6/a^3,a,73
+docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,26,529,1-1/a,a,73
+docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,29,532, 2.56\quad\to\quad 0.4803,to,79
+docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,30,533, 0.64\quad\to\quad 0.2500,to,79
+docs/clock/clock-guide.md,251,figure,examples/16-visibility/figures/visibility.tikz,31,534, 0.16\quad\to\quad 0.0917,to,79
+docs/clock/clock-guide.md,268,body,docs/clock/clock-guide.md,268,556,\frac12+\frac14+\frac18+\frac1{16}=\frac{15}{16}.,,
+docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,578,\ln 2,ln,15
+docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,578,\ln 2,ln,15
+docs/clock/clock-guide.md,288,body,docs/clock/clock-guide.md,288,578,e^{\ln 2}=2,e ln,15 15
+docs/clock/clock-guide.md,291,body,docs/clock/clock-guide.md,291,581,e^{-2\ln 2}=\frac{1}{2^2}=\frac14 .,e ln,15 15
+docs/clock/clock-guide.md,326,body,docs/clock/clock-guide.md,326,616,0.82-0.18=0.64,,
+docs/clock/clock-guide.md,330,body,docs/clock/clock-guide.md,330,620,V=0.2,V,33
+docs/clock/clock-guide.md,332,body,docs/clock/clock-guide.md,332,622,2+0.2/4=2.05,,
+docs/clock/clock-guide.md,336,body,docs/clock/clock-guide.md,336,626,1-1/a,a,73
+docs/clock/clock-guide.md,338,body,docs/clock/clock-guide.md,338,628,1/a=0.25,a,73
+docs/clock/clock-guide.md,338,body,docs/clock/clock-guide.md,338,628,a=4,a,73
 docs/clock/clock-technical.md,7,opening,docs/clock/clock-technical.md,7,66,3+1,,
 docs/clock/clock-technical.md,9,opening,docs/clock/clock-technical.md,9,68,k,k,9
 docs/clock/clock-technical.md,11,opening,docs/clock/clock-technical.md,11,70,x_{\rm scalar},x_scalar,11
@@ -466,6 +466,7 @@ docs/clock/clock-technical.md,253,body,docs/clock/clock-technical.md,253,369,{\g
 docs/clock/clock-technical.md,257,body,docs/clock/clock-technical.md,257,373,{u_{\mathrm{clock}}}=1/2,u_clock,93
 docs/clock/clock-technical.md,257,body,docs/clock/clock-technical.md,257,373,V=e^{-1},V e,33 15
 docs/clock/clock-technical.md,257,body,docs/clock/clock-technical.md,257,373,(1-e^{-1})/2\approx 0.31606,approx e,11 15
+docs/clock/clock-technical.md,268,body,docs/clock/clock-technical.md,268,384,"\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0.",I c_fermion c_fermion c_fermion c_fermion f f f f_ref f_ref f_ref,47 71 71 71 71 55 55 55 55 55 55
 docs/clock/clock-technical.md,271,body,docs/clock/clock-technical.md,271,387,\alpha_{\rm rot}(\xi_{\rm phase}),alpha_rot xi_phase,123 119
 docs/clock/clock-technical.md,278,body,docs/clock/clock-technical.md,278,394,"\mathcal E_{u_{\rm clock}}(B_{\rm obs})=\int\alpha_{\rm rot}(\xi_{\rm phase})(B_{\rm obs})\,d\mu_{u_{\rm clock}}({\xi_{\rm phase}}),\qquad",B_obs B_obs alpha_rot d int mathcal_E_u_clock mu_u_clock u_clock u_clock xi_phase xi_phase,71 71 123 45 45 123 119 93 93 119 119
 docs/clock/clock-technical.md,279,body,docs/clock/clock-technical.md,279,395,\omega_{\rm average}(u_{\rm clock})(B_{\rm obs})=\omega_{\rm initial}(\mathcal E_{u_{\rm clock}} B_{\rm obs}).,B_obs B_obs mathcal_E_u_clock omega_average omega_initial u_clock u_clock,71 71 123 123 151 93 93
@@ -522,155 +523,155 @@ docs/clock/clock-technical.md,363,body,docs/clock/clock-technical.md,363,507,{H_
 docs/clock/clock-technical.md,363,body,docs/clock/clock-technical.md,363,507,"-{\gamma_{\mathrm{loss}}}\langle[{q_{\mathrm{flavor}}},[{q_{\mathrm{flavor}}},{H_{\mathrm{energy}}}]]\rangle",H_energy gamma_loss q_flavor q_flavor,35 93 95 95
 docs/clock/clock-technical.md,363,body,docs/clock/clock-technical.md,363,507,"[{q_{\mathrm{flavor}}},{H_{\mathrm{energy}}}]=0",H_energy q_flavor,35 95
 docs/clock/clock-technical.md,363,body,docs/clock/clock-technical.md,363,507,{q_{\mathrm{flavor}}},q_flavor,95
-docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,538,{\epsilon_{\mathrm{mix}}}=1/4,epsilon_mix,101
-docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,538,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
-docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,538,{\epsilon_{\mathrm{mix}}}=0,epsilon_mix,101
-docs/clock/clock-technical.md,369,body,docs/clock/clock-technical.md,369,540,{u_{\mathrm{clock}}}=1,u_clock,93
-docs/clock/clock-technical.md,369,body,docs/clock/clock-technical.md,369,540,(1-e^{-2})/4\approx 0.216166,approx e,11 15
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,ds^2=-dt^2+a(t)^2d\mathbf x^2,a d d ds^2 mathbf_x t t,45 45 45 19 129 21 21
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,\mathbb R^3,mathbb_R,43
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,a=1,a,45
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,\Lambda=0,Lambda,25
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,d\eta=dt/a,a d d eta t,45 45 45 131 21
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,\psi=a^{-3/2}\psi_{\rm flat},a psi psi_flat,45 55 143
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,3H/2,H,107
-docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,546,{k_{\mathrm{mom}}},k_mom,105
-docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,548,(A\pm B)/\sqrt2,A B pm sqrt,95 95 11 11
-docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,548,n_+=1/(e^{x_{\mathrm{mom}}}+1),e n_plus x_mom,15 105 105
-docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,548,n_-=1/(e^{2{x_{\mathrm{mom}}}}+1),e n_minus x_mom,15 105 105
-docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,548,{x_{\mathrm{mom}}}={k_{\mathrm{mom}}}/{T_{\mathrm{warm}}},T_warm k_mom x_mom,105 105 105
-docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,548,{T_{\mathrm{warm}}},T_warm,105
-docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,550,"A,B",A B,95 95
-docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,550,(n_++n_-)/2,n_minus n_plus,105 105
-docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,550,(n_+-n_-)V/2,V n_minus n_plus,33 105 105
-docs/clock/clock-technical.md,382,body,docs/clock/clock-technical.md,382,553,"\rho_{\rm rad}=\frac{4}{2\pi^2 a^4}\int_0^\infty {k_{\mathrm{mom}}}^3(n_++n_-)\,d{k_{\mathrm{mom}}}",a d infty int k_mom k_mom n_minus n_plus pi rho_rad,45 45 11 45 105 105 105 105 13 131
-docs/clock/clock-technical.md,383,body,docs/clock/clock-technical.md,383,554,=\frac{7\pi^2 {T_{\mathrm{warm}}}^4}{60a^4}(1+2^{-4}).,T_warm a pi,105 45 13
-docs/clock/clock-technical.md,386,body,docs/clock/clock-technical.md,386,557,"\int_0^\infty {x_{\mathrm{mom}}}^3/(e^{x_{\mathrm{mom}}}+1)\,d{x_{\mathrm{mom}}}=7\pi^4/120",d e infty int pi x_mom x_mom x_mom,45 15 11 45 13 105 105 105
-docs/clock/clock-technical.md,386,body,docs/clock/clock-technical.md,386,557,p_{\rm rad}=\rho_{\rm rad}/3,p_rad rho_rad,131 131
-docs/clock/clock-technical.md,388,figure,examples/14-radiation/figures/radiation.tikz,33,592,=0.64,,
-docs/clock/clock-technical.md,388,figure,examples/14-radiation/figures/radiation.tikz,35,594,{x_{\mathrm{mom}}},x_mom,105
-docs/clock/clock-technical.md,390,body,docs/clock/clock-technical.md,390,599,{x_{\mathrm{mom}}}^3,x_mom,105
-docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,601,{x_{\mathrm{mom}}}=1,x_mom,105
-docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,601,V=1/2,V,33
-docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,601,V,V,33
-docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,605,\Box R_{\rm scalar},Box R_scalar,117 51
-docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,605,R_{\rm scalar}^2,R_scalar,51
-docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,605,I_{ab},I_ab,129
-docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,607,11/360,,
-docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,607,(4\pi)^{-2},pi,13
-docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,607,{A_{\mathrm{trace}}}=2(11/360)/(4\pi)^2,A_trace pi,133 13
-docs/clock/clock-technical.md,402,body,docs/clock/clock-technical.md,402,611,"E_{\rm Euler}&=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R_{\rm scalar}^2=24H^2(H^2+\dot H),\\",E_Euler H H H R_ab R_ab R_abcd R_abcd R_scalar dot,133 107 107 107 51 51 51 51 51 107
-docs/clock/clock-technical.md,403,body,docs/clock/clock-technical.md,403,612,"-\rho_{\rm anomaly}+3p_{\rm anomaly}&=-{A_{\mathrm{trace}}} E_{\rm Euler},\qquad H=\dot a/a .",A_trace E_Euler H a a dot p_anomaly rho_anomaly,133 133 107 45 45 107 133 133
-docs/clock/clock-technical.md,411,body,docs/clock/clock-technical.md,411,620,p_{\rm anomaly},p_anomaly,133
-docs/clock/clock-technical.md,411,body,docs/clock/clock-technical.md,411,620,\dot\rho_{\rm anomaly}+3H(\rho_{\rm anomaly}+p_{\rm anomaly})=0,H dot p_anomaly rho_anomaly rho_anomaly,107 107 133 133 133
-docs/clock/clock-technical.md,414,body,docs/clock/clock-technical.md,414,623,\dot\rho_{\rm anomaly}+4H\rho_{\rm anomaly}=24{A_{\mathrm{trace}}} H^3(H^2+\dot H).,A_trace H H H H dot dot rho_anomaly rho_anomaly,133 107 107 107 107 107 107 133 133
-docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,626,a^{-4},a,45
-docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,626,\mathbb R^3,mathbb_R,43
-docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,626,{\beta_{\rm vac}}=6{A_{\mathrm{trace}}}=11/(480\pi^2),A_trace beta_vac pi,133 133 13
-docs/clock/clock-technical.md,420,body,docs/clock/clock-technical.md,420,629,"\rho_{\rm anomaly}={\beta_{\rm vac}} H^4,\qquad",H beta_vac rho_anomaly,107 133 133
-docs/clock/clock-technical.md,421,body,docs/clock/clock-technical.md,421,630,p_{\rm anomaly}=-{\beta_{\rm vac}} H^4-\tfrac43{\beta_{\rm vac}} H^2\dot H .,H H H beta_vac beta_vac dot p_anomaly,107 107 107 133 133 107 133
-docs/clock/clock-technical.md,424,body,docs/clock/clock-technical.md,424,633,{\gamma_{\mathrm{loss}}}=0,gamma_loss,93
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{L_{\mathrm{clock}}},L_clock,107
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{y_{\mathrm{time}}}=t/{L_{\mathrm{clock}}},L_clock t y_time,107 21 107
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,107 107 107
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,g_*=8\pi G/(3{L_{\mathrm{clock}}}^2),G L_clock g_star pi,25 107 135 13
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{\alpha_{\mathrm{trace}}}=g_*{\beta_{\rm vac}},alpha_trace beta_vac g_star,111 133 135
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,g_* {L_{\mathrm{clock}}}^4\rho,L_clock g_star rho,107 135 131
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,d{\tau_{\rm clock}}/d{y_{\mathrm{time}}}={s_{\mathrm{clock}}}/a^3,a d d s_clock tau_clock y_time,45 45 45 109 93 107
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{s_{\mathrm{clock}}}>0,s_clock,109
-docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,639,{s_{\mathrm{clock}}}^2/a^6,a s_clock,45 109
-docs/clock/clock-technical.md,433,body,docs/clock/clock-technical.md,433,642,"{r_{\mathrm{rad}}}=g_*\,\frac{7\pi^2}{60}({L_{\mathrm{clock}}}{T_{\mathrm{warm}}})^4(1+2^{-4}),\qquad",L_clock T_warm g_star pi r_rad,107 105 135 13 109
-docs/clock/clock-technical.md,434,body,docs/clock/clock-technical.md,434,643,{D_{\mathrm{source}}}(a)=\frac{{s_{\mathrm{clock}}}^2}{a^6}+\frac{{r_{\mathrm{rad}}}}{a^4}.,D_source a a a r_rad s_clock,109 45 45 45 109 109
-docs/clock/clock-technical.md,437,body,docs/clock/clock-technical.md,437,646,{h_{\mathrm{rate}}}^2={D_{\mathrm{source}}}+{\alpha_{\mathrm{trace}}} {h_{\mathrm{rate}}}^4,D_source alpha_trace h_rate h_rate,109 111 107 107
-docs/clock/clock-technical.md,437,body,docs/clock/clock-technical.md,437,646,{\alpha_{\mathrm{trace}}}=0,alpha_trace,111
-docs/clock/clock-technical.md,440,body,docs/clock/clock-technical.md,440,649,"{h_{\mathrm{rate}}}=\sqrt{\frac{2{D_{\mathrm{source}}}}{1+\sqrt{1-4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}}}},\qquad",D_source D_source alpha_trace h_rate sqrt sqrt,109 109 111 107 11 11
-docs/clock/clock-technical.md,441,body,docs/clock/clock-technical.md,441,650,\frac{d{h_{\mathrm{rate}}}}{d{y_{\mathrm{time}}}}=-\frac{3{s_{\mathrm{clock}}}^2/a^6+2{r_{\mathrm{rad}}}/a^4}{1-2{\alpha_{\mathrm{trace}}} {h_{\mathrm{rate}}}^2}.,a a alpha_trace d d h_rate h_rate r_rad s_clock y_time,45 45 111 45 45 107 107 109 109 107
-docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,653,da/d{y_{\mathrm{time}}}=a{h_{\mathrm{rate}}},a a d d h_rate y_time,45 45 45 45 107 107
-docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,653,{h_{\mathrm{rate}}}^2,h_rate,107
-docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,653,1/{\alpha_{\mathrm{trace}}},alpha_trace,111
-docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,653,{\alpha_{\mathrm{trace}}}\to0,alpha_trace to,111 113
-docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,49,704,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,107 107 107
-docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,50,705,10^6({h_{\mathrm{rate}}}/{h_{\mathrm{classical}}}-1),h_classical h_rate,109 107
-docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,51,706,a,a,45
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,{s_{\mathrm{clock}}}=0.6,s_clock,109
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,{r_{\mathrm{rad}}}=0.64,r_rad,109
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,g_*=0.01,g_star,135
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,h_{\rm classical}=\sqrt {D_{\mathrm{source}}},D_source h_classical sqrt,109 109 11
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,a=1,a,45
-docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,711,a=2,a,45
-docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,713,4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}(1)<1,D_source alpha_trace,109 111
-docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,713,a\geq1,a geq,45 11
-docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,713,{y_{\mathrm{time}}}-{y_{\mathrm{time}}}_0=\int_1^a da_{\rm int}/(a_{\rm int} {h_{\mathrm{rate}}}(a_{\rm int})),a a_int a_int a_int d h_rate int y_time y_time,45 157 157 157 45 107 45 107 107
-docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,713,a\to\infty,a infty to,45 11 113
-docs/clock/clock-technical.md,454,body,docs/clock/clock-technical.md,454,717,{z_{\mathrm{inv}}}=1/a,a z_inv,45 107
-docs/clock/clock-technical.md,454,body,docs/clock/clock-technical.md,454,717,d{\tau_{\rm clock}}/da={s_{\mathrm{clock}}}/(a^4{h_{\mathrm{rate}}}),a a d d h_rate s_clock tau_clock,45 45 45 45 107 109 93
-docs/clock/clock-technical.md,458,body,docs/clock/clock-technical.md,458,721,"{u_{\mathrm{clock}}}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})&=\int_{z_{\rm inv}}^1\frac{{s_{\mathrm{clock}}}\,F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})}{\sqrt{{r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2}}\,d{x_{\mathrm{inv}}},\\",F_corr d int r_rad r_rad r_rad s_clock s_clock sqrt u_clock x_inv x_inv x_inv z_inv z_inv,113 45 45 109 109 109 109 109 11 93 113 113 113 107 107
-docs/clock/clock-technical.md,459,body,docs/clock/clock-technical.md,459,722,"F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})&=\sqrt{\frac{1+\sqrt{1-4{\alpha_{\mathrm{trace}}} {x_{\mathrm{inv}}}^4({r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2)}}{2}},\qquad",F_corr alpha_trace r_rad r_rad s_clock sqrt sqrt x_inv x_inv x_inv,113 111 109 109 109 11 11 113 113 113
-docs/clock/clock-technical.md,460,body,docs/clock/clock-technical.md,460,723,V({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})=e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})} .,V e gamma_loss r_rad r_rad u_clock z_inv z_inv,33 15 93 109 109 93 107 107
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{x_{\mathrm{inv}}}=0,x_inv,113
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{r_{\mathrm{rad}}}>0,r_rad,109
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{s_{\mathrm{clock}}},s_clock,109
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{r_{\mathrm{rad}}},r_rad,109
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,F_{\rm corr},F_corr,113
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{u_{\mathrm{clock}}},u_clock,93
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,V,V,33
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{z_{\mathrm{inv}}}<1,z_inv,107
-docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,727,{\gamma_{\mathrm{loss}}}>0,gamma_loss,93
-docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,26,755,1-1/a,a,45
-docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,29,758, 2.56\quad\to\quad 0.4803,to,113
-docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,30,759, 0.64\quad\to\quad 0.2500,to,113
-docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,31,760, 0.16\quad\to\quad 0.0917,to,113
-docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,765,"{r_{\mathrm{rad}}}=2.56,0.64,0.16",r_rad,109
-docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,765,{s_{\mathrm{clock}}}=0.6,s_clock,109
-docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,765,g_*=0.01,g_star,135
-docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,765,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
-docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,769,a=2,a,45
-docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,769,a,a,45
-docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,769,{u_{\mathrm{clock}}},u_clock,93
-docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,769,V,V,33
-docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,771,{h_{\mathrm{rate}}},h_rate,107
-docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,771,a,a,45
-docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,771,{\gamma_{\mathrm{loss}}},gamma_loss,93
-docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,771,{h_{\mathrm{rate}}},h_rate,107
-docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,777,{\alpha_{\mathrm{trace}}}=0,alpha_trace,111
-docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,777,{r_{\mathrm{rad}}}>0,r_rad,109
-docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,777,\operatorname{arsinh},,
-docs/clock/clock-technical.md,483,body,docs/clock/clock-technical.md,483,780,u_{\rm classical}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})=\operatorname{arsinh}({s_{\mathrm{clock}}}/\sqrt {r_{\mathrm{rad}}}),r_rad r_rad s_clock sqrt u_classical z_inv,109 109 109 11 113 107
-docs/clock/clock-technical.md,484,body,docs/clock/clock-technical.md,484,781,-\operatorname{arsinh}({s_{\mathrm{clock}}}{z_{\mathrm{inv}}}/\sqrt {r_{\mathrm{rad}}}).,r_rad s_clock sqrt z_inv,109 109 11 107
-docs/clock/clock-technical.md,487,body,docs/clock/clock-technical.md,487,784,F_{\rm corr}(1;{r_{\mathrm{rad}}})\leq F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})\leq1,F_corr F_corr leq leq r_rad r_rad x_inv,113 113 11 11 109 109 113
-docs/clock/clock-technical.md,490,body,docs/clock/clock-technical.md,490,787,"F_{\rm corr}(1;{r_{\mathrm{rad}}})u_{\rm classical}\leq {u_{\mathrm{clock}}}\leq u_{\rm classical},\qquad",F_corr leq leq r_rad u_classical u_classical u_clock,113 11 11 109 113 113 93
-docs/clock/clock-technical.md,491,body,docs/clock/clock-technical.md,491,788,e^{-{\gamma_{\mathrm{loss}}} u_{\rm classical}}\leq V\leq e^{-{\gamma_{\mathrm{loss}}} F_{\rm corr}(1;{r_{\mathrm{rad}}})u_{\rm classical}}.,F_corr V e e gamma_loss gamma_loss leq leq r_rad u_classical u_classical,113 33 15 15 93 93 11 11 109 113 113
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,{s_{\mathrm{clock}}}=0.6,s_clock,109
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,{r_{\mathrm{rad}}}=0.64,r_rad,109
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,{s_{\mathrm{clock}}}/\sqrt {r_{\mathrm{rad}}}=3/4,r_rad s_clock sqrt,109 109 11
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,\operatorname{arsinh}(3/4)=\ln2,ln,15
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,1/4,,
-docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,791,6.59\times10^{-7},times,11
-docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,795,{r_{\mathrm{rad}}}=0,r_rad,109
-docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,795,1/{x_{\mathrm{inv}}},x_inv,113
-docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,795,{\gamma_{\mathrm{loss}}},gamma_loss,93
-docs/clock/clock-technical.md,502,body,docs/clock/clock-technical.md,502,800,{\gamma_{\mathrm{loss}}}=0,gamma_loss,93
-docs/clock/clock-technical.md,503,body,docs/clock/clock-technical.md,503,801,{s_{\mathrm{clock}}}=0,s_clock,109
-docs/clock/clock-technical.md,504,body,docs/clock/clock-technical.md,504,802,4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}=1,D_source alpha_trace,109 111
-docs/clock/clock-technical.md,504,body,docs/clock/clock-technical.md,504,802,d{h_{\mathrm{rate}}}/d{y_{\mathrm{time}}},d d h_rate y_time,45 45 107 107
-docs/clock/clock-technical.md,505,body,docs/clock/clock-technical.md,505,803,{\gamma_{\mathrm{loss}}}<0,gamma_loss,93
-docs/clock/clock-technical.md,505,body,docs/clock/clock-technical.md,505,803,{u_{\mathrm{clock}}},u_clock,93
-docs/clock/clock-technical.md,511,body,docs/clock/clock-technical.md,511,810,{\gamma_{\mathrm{loss}}}\geq0,gamma_loss geq,93 11
-docs/clock/clock-technical.md,529,body,docs/clock/clock-technical.md,529,828,U_L({\xi_{\rm phase}})\otimes U_R({\xi_{\rm phase}}),U_L U_R otimes xi_phase xi_phase,153 153 43 119 119
-docs/clock/clock-technical.md,531,body,docs/clock/clock-technical.md,531,830,U_R({\xi_{\rm phase}}){\rho_{\rm state}}_R U_R({\xi_{\rm phase}})^\dagger,U_R U_R dagger rho_state xi_phase xi_phase,153 153 47 55 119 119
-docs/clock/clock-technical.md,551,body,docs/clock/clock-technical.md,551,851,{u_{\mathrm{clock}}}=k/20,k u_clock,9 93
-docs/clock/clock-technical.md,552,body,docs/clock/clock-technical.md,552,852,{u_{\mathrm{clock}}}=k/32,k u_clock,9 93
-docs/clock/clock-technical.md,553,body,docs/clock/clock-technical.md,553,853,{u_{\mathrm{clock}}}=k/16,k u_clock,9 93
-docs/clock/clock-technical.md,554,body,docs/clock/clock-technical.md,554,854,{x_{\mathrm{mom}}}=k/4,k x_mom,9 105
-docs/clock/clock-technical.md,555,body,docs/clock/clock-technical.md,555,855,a=1+k/8,a k,45 9
-docs/clock/clock-technical.md,556,body,docs/clock/clock-technical.md,556,856,{z_{\mathrm{inv}}}=1-k/32,k z_inv,9 107
-docs/clock/clock-technical.md,558,body,docs/clock/clock-technical.md,558,859,w_{\rm int},w_int,145
-docs/clock/clock-technical.md,561,body,docs/clock/clock-technical.md,561,862,"w_{\rm int}=\operatorname{arsinh}({s_{\mathrm{clock}}}{x_{\mathrm{inv}}}/\sqrt {r_{\mathrm{rad}}}),\qquad dw_{\rm int}=\frac{{s_{\mathrm{clock}}}\,d{x_{\mathrm{inv}}}}{\sqrt{{r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2}} .",d d r_rad r_rad s_clock s_clock s_clock sqrt sqrt w_int w_int x_inv x_inv x_inv,45 45 109 109 109 109 109 11 11 145 145 113 113 113
-docs/clock/clock-technical.md,564,body,docs/clock/clock-technical.md,564,865,F_{\rm corr},F_corr,113
-docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,869,7.01\times10^{-15},times,11
-docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,869,10^{-10},,
-docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,869,10^{-50},,
+docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,539,{\epsilon_{\mathrm{mix}}}=1/4,epsilon_mix,101
+docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,539,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
+docs/clock/clock-technical.md,367,body,docs/clock/clock-technical.md,367,539,{\epsilon_{\mathrm{mix}}}=0,epsilon_mix,101
+docs/clock/clock-technical.md,369,body,docs/clock/clock-technical.md,369,541,{u_{\mathrm{clock}}}=1,u_clock,93
+docs/clock/clock-technical.md,369,body,docs/clock/clock-technical.md,369,541,(1-e^{-2})/4\approx 0.216166,approx e,11 15
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,ds^2=-dt^2+a(t)^2d\mathbf x^2,a d d ds^2 mathbf_x t t,45 45 45 19 129 21 21
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,\mathbb R^3,mathbb_R,43
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,a=1,a,45
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,\Lambda=0,Lambda,25
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,d\eta=dt/a,a d d eta t,45 45 45 131 21
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,\psi=a^{-3/2}\psi_{\rm flat},a psi psi_flat,45 55 143
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,3H/2,H,107
+docs/clock/clock-technical.md,375,body,docs/clock/clock-technical.md,375,547,{k_{\mathrm{mom}}},k_mom,105
+docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,549,(A\pm B)/\sqrt2,A B pm sqrt,95 95 11 11
+docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,549,n_+=1/(e^{x_{\mathrm{mom}}}+1),e n_plus x_mom,15 105 105
+docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,549,n_-=1/(e^{2{x_{\mathrm{mom}}}}+1),e n_minus x_mom,15 105 105
+docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,549,{x_{\mathrm{mom}}}={k_{\mathrm{mom}}}/{T_{\mathrm{warm}}},T_warm k_mom x_mom,105 105 105
+docs/clock/clock-technical.md,377,body,docs/clock/clock-technical.md,377,549,{T_{\mathrm{warm}}},T_warm,105
+docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,551,"A,B",A B,95 95
+docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,551,(n_++n_-)/2,n_minus n_plus,105 105
+docs/clock/clock-technical.md,379,body,docs/clock/clock-technical.md,379,551,(n_+-n_-)V/2,V n_minus n_plus,33 105 105
+docs/clock/clock-technical.md,382,body,docs/clock/clock-technical.md,382,554,"\rho_{\rm rad}=\frac{4}{2\pi^2 a^4}\int_0^\infty {k_{\mathrm{mom}}}^3(n_++n_-)\,d{k_{\mathrm{mom}}}",a d infty int k_mom k_mom n_minus n_plus pi rho_rad,45 45 11 45 105 105 105 105 13 131
+docs/clock/clock-technical.md,383,body,docs/clock/clock-technical.md,383,555,=\frac{7\pi^2 {T_{\mathrm{warm}}}^4}{60a^4}(1+2^{-4}).,T_warm a pi,105 45 13
+docs/clock/clock-technical.md,386,body,docs/clock/clock-technical.md,386,558,"\int_0^\infty {x_{\mathrm{mom}}}^3/(e^{x_{\mathrm{mom}}}+1)\,d{x_{\mathrm{mom}}}=7\pi^4/120",d e infty int pi x_mom x_mom x_mom,45 15 11 45 13 105 105 105
+docs/clock/clock-technical.md,386,body,docs/clock/clock-technical.md,386,558,p_{\rm rad}=\rho_{\rm rad}/3,p_rad rho_rad,131 131
+docs/clock/clock-technical.md,388,figure,examples/14-radiation/figures/radiation.tikz,33,593,=0.64,,
+docs/clock/clock-technical.md,388,figure,examples/14-radiation/figures/radiation.tikz,35,595,{x_{\mathrm{mom}}},x_mom,105
+docs/clock/clock-technical.md,390,body,docs/clock/clock-technical.md,390,600,{x_{\mathrm{mom}}}^3,x_mom,105
+docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,602,{x_{\mathrm{mom}}}=1,x_mom,105
+docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,602,V=1/2,V,33
+docs/clock/clock-technical.md,392,body,docs/clock/clock-technical.md,392,602,V,V,33
+docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,606,\Box R_{\rm scalar},Box R_scalar,117 51
+docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,606,R_{\rm scalar}^2,R_scalar,51
+docs/clock/clock-technical.md,396,body,docs/clock/clock-technical.md,396,606,I_{ab},I_ab,129
+docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,608,11/360,,
+docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,608,(4\pi)^{-2},pi,13
+docs/clock/clock-technical.md,398,body,docs/clock/clock-technical.md,398,608,{A_{\mathrm{trace}}}=2(11/360)/(4\pi)^2,A_trace pi,133 13
+docs/clock/clock-technical.md,402,body,docs/clock/clock-technical.md,402,612,"E_{\rm Euler}&=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R_{\rm scalar}^2=24H^2(H^2+\dot H),\\",E_Euler H H H R_ab R_ab R_abcd R_abcd R_scalar dot,133 107 107 107 51 51 51 51 51 107
+docs/clock/clock-technical.md,403,body,docs/clock/clock-technical.md,403,613,"-\rho_{\rm anomaly}+3p_{\rm anomaly}&=-{A_{\mathrm{trace}}} E_{\rm Euler},\qquad H=\dot a/a .",A_trace E_Euler H a a dot p_anomaly rho_anomaly,133 133 107 45 45 107 133 133
+docs/clock/clock-technical.md,411,body,docs/clock/clock-technical.md,411,621,p_{\rm anomaly},p_anomaly,133
+docs/clock/clock-technical.md,411,body,docs/clock/clock-technical.md,411,621,\dot\rho_{\rm anomaly}+3H(\rho_{\rm anomaly}+p_{\rm anomaly})=0,H dot p_anomaly rho_anomaly rho_anomaly,107 107 133 133 133
+docs/clock/clock-technical.md,414,body,docs/clock/clock-technical.md,414,624,\dot\rho_{\rm anomaly}+4H\rho_{\rm anomaly}=24{A_{\mathrm{trace}}} H^3(H^2+\dot H).,A_trace H H H H dot dot rho_anomaly rho_anomaly,133 107 107 107 107 107 107 133 133
+docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,627,a^{-4},a,45
+docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,627,\mathbb R^3,mathbb_R,43
+docs/clock/clock-technical.md,417,body,docs/clock/clock-technical.md,417,627,{\beta_{\rm vac}}=6{A_{\mathrm{trace}}}=11/(480\pi^2),A_trace beta_vac pi,133 133 13
+docs/clock/clock-technical.md,420,body,docs/clock/clock-technical.md,420,630,"\rho_{\rm anomaly}={\beta_{\rm vac}} H^4,\qquad",H beta_vac rho_anomaly,107 133 133
+docs/clock/clock-technical.md,421,body,docs/clock/clock-technical.md,421,631,p_{\rm anomaly}=-{\beta_{\rm vac}} H^4-\tfrac43{\beta_{\rm vac}} H^2\dot H .,H H H beta_vac beta_vac dot p_anomaly,107 107 107 133 133 107 133
+docs/clock/clock-technical.md,424,body,docs/clock/clock-technical.md,424,634,{\gamma_{\mathrm{loss}}}=0,gamma_loss,93
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{L_{\mathrm{clock}}},L_clock,107
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{y_{\mathrm{time}}}=t/{L_{\mathrm{clock}}},L_clock t y_time,107 21 107
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,107 107 107
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,g_*=8\pi G/(3{L_{\mathrm{clock}}}^2),G L_clock g_star pi,25 107 135 13
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{\alpha_{\mathrm{trace}}}=g_*{\beta_{\rm vac}},alpha_trace beta_vac g_star,111 133 135
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,g_* {L_{\mathrm{clock}}}^4\rho,L_clock g_star rho,107 135 131
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,d{\tau_{\rm clock}}/d{y_{\mathrm{time}}}={s_{\mathrm{clock}}}/a^3,a d d s_clock tau_clock y_time,45 45 45 109 93 107
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{s_{\mathrm{clock}}}>0,s_clock,109
+docs/clock/clock-technical.md,430,body,docs/clock/clock-technical.md,430,640,{s_{\mathrm{clock}}}^2/a^6,a s_clock,45 109
+docs/clock/clock-technical.md,433,body,docs/clock/clock-technical.md,433,643,"{r_{\mathrm{rad}}}=g_*\,\frac{7\pi^2}{60}({L_{\mathrm{clock}}}{T_{\mathrm{warm}}})^4(1+2^{-4}),\qquad",L_clock T_warm g_star pi r_rad,107 105 135 13 109
+docs/clock/clock-technical.md,434,body,docs/clock/clock-technical.md,434,644,{D_{\mathrm{source}}}(a)=\frac{{s_{\mathrm{clock}}}^2}{a^6}+\frac{{r_{\mathrm{rad}}}}{a^4}.,D_source a a a r_rad s_clock,109 45 45 45 109 109
+docs/clock/clock-technical.md,437,body,docs/clock/clock-technical.md,437,647,{h_{\mathrm{rate}}}^2={D_{\mathrm{source}}}+{\alpha_{\mathrm{trace}}} {h_{\mathrm{rate}}}^4,D_source alpha_trace h_rate h_rate,109 111 107 107
+docs/clock/clock-technical.md,437,body,docs/clock/clock-technical.md,437,647,{\alpha_{\mathrm{trace}}}=0,alpha_trace,111
+docs/clock/clock-technical.md,440,body,docs/clock/clock-technical.md,440,650,"{h_{\mathrm{rate}}}=\sqrt{\frac{2{D_{\mathrm{source}}}}{1+\sqrt{1-4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}}}},\qquad",D_source D_source alpha_trace h_rate sqrt sqrt,109 109 111 107 11 11
+docs/clock/clock-technical.md,441,body,docs/clock/clock-technical.md,441,651,\frac{d{h_{\mathrm{rate}}}}{d{y_{\mathrm{time}}}}=-\frac{3{s_{\mathrm{clock}}}^2/a^6+2{r_{\mathrm{rad}}}/a^4}{1-2{\alpha_{\mathrm{trace}}} {h_{\mathrm{rate}}}^2}.,a a alpha_trace d d h_rate h_rate r_rad s_clock y_time,45 45 111 45 45 107 107 109 109 107
+docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,654,da/d{y_{\mathrm{time}}}=a{h_{\mathrm{rate}}},a a d d h_rate y_time,45 45 45 45 107 107
+docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,654,{h_{\mathrm{rate}}}^2,h_rate,107
+docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,654,1/{\alpha_{\mathrm{trace}}},alpha_trace,111
+docs/clock/clock-technical.md,444,body,docs/clock/clock-technical.md,444,654,{\alpha_{\mathrm{trace}}}\to0,alpha_trace to,111 113
+docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,49,705,{h_{\mathrm{rate}}}={L_{\mathrm{clock}}}H,H L_clock h_rate,107 107 107
+docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,50,706,10^6({h_{\mathrm{rate}}}/{h_{\mathrm{classical}}}-1),h_classical h_rate,109 107
+docs/clock/clock-technical.md,446,figure,examples/15-expansion/figures/expansion.tikz,51,707,a,a,45
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,{s_{\mathrm{clock}}}=0.6,s_clock,109
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,{r_{\mathrm{rad}}}=0.64,r_rad,109
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,g_*=0.01,g_star,135
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,h_{\rm classical}=\sqrt {D_{\mathrm{source}}},D_source h_classical sqrt,109 109 11
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,a=1,a,45
+docs/clock/clock-technical.md,448,body,docs/clock/clock-technical.md,448,712,a=2,a,45
+docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,714,4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}(1)<1,D_source alpha_trace,109 111
+docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,714,a\geq1,a geq,45 11
+docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,714,{y_{\mathrm{time}}}-{y_{\mathrm{time}}}_0=\int_1^a da_{\rm int}/(a_{\rm int} {h_{\mathrm{rate}}}(a_{\rm int})),a a_int a_int a_int d h_rate int y_time y_time,45 157 157 157 45 107 45 107 107
+docs/clock/clock-technical.md,450,body,docs/clock/clock-technical.md,450,714,a\to\infty,a infty to,45 11 113
+docs/clock/clock-technical.md,454,body,docs/clock/clock-technical.md,454,718,{z_{\mathrm{inv}}}=1/a,a z_inv,45 107
+docs/clock/clock-technical.md,454,body,docs/clock/clock-technical.md,454,718,d{\tau_{\rm clock}}/da={s_{\mathrm{clock}}}/(a^4{h_{\mathrm{rate}}}),a a d d h_rate s_clock tau_clock,45 45 45 45 107 109 93
+docs/clock/clock-technical.md,458,body,docs/clock/clock-technical.md,458,722,"{u_{\mathrm{clock}}}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})&=\int_{z_{\rm inv}}^1\frac{{s_{\mathrm{clock}}}\,F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})}{\sqrt{{r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2}}\,d{x_{\mathrm{inv}}},\\",F_corr d int r_rad r_rad r_rad s_clock s_clock sqrt u_clock x_inv x_inv x_inv z_inv z_inv,113 45 45 109 109 109 109 109 11 93 113 113 113 107 107
+docs/clock/clock-technical.md,459,body,docs/clock/clock-technical.md,459,723,"F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})&=\sqrt{\frac{1+\sqrt{1-4{\alpha_{\mathrm{trace}}} {x_{\mathrm{inv}}}^4({r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2)}}{2}},\qquad",F_corr alpha_trace r_rad r_rad s_clock sqrt sqrt x_inv x_inv x_inv,113 111 109 109 109 11 11 113 113 113
+docs/clock/clock-technical.md,460,body,docs/clock/clock-technical.md,460,724,V({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})=e^{-{\gamma_{\mathrm{loss}}} {u_{\mathrm{clock}}}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})} .,V e gamma_loss r_rad r_rad u_clock z_inv z_inv,33 15 93 109 109 93 107 107
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{x_{\mathrm{inv}}}=0,x_inv,113
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{r_{\mathrm{rad}}}>0,r_rad,109
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{s_{\mathrm{clock}}},s_clock,109
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{r_{\mathrm{rad}}},r_rad,109
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,F_{\rm corr},F_corr,113
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{u_{\mathrm{clock}}},u_clock,93
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,V,V,33
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{z_{\mathrm{inv}}}<1,z_inv,107
+docs/clock/clock-technical.md,464,body,docs/clock/clock-technical.md,464,728,{\gamma_{\mathrm{loss}}}>0,gamma_loss,93
+docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,26,756,1-1/a,a,45
+docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,29,759, 2.56\quad\to\quad 0.4803,to,113
+docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,30,760, 0.64\quad\to\quad 0.2500,to,113
+docs/clock/clock-technical.md,466,figure,examples/16-visibility/figures/visibility.tikz,31,761, 0.16\quad\to\quad 0.0917,to,113
+docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,766,"{r_{\mathrm{rad}}}=2.56,0.64,0.16",r_rad,109
+docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,766,{s_{\mathrm{clock}}}=0.6,s_clock,109
+docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,766,g_*=0.01,g_star,135
+docs/clock/clock-technical.md,468,body,docs/clock/clock-technical.md,468,766,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
+docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,770,a=2,a,45
+docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,770,a,a,45
+docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,770,{u_{\mathrm{clock}}},u_clock,93
+docs/clock/clock-technical.md,472,body,docs/clock/clock-technical.md,472,770,V,V,33
+docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,772,{h_{\mathrm{rate}}},h_rate,107
+docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,772,a,a,45
+docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,772,{\gamma_{\mathrm{loss}}},gamma_loss,93
+docs/clock/clock-technical.md,474,body,docs/clock/clock-technical.md,474,772,{h_{\mathrm{rate}}},h_rate,107
+docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,778,{\alpha_{\mathrm{trace}}}=0,alpha_trace,111
+docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,778,{r_{\mathrm{rad}}}>0,r_rad,109
+docs/clock/clock-technical.md,480,body,docs/clock/clock-technical.md,480,778,\operatorname{arsinh},,
+docs/clock/clock-technical.md,483,body,docs/clock/clock-technical.md,483,781,u_{\rm classical}({z_{\mathrm{inv}}};{r_{\mathrm{rad}}})=\operatorname{arsinh}({s_{\mathrm{clock}}}/\sqrt {r_{\mathrm{rad}}}),r_rad r_rad s_clock sqrt u_classical z_inv,109 109 109 11 113 107
+docs/clock/clock-technical.md,484,body,docs/clock/clock-technical.md,484,782,-\operatorname{arsinh}({s_{\mathrm{clock}}}{z_{\mathrm{inv}}}/\sqrt {r_{\mathrm{rad}}}).,r_rad s_clock sqrt z_inv,109 109 11 107
+docs/clock/clock-technical.md,487,body,docs/clock/clock-technical.md,487,785,F_{\rm corr}(1;{r_{\mathrm{rad}}})\leq F_{\rm corr}({x_{\mathrm{inv}}};{r_{\mathrm{rad}}})\leq1,F_corr F_corr leq leq r_rad r_rad x_inv,113 113 11 11 109 109 113
+docs/clock/clock-technical.md,490,body,docs/clock/clock-technical.md,490,788,"F_{\rm corr}(1;{r_{\mathrm{rad}}})u_{\rm classical}\leq {u_{\mathrm{clock}}}\leq u_{\rm classical},\qquad",F_corr leq leq r_rad u_classical u_classical u_clock,113 11 11 109 113 113 93
+docs/clock/clock-technical.md,491,body,docs/clock/clock-technical.md,491,789,e^{-{\gamma_{\mathrm{loss}}} u_{\rm classical}}\leq V\leq e^{-{\gamma_{\mathrm{loss}}} F_{\rm corr}(1;{r_{\mathrm{rad}}})u_{\rm classical}}.,F_corr V e e gamma_loss gamma_loss leq leq r_rad u_classical u_classical,113 33 15 15 93 93 11 11 109 113 113
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,{s_{\mathrm{clock}}}=0.6,s_clock,109
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,{r_{\mathrm{rad}}}=0.64,r_rad,109
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,{s_{\mathrm{clock}}}/\sqrt {r_{\mathrm{rad}}}=3/4,r_rad s_clock sqrt,109 109 11
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,\operatorname{arsinh}(3/4)=\ln2,ln,15
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,{\gamma_{\mathrm{loss}}}=2,gamma_loss,93
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,1/4,,
+docs/clock/clock-technical.md,494,body,docs/clock/clock-technical.md,494,792,6.59\times10^{-7},times,11
+docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,796,{r_{\mathrm{rad}}}=0,r_rad,109
+docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,796,1/{x_{\mathrm{inv}}},x_inv,113
+docs/clock/clock-technical.md,498,body,docs/clock/clock-technical.md,498,796,{\gamma_{\mathrm{loss}}},gamma_loss,93
+docs/clock/clock-technical.md,502,body,docs/clock/clock-technical.md,502,801,{\gamma_{\mathrm{loss}}}=0,gamma_loss,93
+docs/clock/clock-technical.md,503,body,docs/clock/clock-technical.md,503,802,{s_{\mathrm{clock}}}=0,s_clock,109
+docs/clock/clock-technical.md,504,body,docs/clock/clock-technical.md,504,803,4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}=1,D_source alpha_trace,109 111
+docs/clock/clock-technical.md,504,body,docs/clock/clock-technical.md,504,803,d{h_{\mathrm{rate}}}/d{y_{\mathrm{time}}},d d h_rate y_time,45 45 107 107
+docs/clock/clock-technical.md,505,body,docs/clock/clock-technical.md,505,804,{\gamma_{\mathrm{loss}}}<0,gamma_loss,93
+docs/clock/clock-technical.md,505,body,docs/clock/clock-technical.md,505,804,{u_{\mathrm{clock}}},u_clock,93
+docs/clock/clock-technical.md,511,body,docs/clock/clock-technical.md,511,811,{\gamma_{\mathrm{loss}}}\geq0,gamma_loss geq,93 11
+docs/clock/clock-technical.md,529,body,docs/clock/clock-technical.md,529,829,U_L({\xi_{\rm phase}})\otimes U_R({\xi_{\rm phase}}),U_L U_R otimes xi_phase xi_phase,153 153 43 119 119
+docs/clock/clock-technical.md,531,body,docs/clock/clock-technical.md,531,831,U_R({\xi_{\rm phase}}){\rho_{\rm state}}_R U_R({\xi_{\rm phase}})^\dagger,U_R U_R dagger rho_state xi_phase xi_phase,153 153 47 55 119 119
+docs/clock/clock-technical.md,551,body,docs/clock/clock-technical.md,551,852,{u_{\mathrm{clock}}}=k/20,k u_clock,9 93
+docs/clock/clock-technical.md,552,body,docs/clock/clock-technical.md,552,853,{u_{\mathrm{clock}}}=k/32,k u_clock,9 93
+docs/clock/clock-technical.md,553,body,docs/clock/clock-technical.md,553,854,{u_{\mathrm{clock}}}=k/16,k u_clock,9 93
+docs/clock/clock-technical.md,554,body,docs/clock/clock-technical.md,554,855,{x_{\mathrm{mom}}}=k/4,k x_mom,9 105
+docs/clock/clock-technical.md,555,body,docs/clock/clock-technical.md,555,856,a=1+k/8,a k,45 9
+docs/clock/clock-technical.md,556,body,docs/clock/clock-technical.md,556,857,{z_{\mathrm{inv}}}=1-k/32,k z_inv,9 107
+docs/clock/clock-technical.md,558,body,docs/clock/clock-technical.md,558,860,w_{\rm int},w_int,145
+docs/clock/clock-technical.md,561,body,docs/clock/clock-technical.md,561,863,"w_{\rm int}=\operatorname{arsinh}({s_{\mathrm{clock}}}{x_{\mathrm{inv}}}/\sqrt {r_{\mathrm{rad}}}),\qquad dw_{\rm int}=\frac{{s_{\mathrm{clock}}}\,d{x_{\mathrm{inv}}}}{\sqrt{{r_{\mathrm{rad}}}+{s_{\mathrm{clock}}}^2{x_{\mathrm{inv}}}^2}} .",d d r_rad r_rad s_clock s_clock s_clock sqrt sqrt w_int w_int x_inv x_inv x_inv,45 45 109 109 109 109 109 11 11 145 145 113 113 113
+docs/clock/clock-technical.md,564,body,docs/clock/clock-technical.md,564,866,F_{\rm corr},F_corr,113
+docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,870,7.01\times10^{-15},times,11
+docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,870,10^{-10},,
+docs/clock/clock-technical.md,568,body,docs/clock/clock-technical.md,568,870,10^{-50},,
 docs/echo/echo-guide.md,7,opening,docs/echo/echo-guide.md,7,66,3+1,,
 docs/echo/echo-guide.md,9,opening,docs/echo/echo-guide.md,9,68,k,k,9
 docs/echo/echo-guide.md,11,opening,docs/echo/echo-guide.md,11,70,x_{\rm scalar},x_scalar,11
@@ -3208,36 +3209,36 @@ docs/tidal/tidal-guide.md,77,opening,docs/tidal/tidal-guide.md,77,146,(1-\exp(-4
 docs/tidal/tidal-guide.md,128,figure,examples/17-mode/figures/mode.tikz,9,212,-1,,
 docs/tidal/tidal-guide.md,128,figure,examples/17-mode/figures/mode.tikz,20,223,\pi,pi,13
 docs/tidal/tidal-guide.md,128,figure,examples/17-mode/figures/mode.tikz,21,224,2\pi,pi,13
-docs/tidal/tidal-guide.md,160,body,docs/tidal/tidal-guide.md,160,290,{m_{\mathrm{read}}},m_read,65
-docs/tidal/tidal-guide.md,160,body,docs/tidal/tidal-guide.md,160,290,{v_{\mathrm{keep}}},v_keep,65
-docs/tidal/tidal-guide.md,163,body,docs/tidal/tidal-guide.md,163,293,{m_{\mathrm{read}}}^2+{v_{\mathrm{keep}}}^2=1 .,m_read v_keep,65 65
-docs/tidal/tidal-guide.md,180,figure,examples/19-memory/figures/memory.tikz,24,334,1/2,,
-docs/tidal/tidal-guide.md,207,body,docs/tidal/tidal-guide.md,207,402,1.2\times0.70022\approx0.84026 .,approx times,11 11
-docs/tidal/tidal-guide.md,213,body,docs/tidal/tidal-guide.md,213,408,0.72738+0.11289=0.84027 .,,
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,6,431,-0.6,,
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,12,437,\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,13,438,2\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,14,439,3\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,15,440,4\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,24,449,\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,25,450,2\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,26,451,3\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,27,452,4\pi,pi,13
-docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,34,459,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,75 73 75
-docs/tidal/tidal-guide.md,232,body,docs/tidal/tidal-guide.md,232,464,\pi,pi,13
-docs/tidal/tidal-guide.md,254,body,docs/tidal/tidal-guide.md,254,522,e,e,15
-docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,5,539,10^{-5},,
-docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,7,541,10^{-3},,
-docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,9,543,10^{-1},,
-docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,11,545,10^{1},,
-docs/tidal/tidal-guide.md,281,body,docs/tidal/tidal-guide.md,281,593,{T_{\mathrm{pulse}}},T_pulse,77
-docs/tidal/tidal-guide.md,284,body,docs/tidal/tidal-guide.md,284,596,\text{chance of a mistake}\ \approx\ \frac{2\pi}{3{T_{\mathrm{pulse}}}^5}.,T_pulse approx pi,77 11 13
-docs/tidal/tidal-guide.md,289,body,docs/tidal/tidal-guide.md,289,601,2\pi/3,pi,13
-docs/tidal/tidal-guide.md,295,body,docs/tidal/tidal-guide.md,295,607,2^5=32,,
-docs/tidal/tidal-guide.md,295,body,docs/tidal/tidal-guide.md,295,607,2^6=64,,
-docs/tidal/tidal-guide.md,320,body,docs/tidal/tidal-guide.md,320,634,0.8^2=0.64,,
-docs/tidal/tidal-guide.md,320,body,docs/tidal/tidal-guide.md,320,634,0.6^2=0.36,,
-docs/tidal/tidal-guide.md,343,body,docs/tidal/tidal-guide.md,343,657,0.8\times0.8+0.2\times0.2=0.68 .,times times,11 11
+docs/tidal/tidal-guide.md,160,body,docs/tidal/tidal-guide.md,160,292,{m_{\mathrm{read}}},m_read,65
+docs/tidal/tidal-guide.md,160,body,docs/tidal/tidal-guide.md,160,292,{v_{\mathrm{keep}}},v_keep,65
+docs/tidal/tidal-guide.md,163,body,docs/tidal/tidal-guide.md,163,295,{m_{\mathrm{read}}}^2+{v_{\mathrm{keep}}}^2=1 .,m_read v_keep,65 65
+docs/tidal/tidal-guide.md,180,figure,examples/19-memory/figures/memory.tikz,24,336,1/2,,
+docs/tidal/tidal-guide.md,207,body,docs/tidal/tidal-guide.md,207,404,1.2\times0.70022\approx0.84026 .,approx times,11 11
+docs/tidal/tidal-guide.md,213,body,docs/tidal/tidal-guide.md,213,410,0.72738+0.11289=0.84027 .,,
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,6,433,-0.6,,
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,12,439,\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,13,440,2\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,14,441,3\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,15,442,4\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,24,451,\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,25,452,2\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,26,453,3\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,27,454,4\pi,pi,13
+docs/tidal/tidal-guide.md,230,figure,examples/21-distance/figures/distance.tikz,34,461,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,75 73 75
+docs/tidal/tidal-guide.md,232,body,docs/tidal/tidal-guide.md,232,466,\pi,pi,13
+docs/tidal/tidal-guide.md,254,body,docs/tidal/tidal-guide.md,254,524,e,e,15
+docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,5,541,10^{-5},,
+docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,7,543,10^{-3},,
+docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,9,545,10^{-1},,
+docs/tidal/tidal-guide.md,266,figure,examples/23-pulse/figures/pulse.tikz,11,547,10^{1},,
+docs/tidal/tidal-guide.md,281,body,docs/tidal/tidal-guide.md,281,595,{T_{\mathrm{pulse}}},T_pulse,77
+docs/tidal/tidal-guide.md,284,body,docs/tidal/tidal-guide.md,284,598,\text{chance of a mistake}\ \approx\ \frac{2\pi}{3{T_{\mathrm{pulse}}}^5}.,T_pulse approx pi,77 11 13
+docs/tidal/tidal-guide.md,289,body,docs/tidal/tidal-guide.md,289,603,2\pi/3,pi,13
+docs/tidal/tidal-guide.md,295,body,docs/tidal/tidal-guide.md,295,609,2^5=32,,
+docs/tidal/tidal-guide.md,295,body,docs/tidal/tidal-guide.md,295,609,2^6=64,,
+docs/tidal/tidal-guide.md,320,body,docs/tidal/tidal-guide.md,320,636,0.8^2=0.64,,
+docs/tidal/tidal-guide.md,320,body,docs/tidal/tidal-guide.md,320,636,0.6^2=0.36,,
+docs/tidal/tidal-guide.md,343,body,docs/tidal/tidal-guide.md,343,659,0.8\times0.8+0.2\times0.2=0.68 .,times times,11 11
 docs/tidal/tidal-technical.md,7,opening,docs/tidal/tidal-technical.md,7,66,3+1,,
 docs/tidal/tidal-technical.md,9,opening,docs/tidal/tidal-technical.md,9,68,k,k,9
 docs/tidal/tidal-technical.md,11,opening,docs/tidal/tidal-technical.md,11,70,x_{\rm scalar},x_scalar,11
@@ -3623,294 +3624,294 @@ docs/tidal/tidal-technical.md,278,body,docs/tidal/tidal-technical.md,278,369,\th
 docs/tidal/tidal-technical.md,280,figure,examples/17-mode/figures/mode.tikz,9,380,-1,,
 docs/tidal/tidal-technical.md,280,figure,examples/17-mode/figures/mode.tikz,20,391,\pi,pi,13
 docs/tidal/tidal-technical.md,280,figure,examples/17-mode/figures/mode.tikz,21,392,2\pi,pi,13
-docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,401,Z_{\rm source}=+1,Z_source,153
-docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,401,X_{\rm pointer}=+1,X_pointer,165
-docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,401,{q_{\rm force}}=1/2,q_force,123
-docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,403,1/2,,
-docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,403,{\alpha_{\rm disp}}=(e^{-\mathrm{i}{t_{\mathrm{mode}}}}-1)/2,alpha_disp e i t_mode,123 15 31 95
-docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,403,\bar n=|{\alpha_{\rm disp}}|^2/2=(1-\cos {t_{\mathrm{mode}}})/4,alpha_disp bar_n cos t_mode,123 163 13 95
-docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,403,\operatorname{Re}{\alpha_{\rm disp}}/2=-\bar n,alpha_disp bar_n,123 163
-docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,403,\bar n=1/2,bar_n,163
-docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,405,V=e^{-\bar n},V bar_n e,33 163 15
-docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,405,-Y_{\rm pointer},Y_pointer,165
-docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,405,V\sin[({t_{\mathrm{mode}}}-\sin {t_{\mathrm{mode}}})/4],V sin sin t_mode t_mode,33 13 13 95 95
-docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,405,{t_{\mathrm{mode}}}=\pi,pi t_mode,13 95
-docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,411,+1,,
-docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,411,X_{\rm pointer},X_pointer,165
-docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,411,-Y_{\rm pointer},Y_pointer,165
-docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,411,s=\pm1,pm s,11 81
-docs/tidal/tidal-technical.md,295,body,docs/tidal/tidal-technical.md,295,414,"K_s=\frac{1+\mathrm{i}s}{2}(\cos\theta\,I+s\sin\theta\,Z_{\rm source}),\qquad",I K_s Z_source cos i s s sin theta theta,47 127 153 13 31 81 81 13 99 99
-docs/tidal/tidal-technical.md,296,body,docs/tidal/tidal-technical.md,296,415,"E_s=K_s^\dagger K_s=\tfrac12(I+s\,{m_{\mathrm{read}}} Z_{\rm source}),\quad {m_{\mathrm{read}}}=\sin 2\theta .",E_s I K_s K_s Z_source dagger m_read m_read s sin theta,81 47 127 127 153 47 99 99 81 13 99
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,{\rho_{\rm state}},rho_state,55
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,p_s=\operatorname{tr}({\rho_{\rm state}} E_s),E_s p_s rho_state,81 81 55
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,K_s{\rho_{\rm state}} K_s^\dagger/p_s,K_s K_s dagger p_s rho_state,127 127 47 81 55
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,p_s>0,p_s,81
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,\theta=\pi/4,pi theta,13 99
-docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,418,Z_{\rm source},Z_source,153
-docs/tidal/tidal-technical.md,303,body,docs/tidal/tidal-technical.md,303,447,g_{\rm source}=1/4,g_source,99
-docs/tidal/tidal-technical.md,303,body,docs/tidal/tidal-technical.md,303,447,g_{\rm pointer},g_pointer,99
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,{z_{\mathrm{mean}}}=\langle Z_{\rm source}\rangle,Z_source z_mean,153 127
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,p_+=(1+{m_{\mathrm{read}}} {z_{\mathrm{mean}}})/2,m_read p_plus z_mean,99 127 127
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,{z_{\mathrm{mean}}}_+=({z_{\mathrm{mean}}}+{m_{\mathrm{read}}})/(1+{m_{\mathrm{read}}} {z_{\mathrm{mean}}}),m_read m_read z_mean z_mean z_mean,99 99 127 127 127
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,\cos2\theta,cos theta,13 99
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,0\leq\theta\leq\pi/4,leq leq pi theta,11 11 13 99
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,{v_{\mathrm{keep}}},v_keep,99
-docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,449,{m_{\mathrm{read}}}^2+{v_{\mathrm{keep}}}^2=1,m_read v_keep,99 99
-docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,451,"\sqrt{0.8},\sqrt{0.2}",sqrt sqrt,11 11
-docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,451,{z_{\mathrm{mean}}}=0.6,z_mean,127
-docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,451,\langle X_{\rm source}\rangle=0.8,X_source,165
-docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,451,g_{\rm pointer}=1/8,g_pointer,99
-docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,451,\langle X_{\rm source}\rangle=0.565685,X_source,165
-docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,457,|0\rangle_{\rm memory},,
-docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,457,|s\rangle_{\rm pointer}|0\rangle_{\rm memory}\mapsto |s\rangle_{\rm pointer}|r_s\rangle_{\rm memory},mapsto r_s s s,43 127 81 81
-docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,457,\langle r_-|r_+\rangle,r_s r_s,127 127
-docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,459,H_{\rm copy}=\Omega_{\rm copy} P_-^{\rm pointer}\otimes X_{\rm memory},H_copy Omega_copy P_minus_pointer X_memory otimes,151 127 165 165 43
-docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,459,\pi/(2\Omega_{\rm copy}),Omega_copy pi,127 13
-docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,459,P_-^{\rm pointer},P_minus_pointer,165
-docs/tidal/tidal-technical.md,321,body,docs/tidal/tidal-technical.md,321,465,\mathcal C,mathcal_C,165
-docs/tidal/tidal-technical.md,324,body,docs/tidal/tidal-technical.md,324,468,\operatorname{tr}\!\left[{H_{\mathrm{energy}}}(\mathcal C({\rho_{\rm state}})-{\rho_{\rm state}})\right]=0,H_energy mathcal_C rho_state rho_state,35 165 55 55
-docs/tidal/tidal-technical.md,325,body,docs/tidal/tidal-technical.md,325,469,\quad\hbox{for every Hermitian }{H_{\mathrm{energy}}} .,H_energy,35
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,{H_{\mathrm{energy}}}=\mathcal C({\rho_{\rm state}})-{\rho_{\rm state}},H_energy mathcal_C rho_state rho_state,35 165 55 55
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,\mathcal C,mathcal_C,165
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,"-{\gamma_{\mathrm{loss}}}[Q,[Q,{\rho_{\rm state}}]]",Q Q gamma_loss rho_state,153 153 153 55
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,"-{\gamma_{\mathrm{loss}}}\langle[Q,[Q,{H_{\mathrm{energy}}}]]\rangle",H_energy Q Q gamma_loss,35 153 153 153
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,{H_{\mathrm{energy}}}_{ij},H_energy,35
-docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,472,(q_i-q_j)^2,q_i q_i,153 153
-docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,478,F,F,123
-docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,478,t,t,21
-docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,478,"{q_{\rm force}},{q_{\rm ref}}",q_force q_ref,123 129
-docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,478,\exp[-({q_{\rm force}}-{q_{\rm ref}})^2{\chi_{\mathrm{loss}}}(t)],chi_loss exp q_force q_ref t,107 15 123 129 21
-docs/tidal/tidal-technical.md,337,body,docs/tidal/tidal-technical.md,337,481,"{\chi_{\mathrm{loss}}}(t)=\int_0^\infty {J_{\mathrm{spec}}}(\omega)\frac{1-\cos\omega t}{\omega^2}\,d\omega .",J_spec chi_loss cos d infty int omega omega omega omega t t,107 107 13 45 11 45 107 107 107 107 21 21
-docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,484,\omega^5,omega,107
-docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,484,{J_{\mathrm{spec}}}(\omega)=(\ln2/6)\omega^5e^{-\omega},J_spec e ln omega omega omega,107 15 15 107 107 107
-docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,484,{x_{\mathrm{time}}},x_time,137
-docs/tidal/tidal-technical.md,343,body,docs/tidal/tidal-technical.md,343,487,{\chi_{\mathrm{loss}}}({x_{\mathrm{time}}})=\ln2\left[1-\operatorname{Re}(1-\mathrm{i}{x_{\mathrm{time}}})^{-4}\right].,chi_loss i ln x_time x_time,107 31 15 137 137
-docs/tidal/tidal-technical.md,346,figure,examples/19-memory/figures/memory.tikz,24,514,1/2,,
-docs/tidal/tidal-technical.md,348,body,docs/tidal/tidal-technical.md,348,519,2^{-{x_{\mathrm{time}}}},x_time,137
-docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,521,\omega^3e^{-(1-\mathrm{i}{x_{\mathrm{time}}})\omega},e i omega omega x_time,15 31 107 107 137
-docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,521,"{\chi_{\mathrm{loss}}}=10\ln2\,{x_{\mathrm{time}}}^2+O({x_{\mathrm{time}}}^4)",O chi_loss ln x_time x_time,45 107 15 137 137
-docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,521,{x_{\mathrm{time}}}=0.8,x_time,137
-docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,521,{\chi_{\mathrm{loss}}},chi_loss,107
-docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,521,1/2,,
-docs/tidal/tidal-technical.md,359,body,docs/tidal/tidal-technical.md,359,530,"{H_{\mathrm{energy}}}=b^\dagger b+1.2\,|\mathrm{excited}\rangle\langle\mathrm{excited}|+0.2\,X(b+b^\dagger).",H_energy X b b b b dagger dagger,35 47 123 123 123 123 47 47
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,"|\mathrm{excited},0\rangle",,
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,"|\mathrm{excited},0\rangle,|\mathrm{ground},1\rangle,|\mathrm{excited},2\rangle,\ldots",ldots,11
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,{n_{\rm level}}+1.2,n_level,139
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,{n_{\rm level}},n_level,139
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,{n_{\rm level}},n_level,139
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,{n_{\rm level}},n_level,139
-docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,533,0.2\sqrt{{n_{\rm level}}+1},n_level sqrt,139 11
-docs/tidal/tidal-technical.md,364,body,docs/tidal/tidal-technical.md,364,535,P_g^{\rm RW}=0.8\sin^2({t_{\mathrm{mode}}}/\sqrt{20}),P_g_RW sin sqrt t_mode,139 13 11 95
-docs/tidal/tidal-technical.md,370,body,docs/tidal/tidal-technical.md,370,579,{t_{\mathrm{mode}}}=6,t_mode,95
-docs/tidal/tidal-technical.md,373,body,docs/tidal/tidal-technical.md,373,582,1.2P_g=\langle b^\dagger b\rangle+\langle H_{\rm exchange}\rangle .,H_exchange P_g b b dagger,151 139 123 123 47
-docs/tidal/tidal-technical.md,376,body,docs/tidal/tidal-technical.md,376,585,1.2(0.7002196704)=0.7273769240+0.1128866805,,
-docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,591,{g_{\mathrm{link}}}=0.2,g_link,139
-docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,591,"n_{\rm level}=0,\ldots,{N_{\mathrm{cut}}}-1",N_cut ldots n_level,139 11 139
-docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,591,\psi_{\rm cut},psi_cut,139
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,n_{\rm level},n_level,139
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,n_{\rm level}+1,n_level,139
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,{g_{\mathrm{link}}}\sqrt{n_{\rm level}+1},g_link n_level sqrt,139 139 11
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,{t_{\mathrm{mode}}}^{n_{\rm order}}/{n_{\rm order}}!,n_order n_order t_mode,45 45 95
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,n_{\rm order},n_order,45
-docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,595,{g_{\mathrm{link}}}(b+b^\dagger),b b dagger g_link,123 123 47 139
-docs/tidal/tidal-technical.md,389,body,docs/tidal/tidal-technical.md,389,598,|\langle {n_{\rm level}}|\psi_{\rm cut}({t_{\mathrm{mode}}})\rangle|\leq,leq n_level psi_cut t_mode,11 139 139 95
-docs/tidal/tidal-technical.md,390,body,docs/tidal/tidal-technical.md,390,599,\langle {n_{\rm level}}|e^{{g_{\mathrm{link}}}{t_{\mathrm{mode}}}(b+b^\dagger)}|0\rangle,b b dagger e g_link n_level t_mode,123 123 47 15 139 139 95
-docs/tidal/tidal-technical.md,391,body,docs/tidal/tidal-technical.md,391,600,=e^{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^2/2}\frac{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^{n_{\rm level}}}{\sqrt{{n_{\rm level}}!}} .,e g_link g_link n_level n_level sqrt t_mode t_mode,15 139 139 139 139 11 95 95
-docs/tidal/tidal-technical.md,394,body,docs/tidal/tidal-technical.md,394,603,{t_{\mathrm{mode}}},t_mode,95
-docs/tidal/tidal-technical.md,398,body,docs/tidal/tidal-technical.md,398,607,{N_{\mathrm{cut}}}-1,N_cut,139
-docs/tidal/tidal-technical.md,401,body,docs/tidal/tidal-technical.md,401,610,\|\psi({t_{\mathrm{mode}}})-\psi_{\rm cut}({t_{\mathrm{mode}}})\|,psi psi_cut t_mode t_mode,55 139 95 95
-docs/tidal/tidal-technical.md,402,body,docs/tidal/tidal-technical.md,402,611,"\leq {g_{\mathrm{link}}}\sqrt {N_{\mathrm{cut}}}\int_0^{t_{\mathrm{mode}}} |\langle {N_{\mathrm{cut}}}-1|\psi_{\rm cut}(v_{\rm mode})\rangle|\,dv_{\rm mode}",N_cut N_cut d g_link int leq psi_cut sqrt t_mode v_mode v_mode,139 139 45 139 45 11 139 11 95 163 163
-docs/tidal/tidal-technical.md,403,body,docs/tidal/tidal-technical.md,403,612,\leq e^{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^2/2}\frac{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^{N_{\mathrm{cut}}}}{\sqrt{{N_{\mathrm{cut}}}!}} .,N_cut N_cut e g_link g_link leq sqrt t_mode t_mode,139 139 15 139 139 11 11 95 95
-docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,615,{N_{\mathrm{cut}}}=32,N_cut,139
-docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,615,0\leq {t_{\mathrm{mode}}}\leq6,leq leq t_mode,11 11 95
-docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,615,1.370\times10^{-15},times,11
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,\mathbf n,mathbf_n,141
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,{P_{\mathrm{plane}}}=I-\mathbf n\mathbf n^{\mathsf T},I P_plane mathbf_n mathbf_n mathsf_T,47 141 141 141 47
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,{D_{\mathrm{shape}}},D_shape,141
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,{P_{\mathrm{plane}}}{D_{\mathrm{shape}}}{P_{\mathrm{plane}}}-{P_{\mathrm{plane}}}\operatorname{tr}({P_{\mathrm{plane}}}{D_{\mathrm{shape}}})/2,D_shape D_shape P_plane P_plane P_plane P_plane,141 141 141 141 141 141
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,"{D_{\mathrm{shape}}}=\operatorname{diag}(1,-1,0)/\sqrt2",D_shape sqrt,141 11
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,{\mu_{\mathrm{dir}}}=n_z,mu_dir n_z,109 141
-docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,621,\phi_{\rm azimuth},phi_azimuth,141
-docs/tidal/tidal-technical.md,415,body,docs/tidal/tidal-technical.md,415,624,"{W_{\mathrm{dir}}}={\mu_{\mathrm{dir}}}^2+\tfrac14(1-{\mu_{\mathrm{dir}}}^2)^2\cos^2(2\phi_{\rm azimuth}),\qquad",W_dir cos mu_dir mu_dir phi_azimuth,141 13 109 109 141
-docs/tidal/tidal-technical.md,416,body,docs/tidal/tidal-technical.md,416,625,"w({\mu_{\mathrm{dir}}})=\frac{1+6{\mu_{\mathrm{dir}}}^2+{\mu_{\mathrm{dir}}}^4}{8},\qquad",mu_dir mu_dir mu_dir w,109 109 109 141
-docs/tidal/tidal-technical.md,417,body,docs/tidal/tidal-technical.md,417,626,"\int_0^1 w\,d{\mu_{\mathrm{dir}}}=\frac25 .",d int mu_dir w,45 45 109 141
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,{h_{\rm wave}},h_wave,117
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,\sqrt G/\sqrt\omega,G omega sqrt sqrt,25 107 11 11
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,\omega^2,omega,107
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,\omega^2d\omega,d omega omega,45 107 107
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,{C_{\mathrm{spec}}}\omega^5,C_spec omega,129 107
-docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,629,{C_{\mathrm{spec}}},C_spec,129
-docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,631,{d_{\mathrm{sep}}},d_sep,109
-docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,631,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,109 107 109
-docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,631,{B_{\mathrm{corr}}}({x_{\mathrm{sep}}})=(5/2)\int_0^1 w({\mu_{\mathrm{dir}}})\cos({x_{\mathrm{sep}}}{\mu_{\mathrm{dir}}})d{\mu_{\mathrm{dir}}},B_corr cos d int mu_dir mu_dir mu_dir w x_sep x_sep,109 13 45 45 109 109 109 141 109 109
-docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,631,1\pm {B_{\mathrm{corr}}},B_corr pm,109 11
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,6,639,-0.6,,
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,12,645,\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,13,646,2\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,14,647,3\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,15,648,4\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,24,657,\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,25,658,2\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,26,659,3\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,27,660,4\pi,pi,13
-docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,34,667,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,109 107 109
-docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,672,1/2,,
-docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,672,V_\pm=2^{-2(1\pm {B_{\mathrm{corr}}})},B_corr V_minus V_plus pm,109 141 141 11
-docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,672,1/4,,
-docs/tidal/tidal-technical.md,428,body,docs/tidal/tidal-technical.md,428,674,{x_{\mathrm{sep}}}=\pi,pi x_sep,13 109
-docs/tidal/tidal-technical.md,428,body,docs/tidal/tidal-technical.md,428,674,-0.42961,,
-docs/tidal/tidal-technical.md,432,body,docs/tidal/tidal-technical.md,432,678,{J_{\mathrm{spec}}}={C_{\mathrm{spec}}}\omega^5,C_spec J_spec omega,129 107 107
-docs/tidal/tidal-technical.md,432,body,docs/tidal/tidal-technical.md,432,678,{\Lambda_{\mathrm{cut}}},Lambda_cut,107
-docs/tidal/tidal-technical.md,436,body,docs/tidal/tidal-technical.md,436,682,{z_{\mathrm{freq}}},z_freq,143
-docs/tidal/tidal-technical.md,436,body,docs/tidal/tidal-technical.md,436,682,2\omega/(\omega^2+{z_{\mathrm{freq}}}^2),omega omega z_freq,107 107 143
-docs/tidal/tidal-technical.md,439,body,docs/tidal/tidal-technical.md,439,685,\frac{{K_{\mathrm{response}}}_{\Lambda_{\rm cut}}({z_{\mathrm{freq}}})}{2{C_{\mathrm{spec}}}},C_spec K_response Lambda_cut z_freq,129 143 107 143
-docs/tidal/tidal-technical.md,440,body,docs/tidal/tidal-technical.md,440,686,"=\int_0^{\Lambda_{\mathrm{cut}}}\frac{\omega^6}{\omega^2+{z_{\mathrm{freq}}}^2}\,d\omega",Lambda_cut d int omega omega omega z_freq,107 45 45 107 107 107 143
-docs/tidal/tidal-technical.md,441,body,docs/tidal/tidal-technical.md,441,687,=\frac{{\Lambda_{\mathrm{cut}}}^5}{5}-\frac{{z_{\mathrm{freq}}}^2{\Lambda_{\mathrm{cut}}}^3}{3}+{z_{\mathrm{freq}}}^4{\Lambda_{\mathrm{cut}}},Lambda_cut Lambda_cut Lambda_cut z_freq z_freq,107 107 107 143 143
-docs/tidal/tidal-technical.md,442,body,docs/tidal/tidal-technical.md,442,688,-{z_{\mathrm{freq}}}^5\arctan({\Lambda_{\mathrm{cut}}}/{z_{\mathrm{freq}}}).,Lambda_cut arctan z_freq z_freq,107 157 143 143
-docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,691,-\pi {z_{\mathrm{freq}}}^5/2,pi z_freq,13 143
-docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,691,{z_{\mathrm{freq}}}>0,z_freq,143
-docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,691,-\pi |{z_{\mathrm{freq}}}|^5/2,pi z_freq,13 143
-docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,695,f_{\rm control}(t),f_control t,129 21
-docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,695,\widetilde f_{\rm control}(\omega)=\int f_{\rm control}(t)e^{\mathrm{i}\omega t}dt,d e f_control f_control i int omega omega t t t,45 15 129 129 31 45 107 107 21 21 21
-docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,695,{\chi_{\mathrm{loss}}}=\tfrac12\int {J_{\mathrm{spec}}}|\widetilde f_{\rm control}|^2d\omega,J_spec chi_loss d f_control int omega,107 107 45 129 45 107
-docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,695,{C_{\mathrm{spec}}}{\Lambda_{\mathrm{cut}}}^4/4,C_spec Lambda_cut,129 107
-docs/tidal/tidal-technical.md,451,body,docs/tidal/tidal-technical.md,451,697,f_{\rm control}(t)=e^{-t^2/(2{\sigma_{\rm switch}}^2)},e f_control sigma_switch t t,15 129 143 21 21
-docs/tidal/tidal-technical.md,454,body,docs/tidal/tidal-technical.md,454,700,{\chi_{\mathrm{loss}}}_{\sigma_{\rm switch}}=\frac{\pi {C_{\mathrm{spec}}}}{{\sigma_{\rm switch}}^4},C_spec chi_loss pi sigma_switch sigma_switch,129 107 13 143 143
-docs/tidal/tidal-technical.md,455,body,docs/tidal/tidal-technical.md,455,701,"\left[1-e^{-{y_{\mathrm{cut}}}^2}(1+{y_{\mathrm{cut}}}^2+{y_{\mathrm{cut}}}^4/2)\right],\qquad {y_{\mathrm{cut}}}={\Lambda_{\mathrm{cut}}}{\sigma_{\rm switch}} .",Lambda_cut e sigma_switch y_cut y_cut y_cut y_cut,107 15 143 143 143 143 143
-docs/tidal/tidal-technical.md,466,body,docs/tidal/tidal-technical.md,466,748,{C_{\mathrm{spec}}}=1/\pi,C_spec pi,129 13
-docs/tidal/tidal-technical.md,466,body,docs/tidal/tidal-technical.md,466,748,{\sigma_{\rm switch}}={z_{\mathrm{freq}}}=1,sigma_switch z_freq,143 143
-docs/tidal/tidal-technical.md,473,body,docs/tidal/tidal-technical.md,473,755,S_{\rm action}=\int d^4x_{\rm event}\sqrt{-\det g}\left[,S_action d det g int sqrt x_event,155 45 47 19 45 11 145
-docs/tidal/tidal-technical.md,474,body,docs/tidal/tidal-technical.md,474,756,\frac{2R_{\rm scalar}}{{\kappa_{\rm gravity}}^2}+c_1R_{\rm scalar}^2+c_2 R_{ab}R^{ab},R_ab R_ab R_scalar R_scalar c_j c_j kappa_gravity,51 51 51 51 145 145 145
-docs/tidal/tidal-technical.md,475,body,docs/tidal/tidal-technical.md,475,757,"+c_3{\kappa_{\rm gravity}}^2 R_{ab}{}^{cd} R_{cd}{}^{ef} R_{ef}{}^{ab}+\cdots\right]+S_{\rm mat},",R_abcd R_abcd R_abcd S_mat c_j kappa_gravity ldots,51 51 51 145 145 145 11
-docs/tidal/tidal-technical.md,476,body,docs/tidal/tidal-technical.md,476,758,\qquad {\kappa_{\rm gravity}}^2=32\pi G .,G kappa_gravity pi,25 145 13
-docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,761,{L_{\mathrm{loop}}},L_loop,145
-docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,761,{I_{\mathrm{lines}}},I_lines,145
-docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,761,{V_{\mathrm{vertices}}},V_vertices,145
-docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,761,4{L_{\mathrm{loop}}}-2{I_{\mathrm{lines}}}+2{V_{\mathrm{vertices}}}=2+2{L_{\mathrm{loop}}},I_lines L_loop L_loop V_vertices,145 145 145 145
-docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,769,F=Z_{\rm source}+Z_{\rm pointer},F Z_pointer Z_source,123 153 153
-docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,769,f_{\rm control}(t),f_control t,129 21
-docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,769,F^2,F,123
-docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,773,{q_{\mathrm{force}}},q_force,123
-docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,773,-\mathrm{i}{q_{\mathrm{force}}}\widetilde f_{\rm control}(\omega),f_control i omega q_force,129 31 107 123
-docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,773,{q_{\mathrm{force}}}^2{\Phi_{\rm pulse}},Phi_pulse q_force,129 123
-docs/tidal/tidal-technical.md,495,body,docs/tidal/tidal-technical.md,495,777,"{\rho_{\rm output}}_{q_{\rm force},{q_{\rm ref}}}&=e^{\mathrm{i}({q_{\mathrm{force}}}^2-{q_{\rm ref}}^2){\Phi_{\rm pulse}}-({q_{\mathrm{force}}}-{q_{\rm ref}})^2 {d_{\mathrm{noise}}}}{\rho_{\rm state}}_{q_{\rm force},{q_{\rm ref}}},\\",Phi_pulse d_noise e i q_force q_force q_force q_force q_ref q_ref q_ref q_ref rho_output rho_state,129 111 15 31 123 123 123 123 129 129 129 129 129 55
-docs/tidal/tidal-technical.md,496,body,docs/tidal/tidal-technical.md,496,778,"{d_{\mathrm{noise}}}&=\tfrac12\int_0^\infty {J_{\mathrm{spec}}}(\omega)|\widetilde f_{\rm control}(\omega)|^2\,d\omega,\\",J_spec d d_noise f_control infty int omega omega omega,107 45 111 129 11 45 107 107 107
-docs/tidal/tidal-technical.md,497,body,docs/tidal/tidal-technical.md,497,779,"{\Phi_{\rm pulse}}&=\int_0^\infty ds_{\rm lag}\int_{\mathbb R}dt\, f_{\rm control}(t)f_{\rm control}(t-{s_{\rm lag}})",Phi_pulse d d f_control f_control infty int int mathbb_R s_lag s_lag t t t,129 45 45 129 129 11 45 45 43 167 167 21 21 21
-docs/tidal/tidal-technical.md,498,body,docs/tidal/tidal-technical.md,498,780,"\int_0^\infty {J_{\mathrm{spec}}}(\omega)\sin(\omega {s_{\rm lag}})\,d\omega .",J_spec d infty int omega omega omega s_lag sin,107 45 11 45 107 107 107 167 13
-docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,784,e^{\mathrm{i}{\Phi_{\rm pulse}} F^2},F Phi_pulse e i,123 129 15 31
-docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,784,e^{-\mathrm{i}{\xi_{\rm noise}} F},F e i xi_noise,123 15 31 129
-docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,784,2{d_{\mathrm{noise}}},d_noise,111
-docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,784,"{q_{\mathrm{force}}},{q_{\rm ref}}",q_force q_ref,123 129
-docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,784,F,F,123
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,{J_{\mathrm{spec}}},J_spec,107
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,f_{\rm control},f_control,129
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,{d_{\mathrm{noise}}}=0,d_noise,111
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,\widetilde f_{\rm control},f_control,129
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,\widetilde f_{\rm control}=0,f_control,129
-docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,788,f_{\rm control}=0,f_control,129
-docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,794,{J_{\mathrm{spec}}}(\omega)={C_{\mathrm{spec}}}\omega^5 e^{-\omega^2},C_spec J_spec e omega omega omega,129 107 15 107 107 107
-docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,794,{C_{\mathrm{spec}}}>0,C_spec,129
-docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,794,f_{\rm pulse}(t)=A_{\mathrm{pulse}} e^{-t^2/(2{T_{\mathrm{pulse}}}^2)},A_pulse T_pulse e f_pulse t t,111 111 15 167 21 21
-docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,794,Z_{\rm source}Z_{\rm pointer},Z_pointer Z_source,153 153
-docs/tidal/tidal-technical.md,514,body,docs/tidal/tidal-technical.md,514,796,A_{\mathrm{pulse}}^2\sqrt{\pi}{T_{\mathrm{pulse}}} e^{-{s_{\rm lag}}^2/(4{T_{\mathrm{pulse}}}^2)},A_pulse T_pulse T_pulse e pi s_lag sqrt,111 111 111 15 13 167 11
-docs/tidal/tidal-technical.md,517,body,docs/tidal/tidal-technical.md,517,799,\int_0^\infty \omega^5 e^{-\omega^2}\sin(\omega {s_{\rm lag}})d\omega,d e infty int omega omega omega omega s_lag sin,45 15 11 45 107 107 107 107 167 13
-docs/tidal/tidal-technical.md,518,body,docs/tidal/tidal-technical.md,518,800,=\tfrac{\sqrt\pi}{2} e^{-{s_{\rm lag}}^2/4},e pi s_lag sqrt,15 13 167 11
-docs/tidal/tidal-technical.md,519,body,docs/tidal/tidal-technical.md,519,801,\left(\tfrac{{s_{\rm lag}}^5}{32}-\tfrac{5{s_{\rm lag}}^3}{8}+\tfrac{15{s_{\rm lag}}}{8}\right).,s_lag s_lag s_lag,167 167 167
-docs/tidal/tidal-technical.md,522,body,docs/tidal/tidal-technical.md,522,804,{p_{\mathrm{width}}}={T_{\mathrm{pulse}}}^2/(1+{T_{\mathrm{pulse}}}^2),T_pulse T_pulse p_width,111 111 129
-docs/tidal/tidal-technical.md,522,body,docs/tidal/tidal-technical.md,522,804,{P_{\mathrm{width}}}({p_{\mathrm{width}}})=2{p_{\mathrm{width}}}^3-5{p_{\mathrm{width}}}^2+15{p_{\mathrm{width}}}/4,P_width p_width p_width p_width p_width,129 129 129 129 129
-docs/tidal/tidal-technical.md,525,body,docs/tidal/tidal-technical.md,525,807,"{\Phi_{\rm pulse}}=\frac{\pi {C_{\mathrm{spec}}} A_{\mathrm{pulse}}^2 {T_{\mathrm{pulse}}}}{2} {P_{\mathrm{width}}}({p_{\mathrm{width}}}),\qquad",A_pulse C_spec P_width Phi_pulse T_pulse p_width pi,111 129 129 129 111 129 13
-docs/tidal/tidal-technical.md,526,body,docs/tidal/tidal-technical.md,526,808,"{d_{\mathrm{noise}}}=\frac{\pi {C_{\mathrm{spec}}} A_{\mathrm{pulse}}^2 {T_{\mathrm{pulse}}}^2}{(1+{T_{\mathrm{pulse}}}^2)^3},\qquad",A_pulse C_spec T_pulse T_pulse d_noise pi,111 129 111 111 111 13
-docs/tidal/tidal-technical.md,527,body,docs/tidal/tidal-technical.md,527,809,A_{\mathrm{pulse}}^2=\frac{1}{4{C_{\mathrm{spec}}}{T_{\mathrm{pulse}}}{P_{\mathrm{width}}}({p_{\mathrm{width}}})} .,A_pulse C_spec P_width T_pulse p_width,111 129 129 111 129
-docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,812,{\Phi_{\rm pulse}}=\pi/8,Phi_pulse pi,129 13
-docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,812,{P_{\mathrm{width}}}>0,P_width,129
-docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,812,0<{p_{\mathrm{width}}}\leq1,leq p_width,11 129
-docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,812,F^2=2I+2Z_{\rm source}Z_{\rm pointer},F I Z_pointer Z_source,123 47 153 153
-docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,812,\theta=2{\Phi_{\rm pulse}}=\pi/4,Phi_pulse pi theta,129 13 99
-docs/tidal/tidal-technical.md,534,body,docs/tidal/tidal-technical.md,534,816,K_s({\xi_{\rm noise}}),K_s xi_noise,127 129
-docs/tidal/tidal-technical.md,534,body,docs/tidal/tidal-technical.md,534,816,Z_{\rm source}={z_{\mathrm{sign}}}=\pm1,Z_source pm z_sign,153 11 129
-docs/tidal/tidal-technical.md,537,body,docs/tidal/tidal-technical.md,537,819,K_s({\xi_{\rm noise}};{z_{\mathrm{sign}}})=\tfrac12 e^{-\mathrm{i}{\xi_{\rm noise}} {z_{\mathrm{sign}}}},K_s e i xi_noise xi_noise z_sign z_sign,127 15 31 129 129 129 129
-docs/tidal/tidal-technical.md,538,body,docs/tidal/tidal-technical.md,538,820,"\left(e^{\mathrm{i}(\theta {z_{\mathrm{sign}}}-{\xi_{\rm noise}})}+\mathrm{i}s\,e^{-\mathrm{i}(\theta {z_{\mathrm{sign}}}-{\xi_{\rm noise}})}\right).",e e i i i s theta theta xi_noise xi_noise z_sign z_sign,15 15 31 31 31 81 99 99 129 129 129 129
-docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,823,K_s({\xi_{\rm noise}}){\rho_{\rm state}} K_s^\dagger({\xi_{\rm noise}}),K_s K_s dagger rho_state xi_noise xi_noise,127 127 47 55 129 129
-docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,823,2{d_{\mathrm{noise}}},d_noise,111
-docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,823,(1-e^{-4{d_{\mathrm{noise}}}})/2,d_noise e,111 15
-docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,823,e^{-\mathrm{i}{\xi_{\rm noise}} {z_{\mathrm{sign}}}},e i xi_noise z_sign,15 31 129 129
-docs/tidal/tidal-technical.md,545,body,docs/tidal/tidal-technical.md,545,827,{\epsilon_{\mathrm{error}}}=(1-e^{-4{d_{\mathrm{noise}}}})/2,d_noise e epsilon_error,111 15 131
-docs/tidal/tidal-technical.md,545,body,docs/tidal/tidal-technical.md,545,827,{c_{\mathrm{phase}}}=(1-e^{-16{d_{\mathrm{noise}}}})/4,c_phase d_noise e,131 111 15
-docs/tidal/tidal-technical.md,548,body,docs/tidal/tidal-technical.md,548,830,"(\mathcal I_s{\rho_{\rm state}})_{z_{\rm sign}z_{\rm sign}}=\frac{1+s{z_{\mathrm{sign}}}(1-2{\epsilon_{\mathrm{error}}})}2\,{\rho_{\rm state}}_{z_{\rm sign}z_{\rm sign}},\qquad",epsilon_error mathcal_I_s rho_state rho_state s z_sign z_sign z_sign z_sign z_sign,131 131 55 55 81 129 129 129 129 129
-docs/tidal/tidal-technical.md,549,body,docs/tidal/tidal-technical.md,549,831,"(\mathcal I_s{\rho_{\rm state}})_{+-}=\mathrm{i}s {c_{\mathrm{phase}}}\,{\rho_{\rm state}}_{+-}.",c_phase i mathcal_I_s rho_state rho_state s,131 31 131 55 55 81
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,-e^{-2\mathrm{i}{\xi_{\rm noise}}}\sin(2{\xi_{\rm noise}})/2,e i sin xi_noise xi_noise,15 31 13 129 129
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,"\sqrt{p_{{\rm in},+}p_{{\rm in},-}}\leq1/2",leq p_in_minus p_in_plus sqrt,11 165 165 11
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,"p_{{\rm in},\pm}",p_in_minus p_in_plus,165 165
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,{\epsilon_{\mathrm{error}}},epsilon_error,131
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,{c_{\mathrm{phase}}},c_phase,131
-docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,834,{\epsilon_{\mathrm{error}}}+{c_{\mathrm{phase}}},c_phase epsilon_error,131 131
-docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,5,841,10^{-5},,
-docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,7,843,10^{-3},,
-docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,9,845,10^{-1},,
-docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,11,847,10^{1},,
-docs/tidal/tidal-technical.md,556,body,docs/tidal/tidal-technical.md,556,880,{C_{\mathrm{spec}}}=1,C_spec,129
-docs/tidal/tidal-technical.md,556,body,docs/tidal/tidal-technical.md,556,880,{T_{\mathrm{pulse}}}=8,T_pulse,111
-docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,882,X_{\rm pointer}=+1,X_pointer,165
-docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,882,\langle F^2\rangle=2,F,123
-docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,882,2\int\omega {J_{\mathrm{spec}}}|\widetilde f_{\rm pulse}|^2d\omega=15\sqrt{\pi}{d_{\mathrm{noise}}}/(4\sqrt{1+{T_{\mathrm{pulse}}}^2}),J_spec T_pulse d d_noise f_pulse int omega omega pi sqrt sqrt,107 111 45 111 167 45 107 107 13 11 11
-docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,882,\int\langle\partial_t H_{\rm energy}\rangle dt,H_energy d int partial t t,35 45 45 45 21 21
-docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,884,{P_{\mathrm{width}}}(1)=3/4,P_width,129
-docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,884,A_{\mathrm{pulse}}^2\sim1/(3{C_{\mathrm{spec}}}{T_{\mathrm{pulse}}}),A_pulse C_spec T_pulse sim,111 129 111 45
-docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,884,{d_{\mathrm{noise}}}\sim\pi/(3{T_{\mathrm{pulse}}}^5),T_pulse d_noise pi sim,111 111 13 45
-docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,884,{C_{\mathrm{spec}}},C_spec,129
-docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,890,\theta,theta,99
-docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,890,(1-e^{-4{d_{\mathrm{noise}}}}\sin 2\theta)/2,d_noise e sin theta,111 15 13 99
-docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,890,{\delta_{\mathrm{angle}}},delta_angle,131
-docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,890,\pi/4,pi,13
-docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,890,\sin^2{\delta_{\mathrm{angle}}},delta_angle sin,131 13
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,{T_{\mathrm{pulse}}},T_pulse,111
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,{J_{\mathrm{spec}}},J_spec,107
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,"[-{m_{\mathrm{window}}}{T_{\mathrm{pulse}}},{m_{\mathrm{window}}}{T_{\mathrm{pulse}}}]",T_pulse T_pulse m_window m_window,111 111 131 131
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,{m_{\mathrm{window}}}\to\infty,infty m_window to,11 131 121
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,L^1,L^1,59
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,|\sin|\leq1,leq sin,11 13
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,\|{J_{\mathrm{spec}}}\|_1,J_spec,107
-docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,894,{T_{\mathrm{pulse}}},T_pulse,111
-docs/tidal/tidal-technical.md,574,body,docs/tidal/tidal-technical.md,574,898,Z_{\rm source}Z_{\rm pointer},Z_pointer Z_source,153 153
-docs/tidal/tidal-technical.md,578,body,docs/tidal/tidal-technical.md,578,902,"a_{\rm plus}|+,+,r_+\rangle+a_{\rm minus}|-,-,r_-\rangle",a_minus a_plus r_s r_s,129 129 127 127
-docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,910,H_{\rm base},H_base,147
-docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,910,{b_{\mathrm{bound}}},b_bound,147
-docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,910,F_j,F_j,119
-docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,910,H_{\rm field},H_field,119
-docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,912,{W_{\mathrm{poly}}},W_poly,121
-docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,912,{W_{\mathrm{poly}}},W_poly,121
-docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,912,{L_{\mathrm{closed}}}=\overline {W_{\mathrm{poly}}},L_closed W_poly,147 121
-docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,912,{\eta_{\mathrm{stable}}}>0,eta_stable,147
-docs/tidal/tidal-technical.md,592,body,docs/tidal/tidal-technical.md,592,916,"q_{\rm stable}[\psi]&=q_0[\psi]+\operatorname{Re}\langle\psi,{L_{\mathrm{closed}}}\psi\rangle+{\eta_{\mathrm{stable}}}\|{L_{\mathrm{closed}}}\psi\|^2,\\",L_closed L_closed eta_stable psi psi psi psi psi q_0 q_stable,147 147 147 55 55 55 55 55 147 167
-docs/tidal/tidal-technical.md,593,body,docs/tidal/tidal-technical.md,593,917,"\operatorname{Dom}(q_{\rm stable})&=\operatorname{Dom}((H_{\rm base}-{b_{\mathrm{bound}}})^{1/2})\cap \operatorname{Dom}({L_{\mathrm{closed}}}),\\",Dom Dom Dom H_base L_closed b_bound cap q_stable,121 121 121 147 147 147 157 167
-docs/tidal/tidal-technical.md,594,body,docs/tidal/tidal-technical.md,594,918,q_{\rm stable}[\psi]&=q_0[\psi]+{\eta_{\mathrm{stable}}}\|({L_{\mathrm{closed}}}+1/(2{\eta_{\mathrm{stable}}}))\psi\|^2-\|\psi\|^2/(4{\eta_{\mathrm{stable}}}).,L_closed eta_stable eta_stable eta_stable psi psi psi psi q_0 q_stable,147 147 147 147 55 55 55 55 147 167
-docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,922,q_0,q_0,147
-docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,922,H_{\rm base},H_base,147
-docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,922,{b_{\mathrm{bound}}}-1/(4{\eta_{\mathrm{stable}}}),b_bound eta_stable,147 147
-docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,936,{\tau_{\mathrm{hold}}},tau_hold,133
-docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,936,P_s,P_s,133
-docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,936,{\lambda_{\mathrm{jump}}},lambda_jump,133
-docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,936,\operatorname{tr}(P_s{\rho_{\rm state}}),P_s rho_state,133 55
-docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,936,P_s{\rho_{\rm state}} P_s/\operatorname{tr}(P_s{\rho_{\rm state}}),P_s P_s P_s rho_state rho_state,133 133 133 55 55
-docs/tidal/tidal-technical.md,614,body,docs/tidal/tidal-technical.md,614,938,\mathcal D_{\rm record}{\rho_{\rm state}}=\sum_s P_s{\rho_{\rm state}} P_s,P_s P_s mathcal_D_record rho_state rho_state s sum,133 133 133 55 55 81 45
-docs/tidal/tidal-technical.md,614,body,docs/tidal/tidal-technical.md,614,938,\mathcal D_{\rm record}^2=\mathcal D_{\rm record},mathcal_D_record mathcal_D_record,133 133
-docs/tidal/tidal-technical.md,617,body,docs/tidal/tidal-technical.md,617,941,"{\rho_{\rm state}}({\tau_{\mathrm{hold}}})={r_{\mathrm{keep}}}{\rho_{\rm state}}(0)+(1-{r_{\mathrm{keep}}})\mathcal D_{\rm record}{\rho_{\rm state}}(0),\qquad {r_{\mathrm{keep}}}=e^{-{\lambda_{\mathrm{jump}}}{\tau_{\mathrm{hold}}}}.",e lambda_jump mathcal_D_record r_keep r_keep r_keep rho_state rho_state rho_state tau_hold tau_hold,15 133 133 101 101 101 55 55 55 133 133
-docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,948,{U_{\rm record}},U_record,133
-docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,948,{U_{\rm record}},U_record,133
-docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,948,\psi,psi,55
-docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,948,s,s,81
-docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,948,\langle\psi|{U_{\rm record}}^\dagger P_s {U_{\rm record}}|\psi\rangle=p_s,P_s U_record U_record dagger p_s psi psi,133 133 133 47 81 55 55
-docs/tidal/tidal-technical.md,627,body,docs/tidal/tidal-technical.md,627,951,P_{\rm return}={r_{\mathrm{keep}}}+(1-{r_{\mathrm{keep}}})(p_+^2+p_-^2),P_return p_minus p_plus r_keep r_keep,133 127 127 101 101
-docs/tidal/tidal-technical.md,628,body,docs/tidal/tidal-technical.md,628,952,=1-2(1-{r_{\mathrm{keep}}})p_+(1-p_+).,p_plus p_plus r_keep,127 127 101
-docs/tidal/tidal-technical.md,631,body,docs/tidal/tidal-technical.md,631,955,p_+=0.8,p_plus,127
-docs/tidal/tidal-technical.md,641,body,docs/tidal/tidal-technical.md,641,966,{t_{\mathrm{mode}}}=k\pi/16,k pi t_mode,9 13 95
-docs/tidal/tidal-technical.md,642,body,docs/tidal/tidal-technical.md,642,967,g_{\rm pointer}=k/128,g_pointer k,99 9
-docs/tidal/tidal-technical.md,643,body,docs/tidal/tidal-technical.md,643,968,{x_{\mathrm{time}}}=k/10,k x_time,9 137
-docs/tidal/tidal-technical.md,644,body,docs/tidal/tidal-technical.md,644,969,{t_{\mathrm{mode}}}=k/4,k t_mode,9 95
-docs/tidal/tidal-technical.md,645,body,docs/tidal/tidal-technical.md,645,970,{x_{\mathrm{sep}}}=k\pi/8,k pi x_sep,9 13 109
-docs/tidal/tidal-technical.md,646,body,docs/tidal/tidal-technical.md,646,971,{\Lambda_{\mathrm{cut}}}=k/4,Lambda_cut k,107 9
-docs/tidal/tidal-technical.md,647,body,docs/tidal/tidal-technical.md,647,972,{T_{\mathrm{pulse}}}=1/2+k/4,T_pulse k,111 9
-docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,975,4.94\times10^{-13},times,11
-docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,975,10^{-10},,
-docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,975,-2\times10^{-16},times,11
-docs/tidal/tidal-technical.md,651,body,docs/tidal/tidal-technical.md,651,977,10^{-23},,
+docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,403,Z_{\rm source}=+1,Z_source,153
+docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,403,X_{\rm pointer}=+1,X_pointer,165
+docs/tidal/tidal-technical.md,282,body,docs/tidal/tidal-technical.md,282,403,{q_{\rm force}}=1/2,q_force,123
+docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,405,1/2,,
+docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,405,{\alpha_{\rm disp}}=(e^{-\mathrm{i}{t_{\mathrm{mode}}}}-1)/2,alpha_disp e i t_mode,123 15 31 95
+docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,405,\bar n=|{\alpha_{\rm disp}}|^2/2=(1-\cos {t_{\mathrm{mode}}})/4,alpha_disp bar_n cos t_mode,123 163 13 95
+docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,405,\operatorname{Re}{\alpha_{\rm disp}}/2=-\bar n,alpha_disp bar_n,123 163
+docs/tidal/tidal-technical.md,284,body,docs/tidal/tidal-technical.md,284,405,\bar n=1/2,bar_n,163
+docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,407,V=e^{-\bar n},V bar_n e,33 163 15
+docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,407,-Y_{\rm pointer},Y_pointer,165
+docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,407,V\sin[({t_{\mathrm{mode}}}-\sin {t_{\mathrm{mode}}})/4],V sin sin t_mode t_mode,33 13 13 95 95
+docs/tidal/tidal-technical.md,286,body,docs/tidal/tidal-technical.md,286,407,{t_{\mathrm{mode}}}=\pi,pi t_mode,13 95
+docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,413,+1,,
+docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,413,X_{\rm pointer},X_pointer,165
+docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,413,-Y_{\rm pointer},Y_pointer,165
+docs/tidal/tidal-technical.md,292,body,docs/tidal/tidal-technical.md,292,413,s=\pm1,pm s,11 81
+docs/tidal/tidal-technical.md,295,body,docs/tidal/tidal-technical.md,295,416,"K_s=\frac{1+\mathrm{i}s}{2}(\cos\theta\,I+s\sin\theta\,Z_{\rm source}),\qquad",I K_s Z_source cos i s s sin theta theta,47 127 153 13 31 81 81 13 99 99
+docs/tidal/tidal-technical.md,296,body,docs/tidal/tidal-technical.md,296,417,"E_s=K_s^\dagger K_s=\tfrac12(I+s\,{m_{\mathrm{read}}} Z_{\rm source}),\quad {m_{\mathrm{read}}}=\sin 2\theta .",E_s I K_s K_s Z_source dagger m_read m_read s sin theta,81 47 127 127 153 47 99 99 81 13 99
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,{\rho_{\rm state}},rho_state,55
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,p_s=\operatorname{tr}({\rho_{\rm state}} E_s),E_s p_s rho_state,81 81 55
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,K_s{\rho_{\rm state}} K_s^\dagger/p_s,K_s K_s dagger p_s rho_state,127 127 47 81 55
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,p_s>0,p_s,81
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,\theta=\pi/4,pi theta,13 99
+docs/tidal/tidal-technical.md,299,body,docs/tidal/tidal-technical.md,299,420,Z_{\rm source},Z_source,153
+docs/tidal/tidal-technical.md,303,body,docs/tidal/tidal-technical.md,303,449,g_{\rm source}=1/4,g_source,99
+docs/tidal/tidal-technical.md,303,body,docs/tidal/tidal-technical.md,303,449,g_{\rm pointer},g_pointer,99
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,{z_{\mathrm{mean}}}=\langle Z_{\rm source}\rangle,Z_source z_mean,153 127
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,p_+=(1+{m_{\mathrm{read}}} {z_{\mathrm{mean}}})/2,m_read p_plus z_mean,99 127 127
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,{z_{\mathrm{mean}}}_+=({z_{\mathrm{mean}}}+{m_{\mathrm{read}}})/(1+{m_{\mathrm{read}}} {z_{\mathrm{mean}}}),m_read m_read z_mean z_mean z_mean,99 99 127 127 127
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,\cos2\theta,cos theta,13 99
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,0\leq\theta\leq\pi/4,leq leq pi theta,11 11 13 99
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,{v_{\mathrm{keep}}},v_keep,99
+docs/tidal/tidal-technical.md,305,body,docs/tidal/tidal-technical.md,305,451,{m_{\mathrm{read}}}^2+{v_{\mathrm{keep}}}^2=1,m_read v_keep,99 99
+docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,453,"\sqrt{0.8},\sqrt{0.2}",sqrt sqrt,11 11
+docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,453,{z_{\mathrm{mean}}}=0.6,z_mean,127
+docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,453,\langle X_{\rm source}\rangle=0.8,X_source,165
+docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,453,g_{\rm pointer}=1/8,g_pointer,99
+docs/tidal/tidal-technical.md,307,body,docs/tidal/tidal-technical.md,307,453,\langle X_{\rm source}\rangle=0.565685,X_source,165
+docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,459,|0\rangle_{\rm memory},,
+docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,459,|s\rangle_{\rm pointer}|0\rangle_{\rm memory}\mapsto |s\rangle_{\rm pointer}|r_s\rangle_{\rm memory},mapsto r_s s s,43 127 81 81
+docs/tidal/tidal-technical.md,313,body,docs/tidal/tidal-technical.md,313,459,\langle r_-|r_+\rangle,r_s r_s,127 127
+docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,461,H_{\rm copy}=\Omega_{\rm copy} P_-^{\rm pointer}\otimes X_{\rm memory},H_copy Omega_copy P_minus_pointer X_memory otimes,151 127 165 165 43
+docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,461,\pi/(2\Omega_{\rm copy}),Omega_copy pi,127 13
+docs/tidal/tidal-technical.md,315,body,docs/tidal/tidal-technical.md,315,461,P_-^{\rm pointer},P_minus_pointer,165
+docs/tidal/tidal-technical.md,321,body,docs/tidal/tidal-technical.md,321,467,\mathcal C,mathcal_C,165
+docs/tidal/tidal-technical.md,324,body,docs/tidal/tidal-technical.md,324,470,\operatorname{tr}\!\left[{H_{\mathrm{energy}}}(\mathcal C({\rho_{\rm state}})-{\rho_{\rm state}})\right]=0,H_energy mathcal_C rho_state rho_state,35 165 55 55
+docs/tidal/tidal-technical.md,325,body,docs/tidal/tidal-technical.md,325,471,\quad\hbox{for every Hermitian }{H_{\mathrm{energy}}} .,H_energy,35
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,{H_{\mathrm{energy}}}=\mathcal C({\rho_{\rm state}})-{\rho_{\rm state}},H_energy mathcal_C rho_state rho_state,35 165 55 55
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,\mathcal C,mathcal_C,165
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,"-{\gamma_{\mathrm{loss}}}[Q,[Q,{\rho_{\rm state}}]]",Q Q gamma_loss rho_state,153 153 153 55
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,"-{\gamma_{\mathrm{loss}}}\langle[Q,[Q,{H_{\mathrm{energy}}}]]\rangle",H_energy Q Q gamma_loss,35 153 153 153
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,{H_{\mathrm{energy}}}_{ij},H_energy,35
+docs/tidal/tidal-technical.md,328,body,docs/tidal/tidal-technical.md,328,474,(q_i-q_j)^2,q_i q_i,153 153
+docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,480,F,F,123
+docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,480,t,t,21
+docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,480,"{q_{\rm force}},{q_{\rm ref}}",q_force q_ref,123 129
+docs/tidal/tidal-technical.md,334,body,docs/tidal/tidal-technical.md,334,480,\exp[-({q_{\rm force}}-{q_{\rm ref}})^2{\chi_{\mathrm{loss}}}(t)],chi_loss exp q_force q_ref t,107 15 123 129 21
+docs/tidal/tidal-technical.md,337,body,docs/tidal/tidal-technical.md,337,483,"{\chi_{\mathrm{loss}}}(t)=\int_0^\infty {J_{\mathrm{spec}}}(\omega)\frac{1-\cos\omega t}{\omega^2}\,d\omega .",J_spec chi_loss cos d infty int omega omega omega omega t t,107 107 13 45 11 45 107 107 107 107 21 21
+docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,486,\omega^5,omega,107
+docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,486,{J_{\mathrm{spec}}}(\omega)=(\ln2/6)\omega^5e^{-\omega},J_spec e ln omega omega omega,107 15 15 107 107 107
+docs/tidal/tidal-technical.md,340,body,docs/tidal/tidal-technical.md,340,486,{x_{\mathrm{time}}},x_time,137
+docs/tidal/tidal-technical.md,343,body,docs/tidal/tidal-technical.md,343,489,{\chi_{\mathrm{loss}}}({x_{\mathrm{time}}})=\ln2\left[1-\operatorname{Re}(1-\mathrm{i}{x_{\mathrm{time}}})^{-4}\right].,chi_loss i ln x_time x_time,107 31 15 137 137
+docs/tidal/tidal-technical.md,346,figure,examples/19-memory/figures/memory.tikz,24,516,1/2,,
+docs/tidal/tidal-technical.md,348,body,docs/tidal/tidal-technical.md,348,521,2^{-{x_{\mathrm{time}}}},x_time,137
+docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,523,\omega^3e^{-(1-\mathrm{i}{x_{\mathrm{time}}})\omega},e i omega omega x_time,15 31 107 107 137
+docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,523,"{\chi_{\mathrm{loss}}}=10\ln2\,{x_{\mathrm{time}}}^2+O({x_{\mathrm{time}}}^4)",O chi_loss ln x_time x_time,45 107 15 137 137
+docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,523,{x_{\mathrm{time}}}=0.8,x_time,137
+docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,523,{\chi_{\mathrm{loss}}},chi_loss,107
+docs/tidal/tidal-technical.md,350,body,docs/tidal/tidal-technical.md,350,523,1/2,,
+docs/tidal/tidal-technical.md,359,body,docs/tidal/tidal-technical.md,359,532,"{H_{\mathrm{energy}}}=b^\dagger b+1.2\,|\mathrm{excited}\rangle\langle\mathrm{excited}|+0.2\,X(b+b^\dagger).",H_energy X b b b b dagger dagger,35 47 123 123 123 123 47 47
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,"|\mathrm{excited},0\rangle",,
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,"|\mathrm{excited},0\rangle,|\mathrm{ground},1\rangle,|\mathrm{excited},2\rangle,\ldots",ldots,11
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,{n_{\rm level}}+1.2,n_level,139
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,{n_{\rm level}},n_level,139
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,{n_{\rm level}},n_level,139
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,{n_{\rm level}},n_level,139
+docs/tidal/tidal-technical.md,362,body,docs/tidal/tidal-technical.md,362,535,0.2\sqrt{{n_{\rm level}}+1},n_level sqrt,139 11
+docs/tidal/tidal-technical.md,364,body,docs/tidal/tidal-technical.md,364,537,P_g^{\rm RW}=0.8\sin^2({t_{\mathrm{mode}}}/\sqrt{20}),P_g_RW sin sqrt t_mode,139 13 11 95
+docs/tidal/tidal-technical.md,370,body,docs/tidal/tidal-technical.md,370,581,{t_{\mathrm{mode}}}=6,t_mode,95
+docs/tidal/tidal-technical.md,373,body,docs/tidal/tidal-technical.md,373,584,1.2P_g=\langle b^\dagger b\rangle+\langle H_{\rm exchange}\rangle .,H_exchange P_g b b dagger,151 139 123 123 47
+docs/tidal/tidal-technical.md,376,body,docs/tidal/tidal-technical.md,376,587,1.2(0.7002196704)=0.7273769240+0.1128866805,,
+docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,593,{g_{\mathrm{link}}}=0.2,g_link,139
+docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,593,"n_{\rm level}=0,\ldots,{N_{\mathrm{cut}}}-1",N_cut ldots n_level,139 11 139
+docs/tidal/tidal-technical.md,382,body,docs/tidal/tidal-technical.md,382,593,\psi_{\rm cut},psi_cut,139
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,n_{\rm level},n_level,139
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,n_{\rm level}+1,n_level,139
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,{g_{\mathrm{link}}}\sqrt{n_{\rm level}+1},g_link n_level sqrt,139 139 11
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,{t_{\mathrm{mode}}}^{n_{\rm order}}/{n_{\rm order}}!,n_order n_order t_mode,45 45 95
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,n_{\rm order},n_order,45
+docs/tidal/tidal-technical.md,386,body,docs/tidal/tidal-technical.md,386,597,{g_{\mathrm{link}}}(b+b^\dagger),b b dagger g_link,123 123 47 139
+docs/tidal/tidal-technical.md,389,body,docs/tidal/tidal-technical.md,389,600,|\langle {n_{\rm level}}|\psi_{\rm cut}({t_{\mathrm{mode}}})\rangle|\leq,leq n_level psi_cut t_mode,11 139 139 95
+docs/tidal/tidal-technical.md,390,body,docs/tidal/tidal-technical.md,390,601,\langle {n_{\rm level}}|e^{{g_{\mathrm{link}}}{t_{\mathrm{mode}}}(b+b^\dagger)}|0\rangle,b b dagger e g_link n_level t_mode,123 123 47 15 139 139 95
+docs/tidal/tidal-technical.md,391,body,docs/tidal/tidal-technical.md,391,602,=e^{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^2/2}\frac{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^{n_{\rm level}}}{\sqrt{{n_{\rm level}}!}} .,e g_link g_link n_level n_level sqrt t_mode t_mode,15 139 139 139 139 11 95 95
+docs/tidal/tidal-technical.md,394,body,docs/tidal/tidal-technical.md,394,605,{t_{\mathrm{mode}}},t_mode,95
+docs/tidal/tidal-technical.md,398,body,docs/tidal/tidal-technical.md,398,609,{N_{\mathrm{cut}}}-1,N_cut,139
+docs/tidal/tidal-technical.md,401,body,docs/tidal/tidal-technical.md,401,612,\|\psi({t_{\mathrm{mode}}})-\psi_{\rm cut}({t_{\mathrm{mode}}})\|,psi psi_cut t_mode t_mode,55 139 95 95
+docs/tidal/tidal-technical.md,402,body,docs/tidal/tidal-technical.md,402,613,"\leq {g_{\mathrm{link}}}\sqrt {N_{\mathrm{cut}}}\int_0^{t_{\mathrm{mode}}} |\langle {N_{\mathrm{cut}}}-1|\psi_{\rm cut}(v_{\rm mode})\rangle|\,dv_{\rm mode}",N_cut N_cut d g_link int leq psi_cut sqrt t_mode v_mode v_mode,139 139 45 139 45 11 139 11 95 163 163
+docs/tidal/tidal-technical.md,403,body,docs/tidal/tidal-technical.md,403,614,\leq e^{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^2/2}\frac{({g_{\mathrm{link}}}{t_{\mathrm{mode}}})^{N_{\mathrm{cut}}}}{\sqrt{{N_{\mathrm{cut}}}!}} .,N_cut N_cut e g_link g_link leq sqrt t_mode t_mode,139 139 15 139 139 11 11 95 95
+docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,617,{N_{\mathrm{cut}}}=32,N_cut,139
+docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,617,0\leq {t_{\mathrm{mode}}}\leq6,leq leq t_mode,11 11 95
+docs/tidal/tidal-technical.md,406,body,docs/tidal/tidal-technical.md,406,617,1.370\times10^{-15},times,11
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,\mathbf n,mathbf_n,141
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,{P_{\mathrm{plane}}}=I-\mathbf n\mathbf n^{\mathsf T},I P_plane mathbf_n mathbf_n mathsf_T,47 141 141 141 47
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,{D_{\mathrm{shape}}},D_shape,141
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,{P_{\mathrm{plane}}}{D_{\mathrm{shape}}}{P_{\mathrm{plane}}}-{P_{\mathrm{plane}}}\operatorname{tr}({P_{\mathrm{plane}}}{D_{\mathrm{shape}}})/2,D_shape D_shape P_plane P_plane P_plane P_plane,141 141 141 141 141 141
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,"{D_{\mathrm{shape}}}=\operatorname{diag}(1,-1,0)/\sqrt2",D_shape sqrt,141 11
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,{\mu_{\mathrm{dir}}}=n_z,mu_dir n_z,109 141
+docs/tidal/tidal-technical.md,412,body,docs/tidal/tidal-technical.md,412,623,\phi_{\rm azimuth},phi_azimuth,141
+docs/tidal/tidal-technical.md,415,body,docs/tidal/tidal-technical.md,415,626,"{W_{\mathrm{dir}}}={\mu_{\mathrm{dir}}}^2+\tfrac14(1-{\mu_{\mathrm{dir}}}^2)^2\cos^2(2\phi_{\rm azimuth}),\qquad",W_dir cos mu_dir mu_dir phi_azimuth,141 13 109 109 141
+docs/tidal/tidal-technical.md,416,body,docs/tidal/tidal-technical.md,416,627,"w({\mu_{\mathrm{dir}}})=\frac{1+6{\mu_{\mathrm{dir}}}^2+{\mu_{\mathrm{dir}}}^4}{8},\qquad",mu_dir mu_dir mu_dir w,109 109 109 141
+docs/tidal/tidal-technical.md,417,body,docs/tidal/tidal-technical.md,417,628,"\int_0^1 w\,d{\mu_{\mathrm{dir}}}=\frac25 .",d int mu_dir w,45 45 109 141
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,{h_{\rm wave}},h_wave,117
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,\sqrt G/\sqrt\omega,G omega sqrt sqrt,25 107 11 11
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,\omega^2,omega,107
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,\omega^2d\omega,d omega omega,45 107 107
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,{C_{\mathrm{spec}}}\omega^5,C_spec omega,129 107
+docs/tidal/tidal-technical.md,420,body,docs/tidal/tidal-technical.md,420,631,{C_{\mathrm{spec}}},C_spec,129
+docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,633,{d_{\mathrm{sep}}},d_sep,109
+docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,633,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,109 107 109
+docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,633,{B_{\mathrm{corr}}}({x_{\mathrm{sep}}})=(5/2)\int_0^1 w({\mu_{\mathrm{dir}}})\cos({x_{\mathrm{sep}}}{\mu_{\mathrm{dir}}})d{\mu_{\mathrm{dir}}},B_corr cos d int mu_dir mu_dir mu_dir w x_sep x_sep,109 13 45 45 109 109 109 141 109 109
+docs/tidal/tidal-technical.md,422,body,docs/tidal/tidal-technical.md,422,633,1\pm {B_{\mathrm{corr}}},B_corr pm,109 11
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,6,641,-0.6,,
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,12,647,\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,13,648,2\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,14,649,3\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,15,650,4\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,24,659,\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,25,660,2\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,26,661,3\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,27,662,4\pi,pi,13
+docs/tidal/tidal-technical.md,424,figure,examples/21-distance/figures/distance.tikz,34,669,{x_{\mathrm{sep}}}=\omega {d_{\mathrm{sep}}},d_sep omega x_sep,109 107 109
+docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,674,1/2,,
+docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,674,V_\pm=2^{-2(1\pm {B_{\mathrm{corr}}})},B_corr V_minus V_plus pm,109 141 141 11
+docs/tidal/tidal-technical.md,426,body,docs/tidal/tidal-technical.md,426,674,1/4,,
+docs/tidal/tidal-technical.md,428,body,docs/tidal/tidal-technical.md,428,676,{x_{\mathrm{sep}}}=\pi,pi x_sep,13 109
+docs/tidal/tidal-technical.md,428,body,docs/tidal/tidal-technical.md,428,676,-0.42961,,
+docs/tidal/tidal-technical.md,432,body,docs/tidal/tidal-technical.md,432,680,{J_{\mathrm{spec}}}={C_{\mathrm{spec}}}\omega^5,C_spec J_spec omega,129 107 107
+docs/tidal/tidal-technical.md,432,body,docs/tidal/tidal-technical.md,432,680,{\Lambda_{\mathrm{cut}}},Lambda_cut,107
+docs/tidal/tidal-technical.md,436,body,docs/tidal/tidal-technical.md,436,684,{z_{\mathrm{freq}}},z_freq,143
+docs/tidal/tidal-technical.md,436,body,docs/tidal/tidal-technical.md,436,684,2\omega/(\omega^2+{z_{\mathrm{freq}}}^2),omega omega z_freq,107 107 143
+docs/tidal/tidal-technical.md,439,body,docs/tidal/tidal-technical.md,439,687,\frac{{K_{\mathrm{response}}}_{\Lambda_{\rm cut}}({z_{\mathrm{freq}}})}{2{C_{\mathrm{spec}}}},C_spec K_response Lambda_cut z_freq,129 143 107 143
+docs/tidal/tidal-technical.md,440,body,docs/tidal/tidal-technical.md,440,688,"=\int_0^{\Lambda_{\mathrm{cut}}}\frac{\omega^6}{\omega^2+{z_{\mathrm{freq}}}^2}\,d\omega",Lambda_cut d int omega omega omega z_freq,107 45 45 107 107 107 143
+docs/tidal/tidal-technical.md,441,body,docs/tidal/tidal-technical.md,441,689,=\frac{{\Lambda_{\mathrm{cut}}}^5}{5}-\frac{{z_{\mathrm{freq}}}^2{\Lambda_{\mathrm{cut}}}^3}{3}+{z_{\mathrm{freq}}}^4{\Lambda_{\mathrm{cut}}},Lambda_cut Lambda_cut Lambda_cut z_freq z_freq,107 107 107 143 143
+docs/tidal/tidal-technical.md,442,body,docs/tidal/tidal-technical.md,442,690,-{z_{\mathrm{freq}}}^5\arctan({\Lambda_{\mathrm{cut}}}/{z_{\mathrm{freq}}}).,Lambda_cut arctan z_freq z_freq,107 157 143 143
+docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,693,-\pi {z_{\mathrm{freq}}}^5/2,pi z_freq,13 143
+docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,693,{z_{\mathrm{freq}}}>0,z_freq,143
+docs/tidal/tidal-technical.md,445,body,docs/tidal/tidal-technical.md,445,693,-\pi |{z_{\mathrm{freq}}}|^5/2,pi z_freq,13 143
+docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,697,f_{\rm control}(t),f_control t,129 21
+docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,697,\widetilde f_{\rm control}(\omega)=\int f_{\rm control}(t)e^{\mathrm{i}\omega t}dt,d e f_control f_control i int omega omega t t t,45 15 129 129 31 45 107 107 21 21 21
+docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,697,{\chi_{\mathrm{loss}}}=\tfrac12\int {J_{\mathrm{spec}}}|\widetilde f_{\rm control}|^2d\omega,J_spec chi_loss d f_control int omega,107 107 45 129 45 107
+docs/tidal/tidal-technical.md,449,body,docs/tidal/tidal-technical.md,449,697,{C_{\mathrm{spec}}}{\Lambda_{\mathrm{cut}}}^4/4,C_spec Lambda_cut,129 107
+docs/tidal/tidal-technical.md,451,body,docs/tidal/tidal-technical.md,451,699,f_{\rm control}(t)=e^{-t^2/(2{\sigma_{\rm switch}}^2)},e f_control sigma_switch t t,15 129 143 21 21
+docs/tidal/tidal-technical.md,454,body,docs/tidal/tidal-technical.md,454,702,{\chi_{\mathrm{loss}}}_{\sigma_{\rm switch}}=\frac{\pi {C_{\mathrm{spec}}}}{{\sigma_{\rm switch}}^4},C_spec chi_loss pi sigma_switch sigma_switch,129 107 13 143 143
+docs/tidal/tidal-technical.md,455,body,docs/tidal/tidal-technical.md,455,703,"\left[1-e^{-{y_{\mathrm{cut}}}^2}(1+{y_{\mathrm{cut}}}^2+{y_{\mathrm{cut}}}^4/2)\right],\qquad {y_{\mathrm{cut}}}={\Lambda_{\mathrm{cut}}}{\sigma_{\rm switch}} .",Lambda_cut e sigma_switch y_cut y_cut y_cut y_cut,107 15 143 143 143 143 143
+docs/tidal/tidal-technical.md,466,body,docs/tidal/tidal-technical.md,466,750,{C_{\mathrm{spec}}}=1/\pi,C_spec pi,129 13
+docs/tidal/tidal-technical.md,466,body,docs/tidal/tidal-technical.md,466,750,{\sigma_{\rm switch}}={z_{\mathrm{freq}}}=1,sigma_switch z_freq,143 143
+docs/tidal/tidal-technical.md,473,body,docs/tidal/tidal-technical.md,473,757,S_{\rm action}=\int d^4x_{\rm event}\sqrt{-\det g}\left[,S_action d det g int sqrt x_event,155 45 47 19 45 11 145
+docs/tidal/tidal-technical.md,474,body,docs/tidal/tidal-technical.md,474,758,\frac{2R_{\rm scalar}}{{\kappa_{\rm gravity}}^2}+c_1R_{\rm scalar}^2+c_2 R_{ab}R^{ab},R_ab R_ab R_scalar R_scalar c_j c_j kappa_gravity,51 51 51 51 145 145 145
+docs/tidal/tidal-technical.md,475,body,docs/tidal/tidal-technical.md,475,759,"+c_3{\kappa_{\rm gravity}}^2 R_{ab}{}^{cd} R_{cd}{}^{ef} R_{ef}{}^{ab}+\cdots\right]+S_{\rm mat},",R_abcd R_abcd R_abcd S_mat c_j kappa_gravity ldots,51 51 51 145 145 145 11
+docs/tidal/tidal-technical.md,476,body,docs/tidal/tidal-technical.md,476,760,\qquad {\kappa_{\rm gravity}}^2=32\pi G .,G kappa_gravity pi,25 145 13
+docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,763,{L_{\mathrm{loop}}},L_loop,145
+docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,763,{I_{\mathrm{lines}}},I_lines,145
+docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,763,{V_{\mathrm{vertices}}},V_vertices,145
+docs/tidal/tidal-technical.md,479,body,docs/tidal/tidal-technical.md,479,763,4{L_{\mathrm{loop}}}-2{I_{\mathrm{lines}}}+2{V_{\mathrm{vertices}}}=2+2{L_{\mathrm{loop}}},I_lines L_loop L_loop V_vertices,145 145 145 145
+docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,771,F=Z_{\rm source}+Z_{\rm pointer},F Z_pointer Z_source,123 153 153
+docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,771,f_{\rm control}(t),f_control t,129 21
+docs/tidal/tidal-technical.md,487,body,docs/tidal/tidal-technical.md,487,771,F^2,F,123
+docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,775,{q_{\mathrm{force}}},q_force,123
+docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,775,-\mathrm{i}{q_{\mathrm{force}}}\widetilde f_{\rm control}(\omega),f_control i omega q_force,129 31 107 123
+docs/tidal/tidal-technical.md,491,body,docs/tidal/tidal-technical.md,491,775,{q_{\mathrm{force}}}^2{\Phi_{\rm pulse}},Phi_pulse q_force,129 123
+docs/tidal/tidal-technical.md,495,body,docs/tidal/tidal-technical.md,495,779,"{\rho_{\rm output}}_{q_{\rm force},{q_{\rm ref}}}&=e^{\mathrm{i}({q_{\mathrm{force}}}^2-{q_{\rm ref}}^2){\Phi_{\rm pulse}}-({q_{\mathrm{force}}}-{q_{\rm ref}})^2 {d_{\mathrm{noise}}}}{\rho_{\rm state}}_{q_{\rm force},{q_{\rm ref}}},\\",Phi_pulse d_noise e i q_force q_force q_force q_force q_ref q_ref q_ref q_ref rho_output rho_state,129 111 15 31 123 123 123 123 129 129 129 129 129 55
+docs/tidal/tidal-technical.md,496,body,docs/tidal/tidal-technical.md,496,780,"{d_{\mathrm{noise}}}&=\tfrac12\int_0^\infty {J_{\mathrm{spec}}}(\omega)|\widetilde f_{\rm control}(\omega)|^2\,d\omega,\\",J_spec d d_noise f_control infty int omega omega omega,107 45 111 129 11 45 107 107 107
+docs/tidal/tidal-technical.md,497,body,docs/tidal/tidal-technical.md,497,781,"{\Phi_{\rm pulse}}&=\int_0^\infty ds_{\rm lag}\int_{\mathbb R}dt\, f_{\rm control}(t)f_{\rm control}(t-{s_{\rm lag}})",Phi_pulse d d f_control f_control infty int int mathbb_R s_lag s_lag t t t,129 45 45 129 129 11 45 45 43 167 167 21 21 21
+docs/tidal/tidal-technical.md,498,body,docs/tidal/tidal-technical.md,498,782,"\int_0^\infty {J_{\mathrm{spec}}}(\omega)\sin(\omega {s_{\rm lag}})\,d\omega .",J_spec d infty int omega omega omega s_lag sin,107 45 11 45 107 107 107 167 13
+docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,786,e^{\mathrm{i}{\Phi_{\rm pulse}} F^2},F Phi_pulse e i,123 129 15 31
+docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,786,e^{-\mathrm{i}{\xi_{\rm noise}} F},F e i xi_noise,123 15 31 129
+docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,786,2{d_{\mathrm{noise}}},d_noise,111
+docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,786,"{q_{\mathrm{force}}},{q_{\rm ref}}",q_force q_ref,123 129
+docs/tidal/tidal-technical.md,502,body,docs/tidal/tidal-technical.md,502,786,F,F,123
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,{J_{\mathrm{spec}}},J_spec,107
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,f_{\rm control},f_control,129
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,{d_{\mathrm{noise}}}=0,d_noise,111
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,\widetilde f_{\rm control},f_control,129
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,\widetilde f_{\rm control}=0,f_control,129
+docs/tidal/tidal-technical.md,506,body,docs/tidal/tidal-technical.md,506,790,f_{\rm control}=0,f_control,129
+docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,796,{J_{\mathrm{spec}}}(\omega)={C_{\mathrm{spec}}}\omega^5 e^{-\omega^2},C_spec J_spec e omega omega omega,129 107 15 107 107 107
+docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,796,{C_{\mathrm{spec}}}>0,C_spec,129
+docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,796,f_{\rm pulse}(t)=A_{\mathrm{pulse}} e^{-t^2/(2{T_{\mathrm{pulse}}}^2)},A_pulse T_pulse e f_pulse t t,111 111 15 167 21 21
+docs/tidal/tidal-technical.md,512,body,docs/tidal/tidal-technical.md,512,796,Z_{\rm source}Z_{\rm pointer},Z_pointer Z_source,153 153
+docs/tidal/tidal-technical.md,514,body,docs/tidal/tidal-technical.md,514,798,A_{\mathrm{pulse}}^2\sqrt{\pi}{T_{\mathrm{pulse}}} e^{-{s_{\rm lag}}^2/(4{T_{\mathrm{pulse}}}^2)},A_pulse T_pulse T_pulse e pi s_lag sqrt,111 111 111 15 13 167 11
+docs/tidal/tidal-technical.md,517,body,docs/tidal/tidal-technical.md,517,801,\int_0^\infty \omega^5 e^{-\omega^2}\sin(\omega {s_{\rm lag}})d\omega,d e infty int omega omega omega omega s_lag sin,45 15 11 45 107 107 107 107 167 13
+docs/tidal/tidal-technical.md,518,body,docs/tidal/tidal-technical.md,518,802,=\tfrac{\sqrt\pi}{2} e^{-{s_{\rm lag}}^2/4},e pi s_lag sqrt,15 13 167 11
+docs/tidal/tidal-technical.md,519,body,docs/tidal/tidal-technical.md,519,803,\left(\tfrac{{s_{\rm lag}}^5}{32}-\tfrac{5{s_{\rm lag}}^3}{8}+\tfrac{15{s_{\rm lag}}}{8}\right).,s_lag s_lag s_lag,167 167 167
+docs/tidal/tidal-technical.md,522,body,docs/tidal/tidal-technical.md,522,806,{p_{\mathrm{width}}}={T_{\mathrm{pulse}}}^2/(1+{T_{\mathrm{pulse}}}^2),T_pulse T_pulse p_width,111 111 129
+docs/tidal/tidal-technical.md,522,body,docs/tidal/tidal-technical.md,522,806,{P_{\mathrm{width}}}({p_{\mathrm{width}}})=2{p_{\mathrm{width}}}^3-5{p_{\mathrm{width}}}^2+15{p_{\mathrm{width}}}/4,P_width p_width p_width p_width p_width,129 129 129 129 129
+docs/tidal/tidal-technical.md,525,body,docs/tidal/tidal-technical.md,525,809,"{\Phi_{\rm pulse}}=\frac{\pi {C_{\mathrm{spec}}} A_{\mathrm{pulse}}^2 {T_{\mathrm{pulse}}}}{2} {P_{\mathrm{width}}}({p_{\mathrm{width}}}),\qquad",A_pulse C_spec P_width Phi_pulse T_pulse p_width pi,111 129 129 129 111 129 13
+docs/tidal/tidal-technical.md,526,body,docs/tidal/tidal-technical.md,526,810,"{d_{\mathrm{noise}}}=\frac{\pi {C_{\mathrm{spec}}} A_{\mathrm{pulse}}^2 {T_{\mathrm{pulse}}}^2}{(1+{T_{\mathrm{pulse}}}^2)^3},\qquad",A_pulse C_spec T_pulse T_pulse d_noise pi,111 129 111 111 111 13
+docs/tidal/tidal-technical.md,527,body,docs/tidal/tidal-technical.md,527,811,A_{\mathrm{pulse}}^2=\frac{1}{4{C_{\mathrm{spec}}}{T_{\mathrm{pulse}}}{P_{\mathrm{width}}}({p_{\mathrm{width}}})} .,A_pulse C_spec P_width T_pulse p_width,111 129 129 111 129
+docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,814,{\Phi_{\rm pulse}}=\pi/8,Phi_pulse pi,129 13
+docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,814,{P_{\mathrm{width}}}>0,P_width,129
+docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,814,0<{p_{\mathrm{width}}}\leq1,leq p_width,11 129
+docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,814,F^2=2I+2Z_{\rm source}Z_{\rm pointer},F I Z_pointer Z_source,123 47 153 153
+docs/tidal/tidal-technical.md,530,body,docs/tidal/tidal-technical.md,530,814,\theta=2{\Phi_{\rm pulse}}=\pi/4,Phi_pulse pi theta,129 13 99
+docs/tidal/tidal-technical.md,534,body,docs/tidal/tidal-technical.md,534,818,K_s({\xi_{\rm noise}}),K_s xi_noise,127 129
+docs/tidal/tidal-technical.md,534,body,docs/tidal/tidal-technical.md,534,818,Z_{\rm source}={z_{\mathrm{sign}}}=\pm1,Z_source pm z_sign,153 11 129
+docs/tidal/tidal-technical.md,537,body,docs/tidal/tidal-technical.md,537,821,K_s({\xi_{\rm noise}};{z_{\mathrm{sign}}})=\tfrac12 e^{-\mathrm{i}{\xi_{\rm noise}} {z_{\mathrm{sign}}}},K_s e i xi_noise xi_noise z_sign z_sign,127 15 31 129 129 129 129
+docs/tidal/tidal-technical.md,538,body,docs/tidal/tidal-technical.md,538,822,"\left(e^{\mathrm{i}(\theta {z_{\mathrm{sign}}}-{\xi_{\rm noise}})}+\mathrm{i}s\,e^{-\mathrm{i}(\theta {z_{\mathrm{sign}}}-{\xi_{\rm noise}})}\right).",e e i i i s theta theta xi_noise xi_noise z_sign z_sign,15 15 31 31 31 81 99 99 129 129 129 129
+docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,825,K_s({\xi_{\rm noise}}){\rho_{\rm state}} K_s^\dagger({\xi_{\rm noise}}),K_s K_s dagger rho_state xi_noise xi_noise,127 127 47 55 129 129
+docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,825,2{d_{\mathrm{noise}}},d_noise,111
+docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,825,(1-e^{-4{d_{\mathrm{noise}}}})/2,d_noise e,111 15
+docs/tidal/tidal-technical.md,541,body,docs/tidal/tidal-technical.md,541,825,e^{-\mathrm{i}{\xi_{\rm noise}} {z_{\mathrm{sign}}}},e i xi_noise z_sign,15 31 129 129
+docs/tidal/tidal-technical.md,545,body,docs/tidal/tidal-technical.md,545,829,{\epsilon_{\mathrm{error}}}=(1-e^{-4{d_{\mathrm{noise}}}})/2,d_noise e epsilon_error,111 15 131
+docs/tidal/tidal-technical.md,545,body,docs/tidal/tidal-technical.md,545,829,{c_{\mathrm{phase}}}=(1-e^{-16{d_{\mathrm{noise}}}})/4,c_phase d_noise e,131 111 15
+docs/tidal/tidal-technical.md,548,body,docs/tidal/tidal-technical.md,548,832,"(\mathcal I_s{\rho_{\rm state}})_{z_{\rm sign}z_{\rm sign}}=\frac{1+s{z_{\mathrm{sign}}}(1-2{\epsilon_{\mathrm{error}}})}2\,{\rho_{\rm state}}_{z_{\rm sign}z_{\rm sign}},\qquad",epsilon_error mathcal_I_s rho_state rho_state s z_sign z_sign z_sign z_sign z_sign,131 131 55 55 81 129 129 129 129 129
+docs/tidal/tidal-technical.md,549,body,docs/tidal/tidal-technical.md,549,833,"(\mathcal I_s{\rho_{\rm state}})_{+-}=\mathrm{i}s {c_{\mathrm{phase}}}\,{\rho_{\rm state}}_{+-}.",c_phase i mathcal_I_s rho_state rho_state s,131 31 131 55 55 81
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,-e^{-2\mathrm{i}{\xi_{\rm noise}}}\sin(2{\xi_{\rm noise}})/2,e i sin xi_noise xi_noise,15 31 13 129 129
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,"\sqrt{p_{{\rm in},+}p_{{\rm in},-}}\leq1/2",leq p_in_minus p_in_plus sqrt,11 165 165 11
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,"p_{{\rm in},\pm}",p_in_minus p_in_plus,165 165
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,{\epsilon_{\mathrm{error}}},epsilon_error,131
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,{c_{\mathrm{phase}}},c_phase,131
+docs/tidal/tidal-technical.md,552,body,docs/tidal/tidal-technical.md,552,836,{\epsilon_{\mathrm{error}}}+{c_{\mathrm{phase}}},c_phase epsilon_error,131 131
+docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,5,843,10^{-5},,
+docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,7,845,10^{-3},,
+docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,9,847,10^{-1},,
+docs/tidal/tidal-technical.md,554,figure,examples/23-pulse/figures/pulse.tikz,11,849,10^{1},,
+docs/tidal/tidal-technical.md,556,body,docs/tidal/tidal-technical.md,556,882,{C_{\mathrm{spec}}}=1,C_spec,129
+docs/tidal/tidal-technical.md,556,body,docs/tidal/tidal-technical.md,556,882,{T_{\mathrm{pulse}}}=8,T_pulse,111
+docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,884,X_{\rm pointer}=+1,X_pointer,165
+docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,884,\langle F^2\rangle=2,F,123
+docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,884,2\int\omega {J_{\mathrm{spec}}}|\widetilde f_{\rm pulse}|^2d\omega=15\sqrt{\pi}{d_{\mathrm{noise}}}/(4\sqrt{1+{T_{\mathrm{pulse}}}^2}),J_spec T_pulse d d_noise f_pulse int omega omega pi sqrt sqrt,107 111 45 111 167 45 107 107 13 11 11
+docs/tidal/tidal-technical.md,558,body,docs/tidal/tidal-technical.md,558,884,\int\langle\partial_t H_{\rm energy}\rangle dt,H_energy d int partial t t,35 45 45 45 21 21
+docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,886,{P_{\mathrm{width}}}(1)=3/4,P_width,129
+docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,886,A_{\mathrm{pulse}}^2\sim1/(3{C_{\mathrm{spec}}}{T_{\mathrm{pulse}}}),A_pulse C_spec T_pulse sim,111 129 111 45
+docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,886,{d_{\mathrm{noise}}}\sim\pi/(3{T_{\mathrm{pulse}}}^5),T_pulse d_noise pi sim,111 111 13 45
+docs/tidal/tidal-technical.md,560,body,docs/tidal/tidal-technical.md,560,886,{C_{\mathrm{spec}}},C_spec,129
+docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,892,\theta,theta,99
+docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,892,(1-e^{-4{d_{\mathrm{noise}}}}\sin 2\theta)/2,d_noise e sin theta,111 15 13 99
+docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,892,{\delta_{\mathrm{angle}}},delta_angle,131
+docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,892,\pi/4,pi,13
+docs/tidal/tidal-technical.md,566,body,docs/tidal/tidal-technical.md,566,892,\sin^2{\delta_{\mathrm{angle}}},delta_angle sin,131 13
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,{T_{\mathrm{pulse}}},T_pulse,111
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,{J_{\mathrm{spec}}},J_spec,107
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,"[-{m_{\mathrm{window}}}{T_{\mathrm{pulse}}},{m_{\mathrm{window}}}{T_{\mathrm{pulse}}}]",T_pulse T_pulse m_window m_window,111 111 131 131
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,{m_{\mathrm{window}}}\to\infty,infty m_window to,11 131 121
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,L^1,L^1,59
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,|\sin|\leq1,leq sin,11 13
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,\|{J_{\mathrm{spec}}}\|_1,J_spec,107
+docs/tidal/tidal-technical.md,570,body,docs/tidal/tidal-technical.md,570,896,{T_{\mathrm{pulse}}},T_pulse,111
+docs/tidal/tidal-technical.md,574,body,docs/tidal/tidal-technical.md,574,900,Z_{\rm source}Z_{\rm pointer},Z_pointer Z_source,153 153
+docs/tidal/tidal-technical.md,578,body,docs/tidal/tidal-technical.md,578,904,"a_{\rm plus}|+,+,r_+\rangle+a_{\rm minus}|-,-,r_-\rangle",a_minus a_plus r_s r_s,129 129 127 127
+docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,912,H_{\rm base},H_base,147
+docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,912,{b_{\mathrm{bound}}},b_bound,147
+docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,912,F_j,F_j,119
+docs/tidal/tidal-technical.md,586,body,docs/tidal/tidal-technical.md,586,912,H_{\rm field},H_field,119
+docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,914,{W_{\mathrm{poly}}},W_poly,121
+docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,914,{W_{\mathrm{poly}}},W_poly,121
+docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,914,{L_{\mathrm{closed}}}=\overline {W_{\mathrm{poly}}},L_closed W_poly,147 121
+docs/tidal/tidal-technical.md,588,body,docs/tidal/tidal-technical.md,588,914,{\eta_{\mathrm{stable}}}>0,eta_stable,147
+docs/tidal/tidal-technical.md,592,body,docs/tidal/tidal-technical.md,592,918,"q_{\rm stable}[\psi]&=q_0[\psi]+\operatorname{Re}\langle\psi,{L_{\mathrm{closed}}}\psi\rangle+{\eta_{\mathrm{stable}}}\|{L_{\mathrm{closed}}}\psi\|^2,\\",L_closed L_closed eta_stable psi psi psi psi psi q_0 q_stable,147 147 147 55 55 55 55 55 147 167
+docs/tidal/tidal-technical.md,593,body,docs/tidal/tidal-technical.md,593,919,"\operatorname{Dom}(q_{\rm stable})&=\operatorname{Dom}((H_{\rm base}-{b_{\mathrm{bound}}})^{1/2})\cap \operatorname{Dom}({L_{\mathrm{closed}}}),\\",Dom Dom Dom H_base L_closed b_bound cap q_stable,121 121 121 147 147 147 157 167
+docs/tidal/tidal-technical.md,594,body,docs/tidal/tidal-technical.md,594,920,q_{\rm stable}[\psi]&=q_0[\psi]+{\eta_{\mathrm{stable}}}\|({L_{\mathrm{closed}}}+1/(2{\eta_{\mathrm{stable}}}))\psi\|^2-\|\psi\|^2/(4{\eta_{\mathrm{stable}}}).,L_closed eta_stable eta_stable eta_stable psi psi psi psi q_0 q_stable,147 147 147 147 55 55 55 55 147 167
+docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,924,q_0,q_0,147
+docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,924,H_{\rm base},H_base,147
+docs/tidal/tidal-technical.md,598,body,docs/tidal/tidal-technical.md,598,924,{b_{\mathrm{bound}}}-1/(4{\eta_{\mathrm{stable}}}),b_bound eta_stable,147 147
+docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,938,{\tau_{\mathrm{hold}}},tau_hold,133
+docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,938,P_s,P_s,133
+docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,938,{\lambda_{\mathrm{jump}}},lambda_jump,133
+docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,938,\operatorname{tr}(P_s{\rho_{\rm state}}),P_s rho_state,133 55
+docs/tidal/tidal-technical.md,612,body,docs/tidal/tidal-technical.md,612,938,P_s{\rho_{\rm state}} P_s/\operatorname{tr}(P_s{\rho_{\rm state}}),P_s P_s P_s rho_state rho_state,133 133 133 55 55
+docs/tidal/tidal-technical.md,614,body,docs/tidal/tidal-technical.md,614,940,\mathcal D_{\rm record}{\rho_{\rm state}}=\sum_s P_s{\rho_{\rm state}} P_s,P_s P_s mathcal_D_record rho_state rho_state s sum,133 133 133 55 55 81 45
+docs/tidal/tidal-technical.md,614,body,docs/tidal/tidal-technical.md,614,940,\mathcal D_{\rm record}^2=\mathcal D_{\rm record},mathcal_D_record mathcal_D_record,133 133
+docs/tidal/tidal-technical.md,617,body,docs/tidal/tidal-technical.md,617,943,"{\rho_{\rm state}}({\tau_{\mathrm{hold}}})={r_{\mathrm{keep}}}{\rho_{\rm state}}(0)+(1-{r_{\mathrm{keep}}})\mathcal D_{\rm record}{\rho_{\rm state}}(0),\qquad {r_{\mathrm{keep}}}=e^{-{\lambda_{\mathrm{jump}}}{\tau_{\mathrm{hold}}}}.",e lambda_jump mathcal_D_record r_keep r_keep r_keep rho_state rho_state rho_state tau_hold tau_hold,15 133 133 101 101 101 55 55 55 133 133
+docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,950,{U_{\rm record}},U_record,133
+docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,950,{U_{\rm record}},U_record,133
+docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,950,\psi,psi,55
+docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,950,s,s,81
+docs/tidal/tidal-technical.md,624,body,docs/tidal/tidal-technical.md,624,950,\langle\psi|{U_{\rm record}}^\dagger P_s {U_{\rm record}}|\psi\rangle=p_s,P_s U_record U_record dagger p_s psi psi,133 133 133 47 81 55 55
+docs/tidal/tidal-technical.md,627,body,docs/tidal/tidal-technical.md,627,953,P_{\rm return}={r_{\mathrm{keep}}}+(1-{r_{\mathrm{keep}}})(p_+^2+p_-^2),P_return p_minus p_plus r_keep r_keep,133 127 127 101 101
+docs/tidal/tidal-technical.md,628,body,docs/tidal/tidal-technical.md,628,954,=1-2(1-{r_{\mathrm{keep}}})p_+(1-p_+).,p_plus p_plus r_keep,127 127 101
+docs/tidal/tidal-technical.md,631,body,docs/tidal/tidal-technical.md,631,957,p_+=0.8,p_plus,127
+docs/tidal/tidal-technical.md,641,body,docs/tidal/tidal-technical.md,641,968,{t_{\mathrm{mode}}}=k\pi/16,k pi t_mode,9 13 95
+docs/tidal/tidal-technical.md,642,body,docs/tidal/tidal-technical.md,642,969,g_{\rm pointer}=k/128,g_pointer k,99 9
+docs/tidal/tidal-technical.md,643,body,docs/tidal/tidal-technical.md,643,970,{x_{\mathrm{time}}}=k/10,k x_time,9 137
+docs/tidal/tidal-technical.md,644,body,docs/tidal/tidal-technical.md,644,971,{t_{\mathrm{mode}}}=k/4,k t_mode,9 95
+docs/tidal/tidal-technical.md,645,body,docs/tidal/tidal-technical.md,645,972,{x_{\mathrm{sep}}}=k\pi/8,k pi x_sep,9 13 109
+docs/tidal/tidal-technical.md,646,body,docs/tidal/tidal-technical.md,646,973,{\Lambda_{\mathrm{cut}}}=k/4,Lambda_cut k,107 9
+docs/tidal/tidal-technical.md,647,body,docs/tidal/tidal-technical.md,647,974,{T_{\mathrm{pulse}}}=1/2+k/4,T_pulse k,111 9
+docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,977,4.94\times10^{-13},times,11
+docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,977,10^{-10},,
+docs/tidal/tidal-technical.md,649,body,docs/tidal/tidal-technical.md,649,977,-2\times10^{-16},times,11
+docs/tidal/tidal-technical.md,651,body,docs/tidal/tidal-technical.md,651,979,10^{-23},,

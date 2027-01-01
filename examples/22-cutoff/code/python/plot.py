@@ -90,8 +90,8 @@ def axis(x,y,w,h,xticks,yticks):
 # contrast remains.
 def cutoff():
     start()
-    label(120,153,r"\textbf{Sudden switching}")
-    label(358,153,r"\textbf{Smooth switching}")
+    label(120,153,r"\textbf{Loss exponent, sudden switch}")
+    label(358,153,r"\textbf{Loss exponent, smooth switch}")
     for left,top,idx,c in [(45,340,3,"Sea"),(270,1,4,"Rust")]:
         axis(left,37,170,95,[(j/4,str(j*2)) for j in range(5)],[(0,"0"),(.5,f"{top/2:g}"),(1,str(top))])
         line([(left+170*r[0]/8,37+95*r[idx]/top) for r in rows],c+",very thick")

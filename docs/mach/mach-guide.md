@@ -158,7 +158,7 @@ The quantity on the left measures how much mass is packed into a given radius. W
 
 ![A rising count of matter determines a radius and a scale for distances between layers](figures/matter.png)
 
-*Figure 1. Example 06. Both horizontal axes show the blue fraction. The left plot gives mass per step of an angle used to label the layers. On the right, the solid line gives radius and the dashed line converts a small angle step to distance.*
+*Figure 1. Example 06. Both horizontal axes show the blue fraction. The left plot gives rest mass per radian of shell angle times Newton's constant. On the right, the solid line gives radius and the dashed line converts a small angle step to distance.*
 
 ### Try the half-blue layer
 

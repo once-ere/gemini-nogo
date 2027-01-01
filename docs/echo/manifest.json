@@ -38,7 +38,7 @@
     },
     "docs/echo/echo-guide.pdf": {
       "bytes": 355445,
-      "sha256": "a54abc42b2e636c1cd3cb4fae30d923421205df38aa94589fad29b05bc3a8c00"
+      "sha256": "dca0367b64dda20681fcb2974dab5d7f0ebe76895702f39ebdb2f22f30d0b1be"
     },
     "docs/echo/echo-guide.tex": {
       "bytes": 55430,
@@ -50,7 +50,7 @@
     },
     "docs/echo/echo-technical.pdf": {
       "bytes": 480622,
-      "sha256": "394e535ef35d2a31d8b569cc7316ee0d1bd0f68ba2b95352b7c9995c0ad9f7dc"
+      "sha256": "5331cd09d8038975a57ec8ab7e1a139e9d2c48059c678000953d365c7a9b811e"
     },
     "docs/echo/echo-technical.tex": {
       "bytes": 88752,
@@ -178,7 +178,7 @@
     },
     "examples/01-expansion/figures/draw.pdf": {
       "bytes": 125652,
-      "sha256": "e555fb1b1edb6246660aa21797223916c546bcd736117a6ebed008a1a5524d03"
+      "sha256": "ce1e8af34b827259697e3974eb759f3458b86328c834dee7404c924a7b999ae2"
     },
     "examples/01-expansion/figures/draw.tex": {
       "bytes": 2716,
@@ -186,7 +186,7 @@
     },
     "examples/01-expansion/figures/history.pdf": {
       "bytes": 125643,
-      "sha256": "dfc28ed511df45a3e6a19174fce00b37043f662c182fa601ef400918afb05fcf"
+      "sha256": "acaa894a027c7b6560ca48a6f435b5b26f9201674ea6ae0f6c8f8fcde3ac681a"
     },
     "examples/01-expansion/figures/history.tikz": {
       "bytes": 2617,
@@ -318,7 +318,7 @@
     },
     "examples/02-light-echo/figures/draw.pdf": {
       "bytes": 146850,
-      "sha256": "d5bfcfa5aab53094c48bf89e77fb20dd73952536b0e4707a044a7efde9aed3cb"
+      "sha256": "1b31550247cf99720e2e08bb7f4c5a8c98ed1a4f36aab941e277677f07ef0c31"
     },
     "examples/02-light-echo/figures/draw.tex": {
       "bytes": 2719,
@@ -326,7 +326,7 @@
     },
     "examples/02-light-echo/figures/echo.pdf": {
       "bytes": 142041,
-      "sha256": "dcd2feaefe02e889f3b4e15f1abbf34495af1395759ae1503c9c600ec74ce5b5"
+      "sha256": "3ed11a5fa3addc749808f32a90ff0c5090c75751dd75e37138391c493b0b409b"
     },
     "examples/02-light-echo/figures/echo.tikz": {
       "bytes": 3516,
@@ -334,7 +334,7 @@
     },
     "examples/02-light-echo/figures/identification.pdf": {
       "bytes": 118844,
-      "sha256": "700e5c325919dfb0fdf1615bb1c1e4ee17c98bf4def0e43406d23f97578d1175"
+      "sha256": "90ce90f83b01f4421f03cbaa742474e56dde6d29ccd373491e946bfb2a635baa"
     },
     "examples/02-light-echo/figures/identification.tikz": {
       "bytes": 1497,
@@ -466,7 +466,7 @@
     },
     "examples/03-spin-spectrum/figures/draw.pdf": {
       "bytes": 143921,
-      "sha256": "ec7f9e9f8f9bca367114dded511d7baa743bc0a99a0edf73245d46afe80805e4"
+      "sha256": "e3339a27464df851a3914aaa79c54975f40ebeaf3f427f1db830d5de964f9811"
     },
     "examples/03-spin-spectrum/figures/draw.tex": {
       "bytes": 2797,
@@ -474,7 +474,7 @@
     },
     "examples/03-spin-spectrum/figures/levels.pdf": {
       "bytes": 143905,
-      "sha256": "ba3888db898cb94af8ccbdccd9be0f2e0a6dc96959b4bb62215fe971fbc1c4ee"
+      "sha256": "bd3033f7bf3bc742ec78af84f4ddf0d8a7cd340cd908045e1d4bdd112d48c01b"
     },
     "examples/03-spin-spectrum/figures/levels.tikz": {
       "bytes": 2753,
@@ -606,7 +606,7 @@
     },
     "examples/04-spinor-return/figures/draw.pdf": {
       "bytes": 141558,
-      "sha256": "173f1af4d45aaacd11794f10fd8285f942affdcf0c077b03cd9d45f0d5637c21"
+      "sha256": "997bb3fa0167423da54a24253a40b11153aee83d103e4dcf888e3a5588aafca1"
     },
     "examples/04-spinor-return/figures/draw.tex": {
       "bytes": 2877,
@@ -614,7 +614,7 @@
     },
     "examples/04-spinor-return/figures/transfer.pdf": {
       "bytes": 141541,
-      "sha256": "b02f492f7dd04313e6af2ab37ac2c140cfbe72e626d36d3aa9d7482ad05f25c6"
+      "sha256": "980d2263d88302229bc77ee81afaed0e50214295ba81c5df6462c71783346135"
     },
     "examples/04-spinor-return/figures/transfer.tikz": {
       "bytes": 2130,
@@ -746,7 +746,7 @@
     },
     "examples/05-lattice/figures/corners.pdf": {
       "bytes": 119152,
-      "sha256": "1ecd6f9cc867782400c4fe6a4aaa20309a299d830b93bf0c9c23b0af149a5acc"
+      "sha256": "69960ba004aef9d2ade4f1c706b65b6516daa4bcb45e4608738713e88cbb83a7"
     },
     "examples/05-lattice/figures/corners.tikz": {
       "bytes": 1862,
@@ -754,7 +754,7 @@
     },
     "examples/05-lattice/figures/draw.pdf": {
       "bytes": 119154,
-      "sha256": "c752575b3d9999e5e22190a2724f754b109ec3dde197377daf8891801f1a05c4"
+      "sha256": "404b76c69cc693c310eb43efbd3b5f26e0dda5c6b2c2f72fa6970960a4a0994b"
     },
     "examples/05-lattice/figures/draw.tex": {
       "bytes": 2792,
@@ -802,11 +802,11 @@
     },
     "output/pdf/echo-guide.pdf": {
       "bytes": 355445,
-      "sha256": "a54abc42b2e636c1cd3cb4fae30d923421205df38aa94589fad29b05bc3a8c00"
+      "sha256": "dca0367b64dda20681fcb2974dab5d7f0ebe76895702f39ebdb2f22f30d0b1be"
     },
     "output/pdf/echo-technical.pdf": {
       "bytes": 480622,
-      "sha256": "394e535ef35d2a31d8b569cc7316ee0d1bd0f68ba2b95352b7c9995c0ad9f7dc"
+      "sha256": "5331cd09d8038975a57ec8ab7e1a139e9d2c48059c678000953d365c7a9b811e"
     },
     "tools/compare.py": {
       "bytes": 2886,

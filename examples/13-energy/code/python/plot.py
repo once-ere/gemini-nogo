@@ -97,6 +97,7 @@ def energy():
     label(380,79,r"\textbf{Mixing present}","Rust")
     label(380,60,"Energy falls","Rust")
     label(380,28,r"\textbf{No mixing}","Sea")
+    label(172,10,"Scalar clock interval","Slate")
     save("energy")
 
 

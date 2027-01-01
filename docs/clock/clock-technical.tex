@@ -378,11 +378,11 @@ The packet space of section 03 includes both frequency signs. A particle interpr
 
 \clearpage\sectionhead{5}{Second quantization of the same law}
 
-The canonical anticommutation relations (CAR) for antilinear annihilators are
+An annihilator removes a fermion. It is antilinear in the test state, so multiplying that state by a complex number multiplies the operator by its complex conjugate. With the inner product antilinear in the first slot, the canonical anticommutation relations (CAR) are
 
-\(
-\{a(f),a(g)^*\}=(f,g)I,\qquad \{a(f),a(g)\}=0.
-\)
+\[\fitdisplay{
+\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0.
+}\]
 
 The mode notation may use a Fock representation with a flavor-invariant polarization. More generally use the Cauchy CAR algebra and its free evolution isomorphisms \citecode{D1}{https://arxiv.org/abs/1505.04298}. Flavor rotations define automorphisms \(\alpha_{\rm rot}(\xi_{\rm phase})\) preserving support, the adjoint and the CAR.
 
@@ -531,6 +531,7 @@ In general the extra power for constant \({H_{\mathrm{energy}}}\) is \(-{\gamma_
 \node[Rust,anchor=center] at (380,79) {\textbf{Mixing present}};
 \node[Rust,anchor=center] at (380,60) {Energy falls};
 \node[Sea,anchor=center] at (380,28) {\textbf{No mixing}};
+\node[Slate,anchor=center] at (172,10) {Scalar clock interval};
 \end{tikzpicture}
 %
 }
@@ -560,7 +561,7 @@ The factor four counts spin and antiparticles within each species. Expanding the
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
 \node[Ink,anchor=center] at (120,154) {\textbf{Occupation per mode}};
-\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per momentum step}};
+\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per unit momentum}};
 \draw[Rule] (36.000,37.000) -- (210.000,37.000);
 \node[Slate,anchor=east] at (33,37) {0};
 \draw[Rule] (36.000,85.000) -- (210.000,85.000);
@@ -596,7 +597,7 @@ The factor four counts spin and antiparticles within each species. Expanding the
 %
 }
 
-\captionline{Figure 4. Example 14. Occupations fall monotonically, while the energy peaks at nonzero momentum because the integrand includes \({x_{\mathrm{mom}}}^3\). The right panel uses the dimensionless radiation normalization of section 11. The integral includes the tail beyond 12.}
+\captionline{Figure 4. Example 14. Occupations fall monotonically, while the energy per unit dimensionless momentum peaks away from zero because the integrand includes \({x_{\mathrm{mom}}}^3\). The right panel uses the dimensionless radiation normalization of section 11. The integral includes the tail beyond 12.}
 
 At \({x_{\mathrm{mom}}}=1\) and \(V=1/2\) the remaining off-diagonal entry is approximately 0.037435. The stress tensor sees the trace over flavor, which is independent of \(V\).
 
@@ -656,7 +657,7 @@ Use \(da/d{y_{\mathrm{time}}}=a{h_{\mathrm{rate}}}\) in taking the derivative. I
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
 \node[Ink,anchor=center] at (117,154) {\textbf{Expansion rate}};
-\node[Ink,anchor=center] at (353,154) {\textbf{Relative increase in ppm}};
+\node[Ink,anchor=center] at (353,154) {\textbf{Increase in parts per million}};
 \draw[Rule] (36.000,37.000) -- (210.000,37.000);
 \node[Slate,anchor=east] at (33,37.0) {0};
 \draw[Rule] (36.000,84.525) -- (210.000,84.525);
@@ -708,7 +709,7 @@ Use \(da/d{y_{\mathrm{time}}}=a{h_{\mathrm{rate}}}\) in taking the derivative. I
 %
 }
 
-\captionline{Figure 5. Example 15. Set \({s_{\mathrm{clock}}}=0.6\), \({r_{\mathrm{rad}}}=0.64\), \(g_*=0.01\). On the right \(h_{\rm classical}=\sqrt {D_{\mathrm{source}}}\) omits the anomaly. At \(a=1\) the fractional increase is 11.610191 parts per million. At \(a=2\) it is 0.529694.}
+\captionline{Figure 5. Example 15. Set \({s_{\mathrm{clock}}}=0.6\), \({r_{\mathrm{rad}}}=0.64\), \(g_*=0.01\). On the right \(h_{\rm classical}=\sqrt {D_{\mathrm{source}}}\) omits the anomaly. At \(a=1\) the fractional increase is 11.610191 parts per million. At \(a=2\) it is 0.529694 parts per million.}
 
 {\bfseries\color{Ink}Existence in this family.} If \(4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}(1)<1\), the discriminant stays positive for all \(a\geq1\). The positive smooth right side gives a unique solution by quadrature \({y_{\mathrm{time}}}-{y_{\mathrm{time}}}_0=\int_1^a da_{\rm int}/(a_{\rm int} {h_{\mathrm{rate}}}(a_{\rm int}))\). The integral diverges as \(a\to\infty\). This proves future evolution for every finite proper time. It supplies no continuation through a past branch merger.
 

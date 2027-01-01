@@ -1,7 +1,7 @@
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
 \node[Ink,anchor=center] at (120,154) {\textbf{Occupation per mode}};
-\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per momentum step}};
+\node[Ink,anchor=center] at (350,154) {\textbf{Radiation per unit momentum}};
 \draw[Rule] (36.000,37.000) -- (210.000,37.000);
 \node[Slate,anchor=east] at (33,37) {0};
 \draw[Rule] (36.000,85.000) -- (210.000,85.000);

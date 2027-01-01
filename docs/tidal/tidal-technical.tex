@@ -380,7 +380,7 @@ For \(g_{\rm source}=g_{\rm pointer}=1/4\) this gives \(\theta=\pi/4\). Any init
 \node[Slate,anchor=center] at (55,74) {$-1$};
 \draw[Sea,very thick,->] (139.134,41.806) -- (129.755,38.961) -- (120.000,38.000);
 \node[Slate,anchor=center] at (116,11) {Complex displacement};
-\node[Ink,anchor=center] at (345,153) {\textbf{What remains?}};
+\node[Ink,anchor=center] at (345,153) {\textbf{Mean count and signal}};
 \draw[Rule] (260.000,37.000) -- (442.000,37.000);
 \node[Slate,anchor=east] at (257,37) {0};
 \draw[Rule] (260.000,85.000) -- (442.000,85.000);
@@ -393,12 +393,14 @@ For \(g_{\rm source}=g_{\rm pointer}=1/4\) this gives \(\theta=\pi/4\). Any init
 \draw[Slate] (260.000,133.000) -- (260.000,37.000) -- (442.000,37.000);
 \draw[Sea,thick,dashed] (260.000,37.000) -- (265.688,37.461) -- (271.375,38.827) -- (277.062,41.045) -- (282.750,44.029) -- (288.438,47.666) -- (294.125,51.816) -- (299.812,56.318) -- (305.500,61.000) -- (311.188,65.682) -- (316.875,70.184) -- (322.562,74.334) -- (328.250,77.971) -- (333.938,80.955) -- (339.625,83.173) -- (345.312,84.539) -- (351.000,85.000) -- (356.688,84.539) -- (362.375,83.173) -- (368.062,80.955) -- (373.750,77.971) -- (379.438,74.334) -- (385.125,70.184) -- (390.812,65.682) -- (396.500,61.000) -- (402.188,56.318) -- (407.875,51.816) -- (413.562,47.666) -- (419.250,44.029) -- (424.938,41.045) -- (430.625,38.827) -- (436.312,37.461) -- (442.000,37.000);
 \draw[Rust,very thick] (260.000,37.000) -- (265.688,37.030) -- (271.375,37.236) -- (277.062,37.770) -- (282.750,38.746) -- (288.438,40.227) -- (294.125,42.225) -- (299.812,44.713) -- (305.500,47.633) -- (311.188,50.908) -- (316.875,54.461) -- (322.562,58.214) -- (328.250,62.104) -- (333.938,66.076) -- (339.625,70.094) -- (345.312,74.131) -- (351.000,78.173) -- (356.688,82.215) -- (362.375,86.261) -- (368.062,90.320) -- (373.750,94.401) -- (379.438,98.514) -- (385.125,102.662) -- (390.812,106.834) -- (396.500,111.005) -- (402.188,115.122) -- (407.875,119.105) -- (413.562,122.844) -- (419.250,126.205) -- (424.938,129.036) -- (430.625,131.190) -- (436.312,132.540) -- (442.000,133.000);
-\node[Slate,anchor=center] at (351,10) {Time in radians};
+\node[Rust,anchor=center] at (309,120) {Signal (solid)};
+\node[Sea,anchor=center] at (313,105) {Count (dashed)};
+\node[Slate,anchor=center] at (351,10) {Oscillator phase in radians};
 \end{tikzpicture}
 %
 }
 
-\captionline{Figure 1. Example 17. A source in \(Z_{\rm source}=+1\), pointer in \(X_{\rm pointer}=+1\) and field vacuum. Left, the displacement of the \({q_{\rm force}}=1/2\) branch in the complex plane. Right, the dashed mean graviton count returns to zero as the solid pointer signal reaches one.}
+\captionline{Figure 1. Example 17. A source in \(Z_{\rm source}=+1\), pointer in \(X_{\rm pointer}=+1\) and field vacuum. Left, the displacement of the \({q_{\rm force}}=1/2\) branch in the complex plane. Right, the dashed mean occupation, averaged over both branches, returns to zero as the solid pointer signal reaches one.}
 
 The two pointer components experience forces \(1/2\) and 0. The first has amplitude \({\alpha_{\rm disp}}=(e^{-\mathrm{i}{t_{\mathrm{mode}}}}-1)/2\). Averaging their occupation gives \(\bar n=|{\alpha_{\rm disp}}|^2/2=(1-\cos {t_{\mathrm{mode}}})/4\). Interaction energy is \(\operatorname{Re}{\alpha_{\rm disp}}/2=-\bar n\). Their sum stays zero, including at half a period when \(\bar n=1/2\).
 
@@ -574,7 +576,7 @@ Discarding the counter-rotating terms leaves only the first two states for this 
 %
 }
 
-\captionline{Figure 4. Example 20. Left, the solid full-chain prediction falls below the dashed two-state calculation. Right, the solid field energy and dashed interaction energy together replace the energy lost by the matter. The latter need not be positive in general.}
+\captionline{Figure 4. Example 20. Left, the solid full-chain prediction falls below the dashed two-state calculation. Right, the solid field energy and dashed interaction energy together replace the energy lost by the matter. The interaction energy can have either sign in general.}
 
 At \({t_{\mathrm{mode}}}=6\) the ground probability is 0.700220 versus 0.758720 in the rotating-wave comparison. The matter and oscillator exchange energy. Conservation of the full Hamiltonian gives
 
@@ -710,8 +712,8 @@ At fixed positive width this tends to a finite value. It diverges when the width
 \par\noindent\makebox[\linewidth][c]{%
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
-\node[Ink,anchor=center] at (120,153) {\textbf{Sudden switching}};
-\node[Ink,anchor=center] at (358,153) {\textbf{Smooth switching}};
+\node[Ink,anchor=center] at (120,153) {\textbf{Loss exponent, sudden switch}};
+\node[Ink,anchor=center] at (358,153) {\textbf{Loss exponent, smooth switch}};
 \draw[Rule] (45.000,37.000) -- (215.000,37.000);
 \node[Slate,anchor=east] at (42,37) {0};
 \draw[Rule] (45.000,84.500) -- (215.000,84.500);

@@ -87,10 +87,12 @@ def axis(x,y,w,h,xticks,yticks):
 # factors at the equator.
 def matter():
     start()
-    label(122,153,r"\textbf{Tagged rest mass}")
+    label(122,153,r"\textbf{Scaled rest mass per radian}")
     label(353,153,r"\textbf{Reconstructed lengths}")
     for x in (32,265):
         axis(x,37,177,96,[(0,"0"),(.5,"0.5"),(1,"1")],[(0,"0"),(.5,"7"),(1,"14")])
+    # The sampled ordinate is Newton's constant times the derivative of
+    # rest mass with respect to shell angle. Horizontal position is fraction.
     line([(32+177*u,37+96*w/14) for u,w,*_ in rows],"Sea,very thick")
     for index,color in [(3,"Sea"),(4,"Rust")]:
         pts=[(265+177*r[0],37+96*r[index]/14) for r in rows]

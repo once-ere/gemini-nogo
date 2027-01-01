@@ -202,7 +202,7 @@ Imagine sorting the particles by momentum. At each value there are two combinati
 
 ![The left graph shows the chance of finding a particle in a mode and the right graph shows the energy contribution](figures/radiation.png)
 
-*Figure 4. Example 14. The left graph shows the probability of occupying each available state. The right graph adds up contributions to the energy. Both horizontal axes use the same momentum scale.*
+*Figure 4. Example 14. The left graph shows the probability of occupying each available state. On the right, the area under the curve gives the radiation contribution. The total includes the tail beyond 12. Both horizontal axes use the same momentum scale.*
 
 ### Why is there a hill on the right?
 
@@ -228,7 +228,7 @@ The first term comes from the special clock. The second comes from the quantum r
 
 ![Expansion slows as the scale factor grows and the small extra correction falls even faster](figures/expansion.png)
 
-*Figure 5. Example 15. On the left is the corrected rate. The right graph magnifies the increase over the simple formula above. The unit ppm means parts per million.*
+*Figure 5. Example 15. On the left is the corrected rate. The right graph magnifies the increase over the simple formula above. One part per million means an increase of one millionth of the original value.*
 
 ### Work it out at twice the size
 

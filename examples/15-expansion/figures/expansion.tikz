@@ -1,7 +1,7 @@
 \begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\small]
 \fill[Mist,rounded corners=5pt] (0,0) rectangle (470,170);
 \node[Ink,anchor=center] at (117,154) {\textbf{Expansion rate}};
-\node[Ink,anchor=center] at (353,154) {\textbf{Relative increase in ppm}};
+\node[Ink,anchor=center] at (353,154) {\textbf{Increase in parts per million}};
 \draw[Rule] (36.000,37.000) -- (210.000,37.000);
 \node[Slate,anchor=east] at (33,37.0) {0};
 \draw[Rule] (36.000,84.525) -- (210.000,84.525);

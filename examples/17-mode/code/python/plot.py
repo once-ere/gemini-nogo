@@ -91,7 +91,10 @@ def axis(x,y,w,h,xticks,yticks):
 def mode():
     start()
     label(117,153,r"\textbf{One orbit of the field}")
-    # The positive branch displacement has a radius of 1/2.
+    # The positive branch displacement is (exp(-i t_mode) - 1)/2.
+    # Its real part is -2 times the mean occupation. The circle of radius
+    # 1/2 fixes the magnitude of the imaginary part. Its sign reverses
+    # halfway through the orbit. Both axes have 100 points per unit.
     line([(42,88),(197,88)],"Slate,->")
     line([(170,26),(170,147)],"Rule")
     arc=[(170-200*r[1],88-100*r[1]**.5*(max(0,2-4*r[1]))**.5*(1 if i<=16 else -1)) for i,r in enumerate(rows)]
@@ -101,11 +104,15 @@ def mode():
     label(55,74,"$-1$","Slate")
     line(arc[6:9],"Sea,very thick,->")
     label(116,11,"Complex displacement","Slate")
-    label(345,153,r"\textbf{What remains?}")
+    label(345,153,r"\textbf{Mean count and signal}")
     axis(260,37,182,96,[(0,"0"),(.5,r"$\pi$"),(1,r"$2\pi$")],[(0,"0"),(.5,"0.5"),(1,"1")])
     for idx,c in [(1,"Sea,thick,dashed"),(4,"Rust,very thick")]:
         line([(260+182*i/32,37+96*r[idx]) for i,r in enumerate(rows)],c)
-    label(351,10,"Time in radians","Slate")
+    # The signal rises to one. The occupation peaks at one half and
+    # vanishes again. Label both in the free space above the early orbit.
+    label(309,120,"Signal (solid)","Rust")
+    label(313,105,"Count (dashed)","Sea")
+    label(351,10,"Oscillator phase in radians","Slate")
     save("mode")
 
 

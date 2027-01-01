@@ -262,11 +262,11 @@ The packet space of section 03 includes both frequency signs. A particle interpr
 
 ## 05  Second quantization of the same law
 
-The canonical anticommutation relations (CAR) for antilinear annihilators are
+An annihilator removes a fermion. It is antilinear in the test state, so multiplying that state by a complex number multiplies the operator by its complex conjugate. With the inner product antilinear in the first slot, the canonical anticommutation relations (CAR) are
 
-$
-\{a(f),a(g)^*\}=(f,g)I,\qquad \{a(f),a(g)\}=0.
-$
+$$
+\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0.
+$$
 
 The mode notation may use a Fock representation with a flavor-invariant polarization. More generally use the Cauchy CAR algebra and its free evolution isomorphisms [D1]. Flavor rotations define automorphisms $\alpha_{\rm rot}(\xi_{\rm phase})$ preserving support, the adjoint and the CAR.
 
@@ -387,7 +387,7 @@ The factor four counts spin and antiparticles within each species. Expanding the
 
 ![Two occupation curves and the energy spectrum of their sum](figures/radiation.png)
 
-*Figure 4. Example 14. Occupations fall monotonically, while the energy peaks at nonzero momentum because the integrand includes ${x_{\mathrm{mom}}}^3$. The right panel uses the dimensionless radiation normalization of section 11. The integral includes the tail beyond 12.*
+*Figure 4. Example 14. Occupations fall monotonically, while the energy per unit dimensionless momentum peaks away from zero because the integrand includes ${x_{\mathrm{mom}}}^3$. The right panel uses the dimensionless radiation normalization of section 11. The integral includes the tail beyond 12.*
 
 At ${x_{\mathrm{mom}}}=1$ and $V=1/2$ the remaining off-diagonal entry is approximately 0.037435. The stress tensor sees the trace over flavor, which is independent of $V$.
 
@@ -445,7 +445,7 @@ Use $da/d{y_{\mathrm{time}}}=a{h_{\mathrm{rate}}}$ in taking the derivative. Ins
 
 ![The expansion rate falls with scale factor and the anomaly correction falls from 11.61 parts per million](figures/expansion.png)
 
-*Figure 5. Example 15. Set ${s_{\mathrm{clock}}}=0.6$, ${r_{\mathrm{rad}}}=0.64$, $g_*=0.01$. On the right $h_{\rm classical}=\sqrt {D_{\mathrm{source}}}$ omits the anomaly. At $a=1$ the fractional increase is 11.610191 parts per million. At $a=2$ it is 0.529694.*
+*Figure 5. Example 15. Set ${s_{\mathrm{clock}}}=0.6$, ${r_{\mathrm{rad}}}=0.64$, $g_*=0.01$. On the right $h_{\rm classical}=\sqrt {D_{\mathrm{source}}}$ omits the anomaly. At $a=1$ the fractional increase is 11.610191 parts per million. At $a=2$ it is 0.529694 parts per million.*
 
 **Existence in this family.** If $4{\alpha_{\mathrm{trace}}} {D_{\mathrm{source}}}(1)<1$, the discriminant stays positive for all $a\geq1$. The positive smooth right side gives a unique solution by quadrature ${y_{\mathrm{time}}}-{y_{\mathrm{time}}}_0=\int_1^a da_{\rm int}/(a_{\rm int} {h_{\mathrm{rate}}}(a_{\rm int}))$. The integral diverges as $a\to\infty$. This proves future evolution for every finite proper time. It supplies no continuation through a past branch merger.
 

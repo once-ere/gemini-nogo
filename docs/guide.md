@@ -291,7 +291,7 @@ $$
 {x_{\mathrm{rate}}}(1-{x_{\mathrm{rate}}})={y_{\mathrm{density}}} .
 $$
 
-![Graph of x times one minus x. The maximum is one quarter at x equal to one half.](figures/bounce.png)
+![The product of the scaled squared expansion rate and one minus that rate peaks at one quarter when the scaled squared rate is one half.](figures/bounce.png)
 
 *Figure 4. Trace the horizontal line for 0.16. It meets the curve twice. Move it up to one quarter and the two answers meet.*
 

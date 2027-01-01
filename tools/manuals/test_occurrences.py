@@ -92,6 +92,19 @@ class NotationTests(unittest.TestCase):
             self.assertEqual(Counter(math_names(left[-1][3])), Counter(math_names(right[-1][1])))
             self.assertNotEqual(left[-1][3], right[-1][1])
 
+    def test_broken_display_is_never_silently_skipped(self):
+        # A reader sees these operators even when an inline-only scan does not.
+        with TemporaryDirectory() as folder:
+            page = Path(folder) / "chapter.md"
+            page.write_text("$\nX+Y\n$\n", encoding="utf8")
+            with self.assertRaisesRegex(ValueError, "Unpaired math delimiter"):
+                list(expressions(page))
+
+    def test_field_relation(self):
+        self.assert_names(
+            r"\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I",
+            "c_fermion", "f", "c_fermion", "f_ref", "f", "f_ref", "I")
+
     def test_guide_shell_commands(self):
         # A command can quote two shell variables on one line. No commands
         # should then appear in the list of mathematical expressions.
