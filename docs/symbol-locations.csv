@@ -12,6 +12,7 @@ A,program match,examples/14-radiation/code/python/main.py,1,38
 A,program match,examples/17-mode/code/python/main.py,1,40
 A,program match,examples/20-exchange/code/python/main.py,1,39
 A,program match,examples/23-pulse/code/python/plot.py,1,94
+A,program match,handoff/claude-fable/README.md,1,30
 A,program match,tools/check_model.py,20,16 18 18 18 19 20 24 37 41 41 50 52 58 62 64 65 66 78 85 244
 A,program match,tools/clock/check.py,23,162 164 166 167 168 176 177 178 180 183 185 186 186 188 193 195 197 200 203 205 242 244 279
 A,program match,tools/clock/package.py,2,70 71
@@ -456,6 +457,9 @@ A,text match,examples/clock-comparison.txt,23,15 17 19 20 21 29 30 31 33 36 38 3
 A,text match,examples/comparison.txt,15,23 24 25 27 30 38 40 46 68 69 88 108 110 112 116
 A,text match,examples/mach-comparison.txt,22,16 17 20 26 27 28 30 33 36 46 52 56 77 84 90 94 112 132 138 147 152 154
 A,text match,examples/tidal-comparison.txt,27,16 18 20 22 29 30 31 33 36 38 47 48 54 59 59 73 76 80 91 99 101 117 135 145 149 160 166
+A,text match,handoff/claude-fable/HANDOFF.md,25,5 5 5 5 5 5 5 5 5 7 7 7 7 7 9 9 9 9 9 9 9 19 37 42 44
+A,text match,handoff/claude-fable/README.md,10,5 5 5 5 7 7 7 7 7 70
+A,text match,handoff/claude-fable/verify.py,1,81
 A,text match,instructions.md,216,7 7 7 7 7 7 9 9 11 13 13 13 15 27 27 31 33 37 39 43 45 49 49 55 55 57 57 57 61 61 65 67 71 71 73 73 73 87 87 89 89 89 91 91 99 99 103 103 105 105 105 107 119 119 121 121 121 123 123 125 127 131 131 135 135 137 137 137 139 145 151 151 153 153 153 155 157 167 167 169 169 169 173 177 183 183 185 185 185 187 189 199 199 201 201 201 205 211 215 215 217 217 217 219 219 219 221 223 223 225 225 227 231 231 233 233 233 235 235 247 247 249 249 249 259 263 263 265 265 265 267 267 275 279 279 281 281 281 291 295 295 297 297 297 299 307 311 311 313 313 313 315 317 319 321 323 327 327 329 329 329 331 331 337 337 343 343 345 345 345 347 351 359 359 361 361 361 363 363 375 375 377 377 377 379 387 391 391 393 393 393 395 399 401 407 407 409 409 409 413 415 423 423 425 425 425 429 431 439 439 441 441 441 443 445 447
 A,text match,provenance/checks.txt,12,4 8 8 17 19 25 29 31 32 33 45 52
 A,text match,tools/check_model.py,2,167 241
@@ -604,6 +608,8 @@ B,program match,examples/22-cutoff/code/c/instructions.md,1,80
 B,program match,examples/23-pulse/code/c/instructions.md,1,80
 B,program match,examples/24-turn-times/code/c/instructions.md,1,80
 B,program match,examples/25-time-limit/code/c/instructions.md,1,80
+B,program match,handoff/claude-fable/README.md,2,43 104
+B,program match,handoff/claude-fable/verify.py,1,148
 B,program match,tools/check_model.py,7,28 32 33 96 96 96 101
 B,program match,tools/clock/build-c.sh,1,18
 B,program match,tools/clock/check.py,3,186 205 244
@@ -749,6 +755,7 @@ B,text match,examples/MACH.md,1,181
 B,text match,examples/README.md,1,179
 B,text match,examples/TIDAL.md,1,191
 B,text match,examples/clock-comparison.txt,3,39 58 97
+B,text match,handoff/claude-fable/START.txt,1,1
 B,text match,instructions.md,4,33 219 235 267
 B,text match,tools/manuals/README.md,1,395
 B,typeset equation,docs/clock/clock-guide.tex,5,128 290 290 294 294
@@ -1063,6 +1070,7 @@ D,program match,examples/22-cutoff/code/matlab/instructions.md,1,58
 D,program match,examples/23-pulse/code/matlab/instructions.md,1,58
 D,program match,examples/24-turn-times/code/matlab/instructions.md,1,58
 D,program match,examples/25-time-limit/code/matlab/instructions.md,1,58
+D,program match,handoff/claude-fable/README.md,1,16
 D,program match,tools/check_model.py,10,96 97 101 101 101 101 101 115 131 133
 D,program match,tools/clock/run.py,1,13
 D,program match,tools/mach/run.py,1,13
@@ -1933,6 +1941,7 @@ H,program match,examples/13-energy/code/matlab/clock_energy.m,3,51 62 63
 H,program match,examples/15-expansion/code/python/plot.py,1,101
 H,program match,examples/18-instrument/code/python/reversal.py,4,59 64 71 72
 H,program match,examples/20-exchange/code/matlab/tidal_exchange.m,2,55 56
+H,program match,handoff/claude-fable/README.md,1,30
 H,program match,tools/check_model.py,15,14 14 77 78 79 137 140 141 142 144 147 148 239 239 263
 H,program match,tools/clock/check.py,8,35 51 51 55 75 76 260 262
 H,program match,tools/manuals/definitions.py,5,31 85 93 93 127
@@ -5062,6 +5071,7 @@ a,program match,examples/23-pulse/code/rust/Cargo.toml,2,10 10
 a,program match,examples/23-pulse/code/rust/src/main.rs,6,50 51 51 53 53 59
 a,program match,examples/24-turn-times/code/rust/Cargo.toml,2,10 10
 a,program match,examples/25-time-limit/code/rust/Cargo.toml,2,10 10
+a,program match,handoff/claude-fable/verify.py,4,1 69 128 132
 a,program match,tools/check_model.py,24,13 13 22 23 32 38 39 42 45 45 46 52 54 62 63 66 69 69 71 88 119 120 125 223
 a,program match,tools/clock/build-c.sh,1,20
 a,program match,tools/clock/check.py,67,23 42 46 47 49 51 51 52 52 54 55 55 91 92 92 95 96 97 97 98 98 101 101 101 102 102 103 105 151 151 166 166 167 167 173 175 176 177 180 180 185 186 190 193 203 210 217 217 226 226 242 254 260 262 264 266 266 269 270 278 278 279 285 285 286 294 321
@@ -5513,6 +5523,10 @@ a,text match,examples/clock-comparison.txt,38,4 4 19 19 20 20 26 28 29 30 33 33 
 a,text match,examples/comparison.txt,40,4 4 16 20 22 23 24 27 27 37 39 40 41 45 45 45 47 52 53 54 56 64 68 70 73 78 80 88 89 90 102 108 110 112 113 113 114 116 121 122
 a,text match,examples/mach-comparison.txt,31,4 4 15 16 23 25 26 27 30 30 43 47 54 73 81 86 87 96 103 107 112 116 117 128 131 137 138 138 147 160 160
 a,text match,examples/tidal-comparison.txt,32,4 4 16 18 20 26 28 29 30 33 33 50 55 59 60 60 63 67 70 74 80 85 87 91 95 108 112 136 149 160 161 167
+a,text match,handoff/claude-fable/HANDOFF.md,27,5 5 5 5 7 7 7 9 9 9 13 19 19 19 21 21 21 21 21 21 34 35 41 42 49 77 77
+a,text match,handoff/claude-fable/README.md,25,5 5 5 5 5 5 7 7 7 7 7 25 25 25 25 36 47 49 59 70 70 101 113 113 117
+a,text match,handoff/claude-fable/START.txt,3,1 1 1
+a,text match,handoff/claude-fable/verify.py,4,81 107 134 134
 a,text match,instructions.md,300,7 7 7 7 9 11 11 11 13 13 13 15 19 19 19 19 21 21 21 25 25 25 27 27 31 31 33 37 37 39 43 43 43 45 45 45 45 49 49 55 55 55 55 57 57 61 61 61 63 65 65 65 65 67 71 71 71 71 73 73 75 75 77 77 81 87 87 87 87 89 89 91 91 93 95 95 103 103 103 103 105 105 107 107 107 113 119 119 119 119 121 121 123 123 125 125 125 125 127 129 129 131 135 135 135 135 137 137 143 145 147 151 151 151 151 153 153 155 167 167 167 167 169 169 171 175 177 177 183 183 183 183 185 185 189 193 195 199 199 199 199 201 201 203 205 205 207 215 215 215 215 217 217 219 219 221 223 231 231 231 231 233 233 235 237 241 241 243 247 247 247 247 249 249 251 251 263 263 263 263 265 265 267 273 279 279 279 279 281 281 283 283 285 285 285 287 287 295 295 295 295 297 297 299 299 299 301 301 303 305 307 311 311 311 311 313 313 319 321 323 327 327 327 327 329 329 331 331 331 333 335 335 337 339 343 343 343 343 345 345 347 349 349 351 353 355 359 359 359 359 361 361 367 369 375 375 375 375 377 377 391 391 391 391 393 393 395 401 407 407 407 407 409 409 413 413 415 423 423 423 423 425 425 427 427 431 431 431 439 439 439 439 441 441 443 449 449 457 459 459
 a,text match,provenance/checks.txt,15,5 6 9 12 12 13 19 21 29 30 33 36 36 38 55
 a,text match,tools/check_model.py,2,151 167
@@ -5872,6 +5886,7 @@ b,program match,examples/21-distance/code/wolfram/main.wls,5,51 53 53 53 53
 b,program match,examples/22-cutoff/code/c/main.c,2,47 48
 b,program match,examples/23-pulse/code/c/main.c,2,46 47
 b,program match,examples/23-pulse/code/python/plot.py,2,100 101
+b,program match,handoff/claude-fable/verify.py,8,34 36 38 38 38 87 90 92
 b,program match,tools/check_model.py,8,13 13 22 23 32 119 120 125
 b,program match,tools/clock/check.py,5,50 51 51 52 52
 b,program match,tools/clock/package.py,2,51 51
@@ -6044,6 +6059,7 @@ backslash,equation,README.md,1,127
 backslash,equation,docs/build-verification.md,1,117
 backslash,equation,docs/technical.md,2,117 229
 backslash,equation,tools/manuals/README.md,1,117
+backslash,text match,handoff/claude-fable/README.md,1,7
 backslash,typeset equation,docs/technical.tex,2,194 324
 bar_E_frame,equation,README.md,1,197
 bar_E_frame,equation,docs/build-verification.md,1,187
@@ -6245,6 +6261,8 @@ c,program match,examples/25-time-limit/code/c/CMakeLists.txt,1,7
 c,program match,examples/25-time-limit/code/c/instructions.md,6,46 66 83 91 91 117
 c,program match,examples/25-time-limit/code/python/plot.py,4,45 46 54 55
 c,program match,examples/README.md,2,231 231
+c,program match,handoff/claude-fable/README.md,2,28 32
+c,program match,handoff/claude-fable/verify.py,3,18 111 111
 c,program match,tools/check_model.py,7,13 13 22 22 22 23 32
 c,program match,tools/clock/build-c.sh,2,18 22
 c,program match,tools/clock/check.py,5,11 68 69 69 71
@@ -6313,6 +6331,7 @@ c,text match,examples/clock-comparison.txt,1,159
 c,text match,examples/comparison.txt,1,137
 c,text match,examples/mach-comparison.txt,1,173
 c,text match,examples/tidal-comparison.txt,1,184
+c,text match,handoff/claude-fable/HANDOFF.md,1,43
 c,text match,instructions.md,1,115
 c,text match,tools/check_model.py,1,167
 c,typeset equation,docs/clock/clock-guide.tex,1,88
@@ -7257,6 +7276,7 @@ d,program match,examples/25-time-limit/code/c/instructions.md,1,58
 d,program match,examples/25-time-limit/code/c/main.c,1,50
 d,program match,examples/25-time-limit/code/maple/main.mpl,1,47
 d,program match,examples/25-time-limit/code/matlab/mach_window.m,3,56 56 57
+d,program match,handoff/claude-fable/verify.py,1,63
 d,program match,tools/check_model.py,22,31 32 32 33 33 96 96 96 96 101 101 101 114 115 115 115 143 143 144 144 147 148
 d,program match,tools/clock/check.py,11,92 93 93 112 113 310 311 311 312 313 313
 d,program match,tools/clock/package.py,3,68 70 71
@@ -8131,6 +8151,7 @@ dot,text match,examples/CLOCK.md,2,45 155
 dot,text match,examples/MACH.md,3,45 119 155
 dot,text match,examples/README.md,3,45 105 153
 dot,text match,examples/TIDAL.md,2,45 165
+dot,text match,handoff/claude-fable/README.md,2,7 7
 dot,text match,instructions.md,1,7
 dot,text match,tools/manuals/README.md,4,45 165 213 369
 dot,typeset equation,docs/clock/clock-guide.tex,1,142
@@ -9802,6 +9823,7 @@ f,program match,examples/24-turn-times/code/maple/instructions.md,1,58
 f,program match,examples/24-turn-times/code/python/plot.py,5,51 51 51 56 56
 f,program match,examples/25-time-limit/code/maple/instructions.md,1,58
 f,program match,examples/25-time-limit/code/python/plot.py,5,50 50 50 55 55
+f,program match,handoff/claude-fable/verify.py,7,39 47 57 63 67 70 121
 f,program match,tools/check_model.py,2,178 178
 f,program match,tools/clock/check.py,16,83 84 84 89 89 89 89 129 131 135 139 305 308 311 313 313
 f,program match,tools/clock/package.py,9,28 28 28 30 32 34 37 39 40
@@ -11053,6 +11075,7 @@ int,program match,examples/22-cutoff/code/c/main.c,3,47 53 56
 int,program match,examples/23-pulse/code/c/main.c,3,46 52 55
 int,program match,examples/24-turn-times/code/c/main.c,2,39 41
 int,program match,examples/25-time-limit/code/c/main.c,2,39 41
+int,program match,handoff/claude-fable/verify.py,1,91
 int,program match,tools/clock/check.py,3,51 139 308
 int,program match,tools/clock/package.py,1,68
 int,program match,tools/compare.py,2,26 31
@@ -12634,9 +12657,11 @@ log,equation,tools/manuals/README.md,1,15
 log,program match,examples/19-memory/code/c/main.c,1,53
 log,program match,examples/19-memory/code/matlab/tidal_memory.m,2,52 55
 log,program match,examples/19-memory/code/python/main.py,3,39 51 54
+log,program match,handoff/claude-fable/README.md,1,30
 log,program match,tools/edition.py,6,140 142 143 146 146 147
 log,program match,tools/manuals/identities.py,2,10 96
 log,program match,tools/tidal/check.py,2,76 82
+log,text match,handoff/claude-fable/HANDOFF.md,1,34
 log,typeset equation,docs/clock/clock-guide.tex,1,74
 log,typeset equation,docs/clock/clock-technical.tex,1,74
 log,typeset equation,docs/echo/echo-guide.tex,1,74
@@ -13565,6 +13590,7 @@ n,program match,examples/25-time-limit/code/maple/main.mpl,2,47 50
 n,program match,examples/25-time-limit/code/matlab/mach_window.m,2,56 57
 n,program match,examples/25-time-limit/code/python/plot.py,1,62
 n,program match,examples/25-time-limit/code/wolfram/main.wls,1,54
+n,program match,handoff/claude-fable/verify.py,5,63 63 87 92 116
 n,program match,tools/check_model.py,6,157 157 162 164 164 166
 n,program match,tools/clock/check.py,7,44 45 46 46 46 316 316
 n,program match,tools/clock/package.py,5,51 51 81 81 108
@@ -13892,6 +13918,7 @@ ne,program match,examples/22-cutoff/code/wolfram/instructions.md,1,63
 ne,program match,examples/23-pulse/code/wolfram/instructions.md,1,63
 ne,program match,examples/24-turn-times/code/wolfram/instructions.md,1,63
 ne,program match,examples/25-time-limit/code/wolfram/instructions.md,1,63
+ne,program match,handoff/claude-fable/README.md,4,44 81 105 109
 ne,program match,tools/manuals/README.md,2,483 499
 ne,program match,tools/manuals/definitions.py,1,188
 ne,program match,tools/manuals/recipes.py,1,134
@@ -15282,6 +15309,7 @@ q,program match,examples/12-pairs/code/c/main.c,4,56 59 62 62
 q,program match,examples/12-pairs/code/matlab/clock_pairs.m,3,54 55 55
 q,program match,examples/12-pairs/code/rust/src/main.rs,3,50 51 51
 q,program match,examples/12-pairs/code/wolfram/main.wls,3,52 53 53
+q,program match,handoff/claude-fable/verify.py,1,104
 q,program match,tools/check_model.py,26,13 13 32 33 103 103 103 105 106 106 116 122 125 125 135 135 136 136 137 140 140 141 142 142 147 147
 q,program match,tools/clock/check.py,5,53 55 57 61 61
 q,program match,tools/clock/run.py,1,70
@@ -15451,6 +15479,7 @@ r,program match,examples/25-time-limit/code/python/plot.py,4,41 54 55 80
 r,program match,examples/CLOCK.md,1,226
 r,program match,examples/MACH.md,1,226
 r,program match,examples/TIDAL.md,1,241
+r,program match,handoff/claude-fable/verify.py,1,39
 r,program match,tools/check_model.py,6,117 117 119 120 125 242
 r,program match,tools/clock/check.py,8,82 89 92 98 102 119 119 119
 r,program match,tools/clock/package.py,6,51 68 70 71 75 81
@@ -16201,6 +16230,9 @@ s,text match,examples/clock-comparison.txt,1,57
 s,text match,examples/comparison.txt,1,39
 s,text match,examples/mach-comparison.txt,2,39 61
 s,text match,examples/tidal-comparison.txt,2,41 51
+s,text match,handoff/claude-fable/HANDOFF.md,7,9 9 15 15 21 43 43
+s,text match,handoff/claude-fable/README.md,5,5 36 36 66 66
+s,text match,handoff/claude-fable/verify.py,2,107 110
 s,text match,instructions.md,13,7 39 45 45 45 61 99 141 147 159 235 315 319
 s,text match,provenance/checks.txt,1,51
 s,text match,tools/check_model.py,1,265
@@ -17574,6 +17606,7 @@ sum,program match,examples/16-visibility/code/c/main.c,3,56 64 66
 sum,program match,examples/16-visibility/code/rust/src/main.rs,1,64
 sum,program match,examples/20-exchange/code/matlab/tidal_exchange.m,1,66
 sum,program match,examples/21-distance/code/rust/src/main.rs,1,57
+sum,program match,handoff/claude-fable/verify.py,2,53 56
 sum,program match,tools/check_model.py,8,47 63 101 104 131 191 230 233
 sum,program match,tools/clock/check.py,11,37 70 76 195 200 208 218 227 247 257 269
 sum,program match,tools/mach/check.py,3,221 243 296
@@ -17782,6 +17815,7 @@ sum,text match,examples/clock-comparison.txt,8,48 53 61 71 80 100 110 122
 sum,text match,examples/comparison.txt,4,104 114 121 124
 sum,text match,examples/mach-comparison.txt,3,45 67 120
 sum,text match,examples/tidal-comparison.txt,3,17 18 22
+sum,text match,handoff/claude-fable/HANDOFF.md,1,5
 sum,text match,instructions.md,19,113 125 129 129 131 143 161 209 223 225 237 241 251 269 273 275 287 339 339
 sum,text match,provenance/checks.txt,2,14 30
 sum,text match,tools/manuals/README.md,17,9 31 33 45 49 143 167 213 219 237 253 261 297 303 309 323 327
@@ -17889,6 +17923,7 @@ t,program match,examples/23-pulse/code/rust/src/main.rs,5,49 50 50 52 55
 t,program match,examples/23-pulse/code/wolfram/main.wls,8,52 52 52 53 55 55 56 56
 t,program match,examples/24-turn-times/code/python/plot.py,2,46 47
 t,program match,examples/25-time-limit/code/python/plot.py,2,45 46
+t,program match,handoff/claude-fable/verify.py,1,36
 t,program match,tools/check_model.py,17,170 170 171 171 222 222 223 226 236 252 255 258 259 259 259 262 262
 t,program match,tools/clock/check.py,23,31 32 34 38 59 61 67 71 73 74 74 78 79 79 79 79 114 115 116 121 121 261 263
 t,program match,tools/mach/check.py,16,92 92 118 121 121 124 131 132 134 253 268 269 309 310 332 335
@@ -19207,6 +19242,7 @@ times,text match,examples/clock-comparison.txt,3,67 96 102
 times,text match,examples/comparison.txt,5,35 76 83 93 123
 times,text match,examples/mach-comparison.txt,2,41 47
 times,text match,examples/tidal-comparison.txt,5,41 85 86 90 113
+times,text match,handoff/claude-fable/HANDOFF.md,1,19
 times,text match,instructions.md,18,59 83 93 97 109 129 141 145 147 239 267 271 315 339 349 349 351 369
 times,text match,provenance/checks.txt,5,37 45 51 51 51
 times,text match,tools/check_model.py,1,112
