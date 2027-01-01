@@ -16,6 +16,8 @@
 
 **I1 and the time limit.** I1 asks for trapping inside the recovered spacetime. Its central worldline ends at t = pi, excluded. Delta_window is pi minus t_A. Only a positive value admits this crossing and a later trapped interval for the chosen layer.
 
+**Reading the derivation.** The angle eta_shell measures progress from the turn at maximum size. It is positive during collapse. The center reaches its singularity at the excluded upper time limit. A singularity here means that the matter density grows without bound.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.

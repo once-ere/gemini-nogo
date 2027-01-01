@@ -8,11 +8,11 @@
 
 **Names and indices.** A subscript is part of the name. A letter with a descriptive subscript identifies one quantity. In plain text a separating underscore introduces that description. A numbered subscript on a vector selects a component. In data tables $k$ counts rows from zero. E followed by digits labels an example. In square brackets a letter and number identify a source. A sum or integral binds its counting or integration variable only within that expression.
 
-**Arithmetic.** Let $x$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
+**Arithmetic.** Let $x_{\rm scalar}$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x_{\rm scalar}^2$ squares a number, $\sqrt{x_{\rm scalar}}$ takes its nonnegative square root and $x_{\rm scalar}^{-1}$ gives its reciprocal for nonzero $x_{\rm scalar}$. $|x_{\rm scalar}|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
 
 **Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine $\cos$ and sine $\sin$ give horizontal and vertical positions on the unit circle. Tangent $\tan$ is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
 
-**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+**Accuracy.** $\exp(x_{\rm scalar})=e^{x_{\rm scalar}}$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
 
 ### Gravity, geometry and clocks
 
@@ -40,9 +40,9 @@
 
 ### Calculus, matrices and tensors
 
-**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ denotes structural equivalence or a stated approximation. $\Rightarrow$ means implies. $\neg$ negates a statement.
+**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. Two dots as in $\ddot a$ take two time derivatives, one dot takes one. A prime $^\prime$ on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x^{n_{\rm order}})$ limits magnitude by a constant times $|x|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
@@ -52,7 +52,7 @@
 
 ### Quantum operators and domains
 
-**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f'$, $\langle f|f'\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
+**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f_{\rm ref}$, $\langle f|f_{\rm ref}\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
@@ -64,7 +64,7 @@
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
@@ -120,7 +120,7 @@
 
 **Light fronts.** The future null directions $k_+,k_-$ follow light away from and toward the center. $\theta_\pm$ are their fractional area rates in the stated normalization. A future trapped sphere has both negative. A marginal one here has zero outward rate and negative inward rate. $R=2m_{\rm enc}$ is the equality to test on contraction. Locating a global event horizon would need additional information about the future.
 
-**Boundary.** A tube is the family of marginal spheres as the layer changes. $t_A$ is the formal crossing time, $f_{\rm cross}$ its angular factor, $\eta_A$ its shell phase and $X_A$ the radial scale there. $X_A^2-(t_A')^2>0$ means a spacelike tube. Only crossings inside the allowed time interval count.
+**Boundary.** A tube is the family of marginal spheres as the layer changes. $t_A$ is the formal crossing time, $f_{\rm cross}$ its angular factor, $\eta_A$ its shell phase and $X_A$ the radial scale there. $t_A'=dt_A/d\chi$ is the change in crossing time per unit shell angle. $X_A^2-(t_A')^2>0$ means a spacelike tube. Only crossings inside the allowed time interval count.
 
 **Graph.** An edge joins two points by a spatial geodesic of length $d_{\rm edge}$. The Wilson coefficient $r_W$ adds a scalar term that breaks ordinary chiral symmetry. The Frobenius norm is the square root of the sum of squared entry magnitudes. The measured anticommutator norm is $2|r_W|/d_{\rm edge}$ for this link.
 
@@ -130,17 +130,17 @@
 
 **Regularity.** Shell crossing would bring distinct material layers into contact at finite radius. Positivity of the radial scale in the stated interval prevents the corresponding degeneration here. A removable coordinate zero at the equator is handled by a limit. ${\lambda_{\rm ray}}$ in the light-ray equation is an affine parameter, chosen so the tangent transports itself along the ray. The Raychaudhuri equation gives the change of expansion along the rays.
 
-**Symmetry.** ${\Phi_{\rm iso}}$ is a candidate isometry and $C_{\rm shift}$ a possible additive shift of time. The Ricci eigenvector specifies the matter direction. A rotational orbit is the sphere reached by acting on a point with all rotations. $h_{\rm spin}$ measures helicity and $N_{\rm modes}$ counts retained fermion modes. Angular coordinates are $\theta_{\rm polar},\phi_{\rm azimuth}$. The unit vector $\mathbf n$ gives a point on a unit two-sphere.
+**Symmetry.** ${\Phi_{\rm iso}}$ is a candidate isometry and $C_{\rm shift}$ a possible additive shift of time. The Ricci eigenvector specifies the matter direction. A rotational orbit is the sphere reached by acting on a point with all rotations. $\lambda_{\rm spin}$ measures helicity and $N_{\rm modes}$ counts retained fermion modes. Angular coordinates are $\theta_{\rm polar},\phi_{\rm azimuth}$. The unit vector $\mathbf n$ gives a point on a unit two-sphere. $d\Omega_{\rm sphere}^2$ is the squared line element on a unit round two-sphere.
 
 **Spinor.** $\mu_{\rm probe}$ is the mass of a test Dirac field with no assumed effect on this dust solution. The antipodal map acts on the covering sphere. Equivariance requires transformed spinor values to agree with the chosen lift. $dV_t$ is the volume measure on the time slice.
 
-**Discrete operator.** $i,j$ index vertices, $n_{ij}$ is a unit edge tangent and $U_{{\rm edge},ij}$ transports spinor components between frames. $D_{\rm edge}$ is a block of the proposed graph operator. $j_{\rm edge}$ numbers the sampled lengths. The ordinary chiral defect is the size of the anticommutator with $\gamma_5$. A nonzero value establishes the failure of that premise. It supplies no continuum limit.
+**Discrete operator.** $i,j$ index vertices, $n_{ij}$ is a unit edge tangent and $U_{{\rm edge},ij}$ transports spinor components between frames. $D_{\rm edge}$ is a block of the proposed graph operator. $j_{\rm edge}$ numbers the sampled lengths. The ordinary chiral defect is the size of the anticommutator with $\gamma_5$. A nonzero value establishes the failure of that premise. It supplies no continuum limit. $\chi_{\rm run}$ is the material angle integrated from the center to the selected layer.
 
 ### Further notation for the derivations
 
-**Geometry and spin.** $q$ is a point of the unit three-sphere written as a unit quaternion, a real number and three imaginary components of total squared length one. $q$ and $-q$ represent the same place. $\phi_{\rm azimuth}$ is the azimuthal angle. $\psi'$ denotes a second spinor in the conserved inner product. $S^2$ is a unit two-sphere and $S$ without an exponent is the length profile of the matter shells.
+**Geometry and spin.** $q$ is a point of the unit three-sphere written as a unit quaternion, a real number and three imaginary components of total squared length one. $q$ and $-q$ represent the same place. $\phi_{\rm azimuth}$ is the azimuthal angle. $\psi_{\rm ref}$ denotes a second spinor in the conserved inner product. $S^2$ is a unit two-sphere and $S$ without an exponent is the length profile of the matter shells.
 
-**Kinematics.** $p,p'$ denote two momenta in the flat-space theorem. Null momentum has zero squared spacetime length. A boost relates frames moving uniformly relative to one another. Dotted and undotted Greek indices in the supercharge equation identify the two conjugate types of spinor component. A hat as in $\hat 0$ on a component labels a unit frame direction. $\circ$ composes maps, rightmost first. $\mathfrak{so}(3)$ is the algebra of infinitesimal spatial rotations, represented by real antisymmetric three by three matrices.
+**Kinematics.** $p,p_{\rm ref}$ denote two momenta in the flat-space theorem. Null momentum has zero squared spacetime length. A boost relates frames moving uniformly relative to one another. Dotted and undotted Greek indices in the supercharge equation identify the two conjugate types of spinor component. A hat as in $\hat 0$ on a component labels a unit frame direction. $\circ$ composes maps, rightmost first. $\mathfrak{so}(3)$ is the algebra of infinitesimal spatial rotations, represented by real antisymmetric three by three matrices.
 
 **Calculus.** $\arcsin$ gives the inverse sine between $-\pi/2$ and $\pi/2$. A circle between maps denotes composition, with the right map applied first. A double dot denotes two derivatives in proper time. A dagger is the adjoint. $\propto$ means proportional to, and $\log$ denotes the natural logarithm. $\partial_a R$ is the derivative of the area radius with respect to coordinate number $a$.
 
@@ -152,7 +152,7 @@
 
 **Rays.** $k_{\rm ray}$ is the tangent of a null geodesic with affine parameter $\lambda_{\rm ray}$. Its covariant derivative along itself vanishes. $\theta_{\rm ray}$ is the fractional area derivative with respect to that parameter. The normalized directions $k_\pm$ used for the two expansions have unit time component at the sphere. Along a whole ray that normalization need not be affine. A positive rescaling changes the magnitude of an expansion and preserves its sign.
 
-**Geometry.** The two angles $\theta_{\rm polar}$ and $\phi_{\rm azimuth}$ give direction on a sphere. The bold unit vector gives the same direction in three Cartesian components. $K_i$ is relative acceleration divided by separation along direction $i$. $R_{ab}$ is the Ricci tensor, while $R$ without indices is the area radius. $X_A$ and $\eta_A$ denote the radial scale and phase evaluated on the marginal sphere. The zero subscript indicates evaluation at maximum size.
+**Geometry.** The two angles $\theta_{\rm polar}$ and $\phi_{\rm azimuth}$ give direction on a sphere. The bold unit vector gives the same direction in three Cartesian components. $K_i$ is relative acceleration divided by separation along direction $i$. $R_{ab}$ is the Ricci tensor, while $R$ without indices is the area radius. $X_A$ and $\eta_A$ denote the radial scale and phase evaluated on the marginal sphere. The zero subscript indicates evaluation at maximum size. $\operatorname{adj}(i)$ lists vertices joined to vertex $i$ by an edge.
 
 **Discrete spinors.** $\gamma(n_{ij})$ contracts Euclidean gamma matrices with the unit tangent. $U_{{\rm edge},ij}$ carries a spinor from vertex $j$ to vertex $i$. Its inverse transports in the opposite direction. $\gamma_4$ is the extra Euclidean time matrix. Each matrix squares to the identity and distinct orthogonal directions anticommute. The angle brackets in field expectations denote the mean in the specified quantum state.
 
@@ -210,11 +210,11 @@ Use hypersurface-orthogonal geodesic dust $U=\partial_t$, $T_{ab}=\rho U_a U_b$ 
 
 ### Constraint and evolution
 
-For the unit two-sphere line element $d\Omega^2$, the spherical dust equations [L1] on the open cap read
+For the unit two-sphere line element $d\Omega_{\rm sphere}^2$, the spherical dust equations [L1] on the open cap read
 
 $$
 \begin{aligned}
-ds^2&=dt^2-{X_{\mathrm{rad}}}^2 d\chi^2-R^2d\Omega^2,\qquad {X_{\mathrm{rad}}}=R'/\sqrt{1+2{E_{\mathrm{shell}}}}=R'/\cos\chi,\\
+ds^2&=dt^2-{X_{\mathrm{rad}}}^2 d\chi^2-R^2d\Omega_{\rm sphere}^2,\qquad {X_{\mathrm{rad}}}=R'/\sqrt{1+2{E_{\mathrm{shell}}}}=R'/\cos\chi,\\
 \dot R^2&=2{m_{\mathrm{enc}}}/R-{u_{\mathrm{dust}}},\qquad \ddot R=-{m_{\mathrm{enc}}}/R^2,\qquad \dot {m_{\mathrm{enc}}}=0,\\
 {m_{\mathrm{enc}}}'&=4\pi G\rho R^2R',\qquad {w_{\mathrm{dust}}}=4\pi G\rho R^2 {X_{\mathrm{rad}}} .
 \end{aligned}
@@ -223,12 +223,12 @@ $$
 The mixed equation gives $\partial_t(R'/{X_{\mathrm{rad}}})=0$. The last equality for ${w_{\mathrm{dust}}}$ follows by integrating density over a proper shell. Conservation gives $\partial_t(\rho {X_{\mathrm{rad}}} R^2)=0$ and $U({u_{\mathrm{dust}}})=0$, so each species is conserved. The invariant mass in length units satisfies $2{m_{\mathrm{enc}}}/R=1+g^{ab}\partial_aR\partial_bR$. A regular center imposes ${m_{\mathrm{enc}}}(0)=0$ in the radial variable.
 
 $$
-{m_{\mathrm{enc}}}(\chi)=\int_0^\chi {w_{\mathrm{dust}}}(x)\cos x\,dx,\qquad S({u_{\mathrm{dust}}})=\frac{{m_{\mathrm{enc}}}(\chi)}{\sin^3\chi},\qquad R_0=2S\sin\chi .
+{m_{\mathrm{enc}}}(\chi)=\int_0^\chi {w_{\mathrm{dust}}}(\chi_{\rm run})\cos\chi_{\rm run}\,d\chi_{\rm run},\qquad S({u_{\mathrm{dust}}})=\frac{{m_{\mathrm{enc}}}(\chi)}{\sin^3\chi},\qquad R_0=2S\sin\chi .
 $$
 
 **Admissibility test.** Require the recovered $S$ to extend smoothly to $[0,1]$ with ${L_{\mathrm{dust}}}=S(0)>0$ and $S_u=dS/d{u_{\mathrm{dust}}}\geq0$. Equivalently ${w_{\mathrm{dust}}}={u_{\mathrm{dust}}}(3S+2{u_{\mathrm{dust}}}S_u)$ for such an $S$. Then ${X_{\mathrm{rad}}}_0=2(S+2{u_{\mathrm{dust}}}S_u)$ and the initial extrinsic curvature vanishes. The acceleration equation applies at rest by the spatial Einstein equation. The squared constraint alone would allow spurious waiting solutions.
 
-**Constraint check.** At rest let $d\ell={X_{\mathrm{rad}}}_0\,d\chi$. Then $R_{0,\ell}=\cos\chi$. The scalar curvature of $d\ell^2+R_0^2d\Omega^2$ is $-4R_{0,\ell\ell}/R_0+2(1-R_{0,\ell}^2)/R_0^2$. Substitution gives $4\sin\chi/({X_{\mathrm{rad}}}_0R_0)+2{u_{\mathrm{dust}}}/R_0^2=16\pi G\rho_0$, using $2{m_{\mathrm{enc}}}={u_{\mathrm{dust}}}R_0$. The momentum constraint vanishes since the extrinsic curvature and comoving momentum density both vanish.
+**Constraint check.** At rest let $d\ell={X_{\mathrm{rad}}}_0\,d\chi$. Then $R_{0,\ell}=\cos\chi$. The scalar curvature of $d\ell^2+R_0^2d\Omega_{\rm sphere}^2$ is $-4R_{0,\ell\ell}/R_0+2(1-R_{0,\ell}^2)/R_0^2$. Substitution gives $4\sin\chi/({X_{\mathrm{rad}}}_0R_0)+2{u_{\mathrm{dust}}}/R_0^2=16\pi G\rho_0$, using $2{m_{\mathrm{enc}}}={u_{\mathrm{dust}}}R_0$. The momentum constraint vanishes since the extrinsic curvature and comoving momentum density both vanish.
 
 ## 04  A regular spacetime on the common interval
 
@@ -349,7 +349,7 @@ These normalizations need not be affine. Positive rescaling preserves the signs.
 | 2.320332 | $0$ at the exact root | $-0.145637$ |
 | 2.545153 | $-0.007580$ | $-0.154480$ |
 
-At the crossing $R=2{m_{\mathrm{enc}}}\simeq5.493128$ and $\dot R=-1/5$. The normal still travels locally at the speed of light. Area stops increasing because the geometry contracts. Time reflection sends $\theta_+(t)$ to $-\theta_-(-t)$.
+At the crossing $R=2{m_{\mathrm{enc}}}\approx 5.493128$ and $\dot R=-1/5$. The normal still travels locally at the speed of light. Area stops increasing because the geometry contracts. Time reflection sends $\theta_+(t)$ to $-\theta_-(-t)$.
 
 > At $t=0$ the extrinsic curvature of the whole slice vanishes. The null expansions of any two-sided surface contained in it are opposite mean curvatures. Even a distorted surface in that slice cannot be strictly trapped.
 
@@ -365,7 +365,7 @@ The sign of $t_A'$ in the interior is that of ${f_{\mathrm{cross}}}-(1+2{u_{\mat
 
 ![Only the descending part of the formal curve enters the spacetime, where it bounds a shaded wedge](figures/tube.png)
 
-*Figure 4. Example 09. The upper horizontal line is the excluded time $\pi$. As time increases from 0 to $\pi$, the open physical branch moves from $\chi=\pi/2$ toward $\chi\simeq1.287075$.*
+*Figure 4. Example 09. The upper horizontal line is the excluded time $\pi$. As time increases from 0 to $\pi$, the open physical branch moves from $\chi=\pi/2$ toward $\chi\approx 1.287075$.*
 
 ### Signature and orientation
 
@@ -382,7 +382,7 @@ On $S^3$ the equator is itself a sphere, doubly marginal at rest. On $\mathbb{RP
 
 ## 10  A quantum field on the recovered geometry
 
-The spatial double can be written as unit quaternions $q=(\cos\chi,\sin\chi\,\mathbf n)$, with $\mathbf n\in S^2$ and $0\leq\chi\leq\pi$. The quotient uses $q\sim-q$. Left multiplication of an oriented imaginary quaternion basis by $q$ gives three independent vectors equivariant under the antipodal differential. They descend to the quotient. Orthonormalize in the smooth spatial metric and adjoin $U$. This constructs a global tetrad even where spherical coordinates fail.
+The spatial double can be written as unit quaternions $q=(\cos\chi,\sin\chi\,\mathbf n)$, with $\mathbf n\in S^2$ and $0\leq\chi\leq\pi$. The quotient identifies $q$ with $-q$. Left multiplication of an oriented imaginary quaternion basis by $q$ gives three independent vectors equivariant under the antipodal differential. They descend to the quotient. Orthonormalize in the smooth spatial metric and adjoin $U$. This constructs a global tetrad even where spherical coordinates fail.
 
 **Spin convention.** Use the trivial spin lift relative to this oriented framing as a fixed field law. On the quotient the other lift twists around the noncontractible loop. Our selection is a convention for the probe. The classical uniqueness statement is independent of it. A tetrad rotation changes component expressions without changing the metric or free fall.
 
@@ -392,12 +392,12 @@ For a real constant mass ${\mu_{\mathrm{probe}}}\geq0$ use the spin connection o
 
 $$
 (i\gamma^a\nabla_a-{\mu_{\mathrm{probe}}})\psi=0,\qquad
-(\psi,\psi')_t=\int_{\Sigma_t}\bar\psi\gamma^a U_a\psi'\,dV_t .
+(\psi,\psi_{\rm ref})_t=\int_{\Sigma_t}\bar\psi\gamma^a U_a\psi_{\rm ref}\,dV_t .
 $$
 
-The adjoint equation gives $\nabla_a(\bar\psi\gamma^a\psi')=0$. The integrand for $\psi'=\psi$ is $\psi^\dagger\psi$. Compact slices have no flux boundary. The well-posed Dirac evolution therefore extends to unitary maps between the completed Cauchy spaces. These are two-time maps in a varying geometry.
+The adjoint equation gives $\nabla_a(\bar\psi\gamma^a\psi_{\rm ref})=0$. The integrand for $\psi_{\rm ref}=\psi$ is $\psi^\dagger\psi$. Compact slices have no flux boundary. The well-posed Dirac evolution therefore extends to unitary maps between the completed Cauchy spaces. These are two-time maps in a varying geometry.
 
-Take the canonical anticommutation relation algebra on the solution Hilbert space. With annihilation antilinear, $\{c_{\rm fermion}(f),c_{\rm fermion}(f')^*\}=(f,f')I$ and $\{c_{\rm fermion}(f),c_{\rm fermion}(f')\}=0$. The causal Dirac propagator gives the local field construction [G3]. Global hyperbolicity and spin permit Hadamard states [D1], whose short-distance singularities have the required local form.
+Take the canonical anticommutation relation algebra on the solution Hilbert space. With annihilation antilinear, $\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I$ and $\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0$. The causal Dirac propagator gives the local field construction [G3]. Global hyperbolicity and spin permit Hadamard states [D1], whose short-distance singularities have the required local form.
 
 > The field is a free probe. Choosing a state requires more information. No expectation value of its stress tensor enters the reconstruction. A self-consistent quantum source could change both the geometry and the strong Mach result.
 
@@ -444,9 +444,9 @@ $$
 
 ### 3. Weinberg–Witten
 
-For a Lorentz-covariant conserved current the charged massless bound concerns $|{h_{\mathrm{spin}}}|>1/2$. For a Lorentz-covariant conserved stress tensor carrying four-momentum the bound concerns $|{h_{\mathrm{spin}}}|>1$ [T3]. The proof compares matrix elements between massless one-particle states at different momenta and takes a forward limit.
+For a Lorentz-covariant conserved current the charged massless bound concerns $|{\lambda_{\mathrm{spin}}}|>1/2$. For a Lorentz-covariant conserved stress tensor carrying four-momentum the bound concerns $|{\lambda_{\mathrm{spin}}}|>1$ [T3]. The proof compares matrix elements between massless one-particle states at different momenta and takes a forward limit.
 
-**Explicit failure for both statements.** There is no commuting spacetime translation four-tuple $P_a$ with a Lorentz orbit of null momentum eigenstates. The comparison of $p$ and $p'$ by global boosts fails. Local conservation, including that of the Dirac current, remains meaningful. A massless spinor itself lies below both exclusions. This gives no example of a charged massless spin-three-halves particle or a composite graviton.
+**Explicit failure for both statements.** There is no commuting spacetime translation four-tuple $P_a$ with a Lorentz orbit of null momentum eigenstates. The comparison of $p$ and $p_{\rm ref}$ by global boosts fails. Local conservation, including that of the Dirac current, remains meaningful. A massless spinor itself lies below both exclusions. This gives no example of a charged massless spin-three-halves particle or a composite graviton.
 
 ## 13  A regulator that fails a lattice premise
 
@@ -458,14 +458,14 @@ On the $t=0$ slice take a finite irregular graph of short geodesic edges. Use fo
 
 $$
 {D_{\mathrm{edge}}}_{ij}=\frac{(\gamma(n_{ij})-{r_{\mathrm{W}}}I)U_{{\rm edge},ij}}{2{d_{\mathrm{edge}}}_{ij}},\qquad
-{D_{\mathrm{edge}}}_{ii}=\sum_{j\sim i}\frac{{r_{\mathrm{W}}}I}{2{d_{\mathrm{edge}}}_{ij}} .
+{D_{\mathrm{edge}}}_{ii}=\sum_{j\in\operatorname{adj}(i)}\frac{{r_{\mathrm{W}}}I}{2{d_{\mathrm{edge}}}_{ij}} .
 $$
 
 Nonedges give zero. Reversing the tangent makes the kinetic part skew-adjoint in counting measure. The Wilson part is a covariant graph Laplacian with positive edge weights for ${r_{\mathrm{W}}}>0$. A centered Euclidean time difference with $\gamma_4$ can be appended on an auxiliary time grid. It leaves the equal-time spatial blocks unchanged.
 
 ![The anticommutator norm is zero without the Wilson term and increases on short edges when it is present](figures/wilson.png)
 
-*Figure 5. Example 10. A radial edge from the center has ${d_{\mathrm{edge}}}=\int_0^\chi {X_{\mathrm{rad}}}_0\,dx=8\chi-3\sin 2\chi$. Sixteen edge tests compare ${r_{\mathrm{W}}}=1$ with ${r_{\mathrm{W}}}=0$.*
+*Figure 5. Example 10. A radial edge from the center has ${d_{\mathrm{edge}}}=\int_0^\chi {X_{\mathrm{rad}}}_0(\chi_{\rm run})\,d\chi_{\rm run}=8\chi-3\sin 2\chi$. Sixteen edge tests compare ${r_{\mathrm{W}}}=1$ with ${r_{\mathrm{W}}}=0$.*
 
 On any edge $\{\gamma_5,{D_{\mathrm{edge}}}\}_{ij}=-{r_{\mathrm{W}}}\gamma_5 U_{{\rm edge},ij}/{d_{\mathrm{edge}}}_{ij}$. Its Frobenius norm is $2|{r_{\mathrm{W}}}|/{d_{\mathrm{edge}}}_{ij}$ since the spin matrices are unitary. The first nonzero value is about $20.2742$. This explicitly breaks exact naive chirality. There is also no periodic four-momentum symbol on this irregular graph. We have proved neither convergence of this discretization nor absence of doublers.
 
@@ -589,11 +589,11 @@ $$
 t_A=(1+24s_{\rm dust}/25)\left(2\arcsin(1/5)+2\sqrt{24}/25\right).
 $$
 
-Since the common domain ends at $\pi$, this sphere has a future trapped interval precisely when
+A future trapped interval for this sphere requires $\Delta_{\rm window}=\pi-t_A>0$. Equivalently,
 
 $$
 0\leq s_{\rm dust}<\frac{25}{24}
-\left(\frac{\pi}{2\arcsin(1/5)+2\sqrt{24}/25}-1\right)\simeq 3.076571 .
+\left(\frac{\pi}{2\arcsin(1/5)+2\sqrt{24}/25}-1\right)\approx  3.076571 .
 $$
 
 The outer light front has zero expansion at the crossing and negative expansion immediately afterwards. Equality at the upper bound puts the root at the excluded endpoint. The radius printed beyond it is a formal continuation of one shell calculation.

@@ -71,17 +71,31 @@ FORMULAS = {
     "technical": (
         r"\xi_{t+T_{\rm lap}}", r"\sum_{N_{\rm shell}={N_{\rm shell}}_0}",
         r"(-1)^{h_{\rm corner}}", r"\widehat{F_{\rm map}}_{p_{\rm point}}",
+        r"H_{\rm Dirac}(m_{\rm fermion})", r"\theta_{\rm frame}^1",
+        r"\Gamma_{\rm conn}", r"\mathcal N(x_{\rm event})",
+        r"\star_{\mathbf y_{\rm space}}", r"i{p_{\rm ref}}_i",
+        r"x y_{\rm ref}-y x_{\rm ref}", r"P_{m_{\rm ref}}",
     ),
-    "echo-technical": (r"c_{{\rm fermion},j}", r"D_\epsilon", r"U_a U_b"),
-    "mach-technical": (r"d{\theta_{\rm ray}}/d{\lambda_{\rm ray}}", r"{k_{\rm ray}}^a"),
+    "echo-technical": (
+        r"c_{{\rm fermion},j}", r"D_\epsilon", r"U_a U_b",
+        r"{P_{\rm occupied}}_j=", r"dt_r/dt_e=a_{\rm return}/a_{\rm launch}",
+    ),
+    "mach-technical": (
+        r"d{\theta_{\rm ray}}/d{\lambda_{\rm ray}}", r"{k_{\rm ray}}^a",
+        r"j\in\operatorname{adj}(i)", r"B_{\rm turn}=-2",
+        r"\Delta_{\rm window}", r"\lambda_{\mathrm{spin}}",
+    ),
     "clock-technical": (
         r"H_{\rm mix}=2I", r"\alpha_{\rm rot}(\xi_{\rm phase})",
-        r"B_{\rm obs}", r"\Pr(E_{\rm effect})",
+        r"B_{\rm obs}", r"\Pr(E_{\rm effect})", r"\rho_{\rm anomaly}",
+        r"E_{\rm Euler}", r"\omega_{\rm average}(u_{\rm clock})",
     ),
     "tidal-technical": (
         r"g_A Z_{\rm source}+g_B Z_{\rm pointer}", r"p_{{\rm in},+}p_{{\rm in},-}",
         r"\Omega_{\rm copy} P_-^{\rm pointer}", r"\ddot{X}_{\rm lab}^i=-E^i{}_jX_{\rm lab}^j",
         r"\operatorname{Dom}(q_{\rm stable})", r"D_{\rm disp}\!",
+        r"H_{\rm matter}\otimes I+I\otimes H_{\rm field}",
+        r"\delta_{\rm Dirac}(\nu-\omega)", r"\operatorname{Dom}((H_{\rm base}",
     ),
 }
 
@@ -93,6 +107,18 @@ def book_errors(text, stem):
         return ["Missing boundary after opening definitions"]
     introduced = {word for word, _ in tokens(front)}
     errors = []
+    # TeX attaches a subscript to the base unless the whole exponent
+    # is grouped. Looking up the variable names alone cannot catch this.
+    if r"\exp(x_{\rm scalar})=e^{x_{\rm scalar}}" not in front:
+        errors.append("Check the exponent in the definition of exp")
+    # A prime denotes differentiation. A second input has a physical name.
+    # Inspect formulas only, so names and possessives in prose stay intact.
+    for expression in MATH.finditer(text):
+        formula = expression[1] or expression[2]
+        if re.search(r"(?:[fpvxyz]|\\psi|\\nu|ij|m|force\}\}\}?|state\}\})'", formula):
+            errors.append(f"Check the prime on line {text.count(chr(10), 0, expression.start()) + 1}")
+        if r"\simeq" in formula and re.search(r"\\simeq\s*[0-9]", formula):
+            errors.append("Use the numerical approximation sign for a calculation")
     for word, number in tokens(body):
         if word not in introduced:
             errors.append(f"{number + front.count(chr(10))} missing introduction for {word}")
@@ -103,9 +129,14 @@ def book_errors(text, stem):
     # An expression can have a valid introductory definition yet use the
     # wrong quantity in this particular study. Reject known substitutions.
     forbidden = {
-        "technical": (r"\xi_{t+T}", r"\mathsf T_{\rm lap}", r"Here $\sigma$"),
-        "clock-technical": (r"\Pr(E)", r"\omega_0", r"\partial_\theta"),
-        "tidal-technical": (r"\rangle_B", "Z_A", "Z_B", "X_A", "D(q_", r"\sqrt{p_+p_-}"),
+        "technical": (r"\xi_{t+T}", r"\mathsf T_{\rm lap}", r"Here $\sigma$", r"\theta^1"),
+        "echo-technical": ("p_j=", "a_r/a_e"),
+        "mach-technical": (r"j\sim i", r"q\sim-q"),
+        "clock-technical": (r"\Pr(E)", r"\omega_0", r"\partial_\theta", r"\rho_A"),
+        "tidal-technical": (
+            r"\rangle_B", "Z_A", "Z_B", "X_A", "D(q_", r"\sqrt{p_+p_-}",
+            r"{H_{\mathrm{energy}}}_m", r"\delta(\nu-\omega)",
+        ),
     }
     for mistaken in forbidden.get(stem, ()):
         if mistaken in body:
@@ -125,9 +156,16 @@ def check():
     for number in range(1, 26):
         folder, = (ROOT / "examples").glob(f"{number:02d}-*")
         title = (folder / "README.md").read_text(encoding="utf8")
-        opening, marker, _ = title.partition("## Main text")
+        opening, marker, body = title.partition("## Main text")
         if not marker:
             errors.append(f"{folder.name} missing start of main text")
+        # Example introductions use ordinary type for the same qualified
+        # quantities that appear in typeset equations later in the file.
+        local = set(PLAIN.findall(opening))
+        for word, number_in_body in tokens(body):
+            if "_" in word and word not in local:
+                line = opening.count("\n") + number_in_body
+                errors.append(f"{folder.name}/README.md:{line} undefined {word}")
         for label, description in science(number):
             if label not in opening or description not in opening:
                 errors.append(f"{folder.name} missing or changed definition of {label}")

@@ -10,6 +10,8 @@ An **index** labels components or counts elements. In a tensor equation a repeat
 
 A **rate** is change divided by the time or parameter interval in the limit of a very short interval. A dot means a derivative with respect to proper time, the elapsed time on a moving clock. A **scale factor** $a$ converts distances measured on a fixed spatial map to physical distances. The expansion rate is $H=\dot a/a$. A **dimensionless** quantity is a ratio for which the units cancel. $\pi$ is the ratio of circle circumference to diameter. $\sin$ is the vertical coordinate at a given angle on a unit circle. $\exp$ raises the number approximately 2.71828 to the given power.
 
+A **prime** on a function denotes its derivative with respect to the indicated variable. In the dust study $t_A$ denotes the time a shell would reach the trapping threshold. Its slope $t_A'=dt_A/d\chi$ measures the change of that time per unit shell angle $\chi$. A **reference input** is a second value for comparison. For example, $p$ and $p_{\rm ref}$ are two momenta. An **exponent** is the entire expression raised above a base. In $e^{x_{\rm scalar}}$ the real number $x_{\rm scalar}$ is the exponent and $e$ is the base of natural logarithms.
+
 ### Reading an experiment
 
 **Dust** is pressureless matter moving in free fall. A **shell** is the matter on a spherical layer. Its label $\chi$ measures angle from the center in the chosen coordinates. The dimensionless fraction $u_{\rm dust}=\sin^2\chi$ records the share of one conserved type of matter. The model assumes this fraction is available to an observer. The dimensionless phase $\eta_{\rm shell}$ specifies the stage of the shell's motion. Its timing function is $H_{\rm shell}=\eta_{\rm shell}+\sin\eta_{\rm shell}$.
@@ -19,6 +21,8 @@ A **scalar clock** is a field that assigns one number to each event and increase
 A **source** is the system being measured. A **pointer** is a second system whose recorded sign gives information about the source. $m_{\rm read}$ is the probability of a positive pointer reading given a positive source sign minus that probability given a negative source sign. A **conditional mean** is the average for trials with a specified result. An **unconditional mean** includes all trials. **Projection** here keeps the component of a state for one recorded result.
 
 ### Reading the review
+
+**I1** is the instruction to test whether matter determines the geometry of free fall in three space dimensions and one time dimension, to identify missing assumptions in five no-go arguments and to analyze attraction and trapped surfaces. A **trapped surface** here has two future light fronts that both initially shrink. A **Hamiltonian** is the operator generating time evolution. A **mode** is a single wave pattern. A **projector** selects a component of a state and leaves it unchanged when applied again. A **graph** consists of vertices and connecting edges. A **trace anomaly** is a quantum contribution to the contraction of the stress tensor that is absent in the corresponding classical scale-invariant theory.
 
 A **register** lists a written name and its meaning. A **residual** is the difference between two sides of an equation. Its absolute value measures the discrepancy without regard to sign. A **mode** is one independent wave pattern. **Occupation** is the average particle count in a mode. **Normalization** fixes the overall multiplier so a sum or integral has its prescribed value. A **measurement effect** is a positive operator bounded by the identity whose average gives a measurement probability.
 
@@ -62,6 +66,22 @@ The second review started from revision 1e1d767. The [register of names](symbols
 * In example 14 the two populations have temperatures in the ratio two to one. The cooler population contributes one sixteenth as much integrated energy. The written radiation column previously omitted its normalization. The corrected integral over all momenta is 0.64. The six programs already included this factor.
 * In the tidal calculation the source sign before measurement and the sign reported by the pointer have separate probabilities. Only an ideal sign measurement guarantees they agree for every preparation.
 
+## I1 review of the equations and figures
+
+The review after revision 882e7f0 compared the scientific expressions in the ten manuscripts with their local definitions, the shared list of names, the headings and meanings of the numerical columns, and the labels on the figures. A repeated expression was checked against the operation it performs in the calculation. For example, an operator acting on matter alone cannot depend on the spinor mass index simply because both names once ended in the letter m.
+
+| Study | Meaning checked against the calculation | Correction |
+|---|---|---|
+| Twisted space | The Hamiltonian in the positive-energy projection depends on the mass. A vector inserted in the curvature tensor has no interference contrast. | The mass-dependent generator is H_Dirac. V_vector denotes a vector field. The integration variable s_path labels a point along a curve. |
+| Light echo | The wavelength ratio is the scale at reception divided by the scale at emission. The projection onto a filled mode is an operator with eigenvalues zero and one. | The formula, manuals and plot explanations use a_return and a_launch for the scales. P_occupied denotes the projection. A momentum component keeps its momentum symbol. |
+| Spherical dust | Identifying opposite points, connecting two vertices and taking a limit are distinct mathematical operations. A formal crossing can lie outside the common lifetime. | The text states the identification in words. The expression adj(i) lists vertices connected to vertex i. The symbol for asymptotic equivalence means the quotient tends to one. B_turn measures the offset between two turns and Delta_window measures the time left at the trial crossing. |
+| Scalar clock | The two internal states of the particle must be distinguishable from the source of the quantum stress. | The first flavor is A. The energy density and pressure from the trace anomaly are rho_anomaly and p_anomaly. E_Euler is the combination of spacetime curvatures in the trace equation. Example 15 specifies the classical massless Dirac field for which the trace vanishes. |
+| Tidal measurement | The separate energies act on different physical systems. A reference Hamiltonian can already include a coupling. | H_matter generates motion of matter alone. H_field gives the free wave energy. H_exchange transfers energy, H_copy transfers a reading to memory, and H_base is the chosen reference for the stability bound. |
+
+Two corrections required reading the expressions in context. A prime distinguished two momenta in the scattering argument but indicated a derivative in the crossing calculation. The second momentum now carries the reference subscript. The same distinction applies to paired spinors, test states, mass parameters and force eigenvalues. The exponent in the definition of the exponential now includes the full subscripted variable. The earlier typesetting attached the subscript to the base. Both versions contained the same letters.
+
+The register distinguishes a physical name from a position in a tensor, an integration variable and a programming identifier. For example, a programmer may use the same loop counter in two independent routines. In a printed equation, the same free physical symbol must refer to the same quantity. The register supplements the definitions at the beginning of each document.
+
 ## Evidence and limits
 
 The review uses the project's equations, numerical examples, source records and build instructions. The baseline is repository revision 73c1c5e. The two original input documents are retained as received. Rewriting an input would obscure what the earlier authors actually said.
@@ -76,4 +96,4 @@ python tools/manuals/identities.py
 python tools/manuals/audit_terms.py
 ~~~
 
-The 4,374 rows passed the comparisons. The largest absolute residual was approximately 0.000000000000142, below the limit of 0.0000000001. These tests can detect a missing symbol, a changed equation or a numerical discrepancy within their coverage. They cannot prove that every use in prose, diagrams and code has the intended scientific interpretation.
+The 4,578 rows from 25 examples and six languages passed the comparisons. The largest absolute residual was approximately 0.000000000000142, below the limit of 0.0000000001. These tests can detect a missing symbol, a changed equation or a numerical discrepancy within their coverage. They cannot prove that every use in prose, diagrams and code has the intended scientific interpretation.

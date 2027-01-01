@@ -14,7 +14,7 @@
 
 **Emission phase.** phi_echo = atan(A_dust/B_rad) is the principal inverse tangent of the ratio. The offset d_echo equals the launch value of eta minus phi_echo. Add pi to launch time in conformal units to get return time.
 
-**Redshift and delay.** z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
+**Redshift and delay.** a_launch is the size at emission and a_return is the size at reception. z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
 
 ### Files and commands
 
@@ -78,7 +78,7 @@ Use A_dust = 3, B_rad = 4 and phi_echo = arctan(3/4). Emit at (k + 1)phi_echo/16
 
 Each headerless [results table](results/) contains 31 rows. The first two columns are the example number 2 and the zero-based case index. The remaining columns, in order, are offset d_echo, sending size, return size, redshift z_red, elapsed proper time.
 
-At index 15, both sizes are 3 and the delay reaches 3 pi + 10. Indices 7 and 23 give the same delay but different colors. The independent verifier numerically differentiates z_red and solves the inverse problem. It recovers A_dust = 3 and B_rad = 4.
+At index 15, both sizes are 3 and the delay reaches 3 pi+ 10. Indices 7 and 23 give the same delay but different colors. The independent verifier numerically differentiates z_red and solves the inverse problem. It recovers A_dust = 3 and B_rad = 4.
 
 ## Run this example alone
 

@@ -24,7 +24,8 @@ function echo_echo(filename)
 % Emission phase. phi_echo = atan(A_dust/B_rad) is the principal inverse tangent
 % of the ratio. The offset d_echo equals the launch value of eta minus phi_echo.
 % Add pi to launch time in conformal units to get return time.
-% Redshift and delay. z_red = a_return/a_launch - 1 is the fractional change in
+% Redshift and delay. a_launch is the size at emission and a_return is the size
+% at reception. z_red = a_return/a_launch - 1 is the fractional change in
 % wavelength. Positive means stretching. The delay is the integral of a over the
 % light trip in conformal time. Its value alone need not fix the redshift.
 % CSV means comma-separated values. Read each row as example number, index k and

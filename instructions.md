@@ -76,7 +76,7 @@
 
 **Emission phase.** phi_echo = atan(A_dust/B_rad) is the principal inverse tangent of the ratio. The offset d_echo equals the launch value of eta minus phi_echo. Add pi to launch time in conformal units to get return time.
 
-**Redshift and delay.** z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
+**Redshift and delay.** a_launch is the size at emission and a_return is the size at reception. z_red = a_return/a_launch - 1 is the fractional change in wavelength. Positive means stretching. The delay is the integral of a over the light trip in conformal time. Its value alone need not fix the redshift.
 
 ### 03 / Spin Spectrum
 
@@ -256,7 +256,7 @@
 
 **Classical sources.** The scalar clock is a field whose changing value measures time. Its strength s_clock and the radiation weight r_rad give D_source = s_clock^2/a^6 + r_rad/a^4. The classical expanding solution is h_classical = sqrt(D_source), the positive square root.
 
-**Trace anomaly.** A classical massless field has zero stress tensor trace, a signed sum of energy density and pressures. The quantum average can have a curvature contribution. In this model its coefficient alpha_trace gives h_rate^2 = D_source + alpha_trace h_rate^4.
+**Trace anomaly.** The classical massless Dirac field used here has zero stress tensor trace, a signed sum of energy density and pressures. The quantum average can have a curvature contribution. In this model its coefficient alpha_trace gives h_rate^2 = D_source + alpha_trace h_rate^4.
 
 **Physical solution.** Choose the root continuous at zero correction. Fixed-point iteration repeatedly substitutes the previous estimate. The spatial Einstein equation relates acceleration to pressure. The last column is 10^6 (h_rate/h_classical - 1) in parts per million, abbreviated ppm.
 

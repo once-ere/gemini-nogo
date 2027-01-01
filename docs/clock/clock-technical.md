@@ -8,11 +8,11 @@
 
 **Names and indices.** A subscript is part of the name. A letter with a descriptive subscript identifies one quantity. In plain text a separating underscore introduces that description. A numbered subscript on a vector selects a component. In data tables $k$ counts rows from zero. E followed by digits labels an example. In square brackets a letter and number identify a source. A sum or integral binds its counting or integration variable only within that expression.
 
-**Arithmetic.** Let $x$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
+**Arithmetic.** Let $x_{\rm scalar}$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x_{\rm scalar}^2$ squares a number, $\sqrt{x_{\rm scalar}}$ takes its nonnegative square root and $x_{\rm scalar}^{-1}$ gives its reciprocal for nonzero $x_{\rm scalar}$. $|x_{\rm scalar}|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
 
 **Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine $\cos$ and sine $\sin$ give horizontal and vertical positions on the unit circle. Tangent $\tan$ is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
 
-**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+**Accuracy.** $\exp(x_{\rm scalar})=e^{x_{\rm scalar}}$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
 
 ### Gravity, geometry and clocks
 
@@ -40,9 +40,9 @@
 
 ### Calculus, matrices and tensors
 
-**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ denotes structural equivalence or a stated approximation. $\Rightarrow$ means implies. $\neg$ negates a statement.
+**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. Two dots as in $\ddot a$ take two time derivatives, one dot takes one. A prime $^\prime$ on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x^{n_{\rm order}})$ limits magnitude by a constant times $|x|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
@@ -52,7 +52,7 @@
 
 ### Quantum operators and domains
 
-**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f'$, $\langle f|f'\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
+**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f_{\rm ref}$, $\langle f|f_{\rm ref}\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
@@ -64,7 +64,7 @@
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
@@ -120,7 +120,7 @@
 
 **Channels.** A quantum channel preserves normalization and positivity even with a separate auxiliary system. A semigroup law says that successive intervals compose by addition. A double commutator gives the infinitesimal loss law. $\rho_{\rm flavor}$ is the two-flavor state after ignoring motion. $v_{\rm interval}$ denotes a second elapsed clock reading.
 
-**Field observables.** $\alpha_{\rm rot}(\xi_{\rm phase})$ is an algebra automorphism, an invertible transformation preserving products and adjoints. $\mathcal E_{u_{\rm clock}}$ averages its action on observables. $\omega_{u_{\rm clock}}$ gives their expectations. $Q$ generates the rotations. $N_A,N_B$ count particles and their barred versions count antiparticles. $d_{\rm charge}$ is the difference of total charges. The isometry $J_{\rm embed}$ includes one-particle states in Fock space.
+**Field observables.** $\alpha_{\rm rot}(\xi_{\rm phase})$ is an algebra automorphism, an invertible transformation preserving products and adjoints. $\mathcal E_{u_{\rm clock}}$ averages its action on observables. $\omega_{\rm average}(u_{\rm clock})$ gives their expectations. $Q$ generates the rotations. $N_A,N_B$ count particles and their barred versions count antiparticles. $d_{\rm charge}$ is the difference of total charges. The isometry $J_{\rm embed}$ includes one-particle states in Fock space.
 
 **Pairs and causality.** The two packet positions are left and right. A subscript L or R on a rotation or state indicates the corresponding packet. $\Phi$ labels the matching superposition and $\Psi_{\rm pair}$ the opposite superposition. A common random phase produces correlations. A reduced state sums over unseen degrees of freedom. No signaling means controllable choices in one region leave a spacelike separated observer's local statistics unchanged.
 
@@ -130,7 +130,7 @@
 
 **Radiation.** $\eta$ is conformal time with $dt=a\,d\eta$. The conformal field rescaling removes the homogeneous expansion contribution from the massless equation. The radiation energy density $\rho_{\rm rad}$ scales as inverse size to the fourth power. Its pressure $p_{\rm rad}$ is one third of the density. $\rho$ denotes local energy density.
 
-**Vacuum terms.** $E_4$ is the Euler curvature combination displayed in section 10. $A_{\rm trace}$ multiplies it in the trace equation. ${\beta_{\rm vac}}=6A_{\rm trace}$ multiplies $H^4$ in the density $\rho_A$. Its pressure is $p_A$. The prescription for the coefficient of the wave operator applied to scalar curvature fixes a finite subtraction freedom.
+**Vacuum terms.** $E_{\rm Euler}$ is the Euler curvature combination displayed in section 10. $A_{\rm trace}$ multiplies it in the trace equation. ${\beta_{\rm vac}}=6A_{\rm trace}$ multiplies $H^4$ in the density $\rho_{\rm anomaly}$. Its pressure is $p_{\rm anomaly}$. The prescription for the coefficient of the wave operator applied to scalar curvature fixes a finite subtraction freedom.
 
 **Units.** $g_*=8\pi G/(3L_{\rm clock}^2)$ converts a density in the reference units to the scaled gravity equation. $\alpha_{\rm trace}=g_*{\beta_{\rm vac}}$. The discriminant $1-4\alpha_{\rm trace}D_{\rm source}$ controls the reality of the two algebraic roots. The positive square root continuous at zero correction selects the branch studied here.
 
@@ -138,9 +138,9 @@
 
 ### Further notation for the derivations
 
-**Intervals.** $\tau_{\rm clock}$ is the rescaled scalar reading. The subscripts 1 and 2 indicate the initial and final slices. The subscript $u_{\rm clock}$ on a distribution, channel or state specifies the elapsed scalar time. A second interval has duration $v_{\rm interval}$. At spacetime point $x$ the elapsed reading is $u_{\rm clock}(x)$. The uncorrected value is $u_{\rm classical}$.
+**Intervals.** $\tau_{\rm clock}$ is the rescaled scalar reading. The subscripts 1 and 2 indicate the initial and final slices. The subscript $u_{\rm clock}$ on a distribution or channel specifies the elapsed scalar time. A second interval has duration $v_{\rm interval}$. At spacetime point $x_{\rm event}$ the elapsed reading is $u_{\rm clock}(x_{\rm event})$. The uncorrected value is $u_{\rm classical}$.
 
-**Channel and field.** $V_\Phi$ is the contrast of the matching-flavor superposition $\Phi$ under common fluctuations. $V_{\rm independent}$ is the two-particle contrast with independent fluctuations. $\omega_{\rm free}$ is the freely propagated state before averaging. A subscript denoted by $\rm ren$ indicates subtraction of the short-distance singular part and a specified choice of finite local terms. $\psi_{\rm flat}=a^{3/2}\psi$ is the spinor after removal of cosmological dilution. $J_{\rm embed}$ inserts a single particle into the field state space. $I_{ab}$ and $J_{ab}$ are geometric tensors.
+**Channel and field.** $V_\Phi$ is the contrast of the matching-flavor superposition $\Phi$ under common fluctuations. $V_{\Psi_{\rm pair}}$ is the contrast of the opposite-flavor pair. $V_{\rm independent}$ is the two-particle contrast with independent fluctuations. $\omega_{\rm free}$ is the freely propagated state before averaging. A subscript denoted by $\rm ren$ indicates subtraction of the short-distance singular part and a specified choice of finite local terms. $\psi_{\rm flat}=a^{3/2}\psi$ is the spinor after removal of cosmological dilution. $J_{\rm embed}$ inserts a single particle into the field state space. $I_{ab}$ and $J_{ab}$ are geometric tensors.
 
 **Integration.** $w_{\rm int}=\operatorname{arsinh}(s_{\rm clock}x_{\rm inv}/\sqrt{r_{\rm rad}})$ is the real integration coordinate for positive radiation contribution. The transformed differential absorbs the leading square-root factor. $F_{\rm corr}$ is the remaining correction. Simpson integration fits parabolas across pairs of equal intervals. Gauss integration uses weighted points selected to integrate polynomials exactly through a specified degree.
 
@@ -152,7 +152,7 @@
 
 **Phase.** $\xi_{\rm phase}$ is a random angle drawn from the stated Gaussian probability law. $\alpha_{\rm rot}$ rotates an observable by that angle using the charge generator. The angle is integrated with its Gaussian probability measure. $U_L,U_R$ are the corresponding rotations on the two packets. $\rho_{\rm flavor}$ is the two by two state after summing over the motion. An effect $E_{\rm effect}$ is a positive operator bounded by the identity. Its probability $\Pr(E_{\rm effect})$ is the trace of its product with the state.
 
-**Energy.** $H_{\rm mix}=2I+\epsilon_{\rm mix} X$ generates the two-state test motion in scalar time. $H_{\rm energy}$ denotes a general Hamiltonian. A time derivative written with $u_{\rm clock}$ in the denominator is per elapsed scalar reading. A dot on a cosmological quantity is a derivative in proper time. The subscript A on pressure and energy density marks the trace anomaly.
+**Energy.** $H_{\rm mix}=2I+\epsilon_{\rm mix} X$ generates the two-state test motion in scalar time. $H_{\rm energy}$ denotes a general Hamiltonian. A time derivative written with $u_{\rm clock}$ in the denominator is per elapsed scalar reading. A dot on a cosmological quantity is a derivative in proper time. The subscript $\rm anomaly$ marks the trace contribution. A flavor label $A$ on a spinor always refers to the first internal state.
 
 **Integration.** $a_{\rm int}$ runs through the scale factors in the age integral. The expansion rate $h_{\rm classical}$ and the elapsed time $u_{\rm classical}$ omit the anomaly correction. Proper time starts from a reference value at scale factor one. $dV_\Sigma$ is the volume element of a whole spatial slice. The subscript ren on a stress expectation denotes its finite value in the stated subtraction convention.
 
@@ -254,7 +254,7 @@ The eigenvalues $(1\pm V)/2$ sum to one. Equal populations do not determine the 
 
 ### An exact link to a state preparation
 
-At ${u_{\mathrm{clock}}}=1/2$ the packet has $V=e^{-1}$. The analyzer points toward the orthogonal initial combination and clicks with probability $(1-e^{-1})/2\simeq0.31606$. The purity is about 0.56767. A unitary rotation of the isolated packet could move the fringe but could not lower its purity.
+At ${u_{\mathrm{clock}}}=1/2$ the packet has $V=e^{-1}$. The analyzer points toward the orthogonal initial combination and clicks with probability $(1-e^{-1})/2\approx 0.31606$. The purity is about 0.56767. A unitary rotation of the isolated packet could move the fringe but could not lower its purity.
 
 The packet space of section 03 includes both frequency signs. A particle interpretation needs extra structure, for instance a fixed positive-frequency splitting transported from a chosen slice. The massless conformally flat case below supplies a natural comparison to Minkowski modes. On more general metrics the quantum field formulation carries the physics even when initial and final particle conventions disagree.
 
@@ -276,7 +276,7 @@ In the interaction picture define the Heisenberg map and state update by
 
 $$
 \mathcal E_{u_{\rm clock}}(B_{\rm obs})=\int\alpha_{\rm rot}(\xi_{\rm phase})(B_{\rm obs})\,d\mu_{u_{\rm clock}}({\xi_{\rm phase}}),\qquad
-\omega_{u_{\rm clock}}(B_{\rm obs})=\omega_{\rm initial}(\mathcal E_{u_{\rm clock}} B_{\rm obs}).
+\omega_{\rm average}(u_{\rm clock})(B_{\rm obs})=\omega_{\rm initial}(\mathcal E_{u_{\rm clock}} B_{\rm obs}).
 $$
 
 This average is unital and completely positive by matrix positivity of every automorphism. It is defined first on finite field polynomials and extends by norm continuity to the CAR algebra. Free time transport commutes with $\alpha_{\rm rot}(\xi_{\rm phase})$, hence with the average. This construction requires no global trace or unitary implementation in a particular curved-spacetime vacuum.
@@ -337,14 +337,14 @@ Here $I_{ab},J_{ab}$ are the metric variations, divided by $\sqrt{-g}$, of the i
 
 At a fixed clock reading extend the evolved Cauchy state by the ordinary free Dirac equation for the purpose of defining a local Wick observable. Each rotated two-point function differs from the universal Hadamard singularity by a smooth bispinor. The singular term is proportional to the identity in flavor. Constant rotations followed by a finite-dimensional flavor average preserve that form. Higher correlators can cease to be quasifree.
 
-The flavor trace of the point-split two-point function is unchanged identically, before coincidence and before the differential operator acts. The same holds for the subtraction and curvature terms. Thus for each point $x$,
+The flavor trace of the point-split two-point function is unchanged identically, before coincidence and before the differential operator acts. The same holds for the subtraction and curvature terms. Thus for each point $x_{\rm event}$,
 
 $$
-\langle T^\Psi_{ab}(x)\rangle_{\omega_{u_{\rm clock}(x)},\,\rm ren}
-=\langle T^\Psi_{ab}(x)\rangle_{\omega_{\rm free},\,\rm ren}.
+\langle T^\Psi_{ab}(x_{\rm event})\rangle_{\omega_{\rm average}(u_{\rm clock}(x_{\rm event})),\,\rm ren}
+=\langle T^\Psi_{ab}(x_{\rm event})\rangle_{\omega_{\rm free},\,\rm ren}.
 $$
 
-The state on the right is the ordinary free continuation from the same initial data on the same metric. Equality as functions of $x$ removes even the derivative of the clock-dependent weight. Consequently $\nabla^a\langle T^\Psi_{ab}\rangle=0$. Also $\nabla^aT^{\phi_{\rm clock}}_{ab}=(\Box_g{\phi_{\rm clock}})\nabla_b{\phi_{\rm clock}}=0$. The contracted Bianchi identity is satisfied.
+The state on the right is the ordinary free continuation from the same initial data on the same metric. Equality as functions of $x_{\rm event}$ removes even the derivative of the clock-dependent weight. Consequently $\nabla^a\langle T^\Psi_{ab}\rangle=0$. Also $\nabla^aT^{\phi_{\rm clock}}_{ab}=(\Box_g{\phi_{\rm clock}})\nabla_b{\phi_{\rm clock}}=0$. The contracted Bianchi identity is satisfied.
 
 > This prescription defines the source using instantaneous states. Differentiating noisy phase paths at two different times would define another observable and could introduce singular terms. We assume no such stochastic derivative in the stress tensor.
 
@@ -366,7 +366,7 @@ In general the extra power for constant ${H_{\mathrm{energy}}}$ is $-{\gamma_{\m
 
 *Figure 3. Example 13. For ${\epsilon_{\mathrm{mix}}}=1/4$ and ${\gamma_{\mathrm{loss}}}=2$ the orange curve starts at 2.25. The dashed line marks that initial value. The blue control has ${\epsilon_{\mathrm{mix}}}=0$ and stays at 2.*
 
-At ${u_{\mathrm{clock}}}=1$ the mixing case has lost $(1-e^{-2})/4\simeq0.216166$. Treating the loss as energy paid to another system would require its dynamics and local stress tensor. The free scalar already has a separately conserved stress and cannot absorb this deficit under its given equation.
+At ${u_{\mathrm{clock}}}=1$ the mixing case has lost $(1-e^{-2})/4\approx 0.216166$. Treating the loss as energy paid to another system would require its dynamics and local stress tensor. The free scalar already has a separately conserved stress and cannot absorb this deficit under its given equation.
 
 **Scope of the control.** A finite-system calculation detects a failed energy balance. Conservation of a total Hamiltonian alone would be too weak for Einstein's equation. Section 07 uses invariance of the local stress tensor itself. It covers the symmetric free doublet and leaves generic flavor-changing interactions outside its proof.
 
@@ -399,8 +399,8 @@ For one four-component massless Dirac field the Euler coefficient is $11/360$ in
 
 $$
 \begin{aligned}
-E_4&=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R_{\rm scalar}^2=24H^2(H^2+\dot H),\\
--\rho_A+3p_A&=-{A_{\mathrm{trace}}} E_4,\qquad H=\dot a/a .
+E_{\rm Euler}&=R_{abcd}R^{abcd}-4R_{ab}R^{ab}+R_{\rm scalar}^2=24H^2(H^2+\dot H),\\
+-\rho_{\rm anomaly}+3p_{\rm anomaly}&=-{A_{\mathrm{trace}}} E_{\rm Euler},\qquad H=\dot a/a .
 \end{aligned}
 $$
 
@@ -408,17 +408,17 @@ Dots from here through section 13 denote proper time derivatives. The remaining 
 
 ### Reconstructing the energy from the trace
 
-Eliminate $p_A$ from $\dot\rho_A+3H(\rho_A+p_A)=0$. The resulting equation is
+Eliminate $p_{\rm anomaly}$ from $\dot\rho_{\rm anomaly}+3H(\rho_{\rm anomaly}+p_{\rm anomaly})=0$. The resulting equation is
 
 $$
-\dot\rho_A+4H\rho_A=24{A_{\mathrm{trace}}} H^3(H^2+\dot H).
+\dot\rho_{\rm anomaly}+4H\rho_{\rm anomaly}=24{A_{\mathrm{trace}}} H^3(H^2+\dot H).
 $$
 
 Its homogeneous solution is proportional to $a^{-4}$. Fix that integration constant by the conformal vacuum on $\mathbb R^3$ with no extra radiation. With ${\beta_{\rm vac}}=6{A_{\mathrm{trace}}}=11/(480\pi^2)$ the particular solution is
 
 $$
-\rho_A={\beta_{\rm vac}} H^4,\qquad
-p_A=-{\beta_{\rm vac}} H^4-\tfrac43{\beta_{\rm vac}} H^2\dot H .
+\rho_{\rm anomaly}={\beta_{\rm vac}} H^4,\qquad
+p_{\rm anomaly}=-{\beta_{\rm vac}} H^4-\tfrac43{\beta_{\rm vac}} H^2\dot H .
 $$
 
 Direct substitution gives both the trace and the conservation equation. Adding an arbitrary extra radiation constant at this step would change the prepared state. The anomaly does not follow from a loss of flavor coherence. It is present also at ${\gamma_{\mathrm{loss}}}=0$.

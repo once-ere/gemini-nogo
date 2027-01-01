@@ -30,8 +30,8 @@
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
     },
     "docs/mach/PROVENANCE.md": {
-      "bytes": 40804,
-      "sha256": "3d5b23096765368b6979bde9585abb83ce55ca2fe56b25520650183d3a3e566c"
+      "bytes": 41215,
+      "sha256": "1c5342ecbe19f84d57092f35606b481a3bfe0217ae2292fe2e765c5fe0260a53"
     },
     "docs/mach/figures/matter.png": {
       "bytes": 35205,
@@ -58,32 +58,32 @@
       "sha256": "9c1355ea4c1370075356c15a63c8ea4df87ab0cf55640868485b81e18567da9a"
     },
     "docs/mach/figures/window.png": {
-      "bytes": 30314,
-      "sha256": "e297110fd2aa6850c7b66971ce30a8c4bfb1898a9fe27d5650343da7586cd718"
+      "bytes": 30263,
+      "sha256": "b50fe15c7da9e1dc6bdde5eea65d3c63ef53d08138588d34799de16672daa216"
     },
     "docs/mach/mach-guide.md": {
-      "bytes": 40226,
-      "sha256": "32d33cd9c1fe56312492c689bd662c38d14b65011451f9f36d026a7db1a044a0"
+      "bytes": 40403,
+      "sha256": "d94f85794a8953ec20f12ccebdd73f696c70bea9d33b557d374da8e58272c0c4"
     },
     "docs/mach/mach-guide.pdf": {
-      "bytes": 383714,
-      "sha256": "c0f91733c6d10914254198ad07943a1549fc9a41fefc7eaaff28309854024a95"
+      "bytes": 384632,
+      "sha256": "55e41c36a866451cf50b8725933985f8b84b157c74fb558588cda951aa75fd59"
     },
     "docs/mach/mach-guide.tex": {
-      "bytes": 66644,
-      "sha256": "5206702b3fabf1a3409d29598a6afc67578093c5207b12fe45ea42e9129865f3"
+      "bytes": 66823,
+      "sha256": "0197c37aef031156e12503633daf01661c288049d2be5efeb8ae767a43fe991d"
     },
     "docs/mach/mach-technical.md": {
-      "bytes": 72185,
-      "sha256": "96910fdc5c34d824d7985ed6baf8a623e9b8044319ec5fb46434ccc267f90582"
+      "bytes": 72912,
+      "sha256": "2d42391376ef2f7b58620b1ba15d71029eae0b780e9ca230e2e5eeae3daaac49"
     },
     "docs/mach/mach-technical.pdf": {
-      "bytes": 504234,
-      "sha256": "393943fb97fcaf4caa1715455d22f12b1203ff93a46da36055323f1aaa7ba953"
+      "bytes": 504881,
+      "sha256": "c84b9c4be28b5eeb7edaf935d9165206fd2e0703aa680dee5dc225a6b1dadd8c"
     },
     "docs/mach/mach-technical.tex": {
-      "bytes": 102588,
-      "sha256": "4bd1362efab96aca2e4ab71dcaa358fa05a21248f590bfec11f69534d8b5c089"
+      "bytes": 103327,
+      "sha256": "9e07d7612819b6f2e0016f0d33370aa5a128e9a37263208709587aca295105da"
     },
     "examples/.gitattributes": {
       "bytes": 54,
@@ -183,7 +183,7 @@
     },
     "examples/06-matter/figures/draw.pdf": {
       "bytes": 109793,
-      "sha256": "b7cab0ebeb7795b8eca47b37aa1d4325ab39a2022e8d61551bbd105d2ab3c818"
+      "sha256": "c10f758d02465f3ab67ee7fc6d1ecb15bb7fcd277497f60165579e343694fd36"
     },
     "examples/06-matter/figures/draw.tex": {
       "bytes": 2642,
@@ -191,7 +191,7 @@
     },
     "examples/06-matter/figures/matter.pdf": {
       "bytes": 109781,
-      "sha256": "2efdc605f7fa69f38bd0c022cfeaec36c6a0581a5d5b3acbbc8c1a0838e1bfa3"
+      "sha256": "1a219920a7542796f33579185fdd58a5b1157fb5846a82981b8ac12bcb806b51"
     },
     "examples/06-matter/figures/matter.tikz": {
       "bytes": 2586,
@@ -323,7 +323,7 @@
     },
     "examples/07-attraction/figures/draw.pdf": {
       "bytes": 120370,
-      "sha256": "968fe9985662f47670fdbbecc458453bb6d1c90c77fa4eee6ef80879be24fa4f"
+      "sha256": "70730890c6e77de26416a59e0ed93bf3d8ae3764e664bce1aaa52b574455ac62"
     },
     "examples/07-attraction/figures/draw.tex": {
       "bytes": 2836,
@@ -331,7 +331,7 @@
     },
     "examples/07-attraction/figures/tides.pdf": {
       "bytes": 120356,
-      "sha256": "1c24764a5b2213f69052034bb7051a402e524b0610eb240ec913f47e8bf5ef05"
+      "sha256": "5814fffe10d3d693ef8274d1681bb25d28f28befa2bd4378ef74eb3166e7b19e"
     },
     "examples/07-attraction/figures/tides.tikz": {
       "bytes": 1695,
@@ -463,7 +463,7 @@
     },
     "examples/08-trapped-spheres/figures/draw.pdf": {
       "bytes": 118998,
-      "sha256": "ec3b1f87a98f63537410527ef924a48aa967a79658cc4ba112c625f99ac37497"
+      "sha256": "abbaedf454375266946e82e191a53237230771c645b824eec76a456bef402f08"
     },
     "examples/08-trapped-spheres/figures/draw.tex": {
       "bytes": 2672,
@@ -471,7 +471,7 @@
     },
     "examples/08-trapped-spheres/figures/trapped.pdf": {
       "bytes": 118981,
-      "sha256": "85e3f6f782ffb0e6a54b7ae0232faea734a4cdb8274d0fd9a1149dcacd5c1dde"
+      "sha256": "d26e6e5edb7ea7701c4e95e5a9a42ca1771f22ac4bb90357ac80b1748a307eca"
     },
     "examples/08-trapped-spheres/figures/trapped.tikz": {
       "bytes": 2502,
@@ -603,7 +603,7 @@
     },
     "examples/09-trapping-tube/figures/draw.pdf": {
       "bytes": 120010,
-      "sha256": "647ab49ba82d963595947c7e7f4394f6ba652cf7ba1a4429a8ce64150bc16c78"
+      "sha256": "216c186a57651caf5b9d79606e88589a717a10a659d8087daadcce22abba43dd"
     },
     "examples/09-trapping-tube/figures/draw.tex": {
       "bytes": 2744,
@@ -611,7 +611,7 @@
     },
     "examples/09-trapping-tube/figures/tube.pdf": {
       "bytes": 119995,
-      "sha256": "cd1fc97afabb7f04dd8ecb873fa71b4983aeedfc93c408aa9a6a1ecba725c698"
+      "sha256": "3fe775c18f9db310b2baba3a36af5305155ab0d0d51d3ae69866da0e0a77c886"
     },
     "examples/09-trapping-tube/figures/tube.tikz": {
       "bytes": 2252,
@@ -743,7 +743,7 @@
     },
     "examples/10-wilson-graph/figures/draw.pdf": {
       "bytes": 145820,
-      "sha256": "3d67a3fd51fac17e976dfe625bb2a234b01967bbc40a504ffe0a7f23c855674f"
+      "sha256": "d94ab3edcab169edd365f91931f3c3f2df89b11f18bd474e3e709a6812beaf53"
     },
     "examples/10-wilson-graph/figures/draw.tex": {
       "bytes": 2741,
@@ -751,7 +751,7 @@
     },
     "examples/10-wilson-graph/figures/wilson.pdf": {
       "bytes": 145802,
-      "sha256": "47603a7884660ec268474cc9ec9a00f71bbf7a8ba56c97d85a0ebc420c5ed71e"
+      "sha256": "d29c27f23206c7652f222c3ff90916008e0d07a1d08a85819838c5a25c8ef0ad"
     },
     "examples/10-wilson-graph/figures/wilson.tikz": {
       "bytes": 3167,
@@ -790,8 +790,8 @@
       "sha256": "13e8203d00c0d86362559ef0e93e983d12fccf28676183cb5e230bfdc0099a01"
     },
     "examples/24-turn-times/README.md": {
-      "bytes": 11213,
-      "sha256": "5948638f4889b791270f7acdb9f9fbe734b20c332c61b57ef9f9eba9b538fc15"
+      "bytes": 11447,
+      "sha256": "27dbe4049e5216bfc434030228a7f294338253c3a0d830037e5f2b5c9f945392"
     },
     "examples/24-turn-times/code/c/CMakeLists.txt": {
       "bytes": 714,
@@ -883,7 +883,7 @@
     },
     "examples/24-turn-times/figures/draw.pdf": {
       "bytes": 109010,
-      "sha256": "18f78a9581ead6b251d0bc6c0f57a03a2c9f17f003be1c13411bfcc55cbab1a2"
+      "sha256": "69a3fef9918a2d69c289591d9226c9de45905d856c6cf72eb53792bca362dbd9"
     },
     "examples/24-turn-times/figures/draw.tex": {
       "bytes": 2732,
@@ -891,7 +891,7 @@
     },
     "examples/24-turn-times/figures/turns.pdf": {
       "bytes": 109006,
-      "sha256": "457ffb36781a8f9ca671c0d318b5bfc88ed3335487588ed24e23faaf9dbdb54a"
+      "sha256": "cb17dcac23c396e4462cb9e5de32542103004d08a1b599e25dddc3da2c62ed2d"
     },
     "examples/24-turn-times/figures/turns.tikz": {
       "bytes": 2374,
@@ -930,8 +930,8 @@
       "sha256": "4f4ae3cefeb3b4121117ff3f1c2a8898a30a3d0ad249d30a58a895b7ad0867fd"
     },
     "examples/25-time-limit/README.md": {
-      "bytes": 11089,
-      "sha256": "b18d364ab86815128f8a3830397eabf2d1ee44590d9a071ba13420f38a995c06"
+      "bytes": 11358,
+      "sha256": "5492a3f241e54b223dde13380cc12488d11057e509969820207120ad2fa25988"
     },
     "examples/25-time-limit/code/c/CMakeLists.txt": {
       "bytes": 721,
@@ -942,8 +942,8 @@
       "sha256": "97adda1031b615c92387e2796eb10ae6a390a84eef06f57f6c18c39ac79a9353"
     },
     "examples/25-time-limit/code/c/instructions.pdf": {
-      "bytes": 43087,
-      "sha256": "efdfaaee842dd15a2cadb9fd944a787d8a19cba54572613a5188968bd7d3ae6b"
+      "bytes": 43022,
+      "sha256": "b1034fea8474431e47dbdf4cb9ba4e39d371632d7cfa945a411c23347972f2f4"
     },
     "examples/25-time-limit/code/c/main.c": {
       "bytes": 3044,
@@ -954,8 +954,8 @@
       "sha256": "2eef7894b8ff213c177adfa5ebbb4cc1419da1b995d776534446a08c04b738c0"
     },
     "examples/25-time-limit/code/maple/instructions.pdf": {
-      "bytes": 42812,
-      "sha256": "a9de6ef70f125eec8ebcafb990dc2f476f83b945ffb28f80a19821ebae3fb0f3"
+      "bytes": 42747,
+      "sha256": "9d58b2547632f51a4e71f58fd7cf6dfa49b3a050959324be48f1fd15c9e68fea"
     },
     "examples/25-time-limit/code/maple/main.mpl": {
       "bytes": 2945,
@@ -966,8 +966,8 @@
       "sha256": "16d8a030b15a9353f01dc419a8e30dc40bf57534235f7db0bf8d86cf8cbf7c9f"
     },
     "examples/25-time-limit/code/matlab/instructions.pdf": {
-      "bytes": 42551,
-      "sha256": "b182fac63c60a9c92148a074e20fd67f2389bed954b9fac0a1349b5cf195d1e1"
+      "bytes": 42487,
+      "sha256": "70480bc79ed42e5fba0b0fbc0e5a221e6e14802f0dababc667ec60897a0740e0"
     },
     "examples/25-time-limit/code/matlab/mach_window.m": {
       "bytes": 3115,
@@ -978,8 +978,8 @@
       "sha256": "7d9279fd970dbcd70a99147f907242b930139430892909778339b58d8d00caf9"
     },
     "examples/25-time-limit/code/python/instructions.pdf": {
-      "bytes": 42868,
-      "sha256": "17a5ba86a5af24aa419f8b6c1af06368bd919441d82385e7775ad9a451834f12"
+      "bytes": 42804,
+      "sha256": "4fd7faf222c6167b7731cafe1f9ac3e6d16489f92c48d4c7aa2dccd03cef67b2"
     },
     "examples/25-time-limit/code/python/main.py": {
       "bytes": 2952,
@@ -1002,8 +1002,8 @@
       "sha256": "c3f6f690474f7bcdb048cc3d11cb65cd12eca83ae2bddc109bfb29675cc491ff"
     },
     "examples/25-time-limit/code/rust/instructions.pdf": {
-      "bytes": 42659,
-      "sha256": "5b36b52e01a9eb6057a862ca466b48bc7498076cf51939b782e8ff0ee0d18fd2"
+      "bytes": 42593,
+      "sha256": "914a66cad2123d3eec4130350093d946fbf1c3d35c9c1666b4cce67807c76fe2"
     },
     "examples/25-time-limit/code/rust/src/main.rs": {
       "bytes": 3188,
@@ -1014,8 +1014,8 @@
       "sha256": "85a9b6dd2d552031e4df13468139200cef9ffb118df66059632edca9a5ac631a"
     },
     "examples/25-time-limit/code/wolfram/instructions.pdf": {
-      "bytes": 42689,
-      "sha256": "edb91ab79f1a9bbe71195b03a47db7035671bac74fd2d9222eaeb558d971af03"
+      "bytes": 42625,
+      "sha256": "29ceee13532c809e1eb8723df0bb31053116213fb709981fb64fbb9b88dbd73e"
     },
     "examples/25-time-limit/code/wolfram/main.wls": {
       "bytes": 3255,
@@ -1023,7 +1023,7 @@
     },
     "examples/25-time-limit/figures/draw.pdf": {
       "bytes": 107907,
-      "sha256": "523fca6ca21ac5b0677bd8c48048d8b836abd3c698b83c621f397f0b2878e2de"
+      "sha256": "64429dc1c558a7fcd832d137384165cf34e8ee7eaae61ecc0ddf088d4735243a"
     },
     "examples/25-time-limit/figures/draw.tex": {
       "bytes": 2688,
@@ -1031,7 +1031,7 @@
     },
     "examples/25-time-limit/figures/window.pdf": {
       "bytes": 107900,
-      "sha256": "df36dd382cc67bbbdf207c0efd4a7cf68f668089188bb99eeb0f861d379be969"
+      "sha256": "1493dffc91c858a04d181e1699797f6fdfcb286fd8daf1c40e7d86871946d9ed"
     },
     "examples/25-time-limit/figures/window.tikz": {
       "bytes": 2436,
@@ -1042,8 +1042,8 @@
       "sha256": "274bd1e68969ebf631581e84c7cae581ff1759aa7565317bbe43c590b4a1640e"
     },
     "examples/25-time-limit/instructions.pdf": {
-      "bytes": 81524,
-      "sha256": "553e95b0d8e7f07c5292ffa3f6892c2ed5482580abaee341946e7619a551a96b"
+      "bytes": 81470,
+      "sha256": "8fc6ce4be56554309750ba752f7a66b24b5ba5ea733ff78e8730a4b2fb982007"
     },
     "examples/25-time-limit/results/c.csv": {
       "bytes": 1398,
@@ -1070,20 +1070,20 @@
       "sha256": "a4a04c55769700643dd3a542cd4cc722f34986603b44134cec4da044ec036fc4"
     },
     "examples/MACH.md": {
-      "bytes": 33921,
-      "sha256": "a5e5e47ef2c3545054d7f22430e5266b999fb9cf74b113f17106f7c5c2d81227"
+      "bytes": 34332,
+      "sha256": "aa319857306645689291ecf2a14d0fbc9131531d3083f3fa80d0b0dc561e650c"
     },
     "examples/mach-comparison.txt": {
       "bytes": 10937,
       "sha256": "23264a8c8911f535ef60a0c985760e85b5bc6d63d93bad9ef317cad7293fc7fd"
     },
     "output/pdf/mach-guide.pdf": {
-      "bytes": 383714,
-      "sha256": "c0f91733c6d10914254198ad07943a1549fc9a41fefc7eaaff28309854024a95"
+      "bytes": 384632,
+      "sha256": "55e41c36a866451cf50b8725933985f8b84b157c74fb558588cda951aa75fd59"
     },
     "output/pdf/mach-technical.pdf": {
-      "bytes": 504234,
-      "sha256": "393943fb97fcaf4caa1715455d22f12b1203ff93a46da36055323f1aaa7ba953"
+      "bytes": 504881,
+      "sha256": "c84b9c4be28b5eeb7edaf935d9165206fd2e0703aa680dee5dc225a6b1dadd8c"
     },
     "tools/compare.py": {
       "bytes": 2886,

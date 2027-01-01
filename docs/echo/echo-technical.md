@@ -8,11 +8,11 @@
 
 **Names and indices.** A subscript is part of the name. A letter with a descriptive subscript identifies one quantity. In plain text a separating underscore introduces that description. A numbered subscript on a vector selects a component. In data tables $k$ counts rows from zero. E followed by digits labels an example. In square brackets a letter and number identify a source. A sum or integral binds its counting or integration variable only within that expression.
 
-**Arithmetic.** Let $x$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x^2$ squares a number, $\sqrt{x}$ takes its nonnegative square root and $x^{-1}$ gives its reciprocal for nonzero $x$. $|x|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
+**Arithmetic.** Let $x_{\rm scalar}$ stand for a real number. Adjacent factors multiply, as do $\cdot$ and $\times$ between numbers. $x_{\rm scalar}^2$ squares a number, $\sqrt{x_{\rm scalar}}$ takes its nonnegative square root and $x_{\rm scalar}^{-1}$ gives its reciprocal for nonzero $x_{\rm scalar}$. $|x_{\rm scalar}|$ denotes magnitude. $\pm$ gives both signs. $\approx$ means approximately equal and $\ne$ unequal. $<$ and $>$ mean smaller and larger. Adding a bar as in $\leq$ permits equality, as does $\geq$ in the other direction. A fraction represents division. $\infty$ indicates an unbounded limit and $\ldots$ continues a pattern.
 
 **Angles and changes.** A full turn has $2\pi$ radians. $\pi$ is circumference divided by diameter. Cosine $\cos$ and sine $\sin$ give horizontal and vertical positions on the unit circle. Tangent $\tan$ is sine divided by cosine. Inverse sine and inverse tangent return principal angles. A derivative gives instantaneous change per unit input. An integral adds contributions over an interval. A limit is the value approached at a specified point.
 
-**Accuracy.** $\exp(x)=e^x$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
+**Accuracy.** $\exp(x_{\rm scalar})=e^{x_{\rm scalar}}$ with $e$ about 2.71828. The natural logarithm $\ln$, also written $\log$, reverses this operation. For a positive integer $n_{\rm digits}$, $10^{-n_{\rm digits}}$ divides one by ten that many times. A residual is the difference between quantities predicted to agree. A tolerance is a chosen upper limit on its magnitude. Rounded values can leave a small residual even when an equation is exact.
 
 ### Gravity, geometry and clocks
 
@@ -40,9 +40,9 @@
 
 ### Calculus, matrices and tensors
 
-**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ denotes structural equivalence or a stated approximation. $\Rightarrow$ means implies. $\neg$ negates a statement.
+**Sets and maps.** $\mathbb R,\mathbb C,\mathbb Z$ denote real numbers, complex numbers and integers. $\in$ denotes membership. An open interval excludes its ends. $\times$ forms pairs, $\oplus$ joins independent spaces, $\otimes$ combines systems, and $\mapsto$ specifies an image. $\simeq$ means that the indicated spaces have the same mathematical structure. $\Rightarrow$ means implies. $\neg$ negates a statement.
 
-**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. Two dots as in $\ddot a$ take two time derivatives, one dot takes one. A prime $^\prime$ on a function means differentiation unless it labels a second input. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x^{n_{\rm order}})$ limits magnitude by a constant times $|x|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
+**Calculus.** $d$ takes a differential, $\partial$ a derivative holding the other coordinates fixed and $\nabla$ includes transport of the basis. A dot takes one time derivative. Two dots as in $\ddot a$ take two. A prime $^\prime$ denotes differentiation with respect to the stated variable. $\Delta$ is a finite difference. $\delta$ in a variation means first-order change. $\sum$ adds indexed terms. $\int$ takes a continuous sum. For a fixed power $n_{\rm order}$, $O(x_{\rm scalar}^{n_{\rm order}})$ limits magnitude by a constant times $|x_{\rm scalar}|^{n_{\rm order}}$ near the specified limit. $\sim$ between estimates means ratio tending to one.
 
 **Matrices.** $I$ leaves inputs unchanged. The superscript $\mathsf T$ transposes. A dagger $^\dagger$ takes the complex conjugate transpose or operator adjoint. $\operatorname{tr}$ sums diagonal entries. $\det$ is signed volume scaling. $\operatorname{diag}$ lists diagonal entries. For two matrices $M_1,M_2$, $[M_1,M_2]=M_1M_2-M_2M_1$ is a commutator and $\{M_1,M_2\}=M_1M_2+M_2M_1$ an anticommutator. $\delta_{ij}$ is one for equal indices and zero otherwise. $\varepsilon_{ijk}$ is the permutation sign for distinct indices and zero otherwise.
 
@@ -52,7 +52,7 @@
 
 ### Quantum operators and domains
 
-**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f'$, $\langle f|f'\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
+**State space.** A Hilbert space is complete in the norm given by its inner product. $|\psi\rangle$ is a vector and $\langle\psi|$ its adjoint. For test states $f$ and $f_{\rm ref}$, $\langle f|f_{\rm ref}\rangle$ is their complex overlap. $\|f\|$ is vector length. An overbar on a number means conjugation. $\operatorname{Re}$ takes the real part. A density operator $\rho_{\rm state}$ is positive with trace one. A mean is the trace of its product with the observable.
 
 **Spectrum.** The spectrum contains those values for which subtracting that multiple of the identity prevents a bounded everywhere-defined inverse. Multiplicity counts independent eigenvectors at a discrete level. A projector is self-adjoint and squares to itself. A spectral projector selects a range of values. $\mathbf{1}_{(0,\infty)}$ selects positive ones. A bounded operator has a uniform bound on output norm divided by input norm. A domain specifies allowed inputs. A self-adjoint operator equals its adjoint including the domain.
 
@@ -64,7 +64,7 @@
 
 ### From geometry to a Dirac field
 
-**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
+**Metric and volume.** $M$ is spacetime, $\Sigma$ a spatial slice and $h$ its positive spatial metric. $d\Omega_{\rm sphere}^2$ is the unit two-sphere metric. A tetrad gives four orthonormal axes $e_a$ at each point. The dual coframe consists of one-forms returning the components along these axes. ${n_{\rm normal}}_a$ is a unit normal covector. $dV_h$ is volume computed with $h$.
 
 **Derivative.** The Levi-Civita connection preserves the metric and has zero torsion. $\omega_{\mu ab}$ records rotation of local axes along coordinate direction $\mu$. The spin connection is its action on spinors. The Dirac operator contracts the covariant derivative with gamma matrices. Its first-order equation propagates initial spinor data. The Dirac adjoint $\bar\psi$ multiplies the conjugate transpose of $\psi$ by the time gamma matrix.
 
@@ -106,9 +106,9 @@
 
 **Matter.** $\rho_d,\rho_r$ are matter and radiation energy densities. Their pressures are zero and $\rho_r/3$. $M_{\rm dust}$ is total dust mass. $Q_{\rm rad}$ is radiation energy times size. These conserved quantities fix $A_{\rm dust}=4\pi G M_{\rm dust}/(3V_0)$ and $B_{\rm rad}^2=8\pi G Q_{\rm rad}/(3V_0)$. Both length parameters are positive. $C_{\rm size}$ is the square root of their squared sum.
 
-**Light echo.** An echo is light reaching the emitter again at a later event. $\phi_{\rm echo}$ is the inverse tangent of the dust length divided by the radiation length. $\eta_f$ ends the allowed interval and $\eta_*$ gives maximum size $a_*$. Subscripts $e,r$ mark emission and reception. $d_{\rm echo}$ measures the offset of emission from $\phi_{\rm echo}$.
+**Light echo.** An echo is light reaching the emitter again at a later event. $\phi_{\rm echo}$ is the inverse tangent of the dust length divided by the radiation length. $\eta_f$ ends the allowed interval and $\eta_*$ gives maximum size $a_*$. Subscripts $e,r$ on times mark emission and reception. $d_{\rm echo}$ measures the offset of emission from $\phi_{\rm echo}$.
 
-**Measurements.** Subscripts $e,r$ on $a,t,\eta$ indicate emission and return. $1+z_{\rm red}=a_r/a_e$ compares the wavelengths, and $\Delta t$ measures the travel time. $L_{\rm delay}$ is the delay for zero redshift and $K_{\rm shift}$ is minus the redshift slope against emission time there. A negative redshift means a shorter returning wavelength. A limit at zero size is outside the model.
+**Measurements.** $a_{\rm launch}$ is the scale at emission and $a_{\rm return}$ the scale at reception. On $t,\eta$ the corresponding labels are $e,r$. $1+z_{\rm red}=a_{\rm return}/a_{\rm launch}$ compares the wavelengths, and $\Delta t$ measures the travel time. $L_{\rm delay}$ is the delay for zero redshift and $K_{\rm shift}$ is minus the redshift slope against emission time there. A negative redshift means a shorter returning wavelength. A limit at zero size is outside the model.
 
 **Particle energy.** The mass law is a separate physical assumption. ${y_{\rm mass}}$ fixes its strength. $\mu_{\rm mass}=a m_{\rm fermion}$ is the particle mass $m_{\rm fermion}$ in conformal units. A wave with conformal energy $E_n$ has local energy $E_n/a$.
 
@@ -132,7 +132,7 @@
 
 **Mode matrices.** $\boldsymbol\sigma$ collects the three Pauli matrices. $\tau_i$ for $i=1,2,3$ are their copies acting on upper and lower components. $H_n$ is the generator restricted to one level. A zero mass gives complete transfer after one circuit. The same calculation for nonzero mass depends on level. Local field algebra distinguishes a region from its causal complement by the propagation of disturbances. $\not{\nabla}$ contracts the derivative with gamma matrices.
 
-**Finite approximation.** $c_{{\rm fermion},j}$ removes one occupied mode and $p_j=c_{{\rm fermion},j}^*c_{{\rm fermion},j}$ projects onto its occupied state. A finite occupation algebra admits a matrix realization. An infinite set of modes requires a separate test of representation equivalence.
+**Finite approximation.** $c_{{\rm fermion},j}$ removes one occupied mode and ${P_{\rm occupied}}_j=c_{{\rm fermion},j}^*c_{{\rm fermion},j}$ projects onto its occupied state. A finite occupation algebra admits a matrix realization. An infinite set of modes requires a separate test of representation equivalence.
 
 ### Further notation for the derivations
 
@@ -265,15 +265,15 @@ Write ${\phi_{\mathrm{echo}}}=\arctan({A_{\mathrm{dust}}}/{B_{\mathrm{rad}}})$, 
 
 Changing a metric conformally preserves unparametrized null geodesics. On the cylinder a null ray traverses a unit-speed great circle. Its first return to a comoving emitter occurs at $\eta_r=\eta_e+\pi$, provided $0<\eta_e<2{\phi_{\mathrm{echo}}}$. There is never time for a second circuit. For pure radiation ${A_{\mathrm{dust}}}=0$ the available interval is exactly $\pi$ and even the first circuit fails for any interior emission.
 
-Put ${d_{\mathrm{echo}}}=\eta_e-{\phi_{\mathrm{echo}}}$. Since $t(\eta)={A_{\mathrm{dust}}}\eta+{B_{\mathrm{rad}}}-a'(\eta)$, light emitted at size $a_e$ and received at $a_r$ satisfies
+Put ${d_{\mathrm{echo}}}=\eta_e-{\phi_{\mathrm{echo}}}$. Since $t(\eta)={A_{\mathrm{dust}}}\eta+{B_{\mathrm{rad}}}-a'(\eta)$, light emitted at size $a_{\rm launch}$ and received at $a_{\rm return}$ satisfies
 
 $$
-a_e={A_{\mathrm{dust}}}+{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad a_r={A_{\mathrm{dust}}}-{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad
+a_{\rm launch}={A_{\mathrm{dust}}}+{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad a_{\rm return}={A_{\mathrm{dust}}}-{C_{\mathrm{size}}}\sin {d_{\mathrm{echo}}},\qquad
 \Delta t={A_{\mathrm{dust}}}\pi+2{C_{\mathrm{size}}}\cos {d_{\mathrm{echo}}},\qquad
-1+{z_{\mathrm{red}}}=\frac{a_r}{a_e}.
+1+{z_{\mathrm{red}}}=\frac{a_{\rm return}}{a_{\rm launch}}.
 $$
 
-Successive pulses have $d\eta_r=d\eta_e$, hence $dt_r/dt_e=a_r/a_e$. This proves the redshift formula for identical reference clocks. A detector whose own frequency varies with the spinor mass would need calibration. Section 06 uses this relation to infer the matter content.
+Successive pulses have $d\eta_r=d\eta_e$, hence $dt_r/dt_e=a_{\rm return}/a_{\rm launch}$. This proves the redshift formula for identical reference clocks. A detector whose own frequency varies with the spinor mass would need calibration. Section 06 uses this relation to infer the matter content.
 
 ## 06  Recovering matter and setting the mass
 
@@ -283,7 +283,7 @@ Successive pulses have $d\eta_r=d\eta_e$, hence $dt_r/dt_e=a_r/a_e$. This proves
 
 ### A two-parameter inverse problem
 
-Suppose an observer knows the topology and recognizes the first return, with nearby pulses labeled by their emission proper times. The zero of ${z_{\mathrm{red}}}$ occurs only at ${d_{\mathrm{echo}}}=0$. Measure the delay ${L_{\mathrm{delay}}}$ there and the negative slope ${K_{\mathrm{shift}}}=-d{z_{\mathrm{red}}}/dt_e$ there. Since $dt_e/d{d_{\mathrm{echo}}}=a_e$,
+Suppose an observer knows the topology and recognizes the first return, with nearby pulses labeled by their emission proper times. The zero of ${z_{\mathrm{red}}}$ occurs only at ${d_{\mathrm{echo}}}=0$. Measure the delay ${L_{\mathrm{delay}}}$ there and the negative slope ${K_{\mathrm{shift}}}=-d{z_{\mathrm{red}}}/dt_e$ there. Since $dt_e/d{d_{\mathrm{echo}}}=a_{\rm launch}$,
 
 $$
 {L_{\mathrm{delay}}}=\pi {A_{\mathrm{dust}}}+2{C_{\mathrm{size}}},\quad {K_{\mathrm{shift}}}=2{C_{\mathrm{size}}}/{A_{\mathrm{dust}}}^2,\qquad
@@ -324,11 +324,11 @@ The spatial operator is self-adjoint on $H^1$ by ellipticity on a closed spin ma
 
 ### Algebra, state and causality
 
-Use the complex CAR algebra on $\mathcal K$, with $c_{\rm fermion}(f)$ antilinear and $(f,f')$ linear in $f'$. Define the gauge-invariant quasifree state by
+Use the complex CAR algebra on $\mathcal K$, with $c_{\rm fermion}(f)$ antilinear and $(f,f_{\rm ref})$ linear in $f_{\rm ref}$. Define the gauge-invariant quasifree state by
 
 $$
-\{c_{\rm fermion}(f),c_{\rm fermion}(f')^*\}=(f,f')I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f')\}=0,\qquad
-\langle c_{\rm fermion}(f)c_{\rm fermion}(f')^*\rangle=(f,\mathbf1_{(0,\infty)}(H_\mu) f').
+\{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})^*\}=(f,f_{\rm ref})I,\qquad \{c_{\rm fermion}(f),c_{\rm fermion}(f_{\rm ref})\}=0,\qquad
+\langle c_{\rm fermion}(f)c_{\rm fermion}(f_{\rm ref})^*\rangle=(f,\mathbf1_{(0,\infty)}(H_\mu) f_{\rm ref}).
 $$
 
 The complementary covariance and Wick rule determine the other moments. Section 08 excludes zero modes. The projection gives a pure state. It is obtained by restriction from the static cylinder vacuum and conformal transport. The static Hadamard property and its preservation under this transformation apply on the open interval [G4]. No smooth extension through a singular end is used.
@@ -441,7 +441,7 @@ In this universe there are Cauchy slices. What fails is the global boost argumen
 
 ### Proposition. No exact finite-dimensional representation
 
-Suppose the unital CAR algebra of section 07 acted on a nonzero finite-dimensional Hilbert space of dimension ${D_{\mathrm{local}}}$. Choose any ${N_{\mathrm{modes}}}$ orthonormal modes and set $c_{{\rm fermion},j}=c_{\rm fermion}(f_j)$. The projections $p_j=c_{{\rm fermion},j}^* c_{{\rm fermion},j}$ commute. Simultaneous diagonalization decomposes the space into the $2^{N_{\mathrm{modes}}}$ possible occupation sectors.
+Suppose the unital CAR algebra of section 07 acted on a nonzero finite-dimensional Hilbert space of dimension ${D_{\mathrm{local}}}$. Choose any ${N_{\mathrm{modes}}}$ orthonormal modes and set $c_{{\rm fermion},j}=c_{\rm fermion}(f_j)$. The projections ${P_{\rm occupied}}_j=c_{{\rm fermion},j}^* c_{{\rm fermion},j}$ commute. Simultaneous diagonalization decomposes the space into the $2^{N_{\mathrm{modes}}}$ possible occupation sectors.
 
 The self-adjoint operator $c_{{\rm fermion},j}+c_{{\rm fermion},j}^*$ squares to the identity. It interchanges occupations zero and one for mode $j$ and commutes with every other occupation projection. It gives an isomorphism between any two sectors differing at that bit. Thus all sectors have the same positive dimension and $2^{N_{\mathrm{modes}}}$ divides ${D_{\mathrm{local}}}$. Since ${N_{\mathrm{modes}}}$ is arbitrary, this is impossible.
 

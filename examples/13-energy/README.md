@@ -78,7 +78,7 @@ Use ${u_{\mathrm{clock}}}=k/16$ and ${\gamma_{\mathrm{loss}}}=2$. Start in the p
 
 Every [results table](results/) contains 25 rows without a header. The first two fields are the example number 13 and the zero-based row index. The five other fields in order are clock interval, control energy, energy with mixing, derivative of the latter and cumulative missing energy.
 
-At index 16 the deficit is $(1-e^{-2})/4\simeq0.216166$. The unchanged clock cannot accept this energy. The example rules out this extension of the model without a further source. It is a finite-system diagnostic.
+At index 16 the deficit is $(1-e^{-2})/4\approx0.216166$. The unchanged clock cannot accept this energy. The example rules out this extension of the model without a further source. It is a finite-system diagnostic.
 
 ## Run this example alone
 

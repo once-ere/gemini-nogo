@@ -16,6 +16,8 @@
 
 **I1 and the comparison.** I1 asks whether matter alone fixes free fall under fixed laws. Synchronous rest means all layers turn together. Only the middle row obeys that law. Other rows deliberately drop it while keeping the same particle counts and binding law.
 
+**Reading the derivation.** The material angle chi labels shells by u_dust = sin(chi)^2. Binding here means the shell energy per unit mass is fixed to minus half that fraction. The radial distance below is measured at a common time.
+
 ### Files and commands
 
 **Files and commands.** A repository is the project and its history. The root is its top folder. A path gives a file's location. A slash separates folders, a dot means here and two dots mean the parent. A source file contains the instructions for a program. A build prepares a runnable program. A runtime executes it.
